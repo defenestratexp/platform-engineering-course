@@ -1,0 +1,8 @@
+{
+  "services": [
+    {"name": "web", "replicas": 2, "image": "nginx:1.27", "labels": {"team": "storefront", "tier": "frontend"}},
+    {"name": "api", "replicas": 3, "image": "registry.example.com/api:1.4.2", "labels": {"team": "core", "tier": "backend"}},
+    {"name": "worker", "replicas": 1, "image": "registry.example.com/worker:0.9.0", "labels": {"team": "core", "tier": "batch"}},
+    {"name": "cache", "replicas": 1, "image": "redis:7"}
+  ]
+}

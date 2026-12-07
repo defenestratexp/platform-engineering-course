@@ -3,8 +3,33 @@
 CLIs (flags, cobra, config, output formats), files and processes, HTTP clients, calling cloud
 and Kubernetes APIs, packaging and releasing tools. *(Gerardi; Doak & Justice; Polat)*
 
-Lessons for this module are 📋 planned; see [CURRICULUM.md](../CURRICULUM.md). The drills below
-are ready now.
+The lessons turn the Go from [module 01](../01-go-core/) into tools a platform team ships:
+code that touches the filesystem safely, reads and writes the data formats infrastructure runs
+on, talks to remote APIs and databases without hurting them, and behaves like a CLI people and
+pipelines can rely on. Every challenge is **build to a contract**, graded black-box by
+`verify.sh` against generated trees, hidden fixtures or a local fake API.
+
+## Lessons
+
+| # | Lesson | Challenge | Needs |
+|---|---|---|---|
+| l01 | [Files and filesystems: `os` vs `io/fs`, walking trees, permissions, atomic writes, `embed`](l01-files-filesystem/) | build: a log cleanup tool with age and size policies that never escapes its root | Go 1.25+, Linux |
+| l02 | [Data formats: streaming JSON, YAML (go-yaml vs `sigs.k8s.io/yaml`), CSV, strict decoding](l02-data-formats/) | build: a linter and JSON converter for multi-document Kubernetes YAML | Go 1.25+ (YAML library vendored) |
+| l03 | [Remote data: REST clients done right, `database/sql`, gRPC basics](l03-remote-data/) | build: an inventory sync that pages, retries safely and honours `Retry-After` | Go 1.25+ |
+| l04 | [CLI tools: flags, subcommands, config precedence, exit codes, `-o json`, signals](l04-cli-tools/) | build: a kubectl-style CLI with `--dry-run` and an interruptible `drain` | Go 1.25+, Linux |
+| l05 | [Automating command-line tasks: `os/exec`, SSH and safe fan-out](l05-automating-commands/) | see the lesson | see the lesson |
+| l06 | [Calling cloud APIs from Go](l06-cloud-apis/) | see the lesson | see the lesson |
+| l07 | [Designing tools for failure: rate limits, retries, circuit breakers, idempotency](l07-designing-for-failure/) | see the lesson | see the lesson |
+| l08 | [Instrumenting Go tools with OpenTelemetry](l08-opentelemetry/) | see the lesson | see the lesson |
+
+Order: l01 to l04 are best done in order (l03 and l04 reuse l01's atomic write).
+
+## Prerequisites
+
+- [01 Go core](../01-go-core/), especially l06 (interfaces), l08 (errors), l11 (the standard
+  library for ops) and l12 (testing).
+- Contexts and goroutines from module 02 help in l03 and l04; the tutorials explain what they
+  use.
 
 ## Drills
 
