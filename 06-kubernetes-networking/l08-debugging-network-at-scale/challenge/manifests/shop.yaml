@@ -1,0 +1,136 @@
+# The shop namespace as it stands after Friday's changes.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: catalog
+  namespace: m06-l08
+spec:
+  replicas: 2
+  selector:
+    matchLabels: {app: catalog}
+  template:
+    metadata:
+      labels: {app: catalog}
+    spec:
+      terminationGracePeriodSeconds: 1
+      containers:
+        - name: catalog
+          image: python:3.12-alpine
+          command: ["python3", "-u", "/app/app.py", "serve"]
+          env:
+            - {name: APP_NAME, value: catalog}
+            - {name: BIND_ADDR, value: "127.0.0.1"}
+            - {name: PORT, value: "8080"}
+          ports:
+            - {name: http, containerPort: 8080}
+          readinessProbe:
+            exec:
+              command: ["wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8080/healthz"]
+            periodSeconds: 5
+          volumeMounts:
+            - {name: app, mountPath: /app}
+          resources:
+            requests: {cpu: 10m, memory: 24Mi}
+            limits: {memory: 64Mi}
+      volumes:
+        - name: app
+          configMap: {name: shop-app}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: catalog
+  namespace: m06-l08
+spec:
+  selector: {app: catalog}
+  ports:
+    - {name: http, port: 80, targetPort: 8000}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ledger
+  namespace: m06-l08
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: ledger}
+  template:
+    metadata:
+      labels: {app: ledger}
+    spec:
+      terminationGracePeriodSeconds: 1
+      containers:
+        - name: ledger
+          image: python:3.12-alpine
+          command: ["python3", "-u", "/app/app.py", "serve"]
+          env:
+            - {name: APP_NAME, value: ledger}
+            - {name: PORT, value: "8080"}
+          ports:
+            - {name: http, containerPort: 8080}
+          volumeMounts:
+            - {name: app, mountPath: /app}
+          resources:
+            requests: {cpu: 10m, memory: 24Mi}
+            limits: {memory: 64Mi}
+      volumes:
+        - name: app
+          configMap: {name: shop-app}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: ledger
+  namespace: m06-l08
+spec:
+  selector: {app: ledger}
+  ports:
+    - {name: http, port: 8080, targetPort: http}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: storefront
+  namespace: m06-l08
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: storefront}
+  template:
+    metadata:
+      labels: {app: storefront}
+    spec:
+      terminationGracePeriodSeconds: 1
+      containers:
+        - name: storefront
+          image: python:3.12-alpine
+          command: ["python3", "-u", "/app/app.py", "storefront"]
+          env:
+            - {name: CATALOG_URL, value: "http://catalog/products"}
+          volumeMounts:
+            - {name: app, mountPath: /app}
+          resources:
+            requests: {cpu: 10m, memory: 24Mi}
+            limits: {memory: 64Mi}
+      volumes:
+        - name: app
+          configMap: {name: shop-app}
+---
+# Security review SEC-88: storefront may only talk to catalog. Ledger holds payment
+# data and must never be reachable from storefront.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: storefront-egress
+  namespace: m06-l08
+spec:
+  podSelector:
+    matchLabels: {app: storefront}
+  policyTypes: [Egress]
+  egress:
+    - to:
+        - podSelector:
+            matchLabels: {app: catalog}
+      ports:
+        - {protocol: TCP, port: 8080}

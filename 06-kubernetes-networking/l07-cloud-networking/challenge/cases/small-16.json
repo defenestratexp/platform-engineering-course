@@ -1,0 +1,11 @@
+{
+  "platform": "gke",
+  "supernet": "172.20.0.0/16",
+  "reserved": [
+    {"name": "ci runners VPC (peered)", "cidr": "172.20.64.0/19"}
+  ],
+  "regions": {
+    "us-central1":  {"max_nodes": 40, "max_pods_per_node": 48, "services": 200},
+    "europe-west4": {"max_nodes": 20, "max_pods_per_node": 110, "services": 100}
+  }
+}

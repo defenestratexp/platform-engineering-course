@@ -1,0 +1,15 @@
+{
+  "platform": "gke",
+  "supernet": "10.64.0.0/14",
+  "reserved": [
+    {"name": "shared-services VPC (peered)", "cidr": "10.64.0.0/20"},
+    {"name": "on-prem data centre (over VPN)", "cidr": "10.66.128.0/18"},
+    {"name": "legacy VPC (peered)", "cidr": "10.67.240.0/20"},
+    {"name": "office VPN clients", "cidr": "192.168.0.0/16"}
+  ],
+  "regions": {
+    "us-east1":        {"max_nodes": 300, "max_pods_per_node": 64,  "services": 3000},
+    "europe-west1":    {"max_nodes": 120, "max_pods_per_node": 110, "services": 1000},
+    "asia-southeast1": {"max_nodes": 60,  "max_pods_per_node": 32,  "services": 500}
+  }
+}

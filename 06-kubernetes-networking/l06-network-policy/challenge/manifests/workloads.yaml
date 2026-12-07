@@ -1,0 +1,226 @@
+# The three tiers (namespace m06-l06) and the monitoring namespace's pods.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: web
+  namespace: m06-l06
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: web
+      tier: web
+  template:
+    metadata:
+      labels:
+        app: web
+        tier: web
+    spec:
+      terminationGracePeriodSeconds: 1
+      containers:
+        - name: app
+          image: python:3.12-alpine
+          command: ["python3", "-u", "/kit/kit.py", "serve"]
+          env:
+            - {name: TIER, value: web}
+            - {name: PORTS, value: "8080 9090"}
+          ports:
+            - containerPort: 8080
+            - containerPort: 9090
+          volumeMounts:
+            - {name: kit, mountPath: /kit}
+          resources:
+            requests: {cpu: 10m, memory: 24Mi}
+            limits: {memory: 64Mi}
+      volumes:
+        - name: kit
+          configMap: {name: kit}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: web
+  namespace: m06-l06
+spec:
+  selector:
+    app: web
+  ports:
+    - {name: p8080, port: 8080, targetPort: 8080}
+    - {name: p9090, port: 9090, targetPort: 9090}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: api
+  namespace: m06-l06
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: api
+      tier: api
+  template:
+    metadata:
+      labels:
+        app: api
+        tier: api
+    spec:
+      terminationGracePeriodSeconds: 1
+      containers:
+        - name: app
+          image: python:3.12-alpine
+          command: ["python3", "-u", "/kit/kit.py", "serve"]
+          env:
+            - {name: TIER, value: api}
+            - {name: PORTS, value: "8080 9090"}
+          ports:
+            - containerPort: 8080
+            - containerPort: 9090
+          volumeMounts:
+            - {name: kit, mountPath: /kit}
+          resources:
+            requests: {cpu: 10m, memory: 24Mi}
+            limits: {memory: 64Mi}
+      volumes:
+        - name: kit
+          configMap: {name: kit}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: api
+  namespace: m06-l06
+spec:
+  selector:
+    app: api
+  ports:
+    - {name: p8080, port: 8080, targetPort: 8080}
+    - {name: p9090, port: 9090, targetPort: 9090}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: db
+  namespace: m06-l06
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: db
+      tier: db
+  template:
+    metadata:
+      labels:
+        app: db
+        tier: db
+    spec:
+      terminationGracePeriodSeconds: 1
+      containers:
+        - name: app
+          image: python:3.12-alpine
+          command: ["python3", "-u", "/kit/kit.py", "serve"]
+          env:
+            - {name: TIER, value: db}
+            - {name: PORTS, value: "5432 9090"}
+          ports:
+            - containerPort: 5432
+            - containerPort: 9090
+          volumeMounts:
+            - {name: kit, mountPath: /kit}
+          resources:
+            requests: {cpu: 10m, memory: 24Mi}
+            limits: {memory: 64Mi}
+      volumes:
+        - name: kit
+          configMap: {name: kit}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: db
+  namespace: m06-l06
+spec:
+  selector:
+    app: db
+  ports:
+    - {name: p5432, port: 5432, targetPort: 5432}
+    - {name: p9090, port: 9090, targetPort: 9090}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: prometheus
+  namespace: m06-l06-mon
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: prometheus
+  template:
+    metadata:
+      labels:
+        app: prometheus
+    spec:
+      terminationGracePeriodSeconds: 1
+      containers:
+        - name: app
+          image: python:3.12-alpine
+          command: ["python3", "-u", "/kit/kit.py", "serve"]
+          env:
+            - {name: TIER, value: prometheus}
+            - {name: PORTS, value: ""}
+          ports:
+            []
+          volumeMounts:
+            - {name: kit, mountPath: /kit}
+          resources:
+            requests: {cpu: 10m, memory: 24Mi}
+            limits: {memory: 64Mi}
+      volumes:
+        - name: kit
+          configMap: {name: kit}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: canary
+  namespace: m06-l06-mon
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: canary
+  template:
+    metadata:
+      labels:
+        app: canary
+    spec:
+      terminationGracePeriodSeconds: 1
+      containers:
+        - name: app
+          image: python:3.12-alpine
+          command: ["python3", "-u", "/kit/kit.py", "serve"]
+          env:
+            - {name: TIER, value: canary}
+            - {name: PORTS, value: "7000"}
+          ports:
+            - containerPort: 7000
+          volumeMounts:
+            - {name: kit, mountPath: /kit}
+          resources:
+            requests: {cpu: 10m, memory: 24Mi}
+            limits: {memory: 64Mi}
+      volumes:
+        - name: kit
+          configMap: {name: kit}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: canary
+  namespace: m06-l06-mon
+spec:
+  selector:
+    app: canary
+  ports:
+    - {name: p7000, port: 7000, targetPort: 7000}

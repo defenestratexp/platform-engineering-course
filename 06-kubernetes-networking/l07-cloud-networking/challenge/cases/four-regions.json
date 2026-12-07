@@ -1,0 +1,15 @@
+{
+  "platform": "gke",
+  "supernet": "10.128.0.0/14",
+  "reserved": [
+    {"name": "data VPC (peered)", "cidr": "10.129.0.0/17"},
+    {"name": "partner interconnect", "cidr": "10.130.200.0/21"},
+    {"name": "bastion VPC (peered)", "cidr": "10.131.255.0/24"}
+  ],
+  "regions": {
+    "us-east4":        {"max_nodes": 250, "max_pods_per_node": 110, "services": 4000},
+    "us-west1":        {"max_nodes": 100, "max_pods_per_node": 60,  "services": 1500},
+    "europe-west2":    {"max_nodes": 90,  "max_pods_per_node": 8,   "services": 20},
+    "asia-northeast1": {"max_nodes": 500, "max_pods_per_node": 16,  "services": 2000}
+  }
+}

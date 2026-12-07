@@ -1,0 +1,7 @@
+{
+  "regions": {
+    "us-east1":        {"nodes": "", "pods": "", "services": "", "control_plane": ""},
+    "europe-west1":    {"nodes": "", "pods": "", "services": "", "control_plane": ""},
+    "asia-southeast1": {"nodes": "", "pods": "", "services": "", "control_plane": ""}
+  }
+}
