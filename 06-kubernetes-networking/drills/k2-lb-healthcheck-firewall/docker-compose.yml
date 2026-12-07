@@ -1,0 +1,41 @@
+name: drill-k2
+x-backend: &backend
+  build: ./backend
+  image: drill-k2-backend:local
+  cap_add: [NET_ADMIN]
+  volumes:
+    - ./firewall/rules.v4:/etc/firewall/rules.v4:ro
+
+services:
+  lb:
+    image: haproxy:2.9-alpine
+    ports:
+      - "127.0.0.1:9446:80"      # catalog-web, through the LB
+      - "127.0.0.1:9447:8404"    # LB stats page: /stats
+    volumes:
+      - ./lb/haproxy.cfg:/usr/local/etc/haproxy/haproxy.cfg:ro
+    networks:
+      app: { ipv4_address: 172.31.74.10 }
+
+  web1:
+    <<: *backend
+    environment: { INSTANCE: web1 }
+    networks:
+      app: { ipv4_address: 172.31.74.21 }
+
+  web2:
+    <<: *backend
+    environment: { INSTANCE: web2 }
+    networks:
+      app: { ipv4_address: 172.31.74.22 }
+
+  # Another team's reporting job, on the same network.
+  reports:
+    image: curlimages/curl:8.10.1
+    entrypoint: ["sleep", "infinity"]
+    networks:
+      app: { ipv4_address: 172.31.74.66 }
+
+networks:
+  app:
+    ipam: { config: [ { subnet: 172.31.74.0/24 } ] }

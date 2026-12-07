@@ -1,0 +1,1 @@
+INV_1 { global: inv_version; inv_count; local: *; };

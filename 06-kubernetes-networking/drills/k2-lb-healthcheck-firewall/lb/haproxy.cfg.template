@@ -1,0 +1,29 @@
+global
+    log stdout format raw local0 info
+
+defaults
+    mode http
+    log global
+    option httplog
+    timeout connect 2s
+    timeout client  10s
+    timeout server  10s
+    timeout check   2s
+
+frontend www
+    bind :80
+    default_backend catalog
+
+backend catalog
+    balance roundrobin
+    option httpchk GET /healthz
+    http-check expect status 200
+    default-server inter 2s fall 2 rise 2
+    server web1 172.31.74.21:8080 check port 8081
+    server web2 172.31.74.22:8080 check port 8081
+
+listen stats
+    bind :8404
+    stats enable
+    stats uri /stats
+    stats refresh 5s

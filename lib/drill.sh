@@ -2,8 +2,9 @@
 # Shared helpers for the drill exercises.
 #
 # Source it from an exercise with:
-#     . "$(dirname "$0")/../../lib/drill.sh"
-# Every exercise lives at <repo>/<group>/<slug>/, so ../../lib is always correct.
+#     . "$(dirname "$0")/../../../lib/drill.sh"
+# Every challenge lives at <repo>/<module>/<lesson>/challenge/ and every drill at
+# <repo>/<module>/drills/<slug>/, so ../../../lib is always correct.
 #
 # EXIT CODE CONTRACT - verify.sh depends on this:
 #     0  PASS            the symptom is gone

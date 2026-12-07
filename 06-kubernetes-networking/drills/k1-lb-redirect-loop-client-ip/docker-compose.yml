@@ -1,0 +1,44 @@
+name: drill-k1
+# edge:    where users come from. client stands in for a user's laptop.
+# backend: the private network between the load balancer and the app.
+services:
+  lb:
+    image: nginx:1.27-alpine
+    ports:
+      - "127.0.0.1:9445:443"
+    volumes:
+      - ./lb/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./certs:/etc/nginx/certs:ro
+    networks:
+      edge:    { ipv4_address: 172.31.71.10 }
+      backend: { ipv4_address: 172.31.72.10 }
+    depends_on: [app]
+
+  app:
+    image: python:3.12-slim
+    command: ["python", "-u", "/app/app.py"]
+    volumes:
+      - ./app:/app:ro
+    networks:
+      backend: { ipv4_address: 172.31.72.20 }
+
+  client:
+    image: curlimages/curl:8.10.1
+    entrypoint: ["sleep", "infinity"]
+    volumes:
+      - ./trust:/trust:ro
+    networks:
+      edge: { ipv4_address: 172.31.71.50 }
+
+  # Another workload that shares the backend network with login-web.
+  batch:
+    image: curlimages/curl:8.10.1
+    entrypoint: ["sleep", "infinity"]
+    networks:
+      backend: { ipv4_address: 172.31.72.66 }
+
+networks:
+  edge:
+    ipam: { config: [ { subnet: 172.31.71.0/24 } ] }
+  backend:
+    ipam: { config: [ { subnet: 172.31.72.0/24 } ] }

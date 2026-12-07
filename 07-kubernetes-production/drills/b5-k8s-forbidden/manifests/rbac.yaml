@@ -1,0 +1,31 @@
+# release-bot only needs to read what is deployed in its own namespace.
+# Copied from the old setup in `default` when the bot moved here.
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: release-bot
+  namespace: drill-b5
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: release-bot-read
+  namespace: drill-b5
+rules:
+  - apiGroups: [""]
+    resources: ["pods", "deployments"]
+    verbs: ["get", "list", "watch"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: release-bot-read
+  namespace: drill-b5
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: release-bot-read
+subjects:
+  - kind: ServiceAccount
+    name: release-bot
+    namespace: default

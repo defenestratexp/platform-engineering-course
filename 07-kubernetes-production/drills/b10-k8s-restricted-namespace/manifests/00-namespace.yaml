@@ -1,0 +1,11 @@
+# SEC-431: every application namespace enforces the Pod Security "restricted"
+# profile. Applied by the security team's namespace baseline; not ours to edit.
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: drill-b10
+  labels:
+    pod-security.kubernetes.io/enforce: restricted
+    pod-security.kubernetes.io/enforce-version: latest
+    pod-security.kubernetes.io/warn: restricted
+    pod-security.kubernetes.io/audit: restricted

@@ -292,6 +292,16 @@ git log --oneline
 
 </details>
 
+## More practice: the git drills
+
+After the challenge, the [git drills](../drills/README.md#git-as-an-investigation-tool-with-f03)
+use the same tools under time pressure, each on a scripted repo with hashed answers:
+[r3 log forensics](../drills/r3-log-forensics/), [r4 pickaxe](../drills/r4-pickaxe-config/),
+[r8 blame and ranges](../drills/r8-blame-and-ranges/), [r1 bisect run](../drills/r1-bisect-run/),
+[r2 reflog recovery](../drills/r2-reflog-recover/), [r5 reverting a merge](../drills/r5-revert-merge/),
+[r6 rebase conflicts](../drills/r6-rebase-conflict/) and
+[r7 a log-stats script](../drills/r7-log-stats-script/).
+
 ## Further reading
 
 - *Pro Git* (Scott Chacon and Ben Straub), 2nd ed., free at [git-scm.com/book](https://git-scm.com/book/en/v2):

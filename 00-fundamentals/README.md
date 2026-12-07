@@ -61,3 +61,26 @@ f02 (ports). f07 assumes f04; f10 assumes all of them.
    understanding is kept.
 
 Each tutorial takes 20 to 45 minutes, and each challenge 30 to 90.
+
+## Drills
+
+Extra break/fix and investigation drills for this module live in [drills/](drills/README.md): Git as an investigation tool (r1-r8, with f03) and Linux internals (e4-e11, with f01, f02 and f04). Same contract as the challenges; `verify.sh` exits `0` pass, `1` fail, `2` not runnable.
+
+| Drill | Title | Budget | Needs |
+|---|---|---|---|
+| [e4](drills/e4-binary-wont-start/) `e4-binary-wont-start` | Linux: the vendor binary won't start | ~25m | Docker, gcc |
+| [e5](drills/e5-silent-segfault/) `e5-silent-segfault` | Linux: the month-end tool dies and says nothing | ~30m | gcc, gdb |
+| [e6](drills/e6-hung-worker/) `e6-hung-worker` | Linux: the export worker never finishes | ~25m | Docker |
+| [e7](drills/e7-disk-full-du-disagrees/) `e7-disk-full-du-disagrees` | Linux: the disk is full, and du says it isn't | ~20m | Docker |
+| [e8](drills/e8-too-many-open-files/) `e8-too-many-open-files` | Linux: the API dies every afternoon and a restart fixes it | ~30m | Docker, curl |
+| [e9](drills/e9-k8s-oomkilled-evidence/) `e9-k8s-oomkilled-evidence` | Kubernetes: the month-end job keeps dying and "the node is out of memory" | ~30m | k3d `practice` cluster, kubectl |
+| [e10](drills/e10-k8s-distroless-no-shell/) `e10-k8s-distroless-no-shell` | Kubernetes: the pricing pod is never Ready, and there's no way in | ~30m | k3d `practice` cluster, kubectl, Docker |
+| [e11](drills/e11-conntrack-full/) `e11-conntrack-full` | Linux: checkout times out at random, and the rates service looks fine | ~35m | Docker, sudo |
+| [r1](drills/r1-bisect-run/) `r1-bisect-run` | Git: totals are off by a cent | ~30m | git, Python 3 |
+| [r2](drills/r2-reflog-recover/) `r2-reflog-recover` | Git: my commits are gone | ~20m | git, Python 3 |
+| [r3](drills/r3-log-forensics/) `r3-log-forensics` | Git: what happened in payments last week | ~30m | git, Python 3 |
+| [r4](drills/r4-pickaxe-config/) `r4-pickaxe-config` | Git: who set the gateway timeout to 30 seconds? | ~20m | git, Python 3 |
+| [r5](drills/r5-revert-merge/) `r5-revert-merge` | Git: pull batch-send out of main, now | ~20m | git, Python 3 |
+| [r6](drills/r6-rebase-conflict/) `r6-rebase-conflict` | Git: bring your branch up to date | ~25m | git, Python 3 |
+| [r7](drills/r7-log-stats-script/) `r7-log-stats-script` | Git: a weekly churn report, in Python | ~35m | git, Python 3 |
+| [r8](drills/r8-blame-and-ranges/) `r8-blame-and-ranges` | Git: where did the 30-cent fee come from, and what's left to port? | ~25m | git, Python 3 |

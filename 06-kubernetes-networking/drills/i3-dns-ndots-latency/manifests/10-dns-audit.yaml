@@ -1,0 +1,84 @@
+# Platform component: every pod in this namespace resolves through dns-audit, which
+# logs each question and passes it on to the cluster DNS. It also answers for the
+# partner's zone (stand-in for the internet). Not part of the fault - leave it be.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: dns-audit
+  namespace: drill-i3
+data:
+  audit.py: |
+    import os, socket, struct, sys
+    UPSTREAM = (os.environ["UPSTREAM"], 53)
+    ZONE, ZONE_IP = b"partner.example.", socket.inet_aton("192.0.2.10")
+    TYPES = {1: "A", 28: "AAAA", 5: "CNAME", 33: "SRV", 12: "PTR"}
+
+    def question(pkt):
+        i, labels = 12, []
+        while pkt[i]:
+            labels.append(pkt[i + 1:i + 1 + pkt[i]]); i += 1 + pkt[i]
+        qtype = struct.unpack("!H", pkt[i + 1:i + 3])[0]
+        return b".".join(labels) + b".", qtype, i + 5
+
+    sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+    sock.bind(("0.0.0.0", 53))
+    while True:
+        pkt, addr = sock.recvfrom(4096)
+        try:
+            name, qtype, end = question(pkt)
+        except Exception:
+            continue
+        print(f"Q {name.decode()} {TYPES.get(qtype, qtype)}", flush=True)
+        if name.lower() == b"api." + ZONE:
+            answer = qtype == 1
+            hdr = pkt[:2] + struct.pack("!HHHHH", 0x8180, 1, int(answer), 0, 0)
+            reply = hdr + pkt[12:end]
+            if answer:
+                reply += struct.pack("!HHHIH", 0xC00C, 1, 1, 30, 4) + ZONE_IP
+            sock.sendto(reply, addr)
+            continue
+        up = socket.socket(socket.AF_INET, socket.SOCK_DGRAM); up.settimeout(2)
+        try:
+            up.sendto(pkt, UPSTREAM); sock.sendto(up.recvfrom(4096)[0], addr)
+        except OSError as e:
+            print(f"upstream error for {name.decode()}: {e}", file=sys.stderr, flush=True)
+        finally:
+            up.close()
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: dns-audit
+  namespace: drill-i3
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: dns-audit}
+  template:
+    metadata:
+      labels: {app: dns-audit}
+    spec:
+      terminationGracePeriodSeconds: 1
+      containers:
+        - name: dns-audit
+          image: python:3.12-alpine
+          command: ["python3", "-u", "/app/audit.py"]
+          env:
+            - name: UPSTREAM
+              value: "__KUBE_DNS__"
+          volumeMounts:
+            - {name: code, mountPath: /app}
+      volumes:
+        - name: code
+          configMap: {name: dns-audit}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: dns-audit
+  namespace: drill-i3
+spec:
+  clusterIP: 10.43.200.53
+  selector: {app: dns-audit}
+  ports:
+    - {name: dns, port: 53, targetPort: 53, protocol: UDP}

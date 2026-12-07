@@ -1,0 +1,1201 @@
+account,amount_cents,memo
+4000-sales,481610,card
+6400-travel,556840,batch
+6300-cloud,-111558,
+4100-services,-105045,card
+6100-payroll,128340,
+5000-cogs,61616,refund
+6200-rent,211795,wire 7
+5000-cogs,611377,accrual
+6200-rent,677940,refund
+5000-cogs,885871,
+6100-payroll,-10234,
+6400-travel,320547,card
+6400-travel,2758,batch
+6400-travel,609383,batch
+6200-rent,699420,
+6200-rent,854066,batch
+5000-cogs,-34841,batch
+6300-cloud,378138,accrual
+6200-rent,659247,
+4100-services,192160,refund
+4100-services,380790,accrual
+6400-travel,-111874,refund
+6400-travel,825089,card
+6400-travel,-12640,refund
+6400-travel,573070,batch
+6400-travel,690530,accrual
+6400-travel,97817,accrual
+6400-travel,591550,card
+5000-cogs,728021,card
+5000-cogs,537984,
+6200-rent,786107,card
+6100-payroll,884645,card
+6400-travel,885748,card
+6100-payroll,665770,accrual
+6200-rent,-25704,wire 35
+6100-payroll,-118459,batch
+4000-sales,730138,accrual
+6200-rent,754036,
+6100-payroll,-182146,card
+4000-sales,617526,
+5000-cogs,743549,wire 41
+6300-cloud,803066,wire 42
+6200-rent,501725,accrual
+4100-services,846261,wire 44
+6300-cloud,107351,refund
+4100-services,627232,accrual
+4100-services,217276,batch
+4000-sales,239949,card
+4000-sales,477907,accrual
+4000-sales,519349,
+6200-rent,798561,accrual
+6200-rent,282723,wire 52
+6300-cloud,196770,card
+6200-rent,191888,
+6400-travel,862837,refund
+4100-services,801493,batch
+6400-travel,682200,accrual
+6100-payroll,397920,refund
+4100-services,-1135,
+6400-travel,841826,card
+6200-rent,-96042,batch
+4100-services,-227539,wire 62
+4000-sales,111711,wire 63
+4100-services,189352,wire 64
+6100-payroll,95835,card
+4000-sales,804747,
+4100-services,591509,accrual
+6200-rent,-19382,wire 68
+6200-rent,410936,card
+6400-travel,421321,wire 70
+6200-rent,122022,wire 71
+6100-payroll,218050,
+6300-cloud,695359,accrual
+6400-travel,504745,card
+6200-rent,573469,wire 75
+6200-rent,345000,wire 76
+5000-cogs,-30269,refund
+4100-services,303246,wire 78
+5000-cogs,524747,card
+6200-rent,-186050,accrual
+4000-sales,822523,accrual
+6100-payroll,488897,wire 82
+4100-services,776170,wire 83
+5000-cogs,-123695,refund
+6200-rent,-245376,refund
+6400-travel,668912,refund
+6200-rent,395488,wire 87
+4000-sales,866731,refund
+6300-cloud,747240,
+6400-travel,35293,refund
+4000-sales,146625,wire 91
+6300-cloud,552615,card
+6200-rent,507101,wire 93
+4000-sales,-233613,wire 94
+4100-services,668197,batch
+4100-services,253201,accrual
+4100-services,238083,
+6100-payroll,-46254,wire 98
+6100-payroll,596632,accrual
+6100-payroll,429771,
+4000-sales,-22150,
+5000-cogs,179544,refund
+4100-services,-21560,
+6100-payroll,608074,batch
+6100-payroll,655188,refund
+4000-sales,276118,accrual
+4100-services,625794,accrual
+6200-rent,-164013,refund
+6400-travel,134014,
+6200-rent,91079,wire 110
+6300-cloud,517627,batch
+6400-travel,894113,refund
+4100-services,612866,batch
+6400-travel,822595,batch
+4100-services,570499,wire 115
+6100-payroll,144716,
+6400-travel,723697,wire 117
+6400-travel,-103071,wire 118
+5000-cogs,583509,batch
+6100-payroll,-168493,card
+6200-rent,40140,batch
+6200-rent,-175483,refund
+4000-sales,220664,wire 123
+4000-sales,309947,accrual
+6200-rent,490023,accrual
+6300-cloud,285776,wire 126
+6100-payroll,-212204,
+6100-payroll,183956,batch
+6200-rent,859057,refund
+6200-rent,449894,refund
+4000-sales,590242,
+6400-travel,216068,batch
+6400-travel,97345,refund
+4000-sales,189365,
+5000-cogs,410256,refund
+6200-rent,-123227,card
+5000-cogs,-222471,accrual
+6300-cloud,-36671,
+6100-payroll,-88447,accrual
+6400-travel,337038,card
+5000-cogs,-243642,refund
+4000-sales,-130576,card
+4100-services,128583,card
+4000-sales,885505,batch
+6100-payroll,-114012,
+6200-rent,-6005,card
+6300-cloud,-17142,batch
+6300-cloud,265729,accrual
+6100-payroll,876310,accrual
+6100-payroll,57899,card
+4100-services,267636,accrual
+4000-sales,-219352,
+4100-services,734814,card
+4100-services,219984,batch
+6300-cloud,-153050,
+6300-cloud,386598,
+4000-sales,234191,refund
+6400-travel,586420,batch
+6100-payroll,728400,batch
+5000-cogs,640890,batch
+6400-travel,745108,card
+6300-cloud,-195852,refund
+6300-cloud,-32045,batch
+4100-services,553020,batch
+6400-travel,-177974,batch
+4100-services,590596,wire 166
+6200-rent,-93415,refund
+4100-services,738684,refund
+4100-services,724364,wire 169
+6200-rent,-76172,batch
+6200-rent,68461,
+6200-rent,447643,refund
+6100-payroll,44001,batch
+6200-rent,727363,accrual
+6100-payroll,422969,card
+6300-cloud,899364,batch
+6400-travel,316904,card
+4000-sales,-101218,accrual
+6100-payroll,406749,refund
+4000-sales,541232,card
+6200-rent,-34953,accrual
+4100-services,590646,accrual
+6100-payroll,-97814,card
+6400-travel,-85177,refund
+4000-sales,351955,wire 185
+4000-sales,400229,card
+6400-travel,338219,batch
+6200-rent,546983,accrual
+6300-cloud,881362,card
+6100-payroll,491141,
+6200-rent,54857,batch
+6100-payroll,641311,
+6300-cloud,-230371,accrual
+4000-sales,295445,card
+6100-payroll,81382,wire 195
+6100-payroll,-89809,wire 196
+6300-cloud,56923,accrual
+6400-travel,-170261,card
+6100-payroll,502205,
+4100-services,747726,card
+4000-sales,275499,batch
+4000-sales,-191435,card
+6300-cloud,296629,refund
+6400-travel,-199085,
+5000-cogs,422153,wire 205
+6400-travel,-24921,refund
+6200-rent,538911,card
+6200-rent,-145534,refund
+6200-rent,349586,card
+6100-payroll,-77239,refund
+6100-payroll,317050,
+4000-sales,386602,refund
+6100-payroll,468245,refund
+6200-rent,106799,card
+6100-payroll,389945,batch
+6200-rent,-180338,batch
+6200-rent,560124,card
+6200-rent,39284,accrual
+4100-services,94054,batch
+4100-services,488733,accrual
+6100-payroll,598565,wire 221
+6200-rent,58032,wire 222
+6200-rent,433357,refund
+4100-services,-144070,batch
+6100-payroll,644006,wire 225
+5000-cogs,-136750,card
+5000-cogs,-33142,
+6200-rent,325831,card
+4000-sales,393436,card
+6400-travel,-38182,refund
+4100-services,672683,refund
+4100-services,-226248,wire 232
+6100-payroll,448412,refund
+6100-payroll,712601,wire 234
+6400-travel,639256,wire 235
+4100-services,-62397,wire 236
+4100-services,531323,wire 237
+4100-services,861284,wire 238
+4000-sales,304743,card
+6100-payroll,572011,card
+6300-cloud,-229216,batch
+4100-services,365062,refund
+4100-services,897147,refund
+6300-cloud,310130,accrual
+6300-cloud,-238743,accrual
+6100-payroll,-88015,
+6200-rent,-166032,accrual
+6200-rent,746616,refund
+4000-sales,-176182,wire 249
+6400-travel,566907,card
+5000-cogs,880212,card
+6300-cloud,1889,wire 252
+4000-sales,59738,refund
+6100-payroll,-245059,
+4000-sales,399549,card
+6300-cloud,187996,wire 256
+6400-travel,689400,card
+6300-cloud,256733,batch
+4100-services,783116,batch
+6300-cloud,398998,wire 260
+4000-sales,-12890,
+6400-travel,378482,
+6200-rent,-82815,refund
+6300-cloud,844936,wire 264
+4000-sales,374151,wire 265
+5000-cogs,318350,wire 266
+4000-sales,150167,card
+4100-services,641459,
+4100-services,788677,batch
+6200-rent,-25372,refund
+6100-payroll,801504,
+6200-rent,752789,refund
+4000-sales,133552,card
+6100-payroll,830433,
+6200-rent,827002,accrual
+6400-travel,-40833,refund
+4100-services,-244341,batch
+6400-travel,504013,card
+6100-payroll,193222,card
+6400-travel,-164062,card
+4100-services,294131,card
+6300-cloud,160527,card
+6400-travel,571166,accrual
+6300-cloud,574159,card
+6100-payroll,823203,
+4100-services,-182528,batch
+6300-cloud,571345,card
+6100-payroll,321824,accrual
+6300-cloud,97792,refund
+5000-cogs,278663,refund
+6100-payroll,608593,accrual
+6300-cloud,852958,accrual
+4100-services,139578,batch
+6300-cloud,23438,
+6400-travel,285378,card
+6100-payroll,754488,refund
+5000-cogs,513585,
+6100-payroll,862437,batch
+5000-cogs,417505,wire 299
+6400-travel,-226115,wire 300
+5000-cogs,-236627,batch
+6300-cloud,449383,
+5000-cogs,28112,accrual
+6300-cloud,474293,card
+6200-rent,155952,accrual
+5000-cogs,1196,refund
+6400-travel,142018,
+4000-sales,37028,batch
+6400-travel,469862,wire 309
+4100-services,247090,wire 310
+6200-rent,314274,wire 311
+4100-services,837683,wire 312
+4000-sales,728020,card
+6200-rent,541023,
+6300-cloud,476224,refund
+6200-rent,765871,
+6200-rent,31500,card
+4100-services,703303,batch
+6400-travel,592865,batch
+5000-cogs,566484,wire 320
+5000-cogs,-94003,batch
+6200-rent,238214,accrual
+6100-payroll,391990,batch
+5000-cogs,35990,
+6100-payroll,11196,accrual
+4100-services,816928,batch
+5000-cogs,319206,refund
+6100-payroll,19864,
+6400-travel,246029,refund
+4100-services,8533,refund
+6400-travel,28489,accrual
+6300-cloud,810761,accrual
+5000-cogs,580632,card
+4100-services,731374,accrual
+6400-travel,45732,batch
+4100-services,-33766,batch
+4000-sales,-205155,accrual
+6100-payroll,131336,
+6400-travel,790798,refund
+6200-rent,258604,
+6300-cloud,-40342,
+6400-travel,-102238,wire 342
+6200-rent,729975,
+6400-travel,796061,batch
+5000-cogs,182942,batch
+6300-cloud,535819,refund
+5000-cogs,657073,
+6300-cloud,800704,
+4100-services,696099,refund
+6300-cloud,464171,accrual
+6200-rent,368196,
+4100-services,587231,accrual
+5000-cogs,34332,refund
+6300-cloud,97919,batch
+6400-travel,816979,wire 355
+4000-sales,639951,refund
+6100-payroll,76563,
+6300-cloud,571535,wire 358
+5000-cogs,825545,accrual
+5000-cogs,-93743,refund
+6300-cloud,422594,batch
+4100-services,676495,accrual
+6100-payroll,-240930,accrual
+4000-sales,809688,wire 364
+6200-rent,230866,
+6400-travel,129066,accrual
+6100-payroll,351056,wire 367
+6100-payroll,300184,batch
+4000-sales,230439,wire 369
+6300-cloud,91398,refund
+6300-cloud,-135489,refund
+4000-sales,836476,accrual
+6400-travel,487403,accrual
+6200-rent,256262,
+4100-services,246333,refund
+6300-cloud,-139796,refund
+4100-services,-154507,
+4000-sales,-108922,refund
+4100-services,-134490,refund
+4100-services,-166877,accrual
+4100-services,266240,wire 381
+6300-cloud,283255,accrual
+4000-sales,214395,card
+6400-travel,287425,
+4100-services,-62763,accrual
+5000-cogs,729337,
+4100-services,-211672,
+4100-services,468254,wire 388
+5000-cogs,687024,accrual
+6400-travel,245965,refund
+6200-rent,217080,refund
+6300-cloud,624109,wire 392
+4100-services,867004,
+6300-cloud,570526,card
+6200-rent,513905,refund
+5000-cogs,53228,refund
+6100-payroll,108700,wire 397
+4100-services,-154553,accrual
+4000-sales,860694,batch
+5000-cogs,15945,wire 400
+6400-travel,-11378,batch
+5000-cogs,-128700,batch
+6300-cloud,567141,wire 403
+4100-services,645257,wire 404
+6200-rent,768848,
+6200-rent,-64324,wire 406
+6200-rent,546267,accrual
+6100-payroll,212164,batch
+4000-sales,93945,accrual
+5000-cogs,864309,refund
+4100-services,433180,refund
+6200-rent,871260,accrual
+6200-rent,514687,card
+4000-sales,-175492,
+5000-cogs,-35414,batch
+4000-sales,-105301,batch
+6100-payroll,494288,
+6200-rent,5635,batch
+5000-cogs,-224151,
+4100-services,518788,wire 420
+4100-services,577928,accrual
+4100-services,-187417,batch
+6200-rent,-219360,
+4000-sales,-236240,
+4000-sales,888519,wire 425
+6300-cloud,-32233,card
+4100-services,444754,wire 427
+5000-cogs,322382,refund
+5000-cogs,511821,
+6200-rent,-207278,refund
+6300-cloud,-28869,refund
+6100-payroll,158987,wire 432
+6100-payroll,399215,refund
+4100-services,-23045,wire 434
+6400-travel,-225996,accrual
+6200-rent,215684,refund
+6100-payroll,403580,refund
+4000-sales,169432,
+5000-cogs,190335,batch
+4000-sales,313690,accrual
+4000-sales,-156207,card
+6400-travel,257143,refund
+4100-services,52663,batch
+6300-cloud,629793,refund
+6100-payroll,-158819,refund
+5000-cogs,700759,refund
+6300-cloud,874275,
+6400-travel,-245456,
+5000-cogs,355972,batch
+6300-cloud,50635,accrual
+4100-services,-9766,batch
+6400-travel,93147,card
+6300-cloud,385249,wire 453
+6200-rent,333522,wire 454
+5000-cogs,881607,
+6400-travel,357977,batch
+6100-payroll,311599,
+5000-cogs,-200537,wire 458
+5000-cogs,390921,wire 459
+6100-payroll,144478,wire 460
+4000-sales,443197,batch
+6400-travel,543463,refund
+6100-payroll,176587,accrual
+6100-payroll,876224,accrual
+6400-travel,537720,accrual
+4100-services,357912,refund
+4100-services,-62656,accrual
+6200-rent,-13633,
+6200-rent,875503,accrual
+4000-sales,150355,
+4100-services,-233613,refund
+5000-cogs,416318,
+5000-cogs,493141,
+4000-sales,597635,
+4000-sales,809253,wire 475
+6100-payroll,888710,refund
+6100-payroll,477021,batch
+4100-services,59465,batch
+4100-services,109247,wire 479
+4000-sales,62153,wire 480
+4100-services,-154520,
+4000-sales,656534,card
+6300-cloud,21926,
+4000-sales,116556,wire 484
+6100-payroll,728954,batch
+6400-travel,652896,
+6400-travel,89829,batch
+6300-cloud,893835,batch
+6200-rent,77316,
+4000-sales,-209534,card
+4000-sales,134940,batch
+6300-cloud,48706,batch
+5000-cogs,457434,refund
+5000-cogs,-85344,batch
+4100-services,321452,batch
+5000-cogs,449301,batch
+6400-travel,326083,
+6400-travel,763249,batch
+6200-rent,563984,batch
+4000-sales,99249,batch
+4000-sales,816883,
+4000-sales,-239050,refund
+6300-cloud,424474,accrual
+6300-cloud,403629,refund
+6100-payroll,788302,wire 505
+6200-rent,637415,batch
+6100-payroll,858618,
+5000-cogs,614074,accrual
+4100-services,630113,wire 509
+6400-travel,577141,card
+4000-sales,749000,refund
+4000-sales,605167,batch
+6200-rent,-40507,card
+6200-rent,283797,wire 514
+4100-services,657033,
+6200-rent,-130371,
+6400-travel,157758,accrual
+6300-cloud,415793,
+4100-services,857134,accrual
+4000-sales,-70154,batch
+6100-payroll,24157,refund
+5000-cogs,693076,card
+5000-cogs,-234433,wire 523
+6400-travel,880907,card
+6400-travel,192264,accrual
+4100-services,720051,refund
+6400-travel,110419,accrual
+4000-sales,64569,batch
+5000-cogs,862918,accrual
+4000-sales,-70377,refund
+6100-payroll,-105008,batch
+6100-payroll,-194467,accrual
+5000-cogs,868645,accrual
+4000-sales,-209805,batch
+6100-payroll,61136,card
+4100-services,-8908,accrual
+6200-rent,324200,batch
+4100-services,696775,accrual
+4100-services,-173771,
+5000-cogs,749004,refund
+6200-rent,709090,refund
+4000-sales,665722,batch
+6300-cloud,740828,wire 543
+5000-cogs,764350,batch
+6100-payroll,609758,wire 545
+6100-payroll,234928,batch
+6200-rent,603258,refund
+6200-rent,-60458,wire 548
+6300-cloud,538714,batch
+6300-cloud,301034,refund
+4100-services,607516,accrual
+4100-services,676707,wire 552
+5000-cogs,496399,refund
+5000-cogs,756946,wire 554
+4000-sales,243054,card
+5000-cogs,768216,
+6400-travel,889375,refund
+4100-services,-138117,card
+4000-sales,25831,wire 559
+6100-payroll,550496,refund
+4100-services,28409,card
+5000-cogs,693204,accrual
+6200-rent,298040,
+5000-cogs,724369,wire 564
+5000-cogs,-193073,batch
+6300-cloud,710825,accrual
+4000-sales,95426,card
+6400-travel,504112,wire 568
+4100-services,262335,
+4100-services,-16881,refund
+4000-sales,-8331,card
+5000-cogs,386181,batch
+6300-cloud,-101478,wire 573
+4000-sales,-119096,
+4000-sales,364187,wire 575
+4100-services,508733,
+6100-payroll,434803,
+5000-cogs,777076,batch
+4000-sales,31804,batch
+6400-travel,-124388,card
+5000-cogs,699220,wire 581
+6200-rent,825031,
+6200-rent,-245181,refund
+6200-rent,628150,
+5000-cogs,-43021,wire 585
+6100-payroll,12252,refund
+4000-sales,156720,accrual
+4000-sales,203297,
+5000-cogs,-122958,
+6100-payroll,815182,accrual
+5000-cogs,677517,wire 591
+4100-services,-221078,accrual
+5000-cogs,-21862,accrual
+6200-rent,-234937,accrual
+6200-rent,-123505,
+6200-rent,321983,card
+4000-sales,625497,accrual
+5000-cogs,-43279,accrual
+6300-cloud,611056,accrual
+6300-cloud,167702,batch
+6300-cloud,152956,card
+6200-rent,251554,accrual
+6200-rent,330539,refund
+6400-travel,223355,
+4100-services,704922,refund
+4000-sales,327991,batch
+6300-cloud,770470,card
+4100-services,863246,accrual
+6300-cloud,136648,refund
+4100-services,-168149,refund
+6400-travel,830360,
+4000-sales,-80536,accrual
+6300-cloud,625992,batch
+6100-payroll,894240,batch
+6200-rent,899353,refund
+5000-cogs,752509,accrual
+4100-services,-109266,accrual
+6200-rent,25007,accrual
+6400-travel,90900,
+4100-services,559468,card
+5000-cogs,39237,refund
+6300-cloud,887694,refund
+6200-rent,311586,batch
+4100-services,-136897,wire 624
+4100-services,536149,
+5000-cogs,140859,batch
+6100-payroll,156985,
+6200-rent,-118344,accrual
+4100-services,428173,wire 629
+6300-cloud,516075,wire 630
+6300-cloud,-101916,refund
+6200-rent,-172445,accrual
+4100-services,-33346,accrual
+4100-services,241393,wire 634
+6200-rent,830822,
+6100-payroll,577770,refund
+4100-services,822937,card
+6200-rent,161245,accrual
+5000-cogs,885240,accrual
+4100-services,453928,
+6300-cloud,713747,card
+6400-travel,-95297,accrual
+5000-cogs,573279,card
+6400-travel,736187,batch
+6300-cloud,153600,accrual
+6100-payroll,283907,card
+6100-payroll,422354,wire 647
+4000-sales,244671,refund
+6300-cloud,287163,
+4100-services,-1208,wire 650
+5000-cogs,41175,card
+6100-payroll,-194977,accrual
+4100-services,261729,accrual
+4000-sales,73549,refund
+6100-payroll,757172,
+6300-cloud,785818,accrual
+5000-cogs,764589,
+6300-cloud,595703,card
+6200-rent,52556,accrual
+4100-services,-136377,card
+4100-services,278691,
+6400-travel,898200,accrual
+6100-payroll,470051,accrual
+4100-services,282000,batch
+6400-travel,289928,accrual
+5000-cogs,512487,
+4100-services,495533,
+6400-travel,239456,card
+4000-sales,859307,card
+5000-cogs,774642,wire 670
+4000-sales,552282,refund
+6200-rent,266922,wire 672
+4000-sales,459826,
+4000-sales,217841,
+4000-sales,-16450,
+6400-travel,684984,card
+6200-rent,132765,batch
+6300-cloud,493143,refund
+4000-sales,121364,wire 679
+5000-cogs,758937,card
+6100-payroll,194287,accrual
+6100-payroll,519562,batch
+6300-cloud,42487,wire 683
+4000-sales,612142,refund
+4100-services,383026,
+6400-travel,478577,card
+6400-travel,752287,
+5000-cogs,26921,accrual
+5000-cogs,7057,wire 689
+4000-sales,415210,refund
+4000-sales,376547,wire 691
+6100-payroll,-157420,
+4100-services,1106,card
+6300-cloud,504428,
+6400-travel,700600,refund
+6400-travel,-230029,wire 696
+6200-rent,225965,accrual
+6300-cloud,539346,
+6300-cloud,443036,refund
+5000-cogs,387962,batch
+6100-payroll,-159107,batch
+6300-cloud,664673,accrual
+4000-sales,624409,wire 703
+6100-payroll,29291,
+4100-services,-107621,card
+4100-services,745227,accrual
+4000-sales,125969,batch
+6200-rent,818144,wire 708
+4000-sales,396550,card
+4100-services,852739,accrual
+5000-cogs,650864,wire 711
+6200-rent,-231189,batch
+6200-rent,-141429,batch
+4100-services,259752,wire 714
+6300-cloud,-114299,batch
+6200-rent,69990,card
+6400-travel,275702,accrual
+6300-cloud,848679,accrual
+6200-rent,507136,wire 719
+6100-payroll,848501,batch
+4100-services,737724,refund
+6400-travel,210750,wire 722
+6300-cloud,188217,card
+6200-rent,640302,card
+4000-sales,752226,batch
+5000-cogs,466953,card
+4000-sales,414622,card
+4100-services,610306,batch
+6200-rent,-5045,accrual
+5000-cogs,161675,card
+6100-payroll,-95838,wire 731
+4000-sales,464959,
+6100-payroll,832300,
+6300-cloud,50582,
+6400-travel,18211,wire 735
+5000-cogs,898298,wire 736
+6100-payroll,290437,accrual
+6100-payroll,-231249,batch
+6300-cloud,358973,accrual
+4100-services,575852,
+6400-travel,-47779,accrual
+6400-travel,90190,
+6100-payroll,-219421,wire 743
+4000-sales,103079,refund
+6400-travel,193695,refund
+4000-sales,-114427,refund
+6200-rent,373055,batch
+6100-payroll,109695,card
+5000-cogs,-220155,
+4100-services,811830,refund
+6300-cloud,775729,accrual
+4100-services,658371,
+6300-cloud,325169,batch
+6100-payroll,226350,card
+6400-travel,520011,refund
+4000-sales,604531,card
+4100-services,387211,card
+4000-sales,749381,refund
+4100-services,-46169,batch
+6400-travel,352246,accrual
+6300-cloud,360369,batch
+6400-travel,-186904,accrual
+6200-rent,345212,card
+6400-travel,696845,card
+6300-cloud,497613,wire 765
+6100-payroll,690001,batch
+6400-travel,-57598,
+5000-cogs,529845,accrual
+4100-services,147332,refund
+5000-cogs,-96403,card
+6100-payroll,296312,refund
+6200-rent,-185702,batch
+6200-rent,100502,refund
+6300-cloud,262323,batch
+5000-cogs,392710,card
+6400-travel,8201,accrual
+4000-sales,671806,refund
+5000-cogs,673634,batch
+4000-sales,260279,card
+6400-travel,772585,accrual
+6200-rent,136129,
+6400-travel,594096,wire 782
+4100-services,-52966,accrual
+6400-travel,580657,wire 784
+6300-cloud,531871,card
+6200-rent,726083,accrual
+6400-travel,572382,wire 787
+6200-rent,698946,batch
+6100-payroll,283363,refund
+6100-payroll,78168,card
+5000-cogs,829479,wire 791
+4000-sales,371113,card
+4100-services,-211066,card
+6400-travel,-79294,wire 794
+6200-rent,-8544,refund
+6200-rent,755330,
+6100-payroll,-25343,batch
+4000-sales,227432,accrual
+4000-sales,567400,accrual
+4000-sales,162414,refund
+4100-services,243091,refund
+5000-cogs,148120,
+6100-payroll,-217458,wire 803
+4000-sales,448826,wire 804
+5000-cogs,457571,
+6300-cloud,-66915,batch
+6100-payroll,664264,
+6300-cloud,-52991,
+6200-rent,647707,wire 809
+6300-cloud,194991,wire 810
+4100-services,497209,refund
+6300-cloud,354079,accrual
+6200-rent,441390,card
+5000-cogs,321694,accrual
+6100-payroll,-201098,wire 815
+6200-rent,-140381,wire 816
+4100-services,429603,
+6400-travel,490306,wire 818
+6400-travel,345149,accrual
+5000-cogs,46755,card
+6100-payroll,114731,accrual
+5000-cogs,-28855,card
+5000-cogs,498267,refund
+4000-sales,-19211,batch
+6100-payroll,-142525,card
+4000-sales,575607,refund
+6200-rent,-180250,accrual
+5000-cogs,447208,
+4100-services,658951,card
+4100-services,-30352,refund
+6300-cloud,-225236,card
+6100-payroll,-116768,card
+6100-payroll,40382,
+6200-rent,173214,card
+6200-rent,699970,accrual
+5000-cogs,-15816,batch
+4000-sales,863860,card
+6400-travel,341509,
+4000-sales,381711,card
+4000-sales,271717,accrual
+6400-travel,72143,refund
+6100-payroll,60915,batch
+6100-payroll,211009,card
+4100-services,730013,card
+5000-cogs,448985,accrual
+6300-cloud,-217285,refund
+5000-cogs,597907,wire 847
+6300-cloud,244709,batch
+4000-sales,-229648,accrual
+6200-rent,110021,wire 850
+6200-rent,-228070,card
+6300-cloud,311976,batch
+4100-services,-90982,accrual
+6200-rent,699426,refund
+6400-travel,897639,
+4000-sales,-26550,wire 856
+4100-services,515017,refund
+5000-cogs,841869,refund
+6200-rent,677639,accrual
+5000-cogs,553970,refund
+6200-rent,48566,batch
+5000-cogs,322015,wire 862
+4000-sales,332236,refund
+5000-cogs,564420,batch
+6100-payroll,813066,batch
+4000-sales,582644,wire 866
+4100-services,110383,
+6100-payroll,391021,accrual
+6400-travel,521650,batch
+4000-sales,836356,refund
+4100-services,690483,accrual
+6300-cloud,-206454,
+6100-payroll,329479,card
+6300-cloud,207788,refund
+6100-payroll,-89947,accrual
+6100-payroll,-228359,batch
+6400-travel,246006,
+6400-travel,712984,accrual
+4000-sales,418563,batch
+6300-cloud,885097,wire 880
+4100-services,643983,batch
+6100-payroll,756597,wire 882
+5000-cogs,84531,wire 883
+6300-cloud,584054,card
+5000-cogs,744037,batch
+6400-travel,758803,batch
+4000-sales,747054,
+5000-cogs,269203,batch
+6200-rent,806430,accrual
+6100-payroll,61708,accrual
+6300-cloud,-143055,wire 891
+4000-sales,450826,refund
+6300-cloud,-28535,refund
+4100-services,-58341,refund
+6100-payroll,472148,
+6400-travel,849539,batch
+6200-rent,475993,refund
+4100-services,309373,
+6100-payroll,55468,accrual
+4100-services,-78831,accrual
+6100-payroll,-144814,card
+6300-cloud,477872,wire 902
+6300-cloud,635471,refund
+6200-rent,361462,wire 904
+4100-services,51142,refund
+4100-services,-91578,wire 906
+6300-cloud,140804,accrual
+4100-services,-204694,batch
+5000-cogs,76011,accrual
+4100-services,358163,wire 910
+4100-services,-189445,card
+6100-payroll,747339,batch
+6400-travel,375852,batch
+6100-payroll,743603,batch
+6300-cloud,759425,accrual
+4000-sales,758069,refund
+4000-sales,468262,batch
+5000-cogs,-201832,accrual
+5000-cogs,841363,card
+4000-sales,411309,
+4100-services,604269,
+4000-sales,794808,refund
+6300-cloud,23498,batch
+6200-rent,226737,batch
+6200-rent,869315,accrual
+4000-sales,356378,batch
+6200-rent,220558,wire 927
+6300-cloud,386323,refund
+5000-cogs,605850,refund
+5000-cogs,305059,accrual
+6200-rent,473125,
+4100-services,693778,refund
+4000-sales,441506,card
+6200-rent,426837,accrual
+6200-rent,799409,wire 935
+6200-rent,793585,accrual
+6100-payroll,687197,refund
+6300-cloud,350055,batch
+6400-travel,563229,batch
+6200-rent,-108396,
+5000-cogs,-9362,wire 941
+4000-sales,556919,batch
+5000-cogs,197582,card
+4000-sales,156456,batch
+4100-services,164498,accrual
+6400-travel,-199324,refund
+6300-cloud,725340,batch
+6400-travel,327108,refund
+6200-rent,133231,accrual
+6200-rent,104604,wire 950
+5000-cogs,349765,accrual
+6200-rent,-23621,refund
+6300-cloud,771292,card
+4000-sales,647566,wire 954
+6400-travel,834651,batch
+4100-services,28905,batch
+6400-travel,509572,card
+4000-sales,-203754,refund
+4100-services,609761,
+6400-travel,770,card
+4000-sales,327806,wire 961
+4000-sales,724514,accrual
+6400-travel,764689,refund
+6200-rent,398123,
+4000-sales,-28496,wire 965
+6400-travel,-199872,card
+4000-sales,522119,batch
+6200-rent,893191,refund
+6300-cloud,-175874,
+6200-rent,-41675,batch
+6300-cloud,33062,batch
+5000-cogs,786179,card
+6100-payroll,847263,refund
+4000-sales,624294,accrual
+6200-rent,439621,
+6300-cloud,465658,accrual
+4000-sales,-97663
+6200-rent,-229132,refund
+6400-travel,765140,batch
+6400-travel,657441,card
+6300-cloud,705163,refund
+4000-sales,153440,wire 982
+6100-payroll,-159763,card
+4100-services,-32796,accrual
+6200-rent,453155,card
+6400-travel,23875,
+4100-services,740609,card
+6400-travel,307947,
+6400-travel,552243,accrual
+6400-travel,356759,
+5000-cogs,404430,accrual
+6100-payroll,755387,
+6200-rent,133640,refund
+6400-travel,73146,card
+4000-sales,-5871,
+4100-services,865176,
+6200-rent,-30817,accrual
+4000-sales,873436,refund
+6300-cloud,552559,
+6300-cloud,825410,accrual
+6300-cloud,-144484,card
+6100-payroll,517015,card
+4000-sales,696997,wire 1003
+6100-payroll,350573,batch
+6300-cloud,897707,accrual
+6200-rent,294630,accrual
+6400-travel,7011,
+5000-cogs,876726,card
+6300-cloud,397151,accrual
+4000-sales,-47434,refund
+4000-sales,435669,wire 1011
+4000-sales,-1268,batch
+5000-cogs,684252,batch
+6300-cloud,348925,batch
+4000-sales,146638,batch
+6400-travel,69907,refund
+6100-payroll,389161,batch
+6400-travel,149621,card
+5000-cogs,270813,batch
+6300-cloud,551648,accrual
+4100-services,794623,accrual
+4100-services,596124,batch
+6100-payroll,-3881,refund
+6400-travel,196715,card
+4100-services,-27999,accrual
+4100-services,589023,
+5000-cogs,-24033,wire 1027
+6400-travel,-48661,accrual
+6200-rent,760202,accrual
+4100-services,-196192,card
+6200-rent,398828,wire 1031
+6400-travel,479196,wire 1032
+4000-sales,774498,refund
+4100-services,-42672,batch
+5000-cogs,140301,
+4000-sales,500710,accrual
+4000-sales,791718,refund
+6400-travel,683179,card
+4100-services,717801,card
+5000-cogs,207681,accrual
+4100-services,-34961,wire 1041
+4100-services,281057,wire 1042
+6300-cloud,321505,
+4100-services,352065,accrual
+5000-cogs,798692,refund
+5000-cogs,-110917,card
+5000-cogs,208585,accrual
+6200-rent,-61234,accrual
+4000-sales,428812,card
+6200-rent,598850,
+6100-payroll,92754,batch
+6400-travel,794664,
+6200-rent,134267,accrual
+6400-travel,-88149,batch
+4100-services,105032,card
+4000-sales,127467,batch
+4000-sales,197322,wire 1057
+4000-sales,-34083,card
+6400-travel,53654,accrual
+6200-rent,420042,accrual
+6400-travel,201193,batch
+6100-payroll,600494,card
+6300-cloud,-50766,card
+5000-cogs,145192,batch
+6200-rent,-29155,refund
+6200-rent,346956,batch
+6300-cloud,-160808,card
+6300-cloud,70271,accrual
+5000-cogs,587613,wire 1069
+6300-cloud,838676,
+4000-sales,671761,refund
+4100-services,-213474,wire 1072
+6400-travel,-50150,refund
+6400-travel,440643,
+6300-cloud,313926,card
+5000-cogs,58207,
+6100-payroll,181696,card
+6400-travel,559641,accrual
+6100-payroll,133895,batch
+4100-services,692819,accrual
+6400-travel,-175235,
+4000-sales,-93419,batch
+6100-payroll,-74430,batch
+6400-travel,111510,refund
+5000-cogs,739351,
+6300-cloud,509524,batch
+5000-cogs,-36833,refund
+6100-payroll,67191,accrual
+6200-rent,456950,refund
+4100-services,7968,
+6200-rent,-239767,accrual
+6300-cloud,791736,
+6200-rent,-99849,accrual
+5000-cogs,-239706,refund
+4100-services,280171,refund
+4100-services,637602,wire 1096
+6100-payroll,51790,
+4100-services,480,batch
+4100-services,615799,card
+6300-cloud,130377,
+6100-payroll,-192783,refund
+6200-rent,893094,accrual
+6300-cloud,263507,batch
+6400-travel,397784,refund
+6300-cloud,508390,accrual
+5000-cogs,529458,batch
+6400-travel,327261,
+4000-sales,-89418,wire 1108
+6100-payroll,469191,
+4000-sales,695844,card
+4100-services,268783,accrual
+5000-cogs,275805,card
+6100-payroll,472851,accrual
+6400-travel,-161893,wire 1114
+6200-rent,715008,
+6400-travel,69628,
+5000-cogs,570226,refund
+6200-rent,17142,card
+6100-payroll,873555,refund
+6100-payroll,320617,refund
+6300-cloud,321867,
+6300-cloud,568119,wire 1122
+4000-sales,7213,card
+5000-cogs,704655,
+6100-payroll,288414,card
+4100-services,-180103,
+5000-cogs,421292,batch
+6400-travel,-117526,
+6200-rent,485143,card
+5000-cogs,133919,
+6300-cloud,494375,batch
+6300-cloud,18010,batch
+6100-payroll,678993,accrual
+6100-payroll,-86000,batch
+6300-cloud,726440,card
+4100-services,296424,accrual
+6100-payroll,733440,refund
+5000-cogs,554890,wire 1138
+6100-payroll,644256,refund
+6100-payroll,367066,accrual
+6200-rent,234070,wire 1141
+6400-travel,-154124,
+5000-cogs,362191,
+5000-cogs,418101,
+4000-sales,-111721,card
+6400-travel,-96462,wire 1146
+5000-cogs,170874,card
+6200-rent,336945,accrual
+6300-cloud,-243121,accrual
+4000-sales,200406,
+6400-travel,847197,batch
+4000-sales,600710,card
+6400-travel,270017,card
+6400-travel,193253,batch
+5000-cogs,305894,
+6300-cloud,768626,card
+4000-sales,91110,refund
+6100-payroll,2141,wire 1158
+4100-services,195704,batch
+5000-cogs,610343,accrual
+6200-rent,514637,refund
+6200-rent,355643,refund
+6100-payroll,111748,
+5000-cogs,284523,card
+5000-cogs,503887,card
+4100-services,67531,
+4000-sales,732711,refund
+6300-cloud,338877,
+4100-services,834088,
+4100-services,-26541,accrual
+5000-cogs,560712,
+6200-rent,-166373,refund
+6400-travel,144835,wire 1173
+5000-cogs,21960,card
+6400-travel,41906,wire 1175
+4000-sales,294988,wire 1176
+6300-cloud,386769,batch
+4000-sales,154091,card
+6100-payroll,-118895,refund
+4100-services,577397,card
+6100-payroll,414940,refund
+6300-cloud,383736,
+6400-travel,798208,
+4100-services,793101,refund
+4100-services,105082,accrual
+6100-payroll,874403,card
+4000-sales,679887,accrual
+6200-rent,495934,wire 1188
+6200-rent,758180,batch
+5000-cogs,181430,accrual
+6300-cloud,819325,card
+6400-travel,626783,
+4100-services,659299,refund
+6400-travel,598133,accrual
+6100-payroll,762552,batch
+6200-rent,362864,
+6300-cloud,116738,card
+4100-services,450347,accrual
+4000-sales,-2324,batch
+6400-travel,369708,wire 1200

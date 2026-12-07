@@ -1,0 +1,251 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Shipit Deploy API",
+    "version": "1.0.0",
+    "description": "Create and inspect deployments of internal services."
+  },
+  "paths": {
+    "/deployments": {
+      "get": {
+        "summary": "List deployments",
+        "parameters": [
+          {
+            "name": "service",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Only this service."
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer"
+            },
+            "description": "Page size."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DeploymentList"
+                }
+              }
+            }
+          }
+        },
+        "operationId": "listDeployments"
+      },
+      "post": {
+        "summary": "Create a deployment",
+        "parameters": [
+          {
+            "name": "dry_run",
+            "in": "query",
+            "schema": {
+              "type": "boolean"
+            },
+            "description": "Validate only."
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DeploymentRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Created",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Deployment"
+                }
+              }
+            }
+          }
+        },
+        "operationId": "createDeployment"
+      }
+    },
+    "/deployments/{id}": {
+      "get": {
+        "summary": "Get a deployment",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Deployment ID."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Deployment"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "operationId": "getDeployment"
+      },
+      "delete": {
+        "summary": "Cancel a deployment",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Deployment ID."
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Cancelled"
+          }
+        },
+        "operationId": "cancelDeployment"
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "DeploymentRequest": {
+        "type": "object",
+        "required": [
+          "service",
+          "version"
+        ],
+        "properties": {
+          "service": {
+            "type": "string",
+            "description": "Service name."
+          },
+          "version": {
+            "type": "string",
+            "description": "Image tag."
+          },
+          "environment": {
+            "$ref": "#/components/schemas/Environment"
+          },
+          "strategy": {
+            "type": "string",
+            "enum": [
+              "rolling",
+              "canary"
+            ]
+          }
+        }
+      },
+      "Deployment": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "service": {
+            "type": "string"
+          },
+          "version": {
+            "type": "string"
+          },
+          "environment": {
+            "$ref": "#/components/schemas/Environment"
+          },
+          "status": {
+            "$ref": "#/components/schemas/Status"
+          },
+          "created_at": {
+            "type": "string",
+            "description": "RFC 3339 time.",
+            "format": "date-time"
+          }
+        },
+        "required": [
+          "id",
+          "service",
+          "version",
+          "status",
+          "created_at"
+        ]
+      },
+      "DeploymentList": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Deployment"
+            }
+          },
+          "next_page": {
+            "type": "string"
+          }
+        }
+      },
+      "Environment": {
+        "type": "string",
+        "enum": [
+          "dev",
+          "staging",
+          "prod"
+        ]
+      },
+      "Status": {
+        "type": "string",
+        "enum": [
+          "pending",
+          "running",
+          "succeeded",
+          "failed"
+        ]
+      },
+      "Error": {
+        "type": "object",
+        "properties": {
+          "error": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string"
+              },
+              "message": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

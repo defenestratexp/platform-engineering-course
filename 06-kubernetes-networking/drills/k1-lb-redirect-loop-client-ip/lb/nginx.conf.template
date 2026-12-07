@@ -1,0 +1,13 @@
+# edge-lb: terminates TLS for login.drill.test and hands plain HTTP to login-web.
+server {
+    listen 443 ssl;
+    server_name login.drill.test;
+
+    ssl_certificate     /etc/nginx/certs/login.drill.test.crt;
+    ssl_certificate_key /etc/nginx/certs/login.drill.test.key;
+
+    location / {
+        proxy_pass http://app:8000;
+        proxy_set_header Host $http_host;
+    }
+}

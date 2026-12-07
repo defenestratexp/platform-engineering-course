@@ -1,0 +1,47 @@
+# Release 2.3, the current stable.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: web-stable
+  namespace: drill-b12
+spec:
+  replicas: 4
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: web
+      track: stable
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: web
+        track: stable
+    spec:
+      containers:
+        - name: web
+          image: nginx:1.27-alpine
+          command: ["/bin/sh", "-c"]
+          args:
+            - echo "v1 web 2.3.0" > /usr/share/nginx/html/index.html && exec nginx -g 'daemon off;'
+          ports:
+            - name: http
+              containerPort: 80
+          readinessProbe:
+            httpGet:
+              path: /
+              port: http
+            periodSeconds: 3
+---
+# Clients reach the app through this Service.
+apiVersion: v1
+kind: Service
+metadata:
+  name: web
+  namespace: drill-b12
+spec:
+  selector:
+    app.kubernetes.io/name: web
+    track: stable
+  ports:
+    - name: http
+      port: 80
+      targetPort: http

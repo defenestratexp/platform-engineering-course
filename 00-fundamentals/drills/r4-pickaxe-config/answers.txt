@@ -1,0 +1,6 @@
+# One answer per line, after the colon. Commit hashes: at least 7 hex digits.
+commit:
+author:
+incident:
+previous:
+value-changes:

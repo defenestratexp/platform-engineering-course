@@ -1,0 +1,51 @@
+# deploy-bot: every few minutes, read the release to ship from the `release`
+# ConfigMap and stamp it onto the storefront Deployment, which rolls it out.
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: deploy-bot
+  namespace: drill-b11
+spec:
+  schedule: "*/5 * * * *"
+  concurrencyPolicy: Forbid
+  successfulJobsHistoryLimit: 2
+  failedJobsHistoryLimit: 2
+  jobTemplate:
+    spec:
+      backoffLimit: 0
+      activeDeadlineSeconds: 60
+      template:
+        spec:
+          serviceAccountName: deployer
+          restartPolicy: Never
+          containers:
+            - name: deploy
+              image: curlimages/curl:8.11.1
+              command:
+                - /bin/sh
+                - -c
+                - |
+                  SA=/var/run/secrets/kubernetes.io/serviceaccount
+                  NS=$(cat $SA/namespace)
+                  API=https://kubernetes.default.svc
+                  get() { # path
+                    curl -s --max-time 5 --cacert $SA/ca.crt -H "Authorization: Bearer $(cat $SA/token)" \
+                         -w '\n%{http_code}' "$API$1"
+                  }
+                  patch() { # path body
+                    curl -s --max-time 5 --cacert $SA/ca.crt -H "Authorization: Bearer $(cat $SA/token)" \
+                         -X PATCH -H 'Content-Type: application/strategic-merge-patch+json' -d "$2" \
+                         -w '\n%{http_code}' "$API$1"
+                  }
+                  code() { printf '%s\n' "$1" | tail -n1; }
+                  out=$(get /api/v1/namespaces/$NS/configmaps/release)
+                  [ "$(code "$out")" = 200 ] || { echo "deploy-bot: ERROR reading release: HTTP $(code "$out")"; exit 1; }
+                  ver=$(printf '%s\n' "$out" | sed -n 's/.*"version": *"\([^"]*\)".*/\1/p' | head -n1)
+                  [ -n "$ver" ] || { echo "deploy-bot: ERROR no version in the release ConfigMap"; exit 1; }
+                  body='{"spec":{"template":{"metadata":{"annotations":{"shop.example.com/release":"'"$ver"'"}}}}}'
+                  out=$(patch /apis/apps/v1/namespaces/$NS/deployments/storefront "$body")
+                  [ "$(code "$out")" = 200 ] || { echo "deploy-bot: ERROR patching storefront: HTTP $(code "$out")"; exit 1; }
+                  echo "deploy-bot: ok, storefront set to release $ver"
+              resources:
+                requests: { cpu: 10m, memory: 16Mi }
+                limits: { cpu: 100m, memory: 32Mi }

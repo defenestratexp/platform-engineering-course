@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: drill-b11
+---
+# The payments team's namespace on the same cluster.
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: drill-b11-payments

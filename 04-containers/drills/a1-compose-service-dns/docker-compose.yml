@@ -1,0 +1,27 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: a1_db
+    environment:
+      POSTGRES_PASSWORD: drill
+      POSTGRES_DB: orders
+    networks: [backend]
+
+  api:
+    image: postgres:16-alpine
+    container_name: a1_api
+    depends_on: [db]
+    networks: [frontend]
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        echo "orders-api starting, backend=db:5432"
+        while true; do
+          printf '%s ' "$(date +%T)"
+          pg_isready -h db -p 5432 -t 3 2>&1 | tail -1
+          sleep 5
+        done
+
+networks:
+  frontend:
+  backend:

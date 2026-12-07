@@ -1,0 +1,25 @@
+# Real customer traffic from the storefront. Not part of the fault, and not yours to turn off.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: storefront-traffic
+  namespace: drill-b4
+spec:
+  replicas: 4
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: storefront-traffic
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: storefront-traffic
+    spec:
+      containers:
+        - name: traffic
+          image: curlimages/curl:8.11.1
+          command: ["/bin/sh", "-c"]
+          args:
+            - |
+              while true; do
+                curl -s -o /dev/null --max-time 10 http://pricing-api/quote || sleep 1
+              done

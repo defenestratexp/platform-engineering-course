@@ -1,0 +1,2 @@
+# Write the Job reindex here, to the spec in README.md. Apply with:
+#   kubectl apply -f manifests/reindex.yaml

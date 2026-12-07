@@ -1,0 +1,14 @@
+# catalog-web host firewall (CHG-3190: hardening, default deny inbound).
+# Loaded with iptables-restore by every backend at start.
+*filter
+:INPUT DROP [0:0]
+:FORWARD DROP [0:0]
+:OUTPUT ACCEPT [0:0]
+
+-A INPUT -i lo -j ACCEPT
+-A INPUT -m conntrack --ctstate ESTABLISHED,RELATED -j ACCEPT
+
+# edge-lb -> catalog-web
+-A INPUT -s 172.31.74.10/32 -p tcp --dport 8080 -j ACCEPT
+
+COMMIT

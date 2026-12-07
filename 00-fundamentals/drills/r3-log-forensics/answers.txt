@@ -1,0 +1,8 @@
+# One answer per line, after the colon. Commit hashes: at least 7 hex digits.
+commits:
+merges:
+top-author:
+top-author-commits:
+most-commits-file:
+most-churn-file:
+pay-4127:

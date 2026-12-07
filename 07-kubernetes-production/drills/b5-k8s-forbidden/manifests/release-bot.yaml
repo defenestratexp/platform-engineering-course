@@ -1,0 +1,68 @@
+# release-bot polls the API for the deployments in its namespace and posts
+# what changed to #releases. This is the polling half.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: release-bot
+  namespace: drill-b5
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: release-bot
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: release-bot
+    spec:
+      serviceAccountName: release-bot
+      containers:
+        - name: bot
+          image: curlimages/curl:8.11.1
+          command:
+            - /bin/sh
+            - -c
+            - |
+              SA=/var/run/secrets/kubernetes.io/serviceaccount
+              NS=$(cat $SA/namespace)
+              while true; do
+                TOKEN=$(cat $SA/token)
+                out=$(curl -s --max-time 5 --cacert $SA/ca.crt -H "Authorization: Bearer $TOKEN" \
+                      -w '\n%{http_code}' https://kubernetes.default.svc/apis/apps/v1/namespaces/$NS/deployments)
+                code=$(printf '%s\n' "$out" | tail -n1)
+                ts=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+                if [ "$code" = 200 ]; then
+                  n=$(printf '%s\n' "$out" | grep -c '"uid"')
+                  echo "$ts release-bot: ok, tracking $n deployments in $NS"
+                else
+                  msg=$(printf '%s\n' "$out" | grep -o '"message": *"[^,]*' | head -n1)
+                  echo "$ts release-bot: ERROR HTTP $code from the API ${msg}"
+                fi
+                sleep 5
+              done
+          resources:
+            requests: { cpu: 10m, memory: 16Mi }
+            limits: { cpu: 100m, memory: 64Mi }
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: storefront
+  namespace: drill-b5
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: storefront
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: storefront
+    spec:
+      containers:
+        - name: web
+          image: busybox:1.37
+          command: ["/bin/sh", "-c", "while true; do sleep 30; done"]
+          resources:
+            requests: { cpu: 10m, memory: 16Mi }
+            limits: { cpu: 100m, memory: 32Mi }

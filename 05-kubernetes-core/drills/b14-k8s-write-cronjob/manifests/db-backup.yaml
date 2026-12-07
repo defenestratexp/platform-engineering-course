@@ -1,0 +1,2 @@
+# Write the CronJob db-backup here, to the spec in README.md. Apply with:
+#   kubectl apply -f manifests/db-backup.yaml

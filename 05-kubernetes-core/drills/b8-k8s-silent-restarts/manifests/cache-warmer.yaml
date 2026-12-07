@@ -1,0 +1,57 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: cache-warmer
+  namespace: drill-b8
+data:
+  # Size of the in-memory product cache. Product decided on 96 MB; smaller
+  # means cache misses at checkout.
+  CACHE_MB: "96"
+  warm.py: |
+    import os, sys, time
+    target = int(os.environ["CACHE_MB"])
+    shard = 8
+    blocks = []
+    print(f"cache-warmer: warming {target} MB in {shard} MB shards", flush=True)
+    for i in range(0, target, shard):
+        blocks.append(b"\x01" * (shard << 20))
+        print(f"cache-warmer: loaded shard {i // shard + 1}/{target // shard}", flush=True)
+        time.sleep(0.5)
+    print(f"cache-warmer: cache warmed: {target} MB", flush=True)
+    while True:
+        time.sleep(15)
+        print(f"cache-warmer: serving from {len(blocks) * shard} MB cache", flush=True)
+---
+# Nobody set a memory limit on this, so it can use what it needs.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: cache-warmer
+  namespace: drill-b8
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: cache-warmer
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: cache-warmer
+    spec:
+      containers:
+        - name: warmer
+          image: python:3.12-alpine
+          command: ["python3", "-u", "/app/warm.py"]
+          env:
+            - name: CACHE_MB
+              valueFrom:
+                configMapKeyRef: { name: cache-warmer, key: CACHE_MB }
+          volumeMounts:
+            - name: app
+              mountPath: /app
+      volumes:
+        - name: app
+          configMap:
+            name: cache-warmer
+            items:
+              - { key: warm.py, path: warm.py }

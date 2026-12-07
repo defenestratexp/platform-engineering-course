@@ -1,0 +1,50 @@
+# Identity for the deploy pipeline. deploy-bot rolls the storefront to whatever
+# release is recorded in the `release` ConfigMap.
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: deployer
+  namespace: drill-b11
+---
+# Started out as "get, patch deployments". Widened over time every time the
+# pipeline hit a 403, until it stopped hitting them.
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: drill-b11-ci-deployer
+rules:
+  - apiGroups: ["", "apps", "batch"]
+    resources: ["*"]
+    verbs: ["get", "list", "watch", "create", "update", "patch"]
+  - apiGroups: ["rbac.authorization.k8s.io"]
+    resources: ["rolebindings", "roles"]
+    verbs: ["get", "list", "create", "bind", "escalate"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: drill-b11-ci-deployer
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: drill-b11-ci-deployer
+subjects:
+  - kind: ServiceAccount
+    name: deployer
+    namespace: drill-b11
+---
+# Q3 payments-db migration: the shop's jobs needed to read the payments
+# settings for one release. Ticket PAY-218, "temporary".
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: shop-migration
+  namespace: drill-b11-payments
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: edit
+subjects:
+  - kind: Group
+    apiGroup: rbac.authorization.k8s.io
+    name: system:serviceaccounts:drill-b11

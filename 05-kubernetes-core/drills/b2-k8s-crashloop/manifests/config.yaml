@@ -1,0 +1,10 @@
+# Config change merged this morning: "normalise key names to lower case".
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: orders-worker-config
+  namespace: drill-b2
+data:
+  queue_url: "amqp://rabbitmq.orders.svc:5672/orders"
+  log_level: "info"
+  batch_size: "50"

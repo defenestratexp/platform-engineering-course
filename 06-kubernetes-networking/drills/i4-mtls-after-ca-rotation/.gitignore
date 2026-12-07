@@ -1,0 +1,6 @@
+certs/
+clients/
+platform-ca/
+.drill/
+pki/
+nginx.conf

@@ -1,0 +1,9 @@
+name: drill-i4
+services:
+  api:
+    image: nginx:1.27-alpine
+    ports:
+      - "127.0.0.1:9444:443"
+    volumes:
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./certs:/etc/nginx/certs:ro

@@ -1,0 +1,27 @@
+# Sizing copied from the vendor's "production recommendations" page.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: report-builder
+  namespace: drill-b3
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: report-builder
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: report-builder
+    spec:
+      containers:
+        - name: builder
+          image: busybox:1.37
+          command: ["/bin/sh", "-c", "echo report-builder ready; while true; do sleep 30; done"]
+          resources:
+            requests:
+              cpu: "48"
+              memory: 256Mi
+            limits:
+              cpu: "48"
+              memory: 512Mi

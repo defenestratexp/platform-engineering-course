@@ -1,0 +1,6 @@
+# One answer per line, after the colon. Commit hashes: at least 7 hex digits.
+fee-commit:
+ticket:
+release-only:
+main-since-cut:
+still-to-port:

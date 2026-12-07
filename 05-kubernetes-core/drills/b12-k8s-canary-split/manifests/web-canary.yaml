@@ -1,0 +1,32 @@
+# Release 2.4 canary, from the release PR ("copied web-stable.yaml, bumped the version").
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: web-canary
+  namespace: drill-b12
+spec:
+  replicas: 4
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: web
+      track: canary
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: web
+        track: canary
+    spec:
+      containers:
+        - name: web
+          image: nginx:1.27-alpine
+          command: ["/bin/sh", "-c"]
+          args:
+            - echo "v2 web 2.4.0-canary" > /usr/share/nginx/html/index.html && exec nginx -g 'daemon off;'
+          ports:
+            - name: http
+              containerPort: 80
+          readinessProbe:
+            httpGet:
+              path: /
+              port: http
+            periodSeconds: 3

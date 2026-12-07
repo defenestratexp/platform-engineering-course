@@ -1,0 +1,27 @@
+# ledger-sync: a small service that reconciles payments into the ledger database.
+name: drill-j1
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ledger
+      POSTGRES_DB: ledger
+      POSTGRES_PASSWORD: "Wint3r-Harbor-7731"
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "ledger"]
+      interval: 2s
+      retries: 30
+
+  sync:
+    build:
+      context: ./app
+      args:
+        DB_PASSWORD: "Wint3r-Harbor-7731"
+    environment:
+      DB_HOST: db
+      DB_USER: ledger
+      DB_NAME: ledger
+      DB_PASSWORD: "Wint3r-Harbor-7731"
+    depends_on:
+      db:
+        condition: service_healthy

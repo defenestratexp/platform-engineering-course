@@ -1,0 +1,3 @@
+# Write the Deployment, Service and PodDisruptionBudget for `api` here, to the spec
+# in README.md. Separate the documents with ---. Apply with:
+#   kubectl apply -f manifests/api.yaml

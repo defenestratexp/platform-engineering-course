@@ -1,0 +1,34 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: web
+  namespace: drill-b6
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: web
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: web
+    spec:
+      containers:
+        - name: web
+          image: curlimages/curl:8.11.1
+          command:
+            - /bin/sh
+            - -c
+            - |
+              while true; do
+                ts=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+                if out=$(curl -sS -o /dev/null -w '%{http_code}' --max-time 4 http://inventory/ 2>&1) && [ "$out" = 200 ]; then
+                  echo "$ts web: inventory ok"
+                else
+                  echo "$ts web: inventory unavailable ("$out")"
+                fi
+                sleep 3
+              done
+          resources:
+            requests: { cpu: 10m, memory: 16Mi }
+            limits: { cpu: 100m, memory: 64Mi }

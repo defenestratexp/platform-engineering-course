@@ -1,0 +1,9 @@
+# The internal ledger service checkout talks to. Only its DNS name matters here.
+apiVersion: v1
+kind: Service
+metadata:
+  name: ledger
+  namespace: drill-i3
+spec:
+  ports:
+    - {port: 80, targetPort: 8080}

@@ -1,0 +1,10 @@
+# login-web settings. Read once at startup: restart the app after a change.
+
+[security]
+# Send anything that did not arrive over https to the https URL.
+force_https = true
+
+[proxy]
+# Proxies whose X-Forwarded-For / X-Forwarded-Proto headers this app believes.
+# IP addresses or CIDRs, comma separated. Empty means believe nobody.
+trusted_proxies =

@@ -1,0 +1,18 @@
+# ledger-api: internal API. Only services holding a client certificate from the
+# platform's internal client CA may call it.
+server {
+    listen 443 ssl;
+    server_name ledger.drill.test;
+
+    ssl_certificate     /etc/nginx/certs/ledger.drill.test.crt;
+    ssl_certificate_key /etc/nginx/certs/ledger.drill.test.key;
+
+    ssl_client_certificate /etc/nginx/certs/client-ca.crt;
+    ssl_verify_client      on;
+    ssl_verify_depth       1;
+
+    location / {
+        default_type text/plain;
+        return 200 "ledger-api: hello $ssl_client_s_dn\n";
+    }
+}

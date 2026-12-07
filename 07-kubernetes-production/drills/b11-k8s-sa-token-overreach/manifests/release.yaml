@@ -1,0 +1,8 @@
+# The release pipeline writes the version to ship here; deploy-bot rolls it out.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: release
+  namespace: drill-b11
+data:
+  version: "2026.11.04-1"

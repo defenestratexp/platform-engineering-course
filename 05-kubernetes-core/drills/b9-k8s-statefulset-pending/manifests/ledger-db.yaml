@@ -1,0 +1,59 @@
+# Ported from the production chart. The data volume must survive pod restarts.
+apiVersion: v1
+kind: Service
+metadata:
+  name: ledger-db
+  namespace: drill-b9
+spec:
+  clusterIP: None
+  selector:
+    app.kubernetes.io/name: ledger-db
+  ports:
+    - name: db
+      port: 5432
+---
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: ledger-db
+  namespace: drill-b9
+spec:
+  serviceName: ledger-db
+  replicas: 1
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: ledger-db
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: ledger-db
+    spec:
+      containers:
+        - name: db
+          image: busybox:1.37
+          command:
+            - /bin/sh
+            - -c
+            - |
+              echo "$(date -u +%FT%TZ) ledger-db starting, data dir /var/lib/ledger" | tee -a /var/lib/ledger/boot.log
+              touch /var/lib/ledger/ready
+              trap 'exit 0' TERM
+              while true; do sleep 5 & wait $!; done
+          readinessProbe:
+            exec: { command: ["test", "-f", "/var/lib/ledger/ready"] }
+            periodSeconds: 5
+          volumeMounts:
+            - name: data
+              mountPath: /var/lib/ledger
+          resources:
+            requests: { cpu: 10m, memory: 16Mi }
+            limits: { cpu: 100m, memory: 32Mi }
+  volumeClaimTemplates:
+    - metadata:
+        name: data
+      spec:
+        accessModes: ["ReadWriteOnce"]
+        storageClassName: fast-ssd
+        resources:
+          requests:
+            storage: 1Gi

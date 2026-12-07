@@ -25,7 +25,8 @@ DRILL_DIR="$(cd "$(dirname "$0")" && pwd)"
 . "$DRILL_DIR/../../../lib/drill.sh"
 ```
 
-Ported drills that sit one level higher keep `../../lib/drill.sh`.
+Ported drills live in `NN-module/drills/<slug>/` and use the same `../../../lib/drill.sh`
+(and `../../../lib/scripting.py` or `gitrepo.py` when they need a grader).
 
 ## The tutorial (`lNN-*/README.md`)
 
