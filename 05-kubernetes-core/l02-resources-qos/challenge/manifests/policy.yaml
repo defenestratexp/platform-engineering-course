@@ -1,0 +1,22 @@
+# Namespace policy for m05-l02, owned by the platform team. Not part of the fix.
+apiVersion: v1
+kind: ResourceQuota
+metadata:
+  name: m05-l02-quota
+spec:
+  hard:
+    requests.cpu: "1"
+    limits.cpu: "2"
+    requests.memory: 768Mi
+    limits.memory: 768Mi
+    pods: "8"
+---
+apiVersion: v1
+kind: LimitRange
+metadata:
+  name: m05-l02-defaults
+spec:
+  limits:
+    - type: Container
+      defaultRequest: { cpu: 25m, memory: 32Mi }
+      default: { cpu: 50m, memory: 64Mi }

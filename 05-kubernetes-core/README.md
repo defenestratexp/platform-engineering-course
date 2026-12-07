@@ -3,8 +3,28 @@
 Architecture and the control plane, the API and etcd, scheduling, the kubelet and pod
 lifecycle, workloads, configuration, storage. *(Love & Vyas; Kubernetes Cookbook; Levan)*
 
-Lessons for this module are 📋 planned; see [CURRICULUM.md](../CURRICULUM.md). The drills below
-are ready now.
+The lessons build on [f07 Kubernetes mental model](../00-fundamentals/f07-kubernetes-mental-model/):
+they open up each box in that picture (the Pod, the kubelet, the scheduler and controllers,
+etcd) and then the objects you build workloads from. Every challenge runs on the k3d
+`practice` cluster in its own namespace (`m05-l01` ... `m05-l08`). The drills below are extra
+practice, linked from the lessons they fit.
+
+## Lessons
+
+| # | Lesson | Challenge | Needs |
+|---|---|---|---|
+| l01 | [Pods from first principles: shared namespaces, pause, init containers, native sidecars, debug containers](l01-pods-first-principles/) | build: a Pod whose init container, sidecar and app must start in a strict order | k3d `practice`, kubectl, jq |
+| l02 | [Resources, cgroups, QoS and eviction](l02-resources-qos/) | break/fix: an OOM-killed API, a throttled indexer and a quota that blocks the naive fix | k3d `practice`, kubectl, jq |
+| l03 | [The kubelet and the pod lifecycle](l03-kubelet-lifecycle/) | break/fix: a service that restarts on start-up and drops requests on every rollout | k3d `practice`, kubectl, jq |
+| l04 | [The control plane: API server, scheduler, controllers](l04-control-plane/) | break/fix: Pods Pending after a node is tainted for maintenance (affinity, taints, spread) | k3d `practice` (2 nodes), kubectl, jq |
+| l05 | [etcd, watches and resourceVersion](l05-etcd-watches/) | see the lesson | k3d `practice`, kubectl |
+| l06 | [Storage: volumes, PVs, StorageClasses and CSI](l06-storage/) | see the lesson | k3d `practice`, kubectl |
+| l07 | [Workload controllers in depth](l07-workload-controllers/) | see the lesson | k3d `practice`, kubectl |
+| l08 | [Configuration and packaging: ConfigMaps, Secrets, Helm, Kustomize](l08-config-packaging/) | see the lesson | k3d `practice`, kubectl |
+
+Order: l01-l04 follow a Pod from its shape, to its resources, to the kubelet running it, to
+the control plane that placed it; do them in order. l05 goes under the API server and is
+best after l04. l06-l08 can be done in any order after l03.
 
 ## Drills
 
