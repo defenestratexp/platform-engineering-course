@@ -1,0 +1,69 @@
+{
+  "instances": {
+    "dev/us-central1/api": {
+      "env": "dev",
+      "port": 8080,
+      "public": false,
+      "region": "us-central1",
+      "replicas": 1,
+      "service": "api",
+      "subnet": "10.1.16.0/20"
+    },
+    "prod/europe-west1/api": {
+      "env": "prod",
+      "port": 8080,
+      "public": false,
+      "region": "europe-west1",
+      "replicas": 3,
+      "service": "api",
+      "subnet": "10.0.0.0/20"
+    },
+    "prod/europe-west1/web": {
+      "env": "prod",
+      "port": 8443,
+      "public": true,
+      "region": "europe-west1",
+      "replicas": 2,
+      "service": "web",
+      "subnet": "10.0.0.0/20"
+    },
+    "prod/us-central1/api": {
+      "env": "prod",
+      "port": 8080,
+      "public": false,
+      "region": "us-central1",
+      "replicas": 3,
+      "service": "api",
+      "subnet": "10.1.0.0/20"
+    },
+    "prod/us-central1/web": {
+      "env": "prod",
+      "port": 8443,
+      "public": true,
+      "region": "us-central1",
+      "replicas": 2,
+      "service": "web",
+      "subnet": "10.1.0.0/20"
+    }
+  },
+  "inventory": "# shop inventory\n\n[dev/us-central1] 10.1.16.0/20\napi replicas=1 port=8080\n\n[prod/europe-west1] 10.0.0.0/20\napi replicas=3 port=8080\nweb replicas=2 port=8443 public\n\n[prod/us-central1] 10.1.0.0/20\napi replicas=3 port=8080\nweb replicas=2 port=8443 public\n",
+  "public_hosts": [
+    "web.europe-west1.prod.shop.example.com",
+    "web.us-central1.prod.shop.example.com"
+  ],
+  "region_services": {
+    "europe-west1": [
+      "api",
+      "web"
+    ],
+    "us-central1": [
+      "api",
+      "web"
+    ]
+  },
+  "subnets": {
+    "dev/us-central1": "10.1.16.0/20",
+    "prod/europe-west1": "10.0.0.0/20",
+    "prod/us-central1": "10.1.0.0/20"
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "max_changes": 5,
+  "no_replace_types": ["random_password"]
+}

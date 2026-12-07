@@ -1,0 +1,24 @@
+{
+  "instances": {
+    "sandbox/asia-east1/worker": {
+      "env": "sandbox",
+      "port": 9000,
+      "public": false,
+      "region": "asia-east1",
+      "replicas": 1,
+      "service": "worker",
+      "subnet": "172.16.115.0/24"
+    }
+  },
+  "inventory": "# lab inventory\n\n[empty/asia-east1] 172.16.116.0/24\n\n[sandbox/asia-east1] 172.16.115.0/24\nworker replicas=1 port=9000\n",
+  "public_hosts": [],
+  "region_services": {
+    "asia-east1": [
+      "worker"
+    ]
+  },
+  "subnets": {
+    "empty/asia-east1": "172.16.116.0/24",
+    "sandbox/asia-east1": "172.16.115.0/24"
+  }
+}

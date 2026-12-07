@@ -3,8 +3,27 @@
 Language, state and backends, modules and module design, refactoring (`moved`, `import`),
 testing, secrets and sensitive values, pipelines. *(Hafner)*
 
-Lessons for this module are 📋 planned; see [CURRICULUM.md](../CURRICULUM.md). The drills below
-are ready now.
+The lessons build on [f08 Terraform mental model](../00-fundamentals/f08-terraform-mental-model/)
+(configuration, state, plan, `count` versus `for_each`, `moved`, secrets). The l01-l04
+challenges run locally with the `random` and `local` providers and `terraform_data`, so
+they need no cloud credentials; the tutorials show the `google` and `aws` equivalents. The drills
+below are extra practice, linked from the lessons they fit.
+
+## Lessons
+
+| # | Lesson | Challenge | Needs |
+|---|---|---|---|
+| l01 | [The HCL language: types, expressions, iteration](l01-hcl-language/) | build: one typed `platform` input → instance map, subnet plan, rendered inventory, and validation that rejects bad input | terraform, jq |
+| l02 | [Module design that scales](l02-module-design/) | build: refactor three copy-pasted stacks into one module called with `for_each`, against live state, with zero changes | terraform, jq |
+| l03 | [Reading and controlling the plan](l03-the-plan/) | build: a plan gate that reads `terraform show -json` and blocks protected deletes, forbidden replacements and oversized plans | terraform, jq (Go optional) |
+| l04 | [State: backends, locking, imports and surgery](l04-state/) | build: split a monolithic state into network and app stacks and adopt an unmanaged resource, recreating nothing | terraform, jq |
+| l05 | [Code quality gates in CI](l05-quality-gates/) | see the lesson | terraform |
+| l06 | [Delivery pipelines and drift](l06-delivery-pipelines/) | see the lesson | terraform |
+| l07 | [Testing and refactoring with terraform test](l07-testing-refactoring/) | see the lesson | terraform |
+| l08 | [Providers, multi-region and advanced patterns](l08-advanced-providers/) | see the lesson | terraform |
+
+Order: l01-l04 in order; l02 assumes l01's types and `for_each`, and l04 assumes l02's
+`moved` blocks. l05-l08 build on all four.
 
 ## Drills
 

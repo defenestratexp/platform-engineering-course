@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# plan-gate POLICY_JSON PLAN_JSON
+# Replace this with your implementation (or build a binary at this path). See ../README.md.
+echo "plan-gate: not implemented" >&2
+exit 2
