@@ -12,5 +12,9 @@ if kc get namespace "$NS" >/dev/null 2>&1; then
 fi
 kc create namespace "$NS"
 kc -n "$NS" create configmap counter --from-literal=count=0
+if [ ! -e "$DRILL_DIR/work/bump.sh" ]; then
+    mkdir -p "$DRILL_DIR/work" && cp "$DRILL_DIR/starter/bump.sh" "$DRILL_DIR/work/bump.sh"
+    echo "Copied the starter bump.sh into work/."
+fi
 echo
 echo "Namespace $NS is ready with ConfigMap counter (count=0). Read README.md for the contract."
