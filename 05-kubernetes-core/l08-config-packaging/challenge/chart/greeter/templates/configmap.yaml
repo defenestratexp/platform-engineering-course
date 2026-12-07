@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: {{ .Release.Name }}-config
+  labels:
+    {{- include "greeter.labels" . | nindent 4 }}
+data:
+  index.html: |
+    <!doctype html>
+    <html><body><h1>{{ .Values.greting | default "hello" }}</h1></body></html>
+  upstream-url: "https://api.example.com/v2"
+  api-token: {{ .Values.apiToken | quote }}

@@ -1,0 +1,17 @@
+# Number of greeter pods.
+replicaCount: 2
+
+image:
+  repository: nginxinc/nginx-unprivileged
+  tag: 1.27-alpine
+
+# The text the page shows.
+greeting: "hello"
+
+# Token for the upstream API. Supplied at deploy time from the secret store:
+#   helm upgrade ... --set apiToken=...
+apiToken: "not-set"
+
+resources:
+  requests: { cpu: 10m, memory: 16Mi }
+  limits: { memory: 64Mi }

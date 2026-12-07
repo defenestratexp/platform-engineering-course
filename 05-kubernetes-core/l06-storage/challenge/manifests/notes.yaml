@@ -1,0 +1,64 @@
+# notes: the team's small note store. Two replicas, each with its own data volume.
+apiVersion: v1
+kind: Service
+metadata:
+  name: notes
+  namespace: m05-l06
+spec:
+  clusterIP: None
+  selector:
+    app.kubernetes.io/name: notes
+  ports:
+    - name: http
+      port: 8080
+---
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: notes
+  namespace: m05-l06
+spec:
+  serviceName: notes
+  replicas: 2
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: notes
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: notes
+    spec:
+      terminationGracePeriodSeconds: 5
+      containers:
+        - name: notes
+          image: busybox:1.37
+          env:
+            - name: DATA_DIR
+              value: /data
+          command:
+            - /bin/sh
+            - -c
+            - |
+              mkdir -p "$DATA_DIR"
+              echo "$(date -u +%FT%TZ) $HOSTNAME started" >> "$DATA_DIR/boots.log"
+              touch "$DATA_DIR/ready"
+              trap 'exit 0' TERM
+              while true; do sleep 5 & wait $!; done
+          readinessProbe:
+            exec:
+              command: ["sh", "-c", "test -f \"$DATA_DIR/ready\""]
+            periodSeconds: 3
+          volumeMounts:
+            - name: data
+              mountPath: /var/lib/notes
+          resources:
+            requests: { cpu: 10m, memory: 16Mi }
+            limits: { cpu: 100m, memory: 32Mi }
+  volumeClaimTemplates:
+    - metadata:
+        name: data
+      spec:
+        accessModes: ["ReadWriteMany"]
+        resources:
+          requests:
+            storage: 64Mi
