@@ -52,6 +52,14 @@ the standard library, testing. *(Bodner; Yadav)*
 Goroutines, channels, select, sync and atomics, context and cancellation, patterns (pipelines,
 fan-out/fan-in, worker pools, rate limiting), races and leaks. *(Cox-Buday; Bodner)*
 
+| # | Lesson | Status |
+|---|---|---|
+| l01 | [Goroutines and channels: blocking, closing, `select`, and who waits for whom](02-go-concurrency/l01-goroutines-channels/) | ✅ |
+| l02 | [`sync` and the memory model: sharing memory without corrupting it](02-go-concurrency/l02-sync-and-memory-model/) | ✅ |
+| l03 | [Context and cancellation: stopping work on purpose](02-go-concurrency/l03-context-cancellation/) | ✅ |
+| l04 | [Concurrency patterns: pipelines, pools, limits and backpressure](02-go-concurrency/l04-concurrency-patterns/) | ✅ |
+| l05 | [Debugging concurrency: races, leaks and deadlocks in a running program](02-go-concurrency/l05-debugging-concurrency/) | ✅ |
+
 ## 03 Go for DevOps tooling ★
 CLIs (flags, cobra, config, output formats), files and processes, HTTP clients, calling cloud
 and Kubernetes APIs, packaging and releasing tools. *(Gerardi; Doak & Justice; Polat)*
