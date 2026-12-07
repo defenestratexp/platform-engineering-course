@@ -115,6 +115,17 @@ Language, state and backends, modules and module design, refactoring (`moved`, `
 testing, secrets and sensitive values, pipelines. *(Hafner)*
 **Drills** ([08-terraform/drills](08-terraform/README.md#drills)): c1, c2, c3, c4, c5, c6, c7, c8, c9, c10
 
+| # | Lesson | Status |
+|---|---|---|
+| l01 | [The HCL language: types, expressions, iteration](08-terraform/l01-hcl-language/) | ✅ |
+| l02 | [Module design that scales](08-terraform/l02-module-design/) | ✅ |
+| l03 | [Reading and controlling the plan](08-terraform/l03-the-plan/) | ✅ |
+| l04 | [State: backends, locking, imports and surgery](08-terraform/l04-state/) | ✅ |
+| l05 | [Quality gates: fmt, validate, lint, scan and policy on the plan](08-terraform/l05-quality-gates/) | ✅ |
+| l06 | [Delivery pipelines: plan, approve, apply, promote](08-terraform/l06-delivery-pipelines/) | ✅ |
+| l07 | [Testing and refactoring: `terraform test`, mocks, and changing addresses safely](08-terraform/l07-testing-refactoring/) | ✅ |
+| l08 | [Providers in depth: aliases, multi-region composition, and what's underneath](08-terraform/l08-advanced-providers/) | ✅ |
+
 ## 09 Managed Kubernetes and cloud ★
 EKS and GKE side by side: cluster networking, node groups and pools, IRSA and Workload
 Identity, load balancers, multi-region design. ☁ labs, Terraform-built.
