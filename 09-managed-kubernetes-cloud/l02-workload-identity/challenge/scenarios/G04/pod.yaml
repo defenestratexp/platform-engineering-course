@@ -1,0 +1,20 @@
+# kubectl -n ml get pod -l app=feature-loader -o yaml (one pod, trimmed)
+apiVersion: v1
+kind: Pod
+metadata:
+  name: feature-loader-7d9c5b8f4-x2k7q
+  namespace: ml
+  creationTimestamp: "2026-12-03T08:12:44Z"
+  labels:
+    app: feature-loader
+  ownerReferences:
+  - kind: ReplicaSet
+    name: feature-loader-7d9c5b8f4
+spec:
+  serviceAccountName: default
+  nodeName: gke-prod-use1-default-pool-5c1e9a0b-h4tz
+  containers:
+  - name: app
+    image: registry.example.com/shop/feature-loader:1.14.2
+status:
+  phase: Running

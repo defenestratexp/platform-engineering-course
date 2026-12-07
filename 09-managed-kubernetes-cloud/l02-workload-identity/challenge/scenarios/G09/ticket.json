@@ -1,0 +1,18 @@
+{
+  "id": "G09",
+  "platform": "gke",
+  "ticket": "invoice-render is a brand-new workload. The pipeline applied the IAM change and deployed straight after; the first requests got 403. Paged at 09:20.",
+  "design": "impersonate the Google service account invoice-reader@shop-prod.iam.gserviceaccount.com",
+  "workload": {
+    "namespace": "invoices",
+    "deployment": "invoice-render",
+    "intended_ksa": "invoice-render"
+  },
+  "request": {
+    "bucket": "shop-prod-invoices",
+    "object": "2026/11/INV-20931.pdf",
+    "permission": "storage.objects.get"
+  },
+  "observed_at": "2026-12-03T09:20:00Z",
+  "symptom": "reads of gs://shop-prod-invoices/2026/11/INV-20931.pdf fail with HTTP 403 (permission denied)"
+}

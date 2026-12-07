@@ -1,0 +1,58 @@
+{
+  "_comment": "The checkout service's fleet, as Argo CD and capacity planning see it. Read-only facts.",
+  "argocdClusters": {
+    "_command": "kubectl -n argocd get secrets -l argocd.argoproj.io/secret-type=cluster, summarised (name, server, labels)",
+    "clusters": [
+      {"name": "in-cluster",       "server": "https://kubernetes.default.svc",          "labels": {"env": "mgmt", "region": "us-east1"}},
+      {"name": "gke-sandbox-use1", "server": "https://sandbox-use1.k8s.example.com",    "labels": {"env": "sandbox", "region": "us-east1", "residency": "us"}},
+      {"name": "gke-staging-use1", "server": "https://staging-use1.k8s.example.com",    "labels": {"env": "staging", "region": "us-east1", "residency": "us"}},
+      {"name": "gke-staging-euw1", "server": "https://staging-euw1.k8s.example.com",    "labels": {"env": "staging", "region": "europe-west1", "residency": "eu"}},
+      {"name": "gke-prod-use1",    "server": "https://prod-use1.k8s.example.com",       "labels": {"env": "prod", "region": "us-east1", "residency": "us"}},
+      {"name": "gke-prod-usw1",    "server": "https://prod-usw1.k8s.example.com",       "labels": {"env": "prod", "region": "us-west1", "residency": "us"}},
+      {"name": "gke-prod-euw1",    "server": "https://prod-euw1.k8s.example.com",       "labels": {"env": "prod", "region": "europe-west1", "residency": "eu"}},
+      {"name": "gke-prod-euw4",    "server": "https://prod-euw4.k8s.example.com",       "labels": {"env": "prod", "region": "europe-west4", "residency": "eu"}},
+      {"name": "gke-prod-ase1",    "server": "https://prod-ase1.k8s.example.com",       "labels": {"env": "prod", "region": "asia-southeast1", "residency": "apac"}}
+    ]
+  },
+  "configRepo": {
+    "repoURL": "https://git.example.com/platform/deploy-config.git",
+    "paths": [
+      "apps/checkout/base",
+      "apps/checkout/overlays/sandbox/us-east1",
+      "apps/checkout/overlays/staging/us-east1",
+      "apps/checkout/overlays/staging/europe-west1",
+      "apps/checkout/overlays/prod/us-east1",
+      "apps/checkout/overlays/prod/us-west1",
+      "apps/checkout/overlays/prod/europe-west1",
+      "apps/checkout/overlays/prod/europe-west4",
+      "apps/checkout/overlays/prod/asia-southeast1"
+    ]
+  },
+  "checkoutTraffic": {
+    "_comment": "Peak requests per second each prod cluster serves today, and the most it can serve at its autoscaler's maximum within current quota.",
+    "gke-prod-use1": {"peakRps": 5200, "maxRps": 9000},
+    "gke-prod-usw1": {"peakRps": 3100, "maxRps": 8500},
+    "gke-prod-euw1": {"peakRps": 3600, "maxRps": 6500},
+    "gke-prod-euw4": {"peakRps": 1900, "maxRps": 5600},
+    "gke-prod-ase1": {"peakRps": 2400, "maxRps": 4000}
+  },
+  "dataResidency": {
+    "_comment": "Where each residency group's users may be served from if their own cluster is down (legal sign-off, CHK-DPA-7).",
+    "us":   ["us"],
+    "eu":   ["eu"],
+    "apac": ["apac", "us"]
+  },
+  "nodePools": {
+    "_comment": "The node pools checkout's prod clusters run, with what runs on them.",
+    "web":              {"workload": "stateless storefront and API pods, 6+ replicas, PDBs, graceful shutdown"},
+    "checkout-workers": {"workload": "queue consumers; messages are idempotent and redelivered if a pod dies"},
+    "kafka":            {"workload": "Kafka brokers with local persistent disks"},
+    "payments-api":     {"workload": "payment authorisation; the PCI runbook forbids preemptible capacity"},
+    "ci-runners":       {"workload": "CI build pods; a lost build is retried automatically"},
+    "pg-bouncer":       {"workload": "a single connection-pooler pod per cluster in front of Cloud SQL (no replicas yet)"}
+  },
+  "onDemandVcpuUsage": {
+    "_comment": "Fleet-wide on-demand vCPUs in use, hourly samples over the last 90 days, as percentiles.",
+    "p0": 380, "p5": 410, "p25": 520, "p50": 610, "p75": 760, "p95": 980, "p100": 1140
+  }
+}

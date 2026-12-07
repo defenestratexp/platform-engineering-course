@@ -1,0 +1,37 @@
+{
+  "bindings": [
+    {
+      "role": "roles/container.defaultNodeServiceAccount",
+      "members": [
+        "serviceAccount:gke-nodes@shop-prod.iam.gserviceaccount.com"
+      ]
+    },
+    {
+      "role": "roles/container.developer",
+      "members": [
+        "group:platform@example.com"
+      ]
+    },
+    {
+      "role": "roles/owner",
+      "members": [
+        "group:platform-admins@example.com"
+      ]
+    },
+    {
+      "role": "roles/viewer",
+      "members": [
+        "group:engineering@example.com"
+      ]
+    },
+    {
+      "role": "roles/viewer",
+      "members": [
+        "serviceAccount:invoice-reader@shop-prod.iam.gserviceaccount.com"
+      ]
+    }
+  ],
+  "etag": "BwYk1aa9fQ0=",
+  "version": 1,
+  "_command": "gcloud projects get-iam-policy shop-prod --format=json"
+}

@@ -1,0 +1,64 @@
+{
+  "_comment": "Everything you need to plan the upgrade. Shapes follow gcloud output where there is one; quota and policy facts are summarised.",
+  "cluster": {
+    "_command": "gcloud container clusters describe shop-prod-use1 --location=us-east1 (trimmed)",
+    "name": "shop-prod-use1",
+    "location": "us-east1",
+    "locations": ["us-east1-b", "us-east1-c", "us-east1-d"],
+    "releaseChannel": {"channel": "REGULAR"},
+    "currentMasterVersion": "1.34.6-gke.1310000",
+    "autoscaling": {"enableNodeAutoprovisioning": false}
+  },
+  "serverConfig": {
+    "_command": "gcloud container get-server-config --location=us-east1 --flatten=channels --filter=channels.channel=REGULAR (trimmed)",
+    "channel": "REGULAR",
+    "defaultVersion": "1.35.1-gke.1500000",
+    "validVersions": ["1.35.2-gke.1200000", "1.35.1-gke.1500000", "1.34.7-gke.1100000", "1.34.6-gke.1310000", "1.33.9-gke.1050000"]
+  },
+  "nodePools": [
+    {
+      "name": "general",
+      "version": "1.34.6-gke.1310000",
+      "machineType": "e2-standard-8", "vcpusPerNode": 8, "nodesPerZone": 4,
+      "workloads": "stateless web and API services, every one with a PodDisruptionBudget",
+      "requirement": "Serving capacity must never drop below today's node count during the upgrade."
+    },
+    {
+      "name": "payments",
+      "version": "1.34.6-gke.1310000",
+      "machineType": "n2-standard-8", "vcpusPerNode": 8, "nodesPerZone": 2,
+      "workloads": "payment authorisation (PCI scope)",
+      "requirement": "If anything looks wrong after the move to new nodes, we must be able to go back to the old nodes within minutes, without waiting for nodes to be created. Watch the new nodes for at least one hour before the old ones are deleted."
+    },
+    {
+      "name": "gpu-inference",
+      "version": "1.34.6-gke.1310000",
+      "machineType": "g2-standard-8", "vcpusPerNode": 8, "gpusPerNode": 1, "nodesPerZone": 1,
+      "workloads": "recommendation model serving, can run degraded on two of three GPUs",
+      "requirement": "The project's L4 GPU quota in us-east1 is fully used; no extra GPU node can be created."
+    },
+    {
+      "name": "legacy-batch",
+      "version": "1.32.9-gke.1180000",
+      "machineType": "n2d-standard-4", "vcpusPerNode": 4, "nodesPerZone": 2,
+      "workloads": "nightly batch jobs that retry on node loss",
+      "requirement": "Its auto-upgrades were blocked last year and never re-enabled. It may lose capacity during the upgrade (at most two nodes at a time) but must not consume spare quota."
+    }
+  ],
+  "quota": {
+    "_comment": "What is free in us-east1 right now, after current usage.",
+    "spareVcpus": 56,
+    "spareGpusL4": 0,
+    "spareNodeIpsInSubnet": 9
+  },
+  "teamRules": {
+    "riskOrder": "Upgrade general before payments: general is the canary for anything payments runs.",
+    "lowTrafficUtc": {"start": "06:00", "end": "12:00"},
+    "noChangeDays": ["FR", "SA", "SU"],
+    "freeze": {
+      "start": "2026-12-18",
+      "end": "2027-01-04",
+      "requirement": "No minor upgrades and no node upgrades during the freeze. Control-plane security patches must still be applied."
+    }
+  }
+}

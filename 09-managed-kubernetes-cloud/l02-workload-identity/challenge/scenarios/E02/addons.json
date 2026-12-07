@@ -1,0 +1,9 @@
+{
+  "_command": "aws eks list-addons --cluster-name prod-use1",
+  "addons": [
+    "vpc-cni",
+    "kube-proxy",
+    "coredns",
+    "aws-ebs-csi-driver"
+  ]
+}

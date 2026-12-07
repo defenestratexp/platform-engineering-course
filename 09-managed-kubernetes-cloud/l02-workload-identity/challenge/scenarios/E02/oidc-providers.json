@@ -1,0 +1,8 @@
+{
+  "_command": "aws iam list-open-id-connect-providers",
+  "OpenIDConnectProviderList": [
+    {
+      "Arn": "arn:aws:iam::111122223333:oidc-provider/oidc.eks.us-east-1.amazonaws.com/id/1B2C3D4E5F60718293A4B5C6D7E8F90"
+    }
+  ]
+}

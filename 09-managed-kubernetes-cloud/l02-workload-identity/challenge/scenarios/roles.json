@@ -1,0 +1,57 @@
+{
+  "_comment": "Permissions in the predefined roles that appear in the scenarios, trimmed to the ones that matter here. Full lists: gcloud iam roles describe ROLE.",
+  "roles/viewer": [
+    "resourcemanager.projects.get",
+    "storage.buckets.list",
+    "container.clusters.get",
+    "iam.serviceAccounts.get"
+  ],
+  "roles/storage.objectViewer": [
+    "storage.objects.get",
+    "storage.objects.list",
+    "storage.folders.get",
+    "storage.managedFolders.get"
+  ],
+  "roles/storage.objectAdmin": [
+    "storage.objects.create",
+    "storage.objects.delete",
+    "storage.objects.get",
+    "storage.objects.list",
+    "storage.objects.update"
+  ],
+  "roles/storage.legacyBucketReader": [
+    "storage.buckets.get",
+    "storage.objects.list"
+  ],
+  "roles/storage.legacyBucketOwner": [
+    "storage.buckets.get",
+    "storage.buckets.update",
+    "storage.buckets.setIamPolicy",
+    "storage.objects.list",
+    "storage.objects.create",
+    "storage.objects.delete"
+  ],
+  "roles/iam.workloadIdentityUser": [
+    "iam.serviceAccounts.getAccessToken",
+    "iam.serviceAccounts.getOpenIdToken",
+    "iam.serviceAccounts.get"
+  ],
+  "roles/iam.serviceAccountUser": [
+    "iam.serviceAccounts.actAs",
+    "iam.serviceAccounts.get",
+    "iam.serviceAccounts.list"
+  ],
+  "roles/container.defaultNodeServiceAccount": [
+    "logging.logEntries.create",
+    "monitoring.timeSeries.create",
+    "autoscaling.sites.writeMetrics"
+  ],
+  "roles/container.developer": [
+    "container.pods.get",
+    "container.deployments.update",
+    "container.clusters.get"
+  ],
+  "roles/owner": [
+    "*"
+  ]
+}

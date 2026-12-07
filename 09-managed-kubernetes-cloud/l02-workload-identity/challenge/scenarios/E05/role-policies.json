@@ -1,0 +1,26 @@
+{
+  "_command": "aws iam get-role-policy --role-name feature-loader-s3 --policy-name read-data",
+  "RoleName": "feature-loader-s3",
+  "PolicyName": "read-data",
+  "PolicyDocument": {
+    "Version": "2012-10-17",
+    "Statement": [
+      {
+        "Sid": "ReadObjects",
+        "Effect": "Allow",
+        "Action": [
+          "s3:GetObject"
+        ],
+        "Resource": "arn:aws:s3:::shop-prod-aws-ml-features/*"
+      },
+      {
+        "Sid": "ListBucket",
+        "Effect": "Allow",
+        "Action": [
+          "s3:ListBucket"
+        ],
+        "Resource": "arn:aws:s3:::shop-prod-aws-ml-features"
+      }
+    ]
+  }
+}

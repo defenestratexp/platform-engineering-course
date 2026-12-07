@@ -1,0 +1,6 @@
+$ kubectl -n invoices exec deploy/invoice-render -- aws sts get-caller-identity
+{
+    "UserId": "AROAEXAMPLEROLEID0001:botocore-session-1733213000",
+    "Account": "111122223333",
+    "Arn": "arn:aws:sts::111122223333:assumed-role/invoice-render-s3/botocore-session-1733213000"
+}

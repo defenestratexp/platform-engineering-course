@@ -1,0 +1,19 @@
+{
+  "id": "E01",
+  "platform": "eks",
+  "ticket": "report-builder moved from the shared 'reporting' namespace to its own 'reports' namespace. It hasn't read a file since.",
+  "design": "IRSA (IAM roles for service accounts)",
+  "workload": {
+    "namespace": "reports",
+    "deployment": "report-builder",
+    "intended_ksa": "report-builder",
+    "intended_role": "arn:aws:iam::111122223333:role/report-builder-s3"
+  },
+  "request": {
+    "bucket": "shop-prod-aws-reports",
+    "object": "daily/2026-12-01.csv",
+    "action": "s3:GetObject"
+  },
+  "observed_at": "2026-12-03T09:20:00Z",
+  "symptom": "reads of s3://shop-prod-aws-reports/daily/2026-12-01.csv fail (AccessDenied or a credentials error)"
+}

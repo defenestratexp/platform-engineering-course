@@ -1,0 +1,4 @@
+{
+  "_command": "aws eks list-pod-identity-associations --cluster-name prod-use1",
+  "associations": []
+}

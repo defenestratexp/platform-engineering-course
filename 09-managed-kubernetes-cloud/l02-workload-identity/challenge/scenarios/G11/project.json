@@ -1,0 +1,6 @@
+{
+  "_command": "gcloud projects describe shop-prod",
+  "projectId": "shop-prod",
+  "projectNumber": "418276035921",
+  "lifecycleState": "ACTIVE"
+}

@@ -1,0 +1,2 @@
+$ kubectl -n ml exec deploy/feature-loader -- aws sts get-caller-identity
+Unable to locate credentials. Error when retrieving credentials from container-role: Could not connect to the endpoint URL: "http://169.254.170.23/v1/credentials"

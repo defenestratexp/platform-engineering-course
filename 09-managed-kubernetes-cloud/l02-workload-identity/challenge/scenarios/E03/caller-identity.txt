@@ -1,0 +1,6 @@
+$ kubectl -n thumbnails exec deploy/thumbnailer -- aws sts get-caller-identity
+{
+    "UserId": "AROAEXAMPLENODEROLE01:i-0a1b2c3d4e5f60718",
+    "Account": "111122223333",
+    "Arn": "arn:aws:sts::111122223333:assumed-role/prod-use1-node-role/i-0a1b2c3d4e5f60718"
+}

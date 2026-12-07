@@ -1,0 +1,19 @@
+{
+  "id": "E04",
+  "platform": "eks",
+  "ticket": "Security review tightened invoice-render's policy from s3:* to read-only last week. Downloads fail since.",
+  "design": "IRSA (IAM roles for service accounts)",
+  "workload": {
+    "namespace": "invoices",
+    "deployment": "invoice-render",
+    "intended_ksa": "invoice-render",
+    "intended_role": "arn:aws:iam::111122223333:role/invoice-render-s3"
+  },
+  "request": {
+    "bucket": "shop-prod-aws-invoices",
+    "object": "2026/11/INV-20931.pdf",
+    "action": "s3:GetObject"
+  },
+  "observed_at": "2026-12-03T09:20:00Z",
+  "symptom": "reads of s3://shop-prod-aws-invoices/2026/11/INV-20931.pdf fail (AccessDenied or a credentials error)"
+}

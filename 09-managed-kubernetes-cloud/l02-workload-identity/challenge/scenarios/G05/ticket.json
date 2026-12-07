@@ -1,0 +1,18 @@
+{
+  "id": "G05",
+  "platform": "gke",
+  "ticket": "To save money, report-builder now runs on the spot pool (it got a toleration and a nodeSelector). Since then every report fails.",
+  "design": "impersonate the Google service account report-reader@shop-prod.iam.gserviceaccount.com",
+  "workload": {
+    "namespace": "reports",
+    "deployment": "report-builder",
+    "intended_ksa": "report-builder"
+  },
+  "request": {
+    "bucket": "shop-prod-reports",
+    "object": "daily/2026-12-01.csv",
+    "permission": "storage.objects.get"
+  },
+  "observed_at": "2026-12-03T09:20:00Z",
+  "symptom": "reads of gs://shop-prod-reports/daily/2026-12-01.csv fail with HTTP 403 (permission denied)"
+}

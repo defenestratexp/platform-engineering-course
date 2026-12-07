@@ -1,0 +1,10 @@
+# kubectl -n thumbnails get serviceaccount thumbnailer -o yaml (trimmed)
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  annotations:
+    eks.amazonaws.com/role-arn: arn:aws:iam::111122223333:role/thumbnailer-s3
+  name: thumbnailer
+  namespace: thumbnails
+# managedFields (summarised): the eks.amazonaws.com/role-arn annotation was
+# added by 'kubectl-annotate' at 2026-12-03T07:55:41Z

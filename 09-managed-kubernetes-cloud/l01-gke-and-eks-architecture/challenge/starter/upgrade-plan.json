@@ -1,0 +1,15 @@
+{
+  "_comment": "Fill in every null. See README.md for what each field means.",
+  "target_version": null,
+  "steps": [
+    {"target": null, "minor": null}
+  ],
+  "pools": {
+    "general":       {"strategy": null, "max_surge": null, "max_unavailable": null},
+    "payments":      {"strategy": null, "node_pool_soak_seconds": null},
+    "gpu-inference": {"strategy": null, "max_surge": null, "max_unavailable": null},
+    "legacy-batch":  {"strategy": null, "max_surge": null, "max_unavailable": null}
+  },
+  "maintenance_window": {"start_utc": null, "duration_hours": null, "days": []},
+  "exclusion": {"name": "holiday-freeze", "start": null, "end": null, "scope": null}
+}

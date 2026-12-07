@@ -1,0 +1,18 @@
+{
+  "id": "G08",
+  "platform": "gke",
+  "ticket": "The media team renamed their namespace from thumbnail to thumbnails during the cleanup. The thumbnailer broke on the same day.",
+  "design": "impersonate the Google service account thumbnail-reader@shop-prod.iam.gserviceaccount.com",
+  "workload": {
+    "namespace": "thumbnails",
+    "deployment": "thumbnailer",
+    "intended_ksa": "thumbnailer"
+  },
+  "request": {
+    "bucket": "shop-prod-media",
+    "object": "originals/sku-88213.jpg",
+    "permission": "storage.objects.get"
+  },
+  "observed_at": "2026-12-03T09:20:00Z",
+  "symptom": "reads of gs://shop-prod-media/originals/sku-88213.jpg fail with HTTP 403 (permission denied)"
+}

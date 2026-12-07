@@ -1,0 +1,8 @@
+# kubectl -n reports get serviceaccount report-builder -o yaml (trimmed)
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  annotations:
+    iam.gke.io/gcp-service-account: report-reader@shop-prod.iam.gserviceaccount.com
+  name: report-builder
+  namespace: reports

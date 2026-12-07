@@ -1,0 +1,18 @@
+{
+  "id": "G06",
+  "platform": "gke",
+  "ticket": "First deploy of invoice-render to the new EU cluster prod-euw1 (built by hand during the incident last week). Works in us-east1, 403 in europe-west1.",
+  "design": "grant IAM directly to the Kubernetes service account (no Google service account)",
+  "workload": {
+    "namespace": "invoices",
+    "deployment": "invoice-render",
+    "intended_ksa": "invoice-render"
+  },
+  "request": {
+    "bucket": "shop-prod-invoices",
+    "object": "2026/11/INV-20931.pdf",
+    "permission": "storage.objects.get"
+  },
+  "observed_at": "2026-12-03T09:20:00Z",
+  "symptom": "reads of gs://shop-prod-invoices/2026/11/INV-20931.pdf fail with HTTP 403 (permission denied)"
+}

@@ -1,0 +1,32 @@
+# The store namespace is default-deny for ingress, like every app namespace.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: default-deny-ingress
+  namespace: store
+spec:
+  podSelector: {}
+  policyTypes: ["Ingress"]
+---
+# Let the load balancer in. Its proxies and health checkers come from Google's ranges.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: allow-google-lb
+  namespace: store
+spec:
+  podSelector:
+    matchExpressions:
+      - key: app
+        operator: In
+        values: ["storefront", "api"]
+  policyTypes: ["Ingress"]
+  ingress:
+    - from:
+        - ipBlock:
+            cidr: 130.211.0.0/22
+      ports:
+        - protocol: TCP
+          port: 8080
+        - protocol: TCP
+          port: 9090

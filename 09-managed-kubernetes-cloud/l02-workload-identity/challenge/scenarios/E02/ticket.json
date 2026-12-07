@@ -1,0 +1,19 @@
+{
+  "id": "E02",
+  "platform": "eks",
+  "ticket": "prod-use1 was rebuilt from scratch on Friday (new cluster, same name). Everything came back except invoice-render's S3 access.",
+  "design": "IRSA (IAM roles for service accounts)",
+  "workload": {
+    "namespace": "invoices",
+    "deployment": "invoice-render",
+    "intended_ksa": "invoice-render",
+    "intended_role": "arn:aws:iam::111122223333:role/invoice-render-s3"
+  },
+  "request": {
+    "bucket": "shop-prod-aws-invoices",
+    "object": "2026/11/INV-20931.pdf",
+    "action": "s3:GetObject"
+  },
+  "observed_at": "2026-12-03T09:20:00Z",
+  "symptom": "reads of s3://shop-prod-aws-invoices/2026/11/INV-20931.pdf fail (AccessDenied or a credentials error)"
+}

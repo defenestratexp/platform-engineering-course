@@ -1,0 +1,17 @@
+{
+  "_command": "gcloud logging read 'protoPayload.methodName=\"SetIamPolicy\"' --freshness=14d (summarised)",
+  "entries": [
+    {
+      "timestamp": "2026-11-28T16:40:02Z",
+      "methodName": "SetIamPolicy",
+      "resourceName": "projects/_/buckets/shop-prod-invoices",
+      "principalEmail": "terraform@shop-infra.iam.gserviceaccount.com"
+    },
+    {
+      "timestamp": "2026-12-02T11:05:31Z",
+      "methodName": "SetIamPolicy",
+      "resourceName": "projects/shop-prod",
+      "principalEmail": "alex@example.com"
+    }
+  ]
+}

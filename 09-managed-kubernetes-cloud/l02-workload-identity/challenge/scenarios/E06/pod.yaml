@@ -1,0 +1,20 @@
+# kubectl -n thumbnails get pod -l app=thumbnailer -o yaml (one pod, trimmed)
+apiVersion: v1
+kind: Pod
+metadata:
+  name: thumbnailer-7d9c5b8f4-x2k7q
+  namespace: thumbnails
+  creationTimestamp: "2026-12-03T08:12:44Z"
+  labels:
+    app: thumbnailer
+  ownerReferences:
+  - kind: ReplicaSet
+    name: thumbnailer-7d9c5b8f4
+spec:
+  serviceAccountName: thumbnailer
+  nodeName: ip-10-40-12-87.ec2.internal
+  containers:
+  - name: app
+    image: registry.example.com/shop/thumbnailer:1.14.2
+status:
+  phase: Running

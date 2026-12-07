@@ -1,0 +1,12 @@
+{
+  "_comment": "Fill in every null. See README.md.",
+  "failover": {
+    "gke-prod-use1": null,
+    "gke-prod-usw1": null,
+    "gke-prod-euw1": null,
+    "gke-prod-euw4": null,
+    "gke-prod-ase1": null
+  },
+  "spot_eligible_pools": [],
+  "commit_vcpus": null
+}

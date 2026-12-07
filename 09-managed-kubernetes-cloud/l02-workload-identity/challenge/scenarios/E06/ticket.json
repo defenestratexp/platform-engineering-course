@@ -1,0 +1,19 @@
+{
+  "id": "E06",
+  "platform": "eks",
+  "ticket": "thumbnailer moved to Pod Identity. The association was copied from the runbook example. AccessDenied on every read.",
+  "design": "EKS Pod Identity",
+  "workload": {
+    "namespace": "thumbnails",
+    "deployment": "thumbnailer",
+    "intended_ksa": "thumbnailer",
+    "intended_role": "arn:aws:iam::111122223333:role/thumbnailer-s3"
+  },
+  "request": {
+    "bucket": "shop-prod-aws-media",
+    "object": "originals/sku-88213.jpg",
+    "action": "s3:GetObject"
+  },
+  "observed_at": "2026-12-03T09:20:00Z",
+  "symptom": "reads of s3://shop-prod-aws-media/originals/sku-88213.jpg fail (AccessDenied or a credentials error)"
+}

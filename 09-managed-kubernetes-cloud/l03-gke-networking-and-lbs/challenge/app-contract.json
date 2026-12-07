@@ -1,0 +1,11 @@
+{
+  "_comment": "How each app answers plain HTTP GETs on its container port. Read-only facts.",
+  "storefront": {"containerPort": 8080, "responses": {"/": 302, "/healthz": 200, "/login": 200}},
+  "api":        {"containerPort": 9090, "responses": {"/": 404, "/healthz": 404, "/api/healthz": 200, "/api/v1/cart": 200}},
+  "cluster": {
+    "name": "shop-prod-use1",
+    "vpcNative": true,
+    "nodeNetworkTag": "gke-shop-prod-use1-node",
+    "podRange": "10.64.0.0/14"
+  }
+}

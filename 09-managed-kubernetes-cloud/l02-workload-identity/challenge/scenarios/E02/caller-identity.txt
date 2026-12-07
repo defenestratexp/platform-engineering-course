@@ -1,0 +1,2 @@
+$ kubectl -n invoices exec deploy/invoice-render -- aws sts get-caller-identity
+An error occurred (InvalidIdentityToken) when calling the AssumeRoleWithWebIdentity operation: No OpenIDConnect provider found in your account for https://oidc.eks.us-east-1.amazonaws.com/id/8F3A1C2B9D4E5F60718293A4B5C6D7E8

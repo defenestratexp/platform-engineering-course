@@ -1,0 +1,6 @@
+# kubectl -n thumbnails get serviceaccount thumbnailer -o yaml (trimmed)
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: thumbnailer
+  namespace: thumbnails

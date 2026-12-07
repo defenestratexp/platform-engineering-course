@@ -1,0 +1,8 @@
+# kubectl -n invoices get serviceaccount invoice-render -o yaml (trimmed)
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  annotations:
+    iam.gke.io/gcp-service-acount: invoice-reader@shop-prod.iam.gserviceaccount.com
+  name: invoice-render
+  namespace: invoices

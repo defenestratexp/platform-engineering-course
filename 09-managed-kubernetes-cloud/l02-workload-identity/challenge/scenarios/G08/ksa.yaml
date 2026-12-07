@@ -1,0 +1,8 @@
+# kubectl -n thumbnails get serviceaccount thumbnailer -o yaml (trimmed)
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  annotations:
+    iam.gke.io/gcp-service-account: thumbnail-reader@shop-prod.iam.gserviceaccount.com
+  name: thumbnailer
+  namespace: thumbnails

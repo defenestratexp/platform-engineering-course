@@ -1,0 +1,23 @@
+{
+  "_command": "aws iam get-role --role-name report-builder-s3 --query Role (trimmed)",
+  "RoleName": "report-builder-s3",
+  "Arn": "arn:aws:iam::111122223333:role/report-builder-s3",
+  "AssumeRolePolicyDocument": {
+    "Version": "2012-10-17",
+    "Statement": [
+      {
+        "Effect": "Allow",
+        "Principal": {
+          "Federated": "arn:aws:iam::111122223333:oidc-provider/oidc.eks.us-east-1.amazonaws.com/id/8F3A1C2B9D4E5F60718293A4B5C6D7E8"
+        },
+        "Action": "sts:AssumeRoleWithWebIdentity",
+        "Condition": {
+          "StringEquals": {
+            "oidc.eks.us-east-1.amazonaws.com/id/8F3A1C2B9D4E5F60718293A4B5C6D7E8:sub": "system:serviceaccount:reporting:report-builder",
+            "oidc.eks.us-east-1.amazonaws.com/id/8F3A1C2B9D4E5F60718293A4B5C6D7E8:aud": "sts.amazonaws.com"
+          }
+        }
+      }
+    ]
+  }
+}

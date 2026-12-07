@@ -1,0 +1,13 @@
+{
+  "bindings": [
+    {
+      "role": "roles/iam.serviceAccountUser",
+      "members": [
+        "serviceAccount:shop-prod.svc.id.goog[reports/report-builder]"
+      ]
+    }
+  ],
+  "etag": "BwYk3s1Zq2o=",
+  "version": 1,
+  "_command": "gcloud iam service-accounts get-iam-policy report-reader@shop-prod.iam.gserviceaccount.com --format=json"
+}

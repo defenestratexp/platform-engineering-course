@@ -1,0 +1,23 @@
+{
+  "_command": "kubectl get nodes -o json | jq '[.items[] | {name: .metadata.name, labels: (.metadata.labels | with_entries(select(.key == \"cloud.google.com/gke-nodepool\")))}]'",
+  "nodes": [
+    {
+      "name": "gke-prod-use1-default-pool-5c1e9a0b-h4tz",
+      "labels": {
+        "cloud.google.com/gke-nodepool": "default-pool"
+      }
+    },
+    {
+      "name": "gke-prod-use1-default-pool-5c1e9a0b-q8mn",
+      "labels": {
+        "cloud.google.com/gke-nodepool": "default-pool"
+      }
+    },
+    {
+      "name": "gke-prod-use1-batch-spot-91d0c2e7-zz3c",
+      "labels": {
+        "cloud.google.com/gke-nodepool": "batch-spot"
+      }
+    }
+  ]
+}

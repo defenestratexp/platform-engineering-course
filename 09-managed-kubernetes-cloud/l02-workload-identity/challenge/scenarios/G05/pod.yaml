@@ -1,0 +1,20 @@
+# kubectl -n reports get pod -l app=report-builder -o yaml (one pod, trimmed)
+apiVersion: v1
+kind: Pod
+metadata:
+  name: report-builder-7d9c5b8f4-x2k7q
+  namespace: reports
+  creationTimestamp: "2026-12-03T08:12:44Z"
+  labels:
+    app: report-builder
+  ownerReferences:
+  - kind: ReplicaSet
+    name: report-builder-7d9c5b8f4
+spec:
+  serviceAccountName: report-builder
+  nodeName: gke-prod-use1-batch-spot-91d0c2e7-zz3c
+  containers:
+  - name: app
+    image: registry.example.com/shop/report-builder:1.14.2
+status:
+  phase: Running

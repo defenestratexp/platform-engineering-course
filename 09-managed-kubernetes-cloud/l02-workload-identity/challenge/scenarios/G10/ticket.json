@@ -1,0 +1,18 @@
+{
+  "id": "G10",
+  "platform": "gke",
+  "ticket": "feature-loader was promoted from staging to prod this morning using the staging Terraform workspace values as a template.",
+  "design": "grant IAM directly to the Kubernetes service account (no Google service account)",
+  "workload": {
+    "namespace": "ml",
+    "deployment": "feature-loader",
+    "intended_ksa": "feature-loader"
+  },
+  "request": {
+    "bucket": "shop-prod-ml-features",
+    "object": "features/v12/part-0000.parquet",
+    "permission": "storage.objects.get"
+  },
+  "observed_at": "2026-12-03T09:20:00Z",
+  "symptom": "reads of gs://shop-prod-ml-features/features/v12/part-0000.parquet fail with HTTP 403 (permission denied)"
+}

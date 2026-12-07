@@ -1,0 +1,19 @@
+{
+  "id": "E07",
+  "platform": "eks",
+  "ticket": "report-builder was promoted to prod; the IAM role module was instantiated from the staging stack's inputs. Prod pods can't read.",
+  "design": "IRSA (IAM roles for service accounts)",
+  "workload": {
+    "namespace": "reports",
+    "deployment": "report-builder",
+    "intended_ksa": "report-builder",
+    "intended_role": "arn:aws:iam::111122223333:role/report-builder-s3"
+  },
+  "request": {
+    "bucket": "shop-prod-aws-reports",
+    "object": "daily/2026-12-01.csv",
+    "action": "s3:GetObject"
+  },
+  "observed_at": "2026-12-03T09:20:00Z",
+  "symptom": "reads of s3://shop-prod-aws-reports/daily/2026-12-01.csv fail (AccessDenied or a credentials error)"
+}

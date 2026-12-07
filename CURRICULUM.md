@@ -140,6 +140,13 @@ Identity, load balancers, multi-region design. ☁ labs, Terraform-built.
 *(Orr; Shrivastava et al.)*
 **Drills** ([09-managed-kubernetes-cloud/drills](09-managed-kubernetes-cloud/README.md#drills)): *h1*, *h2*, *h3*
 
+| # | Lesson | Status |
+|---|---|---|
+| l01 | [GKE and EKS architecture: who runs what, and how clusters change](09-managed-kubernetes-cloud/l01-gke-and-eks-architecture/) | ✅ |
+| l02 | [Workload identity on GKE and EKS](09-managed-kubernetes-cloud/l02-workload-identity/) | ✅ |
+| l03 | [GKE networking and load balancers in practice](09-managed-kubernetes-cloud/l03-gke-networking-and-lbs/) | ✅ |
+| l04 | [Multi-region clusters, fleets and cost](09-managed-kubernetes-cloud/l04-multi-region-and-fleet/) | ✅ |
+
 ## 10 CI/CD and GitOps
 Pipelines, Argo CD, progressive delivery, promotion between environments.
 *(Domingus & Arundel; Berton)*

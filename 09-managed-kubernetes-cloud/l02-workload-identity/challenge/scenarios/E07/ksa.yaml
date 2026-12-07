@@ -1,0 +1,8 @@
+# kubectl -n reports get serviceaccount report-builder -o yaml (trimmed)
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  annotations:
+    eks.amazonaws.com/role-arn: arn:aws:iam::111122223333:role/report-builder-s3
+  name: report-builder
+  namespace: reports

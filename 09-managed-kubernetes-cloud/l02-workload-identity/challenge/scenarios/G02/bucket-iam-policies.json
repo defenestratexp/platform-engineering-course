@@ -1,0 +1,47 @@
+{
+  "_command": "gcloud storage buckets get-iam-policy gs://BUCKET --format=json, for each bucket",
+  "shop-prod-reports": {
+    "bindings": [
+      {
+        "role": "roles/storage.legacyBucketOwner",
+        "members": [
+          "projectEditor:shop-prod",
+          "projectOwner:shop-prod"
+        ]
+      },
+      {
+        "role": "roles/storage.legacyBucketReader",
+        "members": [
+          "projectViewer:shop-prod"
+        ]
+      },
+      {
+        "role": "roles/storage.objectViewer",
+        "members": [
+          "serviceAccount:report-reader@shop-prod.iam.gserviceaccount.com"
+        ]
+      }
+    ],
+    "etag": "CAU=",
+    "version": 1
+  },
+  "shop-prod-reports-staging": {
+    "bindings": [
+      {
+        "role": "roles/storage.legacyBucketOwner",
+        "members": [
+          "projectEditor:shop-prod",
+          "projectOwner:shop-prod"
+        ]
+      },
+      {
+        "role": "roles/storage.objectAdmin",
+        "members": [
+          "group:data-eng@example.com"
+        ]
+      }
+    ],
+    "etag": "CAI=",
+    "version": 1
+  }
+}

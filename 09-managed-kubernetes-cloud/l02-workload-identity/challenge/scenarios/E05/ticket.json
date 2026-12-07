@@ -1,0 +1,19 @@
+{
+  "id": "E05",
+  "platform": "eks",
+  "ticket": "First workload on prod-use1 to use Pod Identity instead of IRSA (pilot, PLAT-4502). The association was created with Terraform; the pod can't get credentials.",
+  "design": "EKS Pod Identity",
+  "workload": {
+    "namespace": "ml",
+    "deployment": "feature-loader",
+    "intended_ksa": "feature-loader",
+    "intended_role": "arn:aws:iam::111122223333:role/feature-loader-s3"
+  },
+  "request": {
+    "bucket": "shop-prod-aws-ml-features",
+    "object": "features/v12/part-0000.parquet",
+    "action": "s3:GetObject"
+  },
+  "observed_at": "2026-12-03T09:20:00Z",
+  "symptom": "reads of s3://shop-prod-aws-ml-features/features/v12/part-0000.parquet fail (AccessDenied or a credentials error)"
+}

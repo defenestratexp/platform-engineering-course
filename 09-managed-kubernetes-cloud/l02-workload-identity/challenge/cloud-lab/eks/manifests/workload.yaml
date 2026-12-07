@@ -1,0 +1,48 @@
+# Applied by setup.sh after substituting @ROLE_ARN@ and @BUCKET@.
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: wi-lab
+  labels:
+    course: platform-engineering
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: reader
+  namespace: wi-lab
+  labels:
+    course: platform-engineering
+  annotations:
+    eks.amazonaws.com/role-arn: "@ROLE_ARN@"
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: reader
+  namespace: wi-lab
+  labels:
+    course: platform-engineering
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: reader
+  template:
+    metadata:
+      labels:
+        app: reader
+        course: platform-engineering
+    spec:
+      serviceAccountName: reader
+      containers:
+        - name: reader
+          image: amazon/aws-cli:latest
+          command: ["sh", "-c", "sleep infinity"]
+          env:
+            - name: BUCKET
+              value: "@BUCKET@"
+          resources:
+            requests:
+              cpu: 50m
+              memory: 128Mi

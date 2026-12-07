@@ -1,0 +1,13 @@
+{
+  "_comment": "What the store team needs from the load balancer. verify.sh checks every item.",
+  "gateway": {"namespace": "infra", "name": "external", "loadBalancer": "global external Application Load Balancer, single cluster"},
+  "requests": [
+    {"host": "www.shop.example.com", "path": "/",            "backend": "storefront"},
+    {"host": "www.shop.example.com", "path": "/login",       "backend": "storefront"},
+    {"host": "www.shop.example.com", "path": "/api/v1/cart", "backend": "api"},
+    {"host": "www.shop.example.com", "path": "/apix/promo",  "backend": "storefront"},
+    {"host": "admin.shop.example.com", "path": "/",          "backend": null},
+    {"host": "www.shop.example.org", "path": "/",            "backend": null}
+  ],
+  "healthCheckSources": ["35.191.0.0/16", "130.211.0.0/22"]
+}

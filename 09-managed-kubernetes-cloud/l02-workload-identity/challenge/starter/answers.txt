@@ -1,0 +1,30 @@
+# l02 answers. One line per scenario:
+#
+#     ID  LINK_CODE  FIX_COMMAND
+#
+# LINK_CODE is the FIRST broken link in the chain (see README.md for the codes
+# and the order). FIX_COMMAND is the one command that repairs that link, written
+# exactly as you would run it (the grammar is in README.md). Write `none` if no
+# change is needed. Lines starting with # are ignored.
+#
+# Example (not one of the scenarios):
+# X99 WRONG_ROLE gcloud storage buckets add-iam-policy-binding gs://example-bucket --member=serviceAccount:app@example-project.iam.gserviceaccount.com --role=roles/storage.objectViewer
+G01
+G02
+G03
+G04
+G05
+G06
+G07
+G08
+G09
+G10
+G11
+G12
+E01
+E02
+E03
+E04
+E05
+E06
+E07

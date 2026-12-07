@@ -1,0 +1,38 @@
+# kubectl -n reports get pod -l app=report-builder -o yaml (one pod, trimmed)
+apiVersion: v1
+kind: Pod
+metadata:
+  name: report-builder-7d9c5b8f4-x2k7q
+  namespace: reports
+  creationTimestamp: "2026-12-03T08:12:44Z"
+  labels:
+    app: report-builder
+  ownerReferences:
+  - kind: ReplicaSet
+    name: report-builder-7d9c5b8f4
+spec:
+  serviceAccountName: report-builder
+  nodeName: ip-10-40-12-87.ec2.internal
+  containers:
+  - name: app
+    image: registry.example.com/shop/report-builder:1.14.2
+    env:
+    - name: AWS_ROLE_ARN
+      value: arn:aws:iam::111122223333:role/report-builder-s3
+    - name: AWS_WEB_IDENTITY_TOKEN_FILE
+      value: /var/run/secrets/eks.amazonaws.com/serviceaccount/token
+    - name: AWS_STS_REGIONAL_ENDPOINTS
+      value: regional
+    volumeMounts:
+    - name: aws-iam-token
+      mountPath: /var/run/secrets/eks.amazonaws.com/serviceaccount
+  volumes:
+  - name: aws-iam-token
+    projected:
+      sources:
+      - serviceAccountToken:
+          audience: sts.amazonaws.com
+          expirationSeconds: 86400
+          path: token
+status:
+  phase: Running

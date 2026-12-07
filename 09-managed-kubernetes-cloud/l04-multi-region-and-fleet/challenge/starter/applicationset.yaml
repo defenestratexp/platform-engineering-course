@@ -1,0 +1,51 @@
+# One ApplicationSet deploys checkout to every staging and prod cluster.
+# Progressive sync: staging first, then one prod canary, then the rest of prod.
+apiVersion: argoproj.io/v1alpha1
+kind: ApplicationSet
+metadata:
+  name: checkout
+  namespace: argocd
+spec:
+  goTemplate: true
+  goTemplateOptions: ["missingkey=error"]
+  generators:
+    - clusters:
+        selector:
+          matchExpressions:
+            - key: environment
+              operator: In
+              values: [staging, prod]
+  strategy:
+    type: RollingSync
+    rollingSync:
+      steps:
+        - matchExpressions:
+            - key: env
+              operator: In
+              values: [staging]
+        - matchExpressions:
+            - key: region
+              operator: In
+              values: [us-east1]
+        - matchExpressions:
+            - key: env
+              operator: In
+              values: [prod]
+  template:
+    metadata:
+      name: checkout
+      labels:
+        app: checkout
+        env: '{{.metadata.labels.env}}'
+    spec:
+      project: checkout
+      source:
+        repoURL: https://git.example.com/platform/deploy-config.git
+        targetRevision: main
+        path: 'apps/checkout/overlays/{{metadata.labels.env}}/{{metadata.labels.region}}'
+      destination:
+        server: https://kubernetes.default.svc
+        namespace: checkout
+      syncPolicy:
+        syncOptions:
+          - CreateNamespace=true

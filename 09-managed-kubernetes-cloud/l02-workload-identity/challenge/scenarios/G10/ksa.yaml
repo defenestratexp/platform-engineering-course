@@ -1,0 +1,6 @@
+# kubectl -n ml get serviceaccount feature-loader -o yaml (trimmed)
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: feature-loader
+  namespace: ml

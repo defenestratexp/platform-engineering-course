@@ -1,0 +1,13 @@
+{
+  "_command": "gcloud compute firewall-rules describe allow-google-health-checks --format=json (trimmed). Edit this file to describe the rule as it should be.",
+  "name": "allow-google-health-checks",
+  "network": "projects/shop-net-host/global/networks/shop-vpc",
+  "direction": "INGRESS",
+  "priority": 1000,
+  "sourceRanges": ["35.191.0.0/16", "130.211.0.0/22"],
+  "targetTags": ["gke-shop-prod-use1-node"],
+  "allowed": [
+    {"IPProtocol": "tcp", "ports": ["80"]}
+  ],
+  "disabled": false
+}

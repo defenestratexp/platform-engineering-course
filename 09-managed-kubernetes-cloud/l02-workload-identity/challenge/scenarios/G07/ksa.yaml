@@ -1,0 +1,6 @@
+# kubectl -n reports get serviceaccount report-builder -o yaml (trimmed)
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: report-builder
+  namespace: reports

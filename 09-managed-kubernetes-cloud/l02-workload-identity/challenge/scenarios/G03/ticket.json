@@ -1,0 +1,18 @@
+{
+  "id": "G03",
+  "platform": "gke",
+  "ticket": "The thumbnails chart was rewritten from scratch last sprint. Since the new release, the thumbnailer cannot read originals.",
+  "design": "impersonate the Google service account thumbnail-reader@shop-prod.iam.gserviceaccount.com",
+  "workload": {
+    "namespace": "thumbnails",
+    "deployment": "thumbnailer",
+    "intended_ksa": "thumbnailer"
+  },
+  "request": {
+    "bucket": "shop-prod-media",
+    "object": "originals/sku-88213.jpg",
+    "permission": "storage.objects.get"
+  },
+  "observed_at": "2026-12-03T09:20:00Z",
+  "symptom": "reads of gs://shop-prod-media/originals/sku-88213.jpg fail with HTTP 403 (permission denied)"
+}

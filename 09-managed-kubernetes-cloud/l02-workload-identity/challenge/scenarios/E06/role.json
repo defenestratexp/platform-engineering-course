@@ -1,0 +1,20 @@
+{
+  "_command": "aws iam get-role --role-name thumbnailer-s3 --query Role (trimmed)",
+  "RoleName": "thumbnailer-s3",
+  "Arn": "arn:aws:iam::111122223333:role/thumbnailer-s3",
+  "AssumeRolePolicyDocument": {
+    "Version": "2012-10-17",
+    "Statement": [
+      {
+        "Effect": "Allow",
+        "Principal": {
+          "Service": "pods.eks.amazonaws.com"
+        },
+        "Action": [
+          "sts:AssumeRole",
+          "sts:TagSession"
+        ]
+      }
+    ]
+  }
+}

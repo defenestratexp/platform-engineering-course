@@ -1,0 +1,12 @@
+{
+  "_command": "aws eks list-pod-identity-associations --cluster-name prod-use1",
+  "associations": [
+    {
+      "clusterName": "prod-use1",
+      "namespace": "ml",
+      "serviceAccount": "feature-loader",
+      "associationArn": "arn:aws:eks:us-east-1:111122223333:podidentityassociation/prod-use1/a-0f1e2d3c4b5a69788",
+      "associationId": "a-0f1e2d3c4b5a69788"
+    }
+  ]
+}

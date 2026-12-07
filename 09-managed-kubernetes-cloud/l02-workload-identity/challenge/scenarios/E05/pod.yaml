@@ -1,0 +1,36 @@
+# kubectl -n ml get pod -l app=feature-loader -o yaml (one pod, trimmed)
+apiVersion: v1
+kind: Pod
+metadata:
+  name: feature-loader-7d9c5b8f4-x2k7q
+  namespace: ml
+  creationTimestamp: "2026-12-03T08:12:44Z"
+  labels:
+    app: feature-loader
+  ownerReferences:
+  - kind: ReplicaSet
+    name: feature-loader-7d9c5b8f4
+spec:
+  serviceAccountName: feature-loader
+  nodeName: ip-10-40-12-87.ec2.internal
+  containers:
+  - name: app
+    image: registry.example.com/shop/feature-loader:1.14.2
+    env:
+    - name: AWS_CONTAINER_CREDENTIALS_FULL_URI
+      value: http://169.254.170.23/v1/credentials
+    - name: AWS_CONTAINER_AUTHORIZATION_TOKEN_FILE
+      value: /var/run/secrets/pods.eks.amazonaws.com/serviceaccount/eks-pod-identity-token
+    volumeMounts:
+    - name: eks-pod-identity-token
+      mountPath: /var/run/secrets/pods.eks.amazonaws.com/serviceaccount
+  volumes:
+  - name: eks-pod-identity-token
+    projected:
+      sources:
+      - serviceAccountToken:
+          audience: pods.eks.amazonaws.com
+          expirationSeconds: 86400
+          path: eks-pod-identity-token
+status:
+  phase: Running

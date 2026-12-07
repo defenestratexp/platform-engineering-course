@@ -1,0 +1,47 @@
+{
+  "_command": "gcloud storage buckets get-iam-policy gs://BUCKET --format=json, for each bucket",
+  "shop-prod-ml-features": {
+    "bindings": [
+      {
+        "role": "roles/storage.legacyBucketOwner",
+        "members": [
+          "projectEditor:shop-prod",
+          "projectOwner:shop-prod"
+        ]
+      },
+      {
+        "role": "roles/storage.legacyBucketReader",
+        "members": [
+          "projectViewer:shop-prod"
+        ]
+      }
+    ],
+    "etag": "CAU=",
+    "version": 1
+  },
+  "shop-prod-ml-features-staging": {
+    "bindings": [
+      {
+        "role": "roles/storage.legacyBucketOwner",
+        "members": [
+          "projectEditor:shop-prod",
+          "projectOwner:shop-prod"
+        ]
+      },
+      {
+        "role": "roles/storage.objectAdmin",
+        "members": [
+          "group:data-eng@example.com"
+        ]
+      },
+      {
+        "role": "roles/storage.objectViewer",
+        "members": [
+          "principal://iam.googleapis.com/projects/418276035921/locations/global/workloadIdentityPools/shop-prod.svc.id.goog/subject/ns/ml/sa/feature-loader"
+        ]
+      }
+    ],
+    "etag": "CAI=",
+    "version": 1
+  }
+}

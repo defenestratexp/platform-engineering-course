@@ -1,0 +1,6 @@
+# kubectl -n invoices get serviceaccount invoice-render -o yaml (trimmed)
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: invoice-render
+  namespace: invoices
