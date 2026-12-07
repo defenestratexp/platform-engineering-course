@@ -1,0 +1,36 @@
+{
+  "_comment": "Member accounts and the SCPs attached to each. The account IDs are placeholders. An SCP must Allow an action for any principal in the account to use it.",
+  "accounts": {
+    "111111111111": { "name": "app",     "scps": ["FullAWSAccess", "DenyOutsideApprovedRegions"] },
+    "222222222222": { "name": "data",    "scps": ["FullAWSAccess"] },
+    "333333333333": { "name": "sandbox", "scps": ["AllowOnlyS3AndLogs"] }
+  },
+  "scps": {
+    "FullAWSAccess": {
+      "Version": "2012-10-17",
+      "Statement": [
+        { "Effect": "Allow", "Action": "*", "Resource": "*" }
+      ]
+    },
+    "DenyOutsideApprovedRegions": {
+      "Version": "2012-10-17",
+      "Statement": [
+        {
+          "Sid": "DenyOtherRegions",
+          "Effect": "Deny",
+          "NotAction": ["iam:*", "sts:*", "organizations:*", "support:*"],
+          "Resource": "*",
+          "Condition": {
+            "StringNotEquals": { "aws:RequestedRegion": ["us-east-1", "eu-west-1"] }
+          }
+        }
+      ]
+    },
+    "AllowOnlyS3AndLogs": {
+      "Version": "2012-10-17",
+      "Statement": [
+        { "Effect": "Allow", "Action": ["s3:*", "logs:*"], "Resource": "*" }
+      ]
+    }
+  }
+}

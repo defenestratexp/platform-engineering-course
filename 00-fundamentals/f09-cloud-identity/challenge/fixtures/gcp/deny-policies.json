@@ -1,0 +1,17 @@
+{
+  "_comment": "IAM deny policies, keyed by the resource they are attached to. Deny policies name permissions in the form service-FQDN/resource.verb: storage.googleapis.com/objects.delete is the permission storage.objects.delete.",
+  "projects/shop-prod": [
+    {
+      "name": "protect-invoices",
+      "rules": [
+        {
+          "denyRule": {
+            "deniedPrincipals": ["principalSet://goog/public:all"],
+            "exceptionPrincipals": ["principal://iam.googleapis.com/projects/-/serviceAccounts/retention-cleaner@shop-prod.iam.gserviceaccount.com"],
+            "deniedPermissions": ["storage.googleapis.com/objects.delete"]
+          }
+        }
+      ]
+    }
+  ]
+}

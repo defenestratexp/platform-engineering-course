@@ -1,0 +1,49 @@
+{
+  "_comment": "Bucket policies, keyed by bucket. app-artifacts is in account 111111111111 (app); data-reports is in 222222222222 (data). Buckets with no entry have no bucket policy.",
+  "buckets": {
+    "app-artifacts": {
+      "account": "111111111111",
+      "policy": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Sid": "NodesReadArtifacts",
+            "Effect": "Allow",
+            "Principal": { "AWS": "arn:aws:iam::111111111111:role/app-node" },
+            "Action": "s3:GetObject",
+            "Resource": "arn:aws:s3:::app-artifacts/*"
+          }
+        ]
+      }
+    },
+    "data-reports": {
+      "account": "222222222222",
+      "policy": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Sid": "AppAccountReaders",
+            "Effect": "Allow",
+            "Principal": {
+              "AWS": [
+                "arn:aws:iam::111111111111:role/report-reader",
+                "arn:aws:iam::111111111111:role/etl"
+              ]
+            },
+            "Action": "s3:GetObject",
+            "Resource": "arn:aws:s3:::data-reports/*"
+          },
+          {
+            "Sid": "TLSOnly",
+            "Effect": "Deny",
+            "Principal": "*",
+            "Action": "s3:*",
+            "Resource": ["arn:aws:s3:::data-reports", "arn:aws:s3:::data-reports/*"],
+            "Condition": { "Bool": { "aws:SecureTransport": "false" } }
+          }
+        ]
+      }
+    },
+    "app-config": { "account": "111111111111", "policy": null }
+  }
+}

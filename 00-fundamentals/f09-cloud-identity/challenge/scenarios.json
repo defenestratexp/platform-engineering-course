@@ -1,0 +1,151 @@
+{
+  "_comment": "Each scenario is one API request. 'context' gives the request's condition keys; a key that is not listed is absent from the request. For workload scenarios, work out which principal the pod's credentials belong to first.",
+  "aws": [
+    {
+      "id": "A01",
+      "principal": "arn:aws:iam::111111111111:user/alice",
+      "action": "s3:PutObject",
+      "resource": "arn:aws:s3:::app-artifacts/builds/app-1.4.2.tgz",
+      "context": { "aws:RequestedRegion": "us-east-1", "aws:SecureTransport": "true", "aws:MultiFactorAuthPresent": "false" }
+    },
+    {
+      "id": "A02",
+      "principal": "arn:aws:iam::111111111111:user/alice",
+      "action": "s3:DeleteObject",
+      "resource": "arn:aws:s3:::app-artifacts/builds/app-1.4.2.tgz",
+      "context": { "aws:RequestedRegion": "us-east-1", "aws:SecureTransport": "true" },
+      "note": "alice is using long-term access keys from a script"
+    },
+    {
+      "id": "A03",
+      "principal": "arn:aws:iam::111111111111:user/alice",
+      "action": "s3:DeleteObject",
+      "resource": "arn:aws:s3:::app-artifacts/builds/app-1.4.2.tgz",
+      "context": { "aws:RequestedRegion": "us-east-1", "aws:SecureTransport": "true", "aws:MultiFactorAuthPresent": "true" }
+    },
+    {
+      "id": "A04",
+      "principal": "arn:aws:iam::111111111111:role/ci-deployer",
+      "action": "ec2:RunInstances",
+      "resource": "arn:aws:ec2:ap-south-1:111111111111:instance/*",
+      "context": { "aws:RequestedRegion": "ap-south-1", "aws:SecureTransport": "true" }
+    },
+    {
+      "id": "A05",
+      "principal": "arn:aws:iam::111111111111:role/ci-deployer",
+      "action": "iam:CreateUser",
+      "resource": "arn:aws:iam::111111111111:user/build-bot",
+      "context": { "aws:RequestedRegion": "us-east-1", "aws:SecureTransport": "true" }
+    },
+    {
+      "id": "A06",
+      "principal": "arn:aws:iam::111111111111:role/report-reader",
+      "action": "s3:GetObject",
+      "resource": "arn:aws:s3:::data-reports/2026/q3.csv",
+      "context": { "aws:RequestedRegion": "us-east-1", "aws:SecureTransport": "true" }
+    },
+    {
+      "id": "A07",
+      "principal": "arn:aws:iam::111111111111:role/report-reader",
+      "action": "s3:ListBucket",
+      "resource": "arn:aws:s3:::data-reports",
+      "context": { "aws:RequestedRegion": "us-east-1", "aws:SecureTransport": "true" }
+    },
+    {
+      "id": "A08",
+      "principal": "arn:aws:iam::111111111111:role/report-reader",
+      "action": "s3:GetObject",
+      "resource": "arn:aws:s3:::data-reports/2026/q3.csv",
+      "context": { "aws:RequestedRegion": "us-east-1", "aws:SecureTransport": "false" }
+    },
+    {
+      "id": "A09",
+      "principal": "arn:aws:iam::111111111111:role/report-reader",
+      "action": "s3:PutObject",
+      "resource": "arn:aws:s3:::app-artifacts/summaries/q3.txt",
+      "context": { "aws:RequestedRegion": "us-east-1", "aws:SecureTransport": "true" }
+    },
+    {
+      "id": "A10",
+      "principal": "arn:aws:iam::333333333333:role/experimenter",
+      "action": "dynamodb:CreateTable",
+      "resource": "arn:aws:dynamodb:us-east-1:333333333333:table/scratch",
+      "context": { "aws:RequestedRegion": "us-east-1", "aws:SecureTransport": "true" }
+    },
+    {
+      "id": "A11",
+      "principal": "arn:aws:iam::333333333333:role/experimenter",
+      "action": "s3:CreateBucket",
+      "resource": "arn:aws:s3:::sandbox-scratch-0001",
+      "context": { "aws:RequestedRegion": "us-east-1", "aws:SecureTransport": "true" }
+    },
+    {
+      "id": "A12",
+      "principal": "arn:aws:iam::111111111111:role/app-node",
+      "action": "s3:GetObject",
+      "resource": "arn:aws:s3:::app-artifacts/config/app.json",
+      "context": { "aws:RequestedRegion": "us-east-1", "aws:SecureTransport": "true" }
+    },
+    {
+      "id": "A13",
+      "principal": "arn:aws:iam::111111111111:role/etl",
+      "action": "s3:GetObject",
+      "resource": "arn:aws:s3:::data-reports/2026/q3.csv",
+      "context": { "aws:RequestedRegion": "us-east-1", "aws:SecureTransport": "true" }
+    },
+    {
+      "id": "A14",
+      "workload": { "cluster": "apps", "namespace": "payments", "serviceAccount": "payments-api" },
+      "action": "secretsmanager:GetSecretValue",
+      "resource": "arn:aws:secretsmanager:us-east-1:111111111111:secret:payments/stripe-AbCdEf",
+      "context": { "aws:RequestedRegion": "us-east-1", "aws:SecureTransport": "true" }
+    },
+    {
+      "id": "A15",
+      "workload": { "cluster": "apps", "namespace": "payments", "serviceAccount": "default" },
+      "action": "secretsmanager:GetSecretValue",
+      "resource": "arn:aws:secretsmanager:us-east-1:111111111111:secret:payments/stripe-AbCdEf",
+      "context": { "aws:RequestedRegion": "us-east-1", "aws:SecureTransport": "true" },
+      "note": "someone removed serviceAccountName from the Deployment"
+    },
+    {
+      "id": "A16",
+      "workload": { "cluster": "apps", "namespace": "payments-canary", "serviceAccount": "payments-api" },
+      "action": "secretsmanager:GetSecretValue",
+      "resource": "arn:aws:secretsmanager:us-east-1:111111111111:secret:payments/stripe-AbCdEf",
+      "context": { "aws:RequestedRegion": "us-east-1", "aws:SecureTransport": "true" }
+    }
+  ],
+  "gcp": [
+    { "id": "G01", "principal": "user:alice@example.com", "permission": "storage.objects.get", "resource": "buckets/shop-prod-invoices", "object": "2026/inv-0001.pdf" },
+    { "id": "G02", "principal": "user:alice@example.com", "permission": "storage.buckets.list", "resource": "projects/shop-prod" },
+    { "id": "G03", "principal": "user:dave@example.com", "permission": "storage.objects.get", "resource": "buckets/shop-prod-assets", "object": "img/logo.png" },
+    { "id": "G04", "principal": "user:dave@example.com", "permission": "storage.objects.get", "resource": "buckets/shop-dev-scratch", "object": "tmp/a.txt" },
+    { "id": "G05", "principal": "user:carol@example.com", "permission": "storage.objects.list", "resource": "buckets/shop-prod-invoices" },
+    { "id": "G06", "principal": "user:carol@example.com", "permission": "storage.objects.get", "resource": "buckets/shop-prod-invoices", "object": "2026/inv-0001.pdf" },
+    { "id": "G07", "principal": "serviceAccount:invoice-api@shop-prod.iam.gserviceaccount.com", "permission": "storage.objects.delete", "resource": "buckets/shop-prod-invoices", "object": "2026/inv-0001.pdf" },
+    { "id": "G08", "principal": "serviceAccount:retention-cleaner@shop-prod.iam.gserviceaccount.com", "permission": "storage.objects.delete", "resource": "buckets/shop-prod-invoices", "object": "2019/inv-0042.pdf" },
+    { "id": "G09", "principal": "user:dave@example.com", "permission": "storage.objects.create", "resource": "buckets/shop-prod-assets", "object": "img/new.png" },
+    { "id": "G10", "principal": "user:carol@example.com", "permission": "storage.objects.delete", "resource": "buckets/shop-prod-invoices", "object": "2026/inv-0001.pdf" },
+    {
+      "id": "G11",
+      "workload": { "cluster": "shop", "namespace": "billing", "serviceAccount": "invoice-api", "nodePool": "default-pool" },
+      "permission": "storage.objects.get", "resource": "buckets/shop-prod-invoices", "object": "2026/inv-0001.pdf"
+    },
+    {
+      "id": "G12",
+      "workload": { "cluster": "shop", "namespace": "billing-staging", "serviceAccount": "invoice-api", "nodePool": "default-pool" },
+      "permission": "storage.objects.get", "resource": "buckets/shop-prod-invoices", "object": "2026/inv-0001.pdf"
+    },
+    {
+      "id": "G13",
+      "workload": { "cluster": "shop", "namespace": "reports", "serviceAccount": "reporter", "nodePool": "default-pool" },
+      "permission": "storage.objects.get", "resource": "buckets/shop-prod-assets", "object": "img/logo.png"
+    },
+    {
+      "id": "G14",
+      "workload": { "cluster": "shop", "namespace": "billing", "serviceAccount": "invoice-api", "nodePool": "legacy-pool" },
+      "permission": "storage.objects.get", "resource": "buckets/shop-prod-invoices", "object": "2026/inv-0001.pdf"
+    }
+  ]
+}

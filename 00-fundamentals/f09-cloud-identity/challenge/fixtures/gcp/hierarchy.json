@@ -1,0 +1,11 @@
+{
+  "_comment": "Resource hierarchy. Every bucket uses uniform bucket-level access, and the default convenience-value bindings (projectViewer: and friends) have been removed, so only the allow policies in allow-policies.json apply.",
+  "organizations/123456789012": { "display": "example.com", "parent": null },
+  "folders/111": { "display": "prod", "parent": "organizations/123456789012" },
+  "folders/222": { "display": "dev", "parent": "organizations/123456789012" },
+  "projects/shop-prod": { "number": "1001", "parent": "folders/111" },
+  "projects/shop-dev": { "number": "2002", "parent": "folders/222" },
+  "buckets/shop-prod-assets": { "parent": "projects/shop-prod" },
+  "buckets/shop-prod-invoices": { "parent": "projects/shop-prod" },
+  "buckets/shop-dev-scratch": { "parent": "projects/shop-dev" }
+}

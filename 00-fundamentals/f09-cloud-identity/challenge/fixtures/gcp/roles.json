@@ -1,0 +1,26 @@
+{
+  "_comment": "The permissions of each role that matter for these scenarios. Real predefined roles contain more permissions than listed here, but none that change any answer: in particular the real roles/viewer does not contain storage.objects.get.",
+  "roles/viewer": [
+    "resourcemanager.projects.get",
+    "storage.buckets.list",
+    "compute.instances.list",
+    "bigquery.datasets.get"
+  ],
+  "roles/storage.objectViewer": ["storage.objects.get", "storage.objects.list"],
+  "roles/storage.objectCreator": ["storage.objects.create"],
+  "roles/storage.objectAdmin": [
+    "storage.objects.create",
+    "storage.objects.delete",
+    "storage.objects.get",
+    "storage.objects.list",
+    "storage.objects.update"
+  ],
+  "roles/iam.workloadIdentityUser": [
+    "iam.serviceAccounts.getAccessToken",
+    "iam.serviceAccounts.getOpenIdToken"
+  ],
+  "roles/logging.logWriter": ["logging.logEntries.create"],
+  "roles/monitoring.metricWriter": ["monitoring.timeSeries.create"],
+  "roles/artifactregistry.reader": ["artifactregistry.repositories.downloadArtifacts"],
+  "projects/shop-prod/roles/invoiceLister": ["storage.objects.list"]
+}

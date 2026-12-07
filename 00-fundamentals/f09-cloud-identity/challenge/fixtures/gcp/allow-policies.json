@@ -1,0 +1,29 @@
+{
+  "_comment": "Allow policies (role bindings), keyed by the resource they are attached to. The policy on a service account is attached to the service account as a resource: it says who may act as it.",
+  "organizations/123456789012": [
+    { "role": "roles/viewer", "members": ["group:sre@example.com"] }
+  ],
+  "folders/111": [],
+  "projects/shop-prod": [
+    { "role": "roles/storage.objectViewer", "members": ["user:dave@example.com"] },
+    { "role": "roles/storage.objectAdmin", "members": ["serviceAccount:retention-cleaner@shop-prod.iam.gserviceaccount.com"] },
+    { "role": "roles/logging.logWriter", "members": ["serviceAccount:gke-nodes@shop-prod.iam.gserviceaccount.com"] },
+    { "role": "roles/monitoring.metricWriter", "members": ["serviceAccount:gke-nodes@shop-prod.iam.gserviceaccount.com"] },
+    { "role": "roles/artifactregistry.reader", "members": ["serviceAccount:gke-nodes@shop-prod.iam.gserviceaccount.com"] }
+  ],
+  "projects/shop-dev": [],
+  "buckets/shop-prod-assets": [
+    {
+      "role": "roles/storage.objectViewer",
+      "members": ["principal://iam.googleapis.com/projects/1001/locations/global/workloadIdentityPools/shop-prod.svc.id.goog/subject/ns/reports/sa/reporter"]
+    }
+  ],
+  "buckets/shop-prod-invoices": [
+    { "role": "roles/storage.objectAdmin", "members": ["serviceAccount:invoice-api@shop-prod.iam.gserviceaccount.com"] },
+    { "role": "projects/shop-prod/roles/invoiceLister", "members": ["group:analysts@example.com"] }
+  ],
+  "buckets/shop-dev-scratch": [],
+  "serviceAccounts/invoice-api@shop-prod.iam.gserviceaccount.com": [
+    { "role": "roles/iam.workloadIdentityUser", "members": ["serviceAccount:shop-prod.svc.id.goog[billing/invoice-api]"] }
+  ]
+}

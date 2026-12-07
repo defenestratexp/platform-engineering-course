@@ -1,0 +1,143 @@
+{
+  "_comment": "IAM principals. Identity policies are attached directly or through groups. A permissions boundary, where present, caps what the identity policies can grant.",
+  "groups": {
+    "arn:aws:iam::111111111111:group/developers": {
+      "members": ["arn:aws:iam::111111111111:user/alice"],
+      "policies": {
+        "DevArtifacts": {
+          "Version": "2012-10-17",
+          "Statement": [
+            {
+              "Sid": "ArtifactsBucket",
+              "Effect": "Allow",
+              "Action": "s3:*",
+              "Resource": ["arn:aws:s3:::app-artifacts", "arn:aws:s3:::app-artifacts/*"]
+            },
+            {
+              "Sid": "NoDeleteWithoutMFA",
+              "Effect": "Deny",
+              "Action": "s3:DeleteObject",
+              "Resource": "*",
+              "Condition": { "BoolIfExists": { "aws:MultiFactorAuthPresent": "false" } }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "users": {
+    "arn:aws:iam::111111111111:user/alice": { "policies": {} }
+  },
+  "roles": {
+    "arn:aws:iam::111111111111:role/ci-deployer": {
+      "policies": {
+        "Deploy": {
+          "Version": "2012-10-17",
+          "Statement": [
+            { "Effect": "Allow", "Action": "ec2:*", "Resource": "*" },
+            {
+              "Effect": "Allow",
+              "Action": ["s3:PutObject", "s3:ListBucket"],
+              "Resource": ["arn:aws:s3:::app-artifacts", "arn:aws:s3:::app-artifacts/*"]
+            }
+          ]
+        }
+      }
+    },
+    "arn:aws:iam::111111111111:role/report-reader": {
+      "permissions_boundary": {
+        "Version": "2012-10-17",
+        "Statement": [
+          { "Effect": "Allow", "Action": ["s3:Get*", "s3:List*"], "Resource": "*" }
+        ]
+      },
+      "policies": {
+        "Reports": {
+          "Version": "2012-10-17",
+          "Statement": [
+            {
+              "Sid": "ReadReports",
+              "Effect": "Allow",
+              "Action": ["s3:GetObject", "s3:ListBucket"],
+              "Resource": "arn:aws:s3:::data-reports/*"
+            },
+            {
+              "Sid": "DropSummaries",
+              "Effect": "Allow",
+              "Action": "s3:PutObject",
+              "Resource": "arn:aws:s3:::app-artifacts/summaries/*"
+            }
+          ]
+        }
+      }
+    },
+    "arn:aws:iam::111111111111:role/etl": {
+      "policies": {
+        "Logs": {
+          "Version": "2012-10-17",
+          "Statement": [
+            { "Effect": "Allow", "Action": "logs:*", "Resource": "*" }
+          ]
+        }
+      }
+    },
+    "arn:aws:iam::111111111111:role/app-node": {
+      "_comment": "Instance role of the EKS worker nodes (via an instance profile).",
+      "policies": {
+        "NodeBasics": {
+          "Version": "2012-10-17",
+          "Statement": [
+            {
+              "Effect": "Allow",
+              "Action": ["ecr:GetAuthorizationToken", "ecr:BatchGetImage", "ecr:GetDownloadUrlForLayer"],
+              "Resource": "*"
+            },
+            { "Effect": "Allow", "Action": "s3:GetObject", "Resource": "arn:aws:s3:::app-config/*" }
+          ]
+        }
+      }
+    },
+    "arn:aws:iam::111111111111:role/payments-irsa": {
+      "trust_policy": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Federated": "arn:aws:iam::111111111111:oidc-provider/oidc.eks.us-east-1.amazonaws.com/id/EXAMPLE0D8C"
+            },
+            "Action": "sts:AssumeRoleWithWebIdentity",
+            "Condition": {
+              "StringEquals": {
+                "oidc.eks.us-east-1.amazonaws.com/id/EXAMPLE0D8C:sub": "system:serviceaccount:payments:payments-api",
+                "oidc.eks.us-east-1.amazonaws.com/id/EXAMPLE0D8C:aud": "sts.amazonaws.com"
+              }
+            }
+          }
+        ]
+      },
+      "policies": {
+        "PaymentsSecrets": {
+          "Version": "2012-10-17",
+          "Statement": [
+            {
+              "Effect": "Allow",
+              "Action": "secretsmanager:GetSecretValue",
+              "Resource": "arn:aws:secretsmanager:us-east-1:111111111111:secret:payments/*"
+            }
+          ]
+        }
+      }
+    },
+    "arn:aws:iam::333333333333:role/experimenter": {
+      "policies": {
+        "AdministratorAccess": {
+          "Version": "2012-10-17",
+          "Statement": [
+            { "Effect": "Allow", "Action": "*", "Resource": "*" }
+          ]
+        }
+      }
+    }
+  }
+}

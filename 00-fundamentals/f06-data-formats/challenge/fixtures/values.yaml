@@ -1,0 +1,45 @@
+# values.yaml for the "shop" chart (fixture for the f06 challenge)
+global:
+  registry: registry.example.com
+  region: "no"          # Norway, quoted on purpose
+
+defaults: &defaults
+  replicas: 2
+  enabled: true
+  resources:
+    requests:
+      cpu: 100m
+      memory: 128Mi
+
+components:
+  api:
+    <<: *defaults
+    replicas: 3
+    image: shop/api
+  worker:
+    <<: *defaults
+    image: shop/worker
+  cron:
+    <<: *defaults
+    enabled: "false"    # a string, not a boolean
+    image: shop/cron
+  admin:
+    <<: *defaults
+    enabled: false
+    replicas: 1
+    image: shop/admin
+
+ingress:
+  className: nginx
+  hosts:
+    - host: shop.example.com
+      paths:
+        - path: /
+        - path: /api
+    - host: admin.example.com
+      paths:
+        - path: /admin
+
+notes: |
+  Rendered by the shop chart.
+  Do not edit by hand.

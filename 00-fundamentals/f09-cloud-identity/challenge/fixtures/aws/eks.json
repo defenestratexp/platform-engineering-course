@@ -1,0 +1,23 @@
+{
+  "_comment": "EKS cluster 'apps' in account 111111111111, us-east-1. IRSA is set up: the cluster's OIDC provider is registered in IAM. Pods can reach the instance metadata service (hop limit 2), so a pod with no IRSA role gets the node's instance role.",
+  "cluster": {
+    "name": "apps",
+    "account": "111111111111",
+    "region": "us-east-1",
+    "oidc_issuer": "https://oidc.eks.us-east-1.amazonaws.com/id/EXAMPLE0D8C",
+    "node_instance_role": "arn:aws:iam::111111111111:role/app-node"
+  },
+  "service_accounts": [
+    {
+      "namespace": "payments",
+      "name": "payments-api",
+      "annotations": { "eks.amazonaws.com/role-arn": "arn:aws:iam::111111111111:role/payments-irsa" }
+    },
+    { "namespace": "payments", "name": "default", "annotations": {} },
+    {
+      "namespace": "payments-canary",
+      "name": "payments-api",
+      "annotations": { "eks.amazonaws.com/role-arn": "arn:aws:iam::111111111111:role/payments-irsa" }
+    }
+  ]
+}

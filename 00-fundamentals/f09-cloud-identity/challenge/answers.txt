@@ -1,0 +1,38 @@
+# f09 answers. One line per scenario: the ID, a space, then exactly one code.
+#
+# AWS codes:  ALLOW  EXPLICIT_DENY  SCP_IMPLICIT_DENY  IMPLICIT_DENY
+#             BOUNDARY_IMPLICIT_DENY  CANNOT_ASSUME
+# GCP codes:  ALLOW  DENY_POLICY  NO_BINDING  CANNOT_IMPERSONATE
+#
+# The code is the FIRST step of the evaluation order in README.md that decides
+# the request. Lines starting with # are ignored.
+A01
+A02
+A03
+A04
+A05
+A06
+A07
+A08
+A09
+A10
+A11
+A12
+A13
+A14
+A15
+A16
+G01
+G02
+G03
+G04
+G05
+G06
+G07
+G08
+G09
+G10
+G11
+G12
+G13
+G14

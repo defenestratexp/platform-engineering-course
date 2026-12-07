@@ -1,0 +1,414 @@
+{
+    "apiVersion": "v1",
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    },
+    "items": [
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "name": "cart-7d9f8-2xk4p",
+                "namespace": "shop",
+                "labels": {
+                    "app": "cart",
+                    "tier": "backend",
+                    "pod-template-hash": "7d9f8"
+                },
+                "uid": "3bca4f1c-0000-4000-8000-000000000000",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "cart-7d9f8",
+                        "controller": true,
+                        "uid": "c8799c43-0000-4000-8000-000000000000"
+                    }
+                ]
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "name": "cart",
+                        "image": "registry.example.com/shop/cart:2.4.1"
+                    },
+                    {
+                        "name": "envoy",
+                        "image": "envoyproxy/envoy:v1.31.0"
+                    }
+                ],
+                "nodeName": "node-a"
+            },
+            "status": {
+                "phase": "Running",
+                "containerStatuses": [
+                    {
+                        "name": "cart",
+                        "image": "registry.example.com/shop/cart:2.4.1",
+                        "ready": true,
+                        "restartCount": 0
+                    },
+                    {
+                        "name": "envoy",
+                        "image": "envoyproxy/envoy:v1.31.0",
+                        "ready": true,
+                        "restartCount": 1
+                    }
+                ]
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "name": "cart-7d9f8-9qwmz",
+                "namespace": "shop",
+                "labels": {
+                    "app": "cart",
+                    "tier": "backend",
+                    "pod-template-hash": "7d9f8"
+                },
+                "uid": "130ea468-0000-4000-8000-000000000000",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "cart-7d9f8",
+                        "controller": true,
+                        "uid": "c8799c43-0000-4000-8000-000000000000"
+                    }
+                ]
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "name": "cart",
+                        "image": "registry.example.com/shop/cart:2.4.1"
+                    },
+                    {
+                        "name": "envoy",
+                        "image": "envoyproxy/envoy:v1.31.0"
+                    }
+                ],
+                "nodeName": "node-b"
+            },
+            "status": {
+                "phase": "Running",
+                "containerStatuses": [
+                    {
+                        "name": "cart",
+                        "image": "registry.example.com/shop/cart:2.4.1",
+                        "ready": false,
+                        "restartCount": 7
+                    },
+                    {
+                        "name": "envoy",
+                        "image": "envoyproxy/envoy:v1.31.0",
+                        "ready": true,
+                        "restartCount": 0
+                    }
+                ]
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "name": "checkout-5c6b7-lp2dd",
+                "namespace": "shop",
+                "labels": {
+                    "app": "checkout",
+                    "tier": "backend",
+                    "pod-template-hash": "5c6b7"
+                },
+                "uid": "442bf8e1-0000-4000-8000-000000000000",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "checkout-5c6b7",
+                        "controller": true,
+                        "uid": "a3ea5e5e-0000-4000-8000-000000000000"
+                    }
+                ]
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "name": "checkout",
+                        "image": "registry.example.com:5000/shop/checkout"
+                    }
+                ],
+                "nodeName": "node-a"
+            },
+            "status": {
+                "phase": "Running",
+                "containerStatuses": [
+                    {
+                        "name": "checkout",
+                        "image": "registry.example.com:5000/shop/checkout",
+                        "ready": true,
+                        "restartCount": 2
+                    }
+                ]
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "name": "web-66f4c-abcde",
+                "namespace": "shop",
+                "labels": {
+                    "app": "web",
+                    "tier": "frontend",
+                    "pod-template-hash": "66f4c"
+                },
+                "uid": "c9a59654-0000-4000-8000-000000000000",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "web-66f4c",
+                        "controller": true,
+                        "uid": "b33c5aa7-0000-4000-8000-000000000000"
+                    }
+                ]
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "name": "nginx",
+                        "image": "nginx:1.27-alpine"
+                    },
+                    {
+                        "name": "exporter",
+                        "image": "nginx/nginx-prometheus-exporter:latest"
+                    }
+                ],
+                "nodeName": "node-c"
+            },
+            "status": {
+                "phase": "Running",
+                "containerStatuses": [
+                    {
+                        "name": "nginx",
+                        "image": "nginx:1.27-alpine",
+                        "ready": true,
+                        "restartCount": 0
+                    },
+                    {
+                        "name": "exporter",
+                        "image": "nginx/nginx-prometheus-exporter:latest",
+                        "ready": true,
+                        "restartCount": 3
+                    }
+                ]
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "name": "web-66f4c-fghij",
+                "namespace": "shop",
+                "labels": {
+                    "app": "web",
+                    "tier": "frontend",
+                    "pod-template-hash": "66f4c"
+                },
+                "uid": "f059c0f4-0000-4000-8000-000000000000",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "web-66f4c",
+                        "controller": true,
+                        "uid": "b33c5aa7-0000-4000-8000-000000000000"
+                    }
+                ]
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "name": "nginx",
+                        "image": "nginx:1.27-alpine"
+                    },
+                    {
+                        "name": "exporter",
+                        "image": "nginx/nginx-prometheus-exporter:latest"
+                    }
+                ],
+                "nodeName": "node-b"
+            },
+            "status": {
+                "phase": "Running",
+                "containerStatuses": [
+                    {
+                        "name": "nginx",
+                        "image": "nginx:1.27-alpine",
+                        "ready": true,
+                        "restartCount": 0
+                    },
+                    {
+                        "name": "exporter",
+                        "image": "nginx/nginx-prometheus-exporter:latest",
+                        "ready": true,
+                        "restartCount": 0
+                    }
+                ]
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "name": "search-0",
+                "namespace": "shop",
+                "labels": {
+                    "app": "search",
+                    "tier": "data"
+                },
+                "uid": "940f3415-0000-4000-8000-000000000000"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "name": "search",
+                        "image": "opensearchproject/opensearch:2.17.0"
+                    }
+                ]
+            },
+            "status": {
+                "phase": "Pending",
+                "conditions": [
+                    {
+                        "type": "PodScheduled",
+                        "status": "False",
+                        "reason": "Unschedulable"
+                    }
+                ]
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "name": "db-migrate-x81ka",
+                "namespace": "shop",
+                "labels": {
+                    "app": "migrate",
+                    "tier": "batch"
+                },
+                "uid": "8647f470-0000-4000-8000-000000000000"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "name": "migrate",
+                        "image": "registry.example.com/shop/migrate@sha256:abababababababababababababababababababababababababababababababab"
+                    }
+                ],
+                "nodeName": "node-c"
+            },
+            "status": {
+                "phase": "Succeeded",
+                "containerStatuses": [
+                    {
+                        "name": "migrate",
+                        "image": "registry.example.com/shop/migrate@sha256:abababababababababababababababababababababababababababababababab",
+                        "ready": false,
+                        "restartCount": 0
+                    }
+                ]
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "name": "report-28911-kq0zt",
+                "namespace": "shop",
+                "labels": {
+                    "app": "report",
+                    "tier": "batch"
+                },
+                "uid": "4e1995b7-0000-4000-8000-000000000000"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "name": "report",
+                        "image": "busybox"
+                    }
+                ],
+                "nodeName": "node-a"
+            },
+            "status": {
+                "phase": "Failed",
+                "containerStatuses": [
+                    {
+                        "name": "report",
+                        "image": "busybox",
+                        "ready": false,
+                        "restartCount": 0
+                    }
+                ]
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "name": "cart-7d9f8-zz81m",
+                "namespace": "shop",
+                "labels": {
+                    "app": "cart",
+                    "tier": "backend",
+                    "pod-template-hash": "7d9f8"
+                },
+                "uid": "f7776237-0000-4000-8000-000000000000",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "kind": "ReplicaSet",
+                        "name": "cart-7d9f8",
+                        "controller": true,
+                        "uid": "c8799c43-0000-4000-8000-000000000000"
+                    }
+                ]
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "name": "cart",
+                        "image": "registry.example.com/shop/cart:2.4.1"
+                    },
+                    {
+                        "name": "envoy",
+                        "image": "envoyproxy/envoy:v1.31.0"
+                    }
+                ],
+                "nodeName": "node-c"
+            },
+            "status": {
+                "phase": "Running",
+                "containerStatuses": [
+                    {
+                        "name": "cart",
+                        "image": "registry.example.com/shop/cart:2.4.1",
+                        "ready": true,
+                        "restartCount": 0
+                    },
+                    {
+                        "name": "envoy",
+                        "image": "envoyproxy/envoy:v1.31.0",
+                        "ready": true,
+                        "restartCount": 0
+                    }
+                ]
+            }
+        }
+    ]
+}

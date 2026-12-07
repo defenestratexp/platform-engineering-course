@@ -1,0 +1,10 @@
+# learner work and local state
+**/challenge/work/
+**/challenge/MY-NOTES.local.md
+**/.terraform/
+**/*.tfstate
+**/*.tfstate.*
+**/.terraform.lock.hcl
+**/crash.log
+*.tfplan
+.DS_Store

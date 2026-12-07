@@ -1,0 +1,4 @@
+{
+  "group:sre@example.com": ["user:alice@example.com"],
+  "group:analysts@example.com": ["user:carol@example.com"]
+}

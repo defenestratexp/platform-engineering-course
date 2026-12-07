@@ -1,0 +1,28 @@
+base: &base
+  replicas: 1
+  enabled: false
+
+components:
+  alpha:
+    <<: *base
+    enabled: true
+  beta:
+    <<: *base
+    replicas: 5
+    enabled: true
+  worker:
+    <<: *base
+    replicas: 4
+  gamma:
+    <<: *base
+
+ingress:
+  hosts:
+    - host: a.example.org
+      paths:
+        - path: /x
+    - host: b.example.org
+      paths:
+        - path: /y
+        - path: /z
+        - path: /

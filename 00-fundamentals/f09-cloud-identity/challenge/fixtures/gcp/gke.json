@@ -1,0 +1,25 @@
+{
+  "_comment": "GKE cluster 'shop' in project shop-prod with Workload Identity Federation enabled (workload pool shop-prod.svc.id.goog). Node pool 'default-pool' runs the GKE metadata server; 'legacy-pool' was created before that and still exposes the node's own metadata (mode GCE_METADATA), so pods there get the node service account.",
+  "cluster": {
+    "name": "shop",
+    "project": "shop-prod",
+    "workload_pool": "shop-prod.svc.id.goog",
+    "node_pools": {
+      "default-pool": { "workload_metadata_mode": "GKE_METADATA", "node_service_account": "gke-nodes@shop-prod.iam.gserviceaccount.com" },
+      "legacy-pool":  { "workload_metadata_mode": "GCE_METADATA", "node_service_account": "gke-nodes@shop-prod.iam.gserviceaccount.com" }
+    }
+  },
+  "kubernetes_service_accounts": [
+    {
+      "namespace": "billing",
+      "name": "invoice-api",
+      "annotations": { "iam.gke.io/gcp-service-account": "invoice-api@shop-prod.iam.gserviceaccount.com" }
+    },
+    {
+      "namespace": "billing-staging",
+      "name": "invoice-api",
+      "annotations": { "iam.gke.io/gcp-service-account": "invoice-api@shop-prod.iam.gserviceaccount.com" }
+    },
+    { "namespace": "reports", "name": "reporter", "annotations": {} }
+  ]
+}

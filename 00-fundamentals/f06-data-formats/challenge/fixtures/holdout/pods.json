@@ -1,0 +1,248 @@
+{
+    "apiVersion": "v1",
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    },
+    "items": [
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "name": "api-1",
+                "namespace": "shop",
+                "labels": {
+                    "app": "api",
+                    "tier": "backend"
+                },
+                "uid": "369dcda9-0000-4000-8000-000000000000"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "name": "api",
+                        "image": "ghcr.io/example/api:1.0.0"
+                    }
+                ],
+                "nodeName": "worker-1"
+            },
+            "status": {
+                "phase": "Running",
+                "containerStatuses": [
+                    {
+                        "name": "api",
+                        "image": "ghcr.io/example/api:1.0.0",
+                        "ready": true,
+                        "restartCount": 4
+                    }
+                ]
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "name": "api-2",
+                "namespace": "shop",
+                "labels": {
+                    "app": "api",
+                    "tier": "backend"
+                },
+                "uid": "96014cf0-0000-4000-8000-000000000000"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "name": "api",
+                        "image": "ghcr.io/example/api:1.0.0"
+                    }
+                ],
+                "nodeName": "worker-2"
+            },
+            "status": {
+                "phase": "Running",
+                "containerStatuses": [
+                    {
+                        "name": "api",
+                        "image": "ghcr.io/example/api:1.0.0",
+                        "ready": true,
+                        "restartCount": 1
+                    }
+                ]
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "name": "cart-a",
+                "namespace": "shop",
+                "labels": {
+                    "app": "cart",
+                    "tier": "backend"
+                },
+                "uid": "9d79f44c-0000-4000-8000-000000000000"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "name": "cart",
+                        "image": "localhost:5001/cart"
+                    },
+                    {
+                        "name": "sidecar",
+                        "image": "ghcr.io/example/sidecar:latest"
+                    }
+                ],
+                "nodeName": "worker-2"
+            },
+            "status": {
+                "phase": "Running",
+                "containerStatuses": [
+                    {
+                        "name": "cart",
+                        "image": "localhost:5001/cart",
+                        "ready": false,
+                        "restartCount": 11
+                    },
+                    {
+                        "name": "sidecar",
+                        "image": "ghcr.io/example/sidecar:latest",
+                        "ready": false,
+                        "restartCount": 0
+                    }
+                ]
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "name": "cart-b",
+                "namespace": "shop",
+                "labels": {
+                    "app": "cart",
+                    "tier": "backend"
+                },
+                "uid": "bef71f9a-0000-4000-8000-000000000000"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "name": "cart",
+                        "image": "localhost:5001/cart"
+                    }
+                ]
+            },
+            "status": {
+                "phase": "Pending",
+                "conditions": [
+                    {
+                        "type": "PodScheduled",
+                        "status": "False",
+                        "reason": "Unschedulable"
+                    }
+                ]
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "name": "cart-c",
+                "namespace": "shop",
+                "labels": {
+                    "app": "cart",
+                    "tier": "frontend"
+                },
+                "uid": "b4b88231-0000-4000-8000-000000000000"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "name": "cart",
+                        "image": "localhost:5001/cart:3"
+                    }
+                ],
+                "nodeName": "worker-1"
+            },
+            "status": {
+                "phase": "Running",
+                "containerStatuses": [
+                    {
+                        "name": "cart",
+                        "image": "localhost:5001/cart:3",
+                        "ready": false,
+                        "restartCount": 0
+                    }
+                ]
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "name": "job-x",
+                "namespace": "shop",
+                "labels": {
+                    "app": "job",
+                    "tier": "batch"
+                },
+                "uid": "e084e9b1-0000-4000-8000-000000000000"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "name": "job",
+                        "image": "alpine:3.20"
+                    }
+                ],
+                "nodeName": "worker-3"
+            },
+            "status": {
+                "phase": "Failed",
+                "containerStatuses": [
+                    {
+                        "name": "job",
+                        "image": "alpine:3.20",
+                        "ready": false,
+                        "restartCount": 2
+                    }
+                ]
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "name": "job-y",
+                "namespace": "shop",
+                "labels": {
+                    "app": "job",
+                    "tier": "batch"
+                },
+                "uid": "bac7e5a3-0000-4000-8000-000000000000"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "name": "job",
+                        "image": "alpine:3.20"
+                    }
+                ],
+                "nodeName": "worker-3"
+            },
+            "status": {
+                "phase": "Unknown",
+                "containerStatuses": [
+                    {
+                        "name": "job",
+                        "image": "alpine:3.20",
+                        "ready": false,
+                        "restartCount": 0
+                    }
+                ]
+            }
+        }
+    ]
+}
