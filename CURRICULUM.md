@@ -32,6 +32,22 @@ The floor. Short lessons, each with a small challenge, so nothing later leaves y
 Types, composite types, functions, pointers, methods and interfaces, generics, errors, modules,
 the standard library, testing. *(Bodner; Yadav)*
 
+| # | Lesson | Status |
+|---|---|---|
+| l01 | [Types and declarations](01-go-core/l01-types-declarations/) | ✅ |
+| l02 | [Composite types: arrays, slices, maps, structs](01-go-core/l02-composite-types/) | ✅ |
+| l03 | [Control flow: blocks, shadowing, `if`, `for`, `switch`](01-go-core/l03-control-flow/) | ✅ |
+| l04 | [Functions: multiple returns, closures, `defer`, call by value](01-go-core/l04-functions/) | ✅ |
+| l05 | [Pointers: when to use them, nil, and what they cost](01-go-core/l05-pointers/) | ✅ |
+| l06 | [Methods and interfaces](01-go-core/l06-methods-interfaces/) | ✅ |
+| l07 | [Generics: type parameters and constraints](01-go-core/l07-generics/) | ✅ |
+| l08 | [Errors: values, wrapping, `errors.Is`/`As`, and panics](01-go-core/l08-errors/) | ✅ |
+| l09 | [Modules and packages: versions, layout, workspaces, private code](01-go-core/l09-modules-packages/) | ✅ |
+| l10 | [Go tooling: build metadata, linters, vulnerability checks, reproducible builds](01-go-core/l10-go-tooling/) | ✅ |
+| l11 | [The standard library for ops: io, files, time, JSON, HTTP, slog](01-go-core/l11-stdlib-for-ops/) | ✅ |
+| l12 | [Testing: tables, fakes, httptest, race, coverage, fuzzing, benchmarks](01-go-core/l12-testing/) | ✅ |
+| l13 | [Reflection, `unsafe` and cgo: what they're for, and why ops tools avoid them](01-go-core/l13-reflect-unsafe-cgo/) | ✅ |
+
 ## 02 Go concurrency ★
 Goroutines, channels, select, sync and atomics, context and cancellation, patterns (pipelines,
 fan-out/fan-in, worker pools, rate limiting), races and leaks. *(Cox-Buday; Bodner)*
@@ -40,6 +56,17 @@ fan-out/fan-in, worker pools, rate limiting), races and leaks. *(Cox-Buday; Bodn
 CLIs (flags, cobra, config, output formats), files and processes, HTTP clients, calling cloud
 and Kubernetes APIs, packaging and releasing tools. *(Gerardi; Doak & Justice; Polat)*
 **Drills** ([03-go-devops-tooling/drills](03-go-devops-tooling/README.md#drills)): s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11, s12, s13
+
+| # | Lesson | Status |
+|---|---|---|
+| l01 | [Files and filesystems: `os`, `io/fs`, walking trees, atomic writes, `embed`](03-go-devops-tooling/l01-files-filesystem/) | ✅ |
+| l02 | [Data formats: streaming JSON, YAML (and which YAML), CSV, strict decoding](03-go-devops-tooling/l02-data-formats/) | ✅ |
+| l03 | [Remote data: REST clients done right, `database/sql`, and a first look at gRPC](03-go-devops-tooling/l03-remote-data/) | ✅ |
+| l04 | [CLI tools: flags, subcommands, config precedence, output, signals, tests](03-go-devops-tooling/l04-cli-tools/) | ✅ |
+| l05 | [Automating commands: `os/exec`, SSH, and rollouts that stop in time](03-go-devops-tooling/l05-automating-commands/) | ✅ |
+| l06 | [Calling cloud APIs from Go: AWS and Google Cloud side by side](03-go-devops-tooling/l06-cloud-apis/) | ✅ |
+| l07 | [Designing for failure: backoff, rate limits, breakers, and a big red button](03-go-devops-tooling/l07-designing-for-failure/) | ✅ |
+| l08 | [OpenTelemetry in Go: traces, metrics, and context that crosses the wire](03-go-devops-tooling/l08-opentelemetry/) | ✅ |
 
 ## 04 Containers
 Image building, multi-stage and minimal images, registries, scanning, runtime security,
@@ -51,10 +78,32 @@ Architecture and the control plane, the API and etcd, scheduling, the kubelet an
 lifecycle, workloads, configuration, storage. *(Love & Vyas; Kubernetes Cookbook; Levan)*
 **Drills** ([05-kubernetes-core/drills](05-kubernetes-core/README.md#drills)): b1, b2, b3, b4, b7, b8, b9, b12, b13, b14
 
+| # | Lesson | Status |
+|---|---|---|
+| l01 | [Pods from first principles](05-kubernetes-core/l01-pods-first-principles/) | ✅ |
+| l02 | [Resources, cgroups, QoS and eviction](05-kubernetes-core/l02-resources-qos/) | ✅ |
+| l03 | [The kubelet and the pod lifecycle](05-kubernetes-core/l03-kubelet-lifecycle/) | ✅ |
+| l04 | [The control plane: API server, scheduler, controllers](05-kubernetes-core/l04-control-plane/) | ✅ |
+| l05 | [etcd, resourceVersion and watches](05-kubernetes-core/l05-etcd-watches/) | ✅ |
+| l06 | [Storage: volumes, claims, classes and CSI](05-kubernetes-core/l06-storage/) | ✅ |
+| l07 | [Workload controllers](05-kubernetes-core/l07-workload-controllers/) | ✅ |
+| l08 | [Configuration and packaging: ConfigMaps, Secrets, Helm, Kustomize](05-kubernetes-core/l08-config-packaging/) | ✅ |
+
 ## 06 Kubernetes networking ★
 CNI, Services and kube-proxy, DNS (including ndots), Ingress and Gateway API, NetworkPolicy,
 service mesh basics. *(Strong & Lancey)*
 **Drills** ([06-kubernetes-networking/drills](06-kubernetes-networking/README.md#drills)): i1, *i2*, i3, i4, k1, k2
+
+| # | Lesson | Status |
+|---|---|---|
+| l01 | [Linux networking under containers](06-kubernetes-networking/l01-linux-networking/) | ✅ |
+| l02 | [CNI and pod networking](06-kubernetes-networking/l02-cni-pod-networking/) | ✅ |
+| l03 | [Services, kube-proxy and EndpointSlices](06-kubernetes-networking/l03-services-kube-proxy/) | ✅ |
+| l04 | [Cluster DNS](06-kubernetes-networking/l04-cluster-dns/) | ✅ |
+| l05 | [Ingress, Gateway API and service mesh](06-kubernetes-networking/l05-ingress-gateway-api/) | ✅ |
+| l06 | [NetworkPolicy](06-kubernetes-networking/l06-network-policy/) | ✅ |
+| l07 | [Cloud networking for Kubernetes](06-kubernetes-networking/l07-cloud-networking/) | ✅ |
+| l08 | [Debugging network incidents at scale](06-kubernetes-networking/l08-debugging-network-at-scale/) | ✅ |
 
 ## 07 Running Kubernetes in production ★
 Multi-tenancy, RBAC, admission control, Pod Security, secrets, autoscaling, upgrades,
