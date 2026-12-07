@@ -1,0 +1,58 @@
+# Platform component: the namespace's resolver. Every pod in m06-l04 must resolve through
+# it. It logs each question it receives (kubectl -n m06-l04 logs deploy/ns-dns), answers for
+# the payment partner's zone, and passes everything else to the cluster DNS.
+# Owned by the platform team: not part of the fault, don't change it.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: ns-dns
+  namespace: m06-l04
+data:
+  Corefile: |
+    .:53 {
+        errors
+        log . "{remote} {type} {name} {rcode}"
+        hosts {
+            192.0.2.10 api.partner.example
+            fallthrough
+        }
+        forward . __KUBE_DNS__
+    }
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ns-dns
+  namespace: m06-l04
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: ns-dns}
+  template:
+    metadata:
+      labels: {app: ns-dns}
+    spec:
+      terminationGracePeriodSeconds: 1
+      containers:
+        - name: coredns
+          image: coredns/coredns:1.12.1
+          args: ["-conf", "/etc/coredns/Corefile"]
+          ports:
+            - {name: dns, containerPort: 53, protocol: UDP}
+            - {name: dns-tcp, containerPort: 53, protocol: TCP}
+          volumeMounts:
+            - {name: config, mountPath: /etc/coredns}
+      volumes:
+        - name: config
+          configMap: {name: ns-dns}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: ns-dns
+  namespace: m06-l04
+spec:
+  selector: {app: ns-dns}
+  ports:
+    - {name: dns, port: 53, targetPort: 53, protocol: UDP}
+    - {name: dns-tcp, port: 53, targetPort: 53, protocol: TCP}

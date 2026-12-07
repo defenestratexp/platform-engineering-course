@@ -1,0 +1,37 @@
+# inventory: a small replicated store. Replica 0 is the primary; orders must always talk
+# to the primary by its own stable name, never through a load-balanced address.
+apiVersion: v1
+kind: Service
+metadata:
+  name: inventory
+  namespace: m06-l04
+spec:
+  clusterIP: None
+  selector: {app: inventory}
+  ports:
+    - {name: http, port: 80, targetPort: 8080}
+---
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: inventory
+  namespace: m06-l04
+spec:
+  serviceName: inventory-hl
+  replicas: 2
+  selector:
+    matchLabels: {app: inventory}
+  template:
+    metadata:
+      labels: {app: inventory}
+    spec:
+      terminationGracePeriodSeconds: 1
+      containers:
+        - name: inventory
+          image: busybox:1.36.1
+          command: ["sh", "-c", "mkdir -p /www && hostname > /www/index.html && exec httpd -f -p 8080 -h /www"]
+          ports:
+            - {name: http, containerPort: 8080}
+          readinessProbe:
+            httpGet: {path: /index.html, port: http}
+            periodSeconds: 2

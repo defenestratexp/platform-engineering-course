@@ -1,0 +1,61 @@
+# orders: before every request it resolves its two dependencies, the payment partner and
+# the inventory primary, and logs what it got.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: orders
+  namespace: m06-l04
+data:
+  app.py: |
+    import os, socket, time
+    deps = [("partner", os.environ["PARTNER_HOST"]), ("inventory", os.environ["INVENTORY_HOST"])]
+    n = 0
+    while True:
+        n += 1
+        t0 = time.monotonic()
+        parts = []
+        for label, host in deps:
+            try:
+                ip = socket.getaddrinfo(host, 80, socket.AF_INET, socket.SOCK_STREAM)[0][4][0]
+                parts.append(f"{label}={ip}")
+            except OSError as e:
+                parts.append(f"{label}=FAIL({e.strerror or e})")
+        ms = (time.monotonic() - t0) * 1000
+        print(f"req {n} {' '.join(parts)} dns_ms={ms:.0f}", flush=True)
+        time.sleep(2)
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: orders
+  namespace: m06-l04
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: orders}
+  template:
+    metadata:
+      labels: {app: orders}
+    spec:
+      terminationGracePeriodSeconds: 1
+      # Platform standard: resolve through ns-dns.
+      dnsPolicy: ClusterFirst
+      dnsConfig:
+        nameservers: ["__NS_DNS__"]
+        options:
+          - name: ndots
+            value: "5"
+      containers:
+        - name: orders
+          image: python:3.12.12-slim-bookworm
+          command: ["python3", "-u", "/app/app.py"]
+          env:
+            - name: PARTNER_HOST
+              value: api.partner.example
+            - name: INVENTORY_HOST
+              value: inventory-0.inventory
+          volumeMounts:
+            - {name: code, mountPath: /app}
+      volumes:
+        - name: code
+          configMap: {name: orders}

@@ -3,8 +3,22 @@
 CNI, Services and kube-proxy, DNS (including ndots), Ingress and Gateway API, NetworkPolicy,
 service mesh basics. *(Strong & Lancey)*
 
-Lessons for this module are 📋 planned; see [CURRICULUM.md](../CURRICULUM.md). The drills below
-are ready now.
+## Lessons
+
+| # | Lesson | Challenge | Needs |
+|---|---|---|---|
+| l01 | [Linux networking under containers: namespaces, veth, bridges, routes, netfilter, conntrack, MTU](l01-linux-networking/) | break/fix: a hand-built node whose pods can't reach each other or the internet | Docker |
+| l02 | [CNI and pod networking: the network model, CNI, IPAM, overlay vs routed vs VPC-native](l02-cni-pod-networking/) | build: a script that finds any pod's node, IP, pod CIDR, veth and routes | k3d `practice` (2 nodes), Docker, jq |
+| l03 | [Services, kube-proxy and EndpointSlices](l03-services-kube-proxy/) | break/fix: ports, a readiness gate and a client IP lost behind a NodePort | k3d `practice` (2 nodes), Docker, jq |
+| l04 | [Cluster DNS: CoreDNS, records, StatefulSet names, search path and ndots](l04-cluster-dns/) | break/fix: an app whose lookups fail and cost four questions each | k3d `practice`, jq |
+| l05 | [Ingress and the Gateway API](l05-ingress-gateway-api/) | see the lesson | see the lesson |
+| l06 | [NetworkPolicy](l06-network-policy/) | see the lesson | see the lesson |
+| l07 | [Cloud networking for GKE and EKS](l07-cloud-networking/) | see the lesson | see the lesson |
+| l08 | [Debugging cluster networking at scale](l08-debugging-network-at-scale/) | see the lesson | see the lesson |
+
+Order: l01 to l04 build on each other; do them in order. Related drills: after l03 try
+[k1](drills/k1-lb-redirect-loop-client-ip/) and [k2](drills/k2-lb-healthcheck-firewall/);
+after l04, [i3](drills/i3-dns-ndots-latency/).
 
 ## Drills
 

@@ -1,0 +1,103 @@
+# The echo service: answers on :8080 with which pod served the request and which client
+# address it saw, and on :9090 with its metrics page.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: echo-www
+  namespace: m06-l03
+data:
+  index.html: "echo is up\n"
+  whoami: |
+    #!/bin/sh
+    printf 'Content-Type: text/plain\r\n\r\n'
+    # busybox httpd reports IPv4 clients as [::ffff:a.b.c.d]; print the plain address.
+    a=${REMOTE_ADDR#[}; a=${a%]}; a=${a#::ffff:}
+    echo "pod=$(hostname) client=$a"
+  metrics.html: "metrics ok\n"
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: echo
+  namespace: m06-l03
+spec:
+  replicas: 2
+  selector:
+    matchLabels: {app: echo}
+  template:
+    metadata:
+      labels: {app: echo}
+    spec:
+      terminationGracePeriodSeconds: 1
+      # Copied from the production manifests, where the cloud load balancer controller
+      # registers each pod and then marks it ready for traffic.
+      readinessGates:
+        - conditionType: lb.example.com/registered
+      topologySpreadConstraints:
+        - maxSkew: 1
+          topologyKey: kubernetes.io/hostname
+          whenUnsatisfiable: DoNotSchedule
+          labelSelector:
+            matchLabels: {app: echo}
+      containers:
+        - name: echo
+          image: busybox:1.36.1
+          command:
+            - sh
+            - -c
+            - |
+              mkdir -p /www/cgi-bin /metrics
+              cp /src/index.html /www/index.html
+              cp /src/whoami /www/cgi-bin/whoami && chmod 755 /www/cgi-bin/whoami
+              cp /src/metrics.html /metrics/index.html
+              httpd -p 9090 -h /metrics
+              exec httpd -f -p 8080 -h /www
+          ports:
+            - {name: http, containerPort: 8080}
+            - {name: metrics, containerPort: 9090}
+          readinessProbe:
+            httpGet: {path: /index.html, port: http}
+            periodSeconds: 2
+          volumeMounts:
+            - {name: src, mountPath: /src}
+      volumes:
+        - name: src
+          configMap: {name: echo-www}
+---
+# In-cluster callers use http://echo/ and scrape http://echo:9100/.
+apiVersion: v1
+kind: Service
+metadata:
+  name: echo
+  namespace: m06-l03
+spec:
+  selector: {app: echo}
+  ports:
+    - {name: http, port: 80, targetPort: web}
+    - {name: metrics, port: 9100, targetPort: 8080}
+---
+# Partners reach echo on a node port; the audit trail needs their real address.
+apiVersion: v1
+kind: Service
+metadata:
+  name: echo-public
+  namespace: m06-l03
+spec:
+  type: NodePort
+  externalTrafficPolicy: Cluster
+  selector: {app: echo}
+  ports:
+    - {name: http, port: 80, targetPort: http}
+---
+# A caller inside the cluster.
+apiVersion: v1
+kind: Pod
+metadata:
+  name: client
+  namespace: m06-l03
+spec:
+  terminationGracePeriodSeconds: 1
+  containers:
+    - name: client
+      image: busybox:1.36.1
+      command: ["sh", "-c", "exec sleep 1000000"]
