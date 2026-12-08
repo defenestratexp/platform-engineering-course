@@ -1,0 +1,25 @@
+# Per-tenant resource guardrails.
+apiVersion: v1
+kind: ResourceQuota
+metadata:
+  name: tenant-quota
+  namespace: m07-l01-payments
+spec:
+  hard:
+    pods: "20"
+    services.loadbalancers: "0"
+    requests.cpu: "4"
+    requests.memory: 8Gi
+    limits.cpu: "8"
+    limits.memory: 8Gi
+---
+apiVersion: v1
+kind: LimitRange
+metadata:
+  name: tenant-defaults
+  namespace: m07-l01-payments
+spec:
+  limits:
+    - type: Container
+      default: { cpu: 200m, memory: 256Mi }
+      defaultRequest: { cpu: 100m, memory: 128Mi }

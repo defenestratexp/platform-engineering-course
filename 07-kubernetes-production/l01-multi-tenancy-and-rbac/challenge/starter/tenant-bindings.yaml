@@ -1,0 +1,73 @@
+# Who gets what inside each tenant namespace.
+# --- payments --------------------------------------------------------------
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: payments-devs
+  namespace: m07-l01-payments
+subjects:
+  - kind: Group
+    name: payments-devs
+    apiGroup: rbac.authorization.k8s.io
+roleRef:
+  kind: ClusterRole
+  name: edit                       # "edit is what developers usually get"
+  apiGroup: rbac.authorization.k8s.io
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: payments-leads
+  namespace: m07-l01-payments
+subjects:
+  - kind: Group
+    name: payments-leads
+    apiGroup: rbac.authorization.k8s.io
+roleRef:
+  kind: ClusterRole
+  name: m07-l01-tenant-dev
+  apiGroup: rbac.authorization.k8s.io
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: payments-leads-rbac
+  namespace: m07-l01-payments
+subjects:
+  - kind: Group
+    name: payments-leads
+    apiGroup: rbac.authorization.k8s.io
+roleRef:
+  kind: ClusterRole
+  name: m07-l01-rbac-manager
+  apiGroup: rbac.authorization.k8s.io
+---
+# Added during the checkout incident so search could look at payments pods. "Temporary."
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: search-devs-incident-view
+  namespace: m07-l01-payments
+subjects:
+  - kind: Group
+    name: search-devs
+    apiGroup: rbac.authorization.k8s.io
+roleRef:
+  kind: ClusterRole
+  name: view
+  apiGroup: rbac.authorization.k8s.io
+---
+# --- search ----------------------------------------------------------------
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: search-devs
+  namespace: m07-l01-search
+subjects:
+  - kind: Group
+    name: search-dev
+    apiGroup: rbac.authorization.k8s.io
+roleRef:
+  kind: ClusterRole
+  name: m07-l01-tenant-dev
+  apiGroup: rbac.authorization.k8s.io

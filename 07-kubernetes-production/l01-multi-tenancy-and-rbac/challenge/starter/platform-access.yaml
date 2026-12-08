@@ -1,0 +1,68 @@
+# Cluster-wide access for the platform on-call rotation, and the break-glass identity.
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: m07-l01-oncall-read
+  labels:
+    course: platform-engineering
+rules:
+  - apiGroups: ["*"]
+    resources: ["*"]
+    verbs: ["get", "list", "watch"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: m07-l01-oncall-read
+  labels:
+    course: platform-engineering
+subjects:
+  - kind: Group
+    name: platform-oncall
+    apiGroup: rbac.authorization.k8s.io
+roleRef:
+  kind: ClusterRole
+  name: m07-l01-oncall-read
+  apiGroup: rbac.authorization.k8s.io
+---
+# On-call switch to the break-glass identity with: kubectl --as=m07-l01-breakglass ...
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: m07-l01-oncall-sudo
+  labels:
+    course: platform-engineering
+rules:
+  - apiGroups: [""]
+    resources: ["users", "groups", "serviceaccounts"]
+    verbs: ["impersonate"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: m07-l01-oncall-sudo
+  labels:
+    course: platform-engineering
+subjects:
+  - kind: Group
+    name: platform-oncall
+    apiGroup: rbac.authorization.k8s.io
+roleRef:
+  kind: ClusterRole
+  name: m07-l01-oncall-sudo
+  apiGroup: rbac.authorization.k8s.io
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: m07-l01-breakglass
+  labels:
+    course: platform-engineering
+subjects:
+  - kind: User
+    name: m07-l01-breakglass
+    apiGroup: rbac.authorization.k8s.io
+roleRef:
+  kind: ClusterRole
+  name: cluster-admin
+  apiGroup: rbac.authorization.k8s.io

@@ -119,6 +119,14 @@ Multi-tenancy, RBAC, admission control, Pod Security, secrets, autoscaling, upgr
 Helm. *(Rosso, Lander & Brand; Domingus & Arundel)*
 **Drills** ([07-kubernetes-production/drills](07-kubernetes-production/README.md#drills)): b5, b6, b10, b11
 
+| # | Lesson | Status |
+|---|---|---|
+| l01 | [Multi-tenancy and RBAC](07-kubernetes-production/l01-multi-tenancy-and-rbac/) | ✅ |
+| l02 | [Admission control and policy](07-kubernetes-production/l02-admission-and-policy/) | ✅ |
+| l03 | [Secrets management](07-kubernetes-production/l03-secrets-management/) | ✅ |
+| l04 | [Autoscaling and capacity](07-kubernetes-production/l04-autoscaling-and-capacity/) | ✅ |
+| l05 | [Day-2 operations: audit, backup, restore and upgrades](07-kubernetes-production/l05-day2-operations/) | ✅ |
+
 ## 08 Terraform ★
 Language, state and backends, modules and module design, refactoring (`moved`, `import`),
 testing, secrets and sensitive values, pipelines. *(Hafner)*

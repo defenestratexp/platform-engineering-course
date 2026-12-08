@@ -1,0 +1,46 @@
+# Platform-owned self-test, applied by setup.sh. verify.sh uses it to check that this API
+# server resolves policy parameters (and sees changes to them) before it grades yours.
+# It only matches ConfigMaps labelled m07-l02-canary=probe in m07-l02-sandbox. Leave it alone.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: canary-param
+  namespace: m07-l02-sandbox
+data:
+  blocked: setup
+---
+apiVersion: admissionregistration.k8s.io/v1
+kind: ValidatingAdmissionPolicy
+metadata:
+  name: m07-l02-canary
+  labels: { course: platform-engineering }
+spec:
+  failurePolicy: Fail
+  paramKind: { apiVersion: v1, kind: ConfigMap }
+  matchConstraints:
+    resourceRules:
+      - apiGroups: [""]
+        apiVersions: ["v1"]
+        operations: ["CREATE"]
+        resources: ["configmaps"]
+  validations:
+    - expression: "object.metadata.name != params.data.blocked"
+      messageExpression: "'canary-blocked=' + params.data.blocked"
+---
+apiVersion: admissionregistration.k8s.io/v1
+kind: ValidatingAdmissionPolicyBinding
+metadata:
+  name: m07-l02-canary
+  labels: { course: platform-engineering }
+spec:
+  policyName: m07-l02-canary
+  validationActions: ["Deny"]
+  paramRef:
+    name: canary-param
+    namespace: m07-l02-sandbox
+    parameterNotFoundAction: Deny
+  matchResources:
+    namespaceSelector:
+      matchLabels: { kubernetes.io/metadata.name: m07-l02-sandbox }
+    objectSelector:
+      matchLabels: { m07-l02-canary: probe }

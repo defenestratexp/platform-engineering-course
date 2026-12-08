@@ -1,0 +1,61 @@
+# Platform-owned roles that tenants are bound to.
+#
+# m07-l01-tenant-dev is an AGGREGATED ClusterRole: its rules are filled in by the
+# controller-manager from every ClusterRole carrying the aggregation label below. Add
+# capabilities by adding a labelled ClusterRole, never by editing the aggregate's rules.
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: m07-l01-tenant-dev
+  labels:
+    course: platform-engineering
+aggregationRule:
+  clusterRoleSelectors:
+    - matchLabels:
+        rbac.example.com/aggregate-to-tenant-dev: "true"
+rules: []   # managed by the aggregation controller
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: m07-l01-tenant-dev-workloads
+  labels:
+    course: platform-engineering
+    rbac.example.com/aggregate-to-tenant-dev: "true"
+rules:
+  - apiGroups: [""]
+    resources: ["pods", "pods/log", "events"]
+    verbs: ["get", "list", "watch"]
+  - apiGroups: [""]
+    resources: ["services", "configmaps"]
+    verbs: ["get", "list", "watch", "create", "update", "patch", "delete"]
+  - apiGroups: ["apps"]
+    resources: ["deployments", "replicasets"]
+    verbs: ["get", "list", "watch", "create", "update", "patch", "delete"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: m07-l01-tenant-dev-autoscaling
+  labels:
+    course: platform-engineering
+    rbac.example.com/aggregate-to-tenant-devs: "true"
+rules:
+  - apiGroups: ["autoscaling"]
+    resources: ["horizontalpodautoscalers"]
+    verbs: ["get", "list", "watch", "create", "update", "patch", "delete"]
+---
+# Lets a tenant lead manage who is on their team.
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: m07-l01-rbac-manager
+  labels:
+    course: platform-engineering
+rules:
+  - apiGroups: ["rbac.authorization.k8s.io"]
+    resources: ["roles", "rolebindings"]
+    verbs: ["get", "list", "watch", "create", "update", "patch", "delete"]
+  - apiGroups: ["rbac.authorization.k8s.io"]
+    resources: ["roles", "clusterroles"]
+    verbs: ["bind", "escalate"]

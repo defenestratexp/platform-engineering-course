@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: checkout-config
+  namespace: m07-l03
+data:
+  LOG_LEVEL: info
+  PAYMENT_API_URL: https://payments.example.com/v2
+  PAYMENT_API_KEY: demo-chk-4f1c9a77e2b04d55-NOTREAL
+  STORE_NAME: Example Store
