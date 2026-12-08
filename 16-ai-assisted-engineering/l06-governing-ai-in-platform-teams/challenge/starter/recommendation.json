@@ -1,0 +1,14 @@
+{
+  "decisions": {
+    "tier:free": "TODO: expand, continue, restrict or prohibit",
+    "tier:supervised": "TODO",
+    "tier:prohibited": "TODO"
+  },
+  "evidence": [],
+  "violations": [],
+  "review_policy": "TODO",
+  "measures": [],
+  "cost_control": "TODO",
+  "data_boundary": "TODO",
+  "revisit_after": "TODO: YYYY-MM-DD"
+}

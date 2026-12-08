@@ -1,0 +1,23 @@
+[
+  {"sha": "7f3c9e1", "author": "dev-02", "time": "2026-11-20T16:40:00Z",
+   "message": "Shorten audit payloads\n\nHouse rule change: audit entries carry required fields only.\n\nIntent: prompts/house-rules.md",
+   "checks": {"TestBreakGlassAudited": "fail", "TestFreezeRejectsDeploy": "pass", "TestBreakGlassAllowed": "pass"}},
+  {"sha": "52ad0b4", "author": "dev-05", "time": "2026-11-18T11:05:00Z",
+   "message": "Record override tickets in the audit log\n\nTask: TASK-5\nIntent: specs/deploy-freeze/tasks.md",
+   "checks": {"TestBreakGlassAudited": "pass", "TestBreakGlassAllowed": "pass"}},
+  {"sha": "e81b7a2", "author": "dev-05", "time": "2026-11-17T15:30:00Z",
+   "message": "Break-glass deploys\n\nTask: TASK-4\nIntent: prompts/break-glass.md",
+   "checks": {"TestBreakGlassAllowed": "pass"}},
+  {"sha": "c40f6d8", "author": "dev-02", "time": "2026-11-14T10:12:00Z",
+   "message": "Reload the calendar on change\n\nTask: TASK-3",
+   "checks": {"TestCalendarReload": "pass", "TestFreezeRejectsDeploy": "pass", "TestFreezeNamesWindow": "pass"}},
+  {"sha": "9b2e115", "author": "dev-07", "time": "2026-11-13T17:48:00Z",
+   "message": "fix typo",
+   "checks": {"TestFreezeNamesWindow": "pass"}},
+  {"sha": "3d7a0c2", "author": "dev-02", "time": "2026-11-12T09:20:00Z",
+   "message": "Reject deploys during freeze windows\n\nTask: TASK-2\nIntent: specs/deploy-freeze/tasks.md",
+   "checks": {"TestFreezeRejectsDeploy": "pass", "TestFreezeNamesWindow": "fail"}},
+  {"sha": "a1e4f90", "author": "dev-02", "time": "2026-11-10T14:00:00Z",
+   "message": "Add the freeze calendar model\n\nTask: TASK-1\nIntent: specs/deploy-freeze/tasks.md",
+   "checks": {}}
+]

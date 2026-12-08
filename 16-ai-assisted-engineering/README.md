@@ -1,7 +1,8 @@
 # 16 AI-assisted engineering and agents
 
 Building agents and tools in Go, agentic coding workflows, guardrails for AI in platform
-work. *(Blackwell; Patil & Patil)*
+work, spec-driven agentic workflows, and governing AI across an organisation.
+*(Blackwell; Patil & Patil; Isberg; Crocker)*
 
 The setting: you have joined a platform team whose remit now includes AI developer
 tooling for about 400 services. Teams want agents that triage incidents, coding agents
@@ -23,12 +24,15 @@ runs **offline, with no API key and no real model**, against a scripted fake.
 | l02 | [Building an agent loop: tools, errors, budgets, context, parallel tool calls, tracing, evals](l02-building-an-agent-loop/) | build: an ops triage agent with four local tools, an allowlist, an approval gate, a step budget, bounded parallelism and a JSONL trace | Go 1.25+ |
 | l03 | [MCP and tool servers: hosts, clients, servers, tools and resources, JSON-RPC, transports, the stateless 2026-07-28 revision, read-only platform tools](l03-mcp-and-tool-servers/) | build: a read-only service-catalog MCP server over stdio, graded by a hidden MCP client | Go 1.25+ |
 | l04 | [Guardrails and safe agentic workflows: prompt injection, excessive agency, exfiltration, redaction, approval, audit, sandboxing, agentic coding on teams](l04-guardrails-and-safe-agentic-workflows/) | harden: put the ops agent behind a policy layer that survives injection, exfiltration and unapproved changes, with legitimate tasks still working | Go 1.25+ |
+| l05 | [Spec-driven agentic workflows: intent as the source of truth, requirements, design and tasks, acceptance criteria as tests, task DAGs, human checkpoints, adversarial review, prompt lineage, when agentic coding fails](l05-spec-driven-agentic-workflows/) | build: a spec runner that validates a Markdown spec (traceability, duplicate IDs, cycles), schedules its task graph with bounded parallelism and approval checkpoints, and builds a traceability matrix and a lineage record from a git log export | Go 1.25+ |
+| l06 | [Governing AI in platform teams: org standards and rules-file evals, risk tiers and provenance, review policy, the org bottleneck, measuring impact without vanity metrics, cost control, data boundaries](l06-governing-ai-in-platform-teams/) | analyse and decide: compare AI-assisted and other changes per risk tier (change failure rate, review time, rework, violations, cost per accepted change) from a quarter of PR, deploy and incident data, then write the policy recommendation the numbers support | Go 1.25+ |
 
-Order: l01 to l04. Each builds on the previous one's ideas; the code in each challenge
-is self-contained, so a later challenge doesn't need your earlier solution.
+Order: l01 to l06. Each builds on the previous one's ideas; the code in each challenge
+is self-contained, so a later challenge doesn't need your earlier solution. l05 and l06
+need no model at all: they are about the engineering and governance around agents.
 
 More lessons may be added here as later books in the reading list are covered (agent
-evaluation in depth, retrieval, and platform-scale agent operations).
+evaluation in depth and retrieval).
 
 ## How the challenges work
 
@@ -72,4 +76,7 @@ is also how you should test agent code at work.
 - [12/l03](../12-observability/l03-logs-and-traces/): structured logs and traces; l02
   traces every agent step.
 - [15/l03](../15-platform-engineering/l03-measuring-platforms/): DORA, SPACE and
-  Goodhart's law, used in l04 to measure agentic coding without vanity metrics.
+  Goodhart's law, used in l04 to measure agentic coding without vanity metrics and in
+  l06 to compare AI-assisted changes with the rest.
+- [10/l01](../10-cicd-gitops/l01-pipeline-design/): required checks and pipeline
+  design, which l05's gates and l06's review routing rely on.

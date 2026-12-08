@@ -1,0 +1,11 @@
+{
+  "supervised": [
+    "services/payments/",
+    "db/migrations/",
+    "services/identity/authz/"
+  ],
+  "prohibited": [
+    "libs/crypto/",
+    "services/identity/tokens/"
+  ]
+}

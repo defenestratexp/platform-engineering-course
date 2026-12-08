@@ -264,6 +264,8 @@ Building agents and tools in Go, agentic coding workflows, guardrails for AI in 
 | l02 | [Building an agent loop: tools, budgets, context, traces and evals](16-ai-assisted-engineering/l02-building-an-agent-loop/) | ✅ |
 | l03 | [MCP and tool servers: publishing platform tools to every agent](16-ai-assisted-engineering/l03-mcp-and-tool-servers/) | ✅ |
 | l04 | [Guardrails and safe agentic workflows](16-ai-assisted-engineering/l04-guardrails-and-safe-agentic-workflows/) | ✅ |
+| l05 | [Spec-driven agentic workflows: intent as the source of truth](16-ai-assisted-engineering/l05-spec-driven-agentic-workflows/) | ✅ |
+| l06 | [Governing AI in platform teams: standards, review, measurement, cost and data](16-ai-assisted-engineering/l06-governing-ai-in-platform-teams/) | ✅ |
 
 ## 17 Interview and review
 Kubernetes interview drills, anti-pattern reviews, capstones. *(Vedmich & Dovnar)*
