@@ -1,0 +1,56 @@
+---
+- name: Create the namespace
+  ansible.builtin.command: kubectl --context {{ kube_context }} create namespace {{ webapp_namespace }}
+  register: webapp_ns_result
+  failed_when: webapp_ns_result.rc != 0 and 'AlreadyExists' not in webapp_ns_result.stderr
+
+- name: Label the namespace for the team
+  ansible.builtin.shell: kubectl --context {{ kube_context }} label namespace {{ webapp_namespace }} team=web env={{ webapp_env }} --overwrite
+
+- name: Store the API token
+  ansible.builtin.shell: >-
+    kubectl --context {{ kube_context }} -n {{ webapp_namespace }}
+    create secret generic {{ webapp_name }}-secrets
+    --from-literal=API_TOKEN={{ webapp_api_token }}
+    --dry-run=client -o yaml
+    | kubectl --context {{ kube_context }} apply -f -
+
+- name: Apply the config map
+  kubernetes.core.k8s:
+    state: present
+    template: configmap.yaml.j2
+
+- name: Apply the deployment
+  kubernetes.core.k8s:
+    state: present
+    template: deployment.yaml.j2
+
+- name: Apply the service
+  kubernetes.core.k8s:
+    state: present
+    template: service.yaml.j2
+
+- name: Find the running pods
+  kubernetes.core.k8s_info:
+    kind: Pod
+    namespace: "{{ webapp_namespace }}"
+    label_selectors:
+      - app={{ webapp_name }}
+    field_selectors:
+      - status.phase=Running
+  register: webapp_pods
+
+- name: Smoke test that the app sees its environment
+  kubernetes.core.k8s_exec:
+    namespace: "{{ webapp_namespace }}"
+    pod: "{{ webapp_pods.resources[0].metadata.name }}"
+    container: web
+    command: cat /etc/web/APP_ENV
+  register: webapp_smoke
+  changed_when: false
+
+- name: Check the smoke test answer
+  ansible.builtin.assert:
+    that:
+      - webapp_smoke.stdout | trim == webapp_env
+    fail_msg: "the pod reports APP_ENV={{ webapp_smoke.stdout | trim }}, expected {{ webapp_env }}"

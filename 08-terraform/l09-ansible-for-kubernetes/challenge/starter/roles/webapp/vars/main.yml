@@ -1,0 +1,4 @@
+---
+# Settings every environment shares.
+webapp_port: 8080
+webapp_replicas: 2

@@ -6,7 +6,9 @@ testing, secrets and sensitive values, pipelines. *(Hafner)*
 The lessons build on [f08 Terraform mental model](../00-fundamentals/f08-terraform-mental-model/)
 (configuration, state, plan, `count` versus `for_each`, `moved`, secrets). The l01-l04
 challenges run locally with the `random` and `local` providers and `terraform_data`, so
-they need no cloud credentials; the tutorials show the `google` and `aws` equivalents. The drills
+they need no cloud credentials; the tutorials show the `google` and `aws` equivalents.
+l09 covers Ansible, the configuration-management complement to Terraform's provisioning,
+applied to Kubernetes with the `kubernetes.core` collection. *(Berton; Cade)* The drills
 below are extra practice, linked from the lessons they fit.
 
 ## Lessons
@@ -21,9 +23,11 @@ below are extra practice, linked from the lessons they fit.
 | l06 | [Delivery pipelines and drift](l06-delivery-pipelines/) | see the lesson | terraform |
 | l07 | [Testing and refactoring with terraform test](l07-testing-refactoring/) | see the lesson | terraform |
 | l08 | [Providers, multi-region and advanced patterns](l08-advanced-providers/) | see the lesson | terraform |
+| l09 | [Ansible for Kubernetes](l09-ansible-for-kubernetes/) | fix: a deploy role for dev and prod on k3d that reports changes every run, gets replicas wrong by variable precedence, renders invalid YAML for prod, races its own smoke test and keeps tokens in plain text; graded by running it twice per environment | k3d `practice`, kubectl, Python 3.12+ (ansible-core + kubernetes.core installed into the challenge's `.cache/` if missing; ansible-lint optional) |
 
 Order: l01-l04 in order; l02 assumes l01's types and `for_each`, and l04 assumes l02's
-`moved` blocks. l05-l08 build on all four.
+`moved` blocks. l05-l08 build on all four. l09 needs only l06 (pipelines) and
+[05 l08](../05-kubernetes-core/l08-config-packaging/) (Helm).
 
 ## Drills
 

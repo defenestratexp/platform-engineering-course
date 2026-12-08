@@ -1,0 +1,9 @@
+---
+- name: Deploy the web app to one environment
+  hosts: cluster
+  gather_facts: false
+  module_defaults:
+    group/kubernetes.core.k8s:
+      context: "{{ kube_context }}"
+  roles:
+    - role: webapp

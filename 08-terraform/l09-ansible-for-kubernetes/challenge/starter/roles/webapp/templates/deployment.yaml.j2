@@ -1,0 +1,51 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{ webapp_name }}
+  namespace: {{ webapp_namespace }}
+  labels:
+    app: {{ webapp_name }}
+spec:
+  replicas: {{ webapp_replicas }}
+  selector:
+    matchLabels:
+      app: {{ webapp_name }}
+  template:
+    metadata:
+      labels:
+        app: {{ webapp_name }}
+    spec:
+      initContainers:
+        - name: migrate
+          image: busybox:1.36.1
+          command: ["sh", "-c", "echo applying schema migrations; sleep 5"]
+      containers:
+        - name: web
+          image: {{ webapp_image }}
+          ports:
+            - containerPort: {{ webapp_port }}
+          env:
+            - name: API_TOKEN
+              valueFrom:
+                secretKeyRef:
+                  name: {{ webapp_name }}-secrets
+                  key: API_TOKEN
+          volumeMounts:
+            - name: config
+              mountPath: /etc/web
+              readOnly: true
+          readinessProbe:
+            httpGet:
+              path: /
+              port: {{ webapp_port }}
+            periodSeconds: 2
+          resources:
+            requests:
+              cpu: 10m
+              memory: 32Mi
+            limits:
+              memory: 64Mi
+      volumes:
+        - name: config
+          configMap:
+            name: {{ webapp_name }}-config

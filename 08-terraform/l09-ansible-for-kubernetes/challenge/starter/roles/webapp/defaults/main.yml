@@ -1,0 +1,4 @@
+---
+webapp_name: web
+webapp_image: nginxinc/nginx-unprivileged:1.27-alpine
+webapp_log_level: info

@@ -1,0 +1,7 @@
+---
+kube_context: k3d-practice
+webapp_env: prod
+webapp_namespace: m08-l09-prod
+webapp_replicas: 3
+webapp_log_level: info
+webapp_banner: "production: changes need a ticket"

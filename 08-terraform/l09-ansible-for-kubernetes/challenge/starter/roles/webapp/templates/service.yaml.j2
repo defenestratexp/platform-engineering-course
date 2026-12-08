@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{ webapp_name }}
+  namespace: {{ webapp_namespace }}
+  labels:
+    app: {{ webapp_name }}
+spec:
+  selector:
+    app: {{ webapp_name }}
+  ports:
+    - name: http
+      port: 80
+      targetPort: {{ webapp_port }}

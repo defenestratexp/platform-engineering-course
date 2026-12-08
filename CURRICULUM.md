@@ -151,6 +151,7 @@ testing, secrets and sensitive values, pipelines. *(Hafner)*
 | l06 | [Delivery pipelines: plan, approve, apply, promote](08-terraform/l06-delivery-pipelines/) | ✅ |
 | l07 | [Testing and refactoring: `terraform test`, mocks, and changing addresses safely](08-terraform/l07-testing-refactoring/) | ✅ |
 | l08 | [Providers in depth: aliases, multi-region composition, and what's underneath](08-terraform/l08-advanced-providers/) | ✅ |
+| l09 | [Ansible for Kubernetes: configuration management next to Terraform and GitOps](08-terraform/l09-ansible-for-kubernetes/) | ✅ |
 
 ## 09 Managed Kubernetes and cloud ★
 EKS and GKE side by side: cluster networking, node groups and pools, IRSA and Workload

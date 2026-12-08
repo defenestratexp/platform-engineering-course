@@ -1,0 +1,7 @@
+---
+kube_context: k3d-practice
+webapp_env: dev
+webapp_namespace: m08-l09-dev
+webapp_replicas: 1
+webapp_log_level: debug
+webapp_banner: dev sandbox, data is wiped nightly
