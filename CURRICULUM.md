@@ -76,6 +76,8 @@ and Kubernetes APIs, packaging and releasing tools. *(Gerardi; Doak & Justice; P
 | l06 | [Calling cloud APIs from Go: AWS and Google Cloud side by side](03-go-devops-tooling/l06-cloud-apis/) | ✅ |
 | l07 | [Designing for failure: backoff, rate limits, breakers, and a big red button](03-go-devops-tooling/l07-designing-for-failure/) | ✅ |
 | l08 | [OpenTelemetry in Go: traces, metrics, and context that crosses the wire](03-go-devops-tooling/l08-opentelemetry/) | ✅ |
+| l09 | [CLI performance: benchmarks, profiles, allocations and many files at once](03-go-devops-tooling/l09-cli-performance/) | ✅ |
+| l10 | [Distributing tools: versions, cross-compiling, build tags, reproducible releases](03-go-devops-tooling/l10-distributing-tools/) | ✅ |
 
 ## 04 Containers
 Image building, multi-stage and minimal images, registries, scanning, runtime security,

@@ -21,8 +21,11 @@ pipelines can rely on. Every challenge is **build to a contract**, graded black-
 | l06 | [Calling cloud APIs from Go](l06-cloud-apis/) | see the lesson | see the lesson |
 | l07 | [Designing tools for failure: rate limits, retries, circuit breakers, idempotency](l07-designing-for-failure/) | see the lesson | see the lesson |
 | l08 | [Instrumenting Go tools with OpenTelemetry](l08-opentelemetry/) | see the lesson | see the lesson |
+| l09 | [CLI performance: benchmarks, `benchstat`, pprof, allocations, buffered I/O, worker pools, tracing](l09-cli-performance/) | build: make a log aggregator 5x faster with no per-line allocations and byte-identical output | Go 1.25+, Linux, ~500 MB free disk |
+| l10 | [Distributing tools: version stamping, build info, cross-compiling, build tags, reproducible releases, containers](l10-distributing-tools/) | build: a reproducible four-platform release script with checksums, plus a per-OS build bug to fix | Go 1.25+, Linux, git, `file` |
 
-Order: l01 to l04 are best done in order (l03 and l04 reuse l01's atomic write).
+Order: l01 to l04 are best done in order (l03 and l04 reuse l01's atomic write). l09 and l10
+build on l04's `run(args, ..., stdout, stderr) int` shape.
 
 ## Prerequisites
 

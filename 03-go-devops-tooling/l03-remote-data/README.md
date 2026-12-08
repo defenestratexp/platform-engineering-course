@@ -444,6 +444,9 @@ as a parameter. `rm -rf /tmp/remtry` when done.
 ## Further reading
 
 - *Go for DevOps* (John Doak, David Justice): ch. 6, "Interacting with Remote Data Sources".
+- *Powerful Command-Line Applications in Go* (Ricardo Gerardi): ch. 8, "Talking to REST APIs"
+  (client timeouts, `httptest` servers and mocks) and ch. 10, "Persisting Data in a SQL
+  Database" (`database/sql`, prepared statements, `NULL` handling).
 - Package docs: [net/http](https://pkg.go.dev/net/http) (`Client`, `NewRequestWithContext`,
   `Request.GetBody`), [net/url](https://pkg.go.dev/net/url) (`URL.JoinPath`, `Values`),
   [database/sql](https://pkg.go.dev/database/sql), [math/rand/v2](https://pkg.go.dev/math/rand/v2).

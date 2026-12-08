@@ -415,6 +415,8 @@ background `sleep 30` still held the stdout pipe, so `Run` waited for it. Then:
 
 - *Go for DevOps* (John Doak, David Justice): ch. 8 (automating command-line tasks:
   `os/exec`, SSH, the anatomy of a change, rollouts).
+- *Powerful Command-Line Applications in Go* (Ricardo Gerardi): ch. 6, "Controlling Processes"
+  (`os/exec`, timeouts with `CommandContext`, signals, faking commands in tests).
 - *Learning Go*, 2nd ed. (Jon Bodner): ch. 12 (concurrency: goroutines, `WaitGroup`,
   `errgroup`) and ch. 14 (the context).
 - Package docs: [os/exec](https://pkg.go.dev/os/exec) (see `Cmd.Cancel`, `Cmd.WaitDelay`),

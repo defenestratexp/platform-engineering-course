@@ -384,6 +384,9 @@ alias. Then:
 ## Further reading
 
 - *Go for DevOps* (John Doak, David Justice): ch. 5, "Using Common Data Formats".
+- *Powerful Command-Line Applications in Go* (Ricardo Gerardi): ch. 5, "Improving the
+  Performance of Your CLI Tools" (streaming CSV with `csv.Reader.Read` and `ReuseRecord`
+  instead of `ReadAll`).
 - Package docs: [encoding/json](https://pkg.go.dev/encoding/json) (see `Decoder.Token`,
   `RawMessage`, `DisallowUnknownFields`), [encoding/csv](https://pkg.go.dev/encoding/csv),
   [go.yaml.in/yaml/v3](https://pkg.go.dev/go.yaml.in/yaml/v3),

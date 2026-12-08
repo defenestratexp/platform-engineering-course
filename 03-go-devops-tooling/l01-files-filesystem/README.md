@@ -408,6 +408,9 @@ Then:
 ## Further reading
 
 - *Go for DevOps* (John Doak, David Justice): ch. 4, "Filesystem Interactions".
+- *Powerful Command-Line Applications in Go* (Ricardo Gerardi): ch. 3, "Working with Files in
+  Go" (temporary files, cleanup with `defer`, golden-file tests) and ch. 4, "Navigating the
+  File System" (walking a tree with filters, archiving with gzip, deleting with a log).
 - Package docs: [os](https://pkg.go.dev/os) (see `Root`, `CreateTemp`, `Rename`),
   [io/fs](https://pkg.go.dev/io/fs), [path/filepath](https://pkg.go.dev/path/filepath)
   (`WalkDir`), [embed](https://pkg.go.dev/embed),

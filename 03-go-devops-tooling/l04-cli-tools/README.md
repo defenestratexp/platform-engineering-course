@@ -379,6 +379,9 @@ Then:
 ## Further reading
 
 - *Go for DevOps* (John Doak, David Justice): ch. 7, "Writing Command-Line Tooling".
+- *Powerful Command-Line Applications in Go* (Ricardo Gerardi): ch. 1, "Your First Command-Line
+  Program in Go", and ch. 2, "Interacting with Your Users" (flags, environment, stdin, exit
+  codes, testing a CLI), and ch. 7, "Using the Cobra CLI Framework".
 - Package docs: [flag](https://pkg.go.dev/flag) (`FlagSet`, `Value`, `Visit`),
   [os/signal](https://pkg.go.dev/os/signal) (`NotifyContext`),
   [text/tabwriter](https://pkg.go.dev/text/tabwriter), [os](https://pkg.go.dev/os)
