@@ -1,0 +1,25 @@
+# l01 answers. One KEY=VALUE per line; keep the keys, fill in the values.
+# Every answer comes from the containers ./setup.sh started (course-m04-l01-*),
+# observed with docker inspect, docker top, /proc and /sys/fs/cgroup. Don't restart them.
+
+# --- course-m04-l01-gateway: "docker stop takes ten seconds" ---
+# The program running as PID 1 inside the container (its name as ps shows it).
+gateway.pid1=
+# The PID, as the HOST sees it, of the python process that actually serves HTTP.
+gateway.app_host_pid=
+# The exit code the container would end with if docker stop hit the end of its grace period.
+gateway.exit_after_grace=
+
+# --- course-m04-l01-batch: "the nightly job dies without a word in its logs" ---
+# Its exit code.
+batch.exit_code=
+# Was it killed by the kernel's OOM killer? true or false.
+batch.oom_killed=
+# The memory limit it ran under, in bytes (what memory.max held for its cgroup).
+batch.memory_max=
+
+# --- course-m04-l01-spooler: "the process table on the node keeps growing" ---
+# The name of the processes that are piling up as zombies.
+spooler.zombie_name=
+# The PID, as seen INSIDE the container, of the process that should have reaped them.
+spooler.zombie_parent=

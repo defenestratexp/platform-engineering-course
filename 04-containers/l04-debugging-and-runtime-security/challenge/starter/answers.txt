@@ -1,0 +1,12 @@
+# l04 incident answers. One KEY=VALUE per line; keep the keys, fill in the values.
+# Everything here comes from the running containers. The ledger and cache images have no
+# shell: look from a debug container that shares their namespaces.
+
+# The full path of the file the ledger keeps writing to even though it has been deleted.
+journal_file=
+# The cache address the ledger is configured to use, as host:port.
+configured_cache=
+# The TCP port the cache actually listens on.
+cache_listen_port=
+# The capability the ledger runs with beyond Docker's default set (e.g. CHOWN).
+extra_capability=

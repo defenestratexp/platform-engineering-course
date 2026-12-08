@@ -84,6 +84,13 @@ Image building, multi-stage and minimal images, registries, scanning, runtime se
 Compose for local stacks. *(Schenker)*
 **Drills** ([04-containers/drills](04-containers/README.md#drills)): a1, *a2*, *a3*, *a4*, *a5*, *a6*
 
+| # | Lesson | Status |
+|---|---|---|
+| l01 | [Container internals: the runtime chain, namespaces, cgroups v2, overlayfs, PID 1](04-containers/l01-container-internals/) | ✅ |
+| l02 | [Building images well: BuildKit, caching, secrets, minimal bases, multi-platform](04-containers/l02-building-images-well/) | ✅ |
+| l03 | [Networking and storage: bridges, DNS, published ports, volumes, mounts and UIDs](04-containers/l03-networking-and-storage/) | ✅ |
+| l04 | [Debugging and runtime security: tools-free images, capabilities, seccomp, the socket](04-containers/l04-debugging-and-runtime-security/) | ✅ |
+
 ## 05 Kubernetes core ★
 Architecture and the control plane, the API and etcd, scheduling, the kubelet and pod
 lifecycle, workloads, configuration, storage. *(Love & Vyas; Kubernetes Cookbook; Levan)*
