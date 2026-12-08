@@ -241,6 +241,9 @@ REST APIs, gRPC, microservice patterns, event-driven design, serverless.
 | l21 | [gRPC services: protobuf contracts, deadlines, status codes and load balancing](14-services-in-go/l21-grpc-services/) | ✅ |
 | l22 | [Microservice communication: calls, events, and the failures between them](14-services-in-go/l22-microservice-communication/) | ✅ |
 | l23 | [Testing APIs between services: contracts, fuzzing and load](14-services-in-go/l23-api-and-service-testing/) | ✅ |
+| l24 | [Event-driven architecture: events as the record, not just the message](14-services-in-go/l24-event-driven-architecture/) | ✅ |
+| l25 | [Serverless with Go: event handlers on Cloud Run (and Lambda)](14-services-in-go/l25-serverless-with-go/) | ✅ |
+| l26 | [Serverless infrastructure as code, and running it](14-services-in-go/l26-serverless-iac-and-ops/) | ✅ |
 
 ## 15 Platform engineering
 Internal developer platforms, golden paths, platform as a product, anti-patterns.

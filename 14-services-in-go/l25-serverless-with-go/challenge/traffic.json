@@ -1,0 +1,16 @@
+{
+  "messages_per_month": 100000000,
+  "seconds_per_month": 2592000,
+  "handler_duration_ms": 120,
+  "message_size_bytes": 600,
+  "subscriptions": 2,
+  "faas": {
+    "memory_gb": 0.5
+  },
+  "always_on": {
+    "vcpu": 1,
+    "memory_gib": 0.5,
+    "max_concurrent_requests_per_instance": 20,
+    "peak_messages_per_second": 300
+  }
+}

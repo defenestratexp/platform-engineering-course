@@ -1,0 +1,10 @@
+{
+  "faas_billed_ms_per_request": null,
+  "faas_monthly_usd": null,
+  "faas_monthly_usd_if_billed_per_ms": null,
+  "instances_needed": null,
+  "always_on_monthly_usd": null,
+  "cheaper": null,
+  "break_even_messages_per_month": null,
+  "pubsub_monthly_usd": null
+}

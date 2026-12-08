@@ -18,8 +18,14 @@ The second part (l20-l23) is about the space *between* services, and each lesson
 small service or tool of its own, independent of notebin: a REST API held to an OpenAPI
 contract, a gRPC service that passes deadlines and cancellation downstream, an order flow
 that survives duplicate, reordered and lost messages, and a consumer-driven contract
-verifier. A lesson on serverless will be added later, from the remaining books listed for
-this module in [CURRICULUM.md](../CURRICULUM.md).
+verifier.
+
+The third part (l24-l26) goes from events to serverless: an event-sourced ledger with a
+CQRS read model, upcasters and an orchestrated saga; a Pub/Sub push handler built for
+Cloud Run (CloudEvents, acknowledgement and dead-lettering, cold starts, graceful
+shutdown) with a cost model; and the Terraform that deploys it with least-privilege
+identities, reviewed and checked offline. Google Cloud leads, with the AWS equivalents
+alongside.
 
 ## Lessons
 
@@ -48,13 +54,19 @@ this module in [CURRICULUM.md](../CURRICULUM.md).
 | l21 | [gRPC services](l21-grpc-services/) | build: a catalog service with auth interceptors, status details, deadline propagation, streaming and health | Go 1.25+ (vendored gRPC, no protoc) |
 | l22 | [Microservice communication](l22-microservice-communication/) | build: outbox, relay and idempotent consumer under chaos, plus a client with a retry budget and circuit breaker | Go 1.25+ |
 | l23 | [Testing APIs between services](l23-api-and-service-testing/) | build: a consumer-driven contract verifier with matchers and provider states | Go 1.25+ |
+| l24 | [Event-driven architecture](l24-event-driven-architecture/) | build: an event store with optimistic concurrency, an upcaster, a projection that matches its replay, a saga that compensates | Go 1.25+ |
+| l25 | [Serverless with Go](l25-serverless-with-go/) | fix: a Pub/Sub push / CloudEvents handler that acks only what it did, dead-letters poison, starts fast and drains; plus a cost model | Go 1.25+, Python 3 |
+| l26 | [Serverless IaC and operations](l26-serverless-iac-and-ops/) (optional) | fix: Cloud Run + Pub/Sub + DLQ + IAM in Terraform, graded on an offline plan (☁ real deploy optional, validate-only) | Terraform 1.9+, Python 3 |
 
 Order: l01 to l19. Each lesson builds on the one before, but each challenge starts on its own
 (see below), so you can jump in anywhere. The tutorials are the place to read in order.
 l20-l23 can follow l15 (they need HTTP handlers and tests, not containers or Kubernetes);
-read them in order, since each refers back to the one before. Their challenges don't use
-notebin or the lab database: each `setup.sh` copies a starter module to `work/`, and each
-`verify.sh` adds its own tests to a copy of your module and runs them offline.
+read them in order, since each refers back to the one before. l24-l26 follow l22 (l24
+builds on its outbox and idempotent consumer; l25 on l19's probes and shutdown; l26 on 08
+Terraform). Their challenges don't use notebin or the lab database: each `setup.sh` copies
+a starter to `work/`, and each `verify.sh` grades a copy offline (l20-l24 add their own Go
+tests; l25 drives your built binary against a fake downstream; l26 checks a Terraform plan
+made without cloud credentials).
 
 ## Prerequisites
 
@@ -143,6 +155,8 @@ removed from the cluster's nodes too.
 - l20-l23: *Modern REST API Development in Go* (Jesús Espino), *gRPC Microservices in Go*
   (Hüseyin Babal), *Microservices with Go*, 2nd ed. (Alexander Shuiskov); each lesson cites
   the chapters it draws on.
+- l24-l26: *Event-Driven Architecture in Golang* (Michael Stack) and *Hands-On Serverless
+  Applications with Go* (Mohamed Labouardy); each lesson cites the chapters it draws on.
 - [net/http](https://pkg.go.dev/net/http), [database/sql](https://pkg.go.dev/database/sql),
   [html/template](https://pkg.go.dev/html/template), [log/slog](https://pkg.go.dev/log/slog),
   [embed](https://pkg.go.dev/embed).

@@ -1,0 +1,16 @@
+{
+  "_note": "Fictional prices for this exercise only. They are not any provider's real or current prices.",
+  "faas": {
+    "price_per_million_requests_usd": 0.40,
+    "price_per_gb_second_usd": 0.000017,
+    "billing_granularity_ms": 100
+  },
+  "always_on": {
+    "price_per_vcpu_second_usd": 0.000018,
+    "price_per_gib_second_usd": 0.000002
+  },
+  "pubsub": {
+    "price_per_tib_usd": 40.00,
+    "min_billable_bytes_per_message": 1000
+  }
+}
