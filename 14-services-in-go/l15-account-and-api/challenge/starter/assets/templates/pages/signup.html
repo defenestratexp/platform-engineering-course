@@ -1,0 +1,22 @@
+{{define "pagetitle"}}Sign up{{end}}
+
+{{define "content"}}
+<h2>Create an account</h2>
+<form action="/user/signup" method="POST" novalidate>
+    <input type="hidden" name="csrf_token" value="{{.CSRFToken}}">
+    {{with .Form}}
+    <label for="name">Name</label>
+    {{with .Fields.name}}<p class="error">{{.}}</p>{{end}}
+    <input type="text" id="name" name="name" value="{{.Name}}">
+
+    <label for="email">Email</label>
+    {{with .Fields.email}}<p class="error">{{.}}</p>{{end}}
+    <input type="email" id="email" name="email" value="{{.Email}}">
+
+    <label for="password">Password</label>
+    {{with .Fields.password}}<p class="error">{{.}}</p>{{end}}
+    <input type="password" id="password" name="password">
+    {{end}}
+    <p><button type="submit">Sign up</button></p>
+</form>
+{{end}}

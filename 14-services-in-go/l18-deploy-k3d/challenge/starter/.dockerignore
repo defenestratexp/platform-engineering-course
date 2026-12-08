@@ -1,0 +1,8 @@
+.git
+.github
+assets/tls
+deploy
+*.pem
+*.key
+/web
+*.out

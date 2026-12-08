@@ -1,0 +1,18 @@
+{{define "pagetitle"}}Home{{end}}
+
+{{define "content"}}
+<h2>Latest notes</h2>
+{{if .Notes}}
+<table>
+    <tr><th>Title</th><th>Created</th></tr>
+    {{range .Notes}}
+    <tr>
+        <td><a href="/note/view/{{.ID}}">{{.Title}}</a></td>
+        <td>{{friendlyTime .Created}}</td>
+    </tr>
+    {{end}}
+</table>
+{{else}}
+<p>No notes yet.</p>
+{{end}}
+{{end}}

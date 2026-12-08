@@ -1,0 +1,72 @@
+/* notebin: one small stylesheet, no framework. */
+:root {
+    --ink: #1f2933;
+    --muted: #616e7c;
+    --paper: #fbfaf7;
+    --rule: #d9d4c7;
+    --accent: #2f6f5e;
+    --bad: #a23b2a;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font: 16px/1.5 system-ui, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+}
+
+header, nav, main, footer {
+    max-width: 46rem;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+header h1 { margin: 1.5rem 0 0.5rem; font-size: 1.6rem; }
+header h1 a { color: var(--ink); text-decoration: none; }
+
+nav {
+    display: flex;
+    gap: 1rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 1px solid var(--rule);
+}
+nav .right { margin-left: auto; display: flex; gap: 1rem; }
+nav form { display: inline; }
+nav button { font: inherit; background: none; border: 0; padding: 0; color: var(--accent); cursor: pointer; }
+
+a { color: var(--accent); }
+
+main { padding-top: 1rem; padding-bottom: 2rem; }
+
+footer {
+    color: var(--muted);
+    font-size: 0.85rem;
+    border-top: 1px solid var(--rule);
+    padding-top: 0.6rem;
+}
+
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 0.3rem 0.4rem; border-bottom: 1px solid var(--rule); }
+
+pre.note {
+    white-space: pre-wrap;
+    background: #fff;
+    border: 1px solid var(--rule);
+    padding: 0.8rem;
+}
+
+.meta { color: var(--muted); font-size: 0.9rem; }
+
+.flash {
+    border-left: 4px solid var(--accent);
+    background: #e8f2ee;
+    padding: 0.5rem 0.8rem;
+}
+
+label { display: block; margin-top: 0.8rem; font-weight: 600; }
+input[type=text], input[type=email], input[type=password], textarea { width: 100%; padding: 0.4rem; font: inherit; }
+textarea { min-height: 10rem; }
+.error { color: var(--bad); font-size: 0.9rem; }
+label.inline { display: inline; font-weight: normal; margin-right: 0.8rem; }

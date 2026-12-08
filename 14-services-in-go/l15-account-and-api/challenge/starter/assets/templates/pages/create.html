@@ -1,0 +1,26 @@
+{{define "pagetitle"}}New note{{end}}
+
+{{define "content"}}
+<h2>New note</h2>
+<form action="/note/create" method="POST">
+    <input type="hidden" name="csrf_token" value="{{.CSRFToken}}">
+    {{with .Form}}
+    <label for="title">Title</label>
+    {{with .Fields.title}}<p class="error">{{.}}</p>{{end}}
+    <input type="text" id="title" name="title" value="{{.Title}}">
+
+    <label for="body">Note</label>
+    {{with .Fields.body}}<p class="error">{{.}}</p>{{end}}
+    <textarea id="body" name="body">{{.Body}}</textarea>
+
+    <fieldset>
+        <legend>Delete it after</legend>
+        {{with .Fields.expires}}<p class="error">{{.}}</p>{{end}}
+        <input type="radio" id="exp1" name="expires" value="1" {{if eq .Expires 1}}checked{{end}}> <label for="exp1" class="inline">1 day</label>
+        <input type="radio" id="exp7" name="expires" value="7" {{if eq .Expires 7}}checked{{end}}> <label for="exp7" class="inline">1 week</label>
+        <input type="radio" id="exp365" name="expires" value="365" {{if eq .Expires 365}}checked{{end}}> <label for="exp365" class="inline">1 year</label>
+    </fieldset>
+    {{end}}
+    <p><button type="submit">Save note</button></p>
+</form>
+{{end}}

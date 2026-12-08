@@ -1,0 +1,19 @@
+{{define "pagetitle"}}Log in{{end}}
+
+{{define "content"}}
+<h2>Log in</h2>
+<form action="/user/login" method="POST" novalidate>
+    <input type="hidden" name="csrf_token" value="{{.CSRFToken}}">
+    {{with .Form}}
+    {{range .General}}<p class="error">{{.}}</p>{{end}}
+    <label for="email">Email</label>
+    {{with .Fields.email}}<p class="error">{{.}}</p>{{end}}
+    <input type="email" id="email" name="email" value="{{.Email}}">
+
+    <label for="password">Password</label>
+    {{with .Fields.password}}<p class="error">{{.}}</p>{{end}}
+    <input type="password" id="password" name="password">
+    {{end}}
+    <p><button type="submit">Log in</button></p>
+</form>
+{{end}}

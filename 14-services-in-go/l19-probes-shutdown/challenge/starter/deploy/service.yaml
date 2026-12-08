@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: notebin
+  labels:
+    app.kubernetes.io/name: notebin
+spec:
+  selector:
+    app.kubernetes.io/name: notebin
+  ports:
+    - name: https
+      port: 443
+      targetPort: https

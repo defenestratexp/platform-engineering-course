@@ -1,0 +1,18 @@
+{{define "layout"}}<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>{{template "pagetitle" .}} | notebin</title>
+    <link rel="stylesheet" href="/static/css/main.css">
+</head>
+<body>
+    <header><h1><a href="/">notebin</a></h1></header>
+    {{template "nav" .}}
+    <main>
+        {{with .Flash}}<p class="flash">{{.}}</p>{{end}}
+        {{template "content" .}}
+    </main>
+    <footer>notebin &middot; {{.Year}}</footer>
+</body>
+</html>
+{{end}}

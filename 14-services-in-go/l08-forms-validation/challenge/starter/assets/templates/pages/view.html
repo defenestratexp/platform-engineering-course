@@ -1,0 +1,11 @@
+{{define "pagetitle"}}{{.Note.Title}}{{end}}
+
+{{define "content"}}
+{{with .Note}}
+<article>
+    <h2>{{.Title}}</h2>
+    <p class="meta">Note #{{.ID}} &middot; written {{friendlyTime .Created}} &middot; expires {{friendlyTime .Expires}}</p>
+    <pre class="note">{{.Body}}</pre>
+</article>
+{{end}}
+{{end}}

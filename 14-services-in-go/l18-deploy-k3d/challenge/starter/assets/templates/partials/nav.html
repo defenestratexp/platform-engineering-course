@@ -1,0 +1,18 @@
+{{define "nav"}}
+<nav>
+    <a href="/">Home</a>
+    {{if .IsAuthenticated}}<a href="/note/create">New note</a>{{end}}
+    <span class="right">
+        {{if .IsAuthenticated}}
+        <a href="/account">Account</a>
+        <form action="/user/logout" method="POST">
+            <input type="hidden" name="csrf_token" value="{{.CSRFToken}}">
+            <button type="submit">Log out</button>
+        </form>
+        {{else}}
+        <a href="/user/signup">Sign up</a>
+        <a href="/user/login">Log in</a>
+        {{end}}
+    </span>
+</nav>
+{{end}}

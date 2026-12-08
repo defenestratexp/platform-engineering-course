@@ -214,7 +214,29 @@ Schimanski)*
 
 ## 14 Services in Go
 REST APIs, gRPC, microservice patterns, event-driven design, serverless.
-*(Espino; Babal; Shuiskov; Stack; Labouardy)* · ported: the Snippetbox build track
+*(Espino; Babal; Shuiskov; Stack; Labouardy)* · ported: the notebin web-app build track (inspired by Let's Go)
+
+| # | Lesson | Status |
+|---|---|---|
+| l01 | [A module, a server and a router](14-services-in-go/l01-routing/) | ✅ |
+| l02 | [Project layout, HTML templates and static files](14-services-in-go/l02-templates-static/) | ✅ |
+| l03 | [Configuration, structured logging and error handling](14-services-in-go/l03-config-logging/) | ✅ |
+| l04 | [A database and a least-privilege account](14-services-in-go/l04-mysql-setup/) | ✅ |
+| l05 | [A connection pool and a data model](14-services-in-go/l05-database-model/) | ✅ |
+| l06 | [Dynamic templates: data, functions, a cache and safe rendering](14-services-in-go/l06-dynamic-templates/) | ✅ |
+| l07 | [Middleware: security headers, request logs and panic recovery](14-services-in-go/l07-middleware/) | ✅ |
+| l08 | [Forms and validation](14-services-in-go/l08-forms-validation/) | ✅ |
+| l09 | [Sessions in MySQL and flash messages](14-services-in-go/l09-sessions/) | ✅ |
+| l10 | [A configured `http.Server`: TLS and timeouts](14-services-in-go/l10-https-server/) | ✅ |
+| l11 | [Accounts: password hashing, login sessions, authorization and CSRF](14-services-in-go/l11-authentication/) | ✅ |
+| l12 | [Request context: carrying per-request facts through the middleware chain](14-services-in-go/l12-request-context/) | ✅ |
+| l13 | [One binary: embedding templates and static files](14-services-in-go/l13-embed-single-binary/) | ✅ |
+| l14 | [Testing a Go web service at every level](14-services-in-go/l14-testing/) | ✅ |
+| l15 | [Growing a service: debug mode, a JSON endpoint and account pages](14-services-in-go/l15-account-and-api/) | ✅ |
+| l16 | [A small, non-root, multi-stage image](14-services-in-go/l16-container-image/) | ✅ |
+| l17 | [A CI pipeline: test, build, push by commit](14-services-in-go/l17-ci-pipeline/) | ✅ |
+| l18 | [Run it on Kubernetes](14-services-in-go/l18-deploy-k3d/) | ✅ |
+| l19 | [Health endpoints, probes and graceful shutdown](14-services-in-go/l19-probes-shutdown/) | ✅ |
 
 ## 15 Platform engineering
 Internal developer platforms, golden paths, platform as a product, anti-patterns.

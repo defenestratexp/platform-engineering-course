@@ -1,0 +1,69 @@
+# notebin web tier. Apply into the lesson's namespace:
+#   kubectl -n <namespace> apply -f deploy/
+# Expects two Secrets created out of band (never committed):
+#   notebin-db   key "dsn": web:<password>@tcp(mysql:3306)/notebin?parseTime=true
+#   notebin-tls  type kubernetes.io/tls (tls.crt, tls.key)
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: notebin
+  labels:
+    app.kubernetes.io/name: notebin
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: notebin
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: notebin
+    spec:
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 65532
+        runAsGroup: 65532
+        # Mounted Secret files get this group, so the app can read the key.
+        fsGroup: 65532
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: web
+          image: course-m14-notebin:v1
+          imagePullPolicy: IfNotPresent
+          args:
+            - -addr=:4000
+            # Kubernetes expands $(NOTEBIN_DSN) from the env below before the
+            # process starts. The value never appears in this spec.
+            - -dsn=$(NOTEBIN_DSN)
+            - -tls-cert=/tls/tls.crt
+            - -tls-key=/tls/tls.key
+          env:
+            - name: NOTEBIN_DSN
+              valueFrom:
+                secretKeyRef:
+                  name: notebin-db
+                  key: dsn
+          ports:
+            - name: https
+              containerPort: 4000
+          resources:
+            requests:
+              cpu: 50m
+              memory: 64Mi
+            limits:
+              memory: 128Mi
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop: ["ALL"]
+          volumeMounts:
+            - name: tls
+              mountPath: /tls
+              readOnly: true
+      volumes:
+        - name: tls
+          secret:
+            secretName: notebin-tls
+            defaultMode: 0440
