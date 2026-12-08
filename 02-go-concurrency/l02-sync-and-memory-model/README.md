@@ -330,8 +330,9 @@ status 66.
 
 - *Learning Go*, 2nd ed. (Jon Bodner): ch. 12 ("When to use mutexes instead of channels",
   `sync.Once`/`OnceValue`, `WaitGroup`, atomics).
-- *Concurrency in Go* (Katherine Cox-Buday): a deeper reference on the `sync` package and
-  memory access synchronisation.
+- *Concurrency in Go* (Katherine Cox-Buday): ch. 1 (race conditions, atomicity, critical
+  sections) and ch. 3 (the `sync` package: `WaitGroup`, `Mutex`, `RWMutex`, `Cond`, `Once`,
+  `Pool`).
 - [The Go Memory Model](https://go.dev/ref/mem): read "Advice", "Synchronization" and
   "Incorrect synchronization".
 - Package docs: [sync](https://pkg.go.dev/sync) (`Mutex`, `RWMutex`, `Once`, `OnceValue`,

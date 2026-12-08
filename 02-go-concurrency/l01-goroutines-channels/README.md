@@ -376,8 +376,8 @@ other means.
 
 - *Learning Go*, 2nd ed. (Jon Bodner): ch. 12 (goroutines, channels, `select`, closing,
   nil channels, the done-channel and timeout patterns).
-- *Concurrency in Go* (Katherine Cox-Buday): a deeper reference for channel ownership and
-  pipeline design.
+- *Concurrency in Go* (Katherine Cox-Buday): ch. 2 (CSP, and when to use channels or
+  locks) and ch. 3 (goroutines and fork-join, channels and their ownership, `select`).
 - [The Go Memory Model](https://go.dev/ref/mem): the "Channel communication" section.
 - Go blog: [Go Concurrency Patterns: Pipelines and cancellation](https://go.dev/blog/pipelines),
   [Share Memory By Communicating](https://go.dev/blog/codelab-share).

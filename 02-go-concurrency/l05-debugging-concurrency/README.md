@@ -294,8 +294,9 @@ the program "alive".
 
 - *Learning Go*, 2nd ed. (Jon Bodner): ch. 12 (deadlock errors, goroutine leaks) and the
   race detector section of the testing chapter (ch. 15).
-- *Concurrency in Go* (Katherine Cox-Buday): a deeper reference on deadlocks, livelocks and
-  starvation, and on the runtime scheduler.
+- *Concurrency in Go* (Katherine Cox-Buday): ch. 1 (deadlock and the Coffman conditions,
+  livelock, starvation), ch. 6 (the runtime scheduler: G, M, P and work stealing) and
+  Appendix A (reading goroutine errors, the race detector, pprof).
 - [Data Race Detector](https://go.dev/doc/articles/race_detector) and the Go blog's
   [Introducing the Go Race Detector](https://go.dev/blog/race-detector).
 - [Diagnostics](https://go.dev/doc/diagnostics): profiling, tracing and debugging, with the

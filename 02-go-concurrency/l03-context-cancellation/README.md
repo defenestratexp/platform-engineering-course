@@ -372,8 +372,9 @@ server's request context noticed.
 - *Learning Go*, 2nd ed. (Jon Bodner): ch. 14 (the context: values and key types,
   cancellation, `WithCancelCause`, deadlines, handling cancellation in your own code) and
   ch. 12 (the done-channel pattern).
-- *Concurrency in Go* (Katherine Cox-Buday): a deeper reference on cancellation and the
-  context package's design.
+- *Concurrency in Go* (Katherine Cox-Buday): ch. 4 (the done channel and the `context`
+  package, including what belongs in context values) and ch. 5 (timeouts and cancellation:
+  why to time out, preemptability, cancel-safe side effects).
 - Package docs: [context](https://pkg.go.dev/context) (`WithCancelCause`, `AfterFunc`,
   `WithoutCancel`, `WithTimeoutCause`), [net/http](https://pkg.go.dev/net/http)
   (`NewRequestWithContext`, `Request.Context`), [os/exec](https://pkg.go.dev/os/exec)

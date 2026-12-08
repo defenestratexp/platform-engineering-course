@@ -59,6 +59,7 @@ fan-out/fan-in, worker pools, rate limiting), races and leaks. *(Cox-Buday; Bodn
 | l03 | [Context and cancellation: stopping work on purpose](02-go-concurrency/l03-context-cancellation/) | ✅ |
 | l04 | [Concurrency patterns: pipelines, pools, limits and backpressure](02-go-concurrency/l04-concurrency-patterns/) | ✅ |
 | l05 | [Debugging concurrency: races, leaks and deadlocks in a running program](02-go-concurrency/l05-debugging-concurrency/) | ✅ |
+| l06 | [Concurrency at scale: confinement, errors, heartbeats, hedging, limits and healing](02-go-concurrency/l06-concurrency-at-scale/) | ✅ |
 
 ## 03 Go for DevOps tooling ★
 CLIs (flags, cobra, config, output formats), files and processes, HTTP clients, calling cloud

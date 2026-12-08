@@ -355,8 +355,9 @@ and are dropped).
 
 - *Learning Go*, 2nd ed. (Jon Bodner): ch. 12 (worker pools, backpressure with a buffered
   channel, `errgroup`) and ch. 14 (cancelling a group of goroutines).
-- *Concurrency in Go* (Katherine Cox-Buday): a deeper reference for pipelines, fan-out,
-  or-done, tee, heartbeats and rate limiting.
+- *Concurrency in Go* (Katherine Cox-Buday): ch. 4 (pipelines, fan-out and fan-in,
+  or-done and tee, queuing and Little's Law) and ch. 5 (heartbeats, rate limiting and token
+  buckets).
 - Go blog: [Go Concurrency Patterns: Pipelines and cancellation](https://go.dev/blog/pipelines).
 - Package docs: [errgroup](https://pkg.go.dev/golang.org/x/sync/errgroup) (`SetLimit`,
   `TryGo`, `WithContext`), [semaphore](https://pkg.go.dev/golang.org/x/sync/semaphore),
