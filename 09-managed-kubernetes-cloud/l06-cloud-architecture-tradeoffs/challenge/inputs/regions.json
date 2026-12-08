@@ -1,0 +1,12 @@
+{
+  "_note": "Fictional regions for this exercise. Jurisdiction is what data-residency rules refer to.",
+  "regions": {
+    "na-east":    {"jurisdiction": "US"},
+    "na-west":    {"jurisdiction": "US"},
+    "na-central": {"jurisdiction": "US"},
+    "eu-west":    {"jurisdiction": "EU"},
+    "eu-north":   {"jurisdiction": "EU"},
+    "eu-central": {"jurisdiction": "EU"},
+    "ap-south":   {"jurisdiction": "IN"}
+  }
+}

@@ -1,0 +1,110 @@
+# l06 decisions: one entry per workload in inputs/requirements.json.
+# Fill in every field. Costs are USD per month from inputs/price-sheet.json,
+# to the cent. Strategy names come from inputs/strategies.json; network choices
+# are peering, transit_hub or private_endpoint (README.md has the rules).
+decisions:
+  - workload: checkout
+    adr:
+      id: ADR-001
+      title: ""
+      status: proposed        # proposed | accepted
+      context: ""             # the requirements and constraints that drive this decision
+      decision: ""            # what you chose, with the numbers
+      consequences: ""        # what this costs, what it risks, what has to happen next
+      alternatives:
+        - option: ""          # another strategy you considered
+          rejected_because: ""
+    dr:
+      strategy: ""
+      region: ""
+      monthly_cost:
+      rto_minutes:
+      rpo_minutes:
+      within_budget:
+    network:
+      choice: ""
+      monthly_cost:
+  - workload: reports
+    adr:
+      id: ADR-002
+      title: ""
+      status: proposed        # proposed | accepted
+      context: ""             # the requirements and constraints that drive this decision
+      decision: ""            # what you chose, with the numbers
+      consequences: ""        # what this costs, what it risks, what has to happen next
+      alternatives:
+        - option: ""          # another strategy you considered
+          rejected_because: ""
+    dr:
+      strategy: ""
+      region: ""
+      monthly_cost:
+      rto_minutes:
+      rpo_minutes:
+      within_budget:
+    network:
+      choice: ""
+      monthly_cost:
+  - workload: eu-profile
+    adr:
+      id: ADR-003
+      title: ""
+      status: proposed        # proposed | accepted
+      context: ""             # the requirements and constraints that drive this decision
+      decision: ""            # what you chose, with the numbers
+      consequences: ""        # what this costs, what it risks, what has to happen next
+      alternatives:
+        - option: ""          # another strategy you considered
+          rejected_because: ""
+    dr:
+      strategy: ""
+      region: ""
+      monthly_cost:
+      rto_minutes:
+      rpo_minutes:
+      within_budget:
+    network:
+      choice: ""
+      monthly_cost:
+  - workload: ledger
+    adr:
+      id: ADR-004
+      title: ""
+      status: proposed        # proposed | accepted
+      context: ""             # the requirements and constraints that drive this decision
+      decision: ""            # what you chose, with the numbers
+      consequences: ""        # what this costs, what it risks, what has to happen next
+      alternatives:
+        - option: ""          # another strategy you considered
+          rejected_because: ""
+    dr:
+      strategy: ""
+      region: ""
+      monthly_cost:
+      rto_minutes:
+      rpo_minutes:
+      within_budget:
+    network:
+      choice: ""
+      monthly_cost:
+  - workload: search
+    adr:
+      id: ADR-005
+      title: ""
+      status: proposed        # proposed | accepted
+      context: ""             # the requirements and constraints that drive this decision
+      decision: ""            # what you chose, with the numbers
+      consequences: ""        # what this costs, what it risks, what has to happen next
+      alternatives:
+        - option: ""          # another strategy you considered
+          rejected_because: ""
+    dr:
+      strategy: ""
+      region: ""
+      monthly_cost:
+      rto_minutes:
+      rpo_minutes:
+      within_budget:
+    network:
+      choice: ""
+      monthly_cost:

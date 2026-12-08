@@ -340,6 +340,11 @@ commitment level). Graded offline by rendering the ApplicationSet against the fl
 
 ## Further reading
 
+- *Mastering Elastic Kubernetes Service on AWS*, 2nd ed. (Orr): ch 13 (Application Recovery
+  Controller and zonal shift), ch 24 (scaling, Karpenter and Spot), ch 26 (cost management and
+  split cost allocation).
+- *AWS for Solutions Architects*, 2nd ed.: ch 3 (redundancy patterns, RTO and RPO), ch 4
+  (Route 53 routing policies, Global Accelerator, Transit Gateway).
 - GKE fleet management overview (version-sensitive, as of 2026-12):
   https://cloud.google.com/kubernetes-engine/fleet-management/docs
 - Fleet namespace sameness and workload identity:

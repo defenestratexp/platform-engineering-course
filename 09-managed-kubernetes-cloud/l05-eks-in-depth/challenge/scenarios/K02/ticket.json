@@ -1,0 +1,9 @@
+{
+  "id": "K02",
+  "title": "general never consolidates after the budget change",
+  "ticket": "Since PLAT-4410 ('make consolidation safer') the general pool keeps nine half-empty nodes overnight. Nothing in the Karpenter logs says why, only DisruptionBlocked events.",
+  "answer_keys": {
+    "pool": "the NodePool at fault (or whose nodes are affected)",
+    "code": "the cause, one of the Karpenter codes in README.md"
+  }
+}

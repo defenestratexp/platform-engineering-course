@@ -1,0 +1,25 @@
+# l05 answers. One line per scenario: the ID, then KEY=VALUE for every key the
+# scenario's ticket.json lists under answer_keys. Numbers are whole numbers;
+# subnet answers are a subnet ID or none; fits is yes or no; codes come from the
+# tables in README.md. Text after # is ignored.
+#
+# Example (not one of the scenarios):
+# X99 current=58 prefix=110
+N01
+N02
+N03
+N04
+N05
+I01
+I02
+I03
+A01
+A02
+A03
+A04
+K01
+K02
+K03
+K04
+K05
+K06

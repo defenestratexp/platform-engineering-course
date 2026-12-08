@@ -1,0 +1,17 @@
+{
+  "_command": "kubectl get pods -A --field-selector spec.nodeName=NODE -o json | jq ... (summarised per node)",
+  "nodes": [
+    {
+      "name": "ip-10-0-1-44.ec2.internal",
+      "allocatablePods": 110,
+      "hostNetworkPods": 3,
+      "otherPodsRunning": 20
+    },
+    {
+      "name": "ip-10-0-2-58.ec2.internal",
+      "allocatablePods": 110,
+      "hostNetworkPods": 3,
+      "otherPodsRunning": 20
+    }
+  ]
+}

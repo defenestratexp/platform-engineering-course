@@ -1,0 +1,15 @@
+# user data part from launch template lt-0123456789abcdef0 version 7 (decoded)
+# Content-Type: application/node.eks.aws
+apiVersion: node.eks.aws/v1alpha1
+kind: NodeConfig
+spec:
+  cluster:
+    name: shop-prod-use1
+    apiServerEndpoint: https://EXAMPLE0123456789ABCDEF.gr7.us-east-1.eks.amazonaws.com
+    certificateAuthority: LS0tLS1CRUdJTi...(trimmed)
+    cidr: 172.20.0.0/16
+  kubelet:
+    config:
+      maxPods: 110
+      clusterDNS:
+        - 172.20.0.10

@@ -1,0 +1,11 @@
+{
+  "_source": "branch network interfaces per instance type, from the VPC resource controller's limits table (trimmed to the types in these scenarios)",
+  "m5.large": {
+    "IsTrunkingCompatible": true,
+    "BranchInterface": 9
+  },
+  "m5.xlarge": {
+    "IsTrunkingCompatible": true,
+    "BranchInterface": 18
+  }
+}

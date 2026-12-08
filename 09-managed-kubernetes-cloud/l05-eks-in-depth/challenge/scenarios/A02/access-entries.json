@@ -1,0 +1,29 @@
+{
+  "_command": "aws eks list-access-entries --cluster-name payments-use1; then describe-access-entry and list-associated-access-policies for each",
+  "accessEntries": [
+    {
+      "accessEntry": {
+        "clusterName": "payments-use1",
+        "principalArn": "arn:aws:iam::111122223333:role/payments-ci",
+        "kubernetesGroups": [
+          "payments-deployers"
+        ],
+        "accessEntryArn": "arn:aws:eks:us-east-1:111122223333:access-entry/payments-use1/role/111122223333/payments-ci/0ac9a1b2",
+        "username": "arn:aws:iam::111122223333:role/payments-ci",
+        "type": "STANDARD"
+      },
+      "associatedAccessPolicies": []
+    },
+    {
+      "accessEntry": {
+        "clusterName": "payments-use1",
+        "principalArn": "arn:aws:iam::111122223333:role/eks-node-role",
+        "kubernetesGroups": [],
+        "accessEntryArn": "arn:aws:eks:us-east-1:111122223333:access-entry/x/role/111122223333/eks-node-role/0ac9a1b2",
+        "username": "arn:aws:iam::111122223333:role/eks-node-role",
+        "type": "EC2_LINUX"
+      },
+      "associatedAccessPolicies": []
+    }
+  ]
+}

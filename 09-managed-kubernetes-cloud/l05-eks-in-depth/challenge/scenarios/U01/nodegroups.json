@@ -1,0 +1,74 @@
+{
+  "_command": "aws eks describe-nodegroup for each of: aws eks list-nodegroups --cluster-name shop-prod-use1",
+  "nodegroups": [
+    {
+      "nodegroupName": "ng-system",
+      "clusterName": "shop-prod-use1",
+      "version": "1.31",
+      "releaseVersion": "1.31.0-20261118",
+      "status": "ACTIVE",
+      "capacityType": "ON_DEMAND",
+      "instanceTypes": [
+        "m5.large"
+      ],
+      "amiType": "AL2023_x86_64_STANDARD",
+      "subnets": [
+        "subnet-0a11aa11aa11aa111",
+        "subnet-0b22bb22bb22bb222",
+        "subnet-0c33cc33cc33cc333"
+      ],
+      "scalingConfig": {
+        "minSize": 1,
+        "maxSize": 12,
+        "desiredSize": 3
+      },
+      "labels": {}
+    },
+    {
+      "nodegroupName": "ng-apps",
+      "clusterName": "shop-prod-use1",
+      "version": "1.30",
+      "releaseVersion": "1.30.0-20261118",
+      "status": "ACTIVE",
+      "capacityType": "ON_DEMAND",
+      "instanceTypes": [
+        "m5.xlarge"
+      ],
+      "amiType": "AL2023_x86_64_STANDARD",
+      "subnets": [
+        "subnet-0a11aa11aa11aa111",
+        "subnet-0b22bb22bb22bb222",
+        "subnet-0c33cc33cc33cc333"
+      ],
+      "scalingConfig": {
+        "minSize": 1,
+        "maxSize": 48,
+        "desiredSize": 12
+      },
+      "labels": {}
+    },
+    {
+      "nodegroupName": "ng-batch",
+      "clusterName": "shop-prod-use1",
+      "version": "1.29",
+      "releaseVersion": "1.29.0-20261118",
+      "status": "ACTIVE",
+      "capacityType": "ON_DEMAND",
+      "instanceTypes": [
+        "c5.xlarge"
+      ],
+      "amiType": "AL2023_x86_64_STANDARD",
+      "subnets": [
+        "subnet-0a11aa11aa11aa111",
+        "subnet-0b22bb22bb22bb222",
+        "subnet-0c33cc33cc33cc333"
+      ],
+      "scalingConfig": {
+        "minSize": 1,
+        "maxSize": 16,
+        "desiredSize": 4
+      },
+      "labels": {}
+    }
+  ]
+}

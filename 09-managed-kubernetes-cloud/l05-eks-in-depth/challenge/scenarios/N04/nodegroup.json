@@ -1,0 +1,27 @@
+{
+  "_command": "aws eks describe-nodegroup --cluster-name payments-use1 --nodegroup-name payments",
+  "nodegroup": {
+    "nodegroupName": "payments",
+    "clusterName": "payments-use1",
+    "version": "1.33",
+    "releaseVersion": "1.33.0-20261118",
+    "status": "ACTIVE",
+    "capacityType": "ON_DEMAND",
+    "instanceTypes": [
+      "m5.large"
+    ],
+    "amiType": "AL2023_x86_64_STANDARD",
+    "subnets": [
+      "subnet-0a11aa11aa11aa111",
+      "subnet-0b22bb22bb22bb222"
+    ],
+    "scalingConfig": {
+      "minSize": 1,
+      "maxSize": 12,
+      "desiredSize": 2
+    },
+    "labels": {
+      "workload": "payments"
+    }
+  }
+}

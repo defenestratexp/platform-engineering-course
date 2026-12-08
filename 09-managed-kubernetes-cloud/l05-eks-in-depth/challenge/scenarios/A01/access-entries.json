@@ -1,0 +1,25 @@
+{
+  "_command": "aws eks list-access-entries --cluster-name orders-use1; then describe-access-entry and list-associated-access-policies for each",
+  "accessEntries": [
+    {
+      "accessEntry": {
+        "clusterName": "orders-use1",
+        "principalArn": "arn:aws:iam::111122223333:role/platform-sre",
+        "kubernetesGroups": [
+          "platform-sre"
+        ],
+        "accessEntryArn": "arn:aws:eks:us-east-1:111122223333:access-entry/orders-use1/role/111122223333/platform-sre/0ac9a1b2",
+        "username": "arn:aws:iam::111122223333:role/platform-sre",
+        "type": "STANDARD"
+      },
+      "associatedAccessPolicies": [
+        {
+          "policyArn": "arn:aws:eks::aws:cluster-access-policy/AmazonEKSClusterAdminPolicy",
+          "accessScope": {
+            "type": "cluster"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "K04",
+  "title": "Two nodes stuck after the morning scale-down",
+  "ticket": "general shrank from 12 nodes to 4 overnight, except two that are 20% used. Karpenter events on them: 'Cannot disrupt Node: pdb prevents pod evictions'.",
+  "answer_keys": {
+    "pool": "the NodePool at fault (or whose nodes are affected)",
+    "code": "the cause, one of the Karpenter codes in README.md"
+  }
+}

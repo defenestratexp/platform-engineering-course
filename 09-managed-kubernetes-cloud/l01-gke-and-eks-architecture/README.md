@@ -375,6 +375,10 @@ then make a storefront survive a surge-style drain on k3d with zero failed reque
 
 ## Further reading
 
+- *Mastering Elastic Kubernetes Service on AWS*, 2nd ed. (Orr): ch 2 (EKS architecture, support
+  lifecycle and pricing), ch 8 (worker nodes and AMIs), ch 9 (Auto Mode), ch 12 (upgrading EKS
+  clusters), ch 19 (Fargate).
+- *AWS for Solutions Architects*, 2nd ed.: ch 13 (containers in AWS: ECS, EKS and Fargate).
 - GKE cluster architecture: https://cloud.google.com/kubernetes-engine/docs/concepts/cluster-architecture
 - Regional clusters: https://cloud.google.com/kubernetes-engine/docs/concepts/regional-clusters
 - Autopilot overview: https://cloud.google.com/kubernetes-engine/docs/concepts/autopilot-overview

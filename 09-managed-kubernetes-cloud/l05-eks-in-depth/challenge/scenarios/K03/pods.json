@@ -1,0 +1,41 @@
+{
+  "_command": "kubectl get pods -A -o json | jq (trimmed to the pods on these nodes)",
+  "pods": [
+    {
+      "namespace": "finance",
+      "name": "reconcile-worker-00",
+      "node": "ip-10-0-2-60.ec2.internal",
+      "labels": {
+        "app": "reconcile-worker"
+      },
+      "ownerReplicas": 3,
+      "annotations": {
+        "karpenter.sh/do-not-disrupt": "true"
+      }
+    },
+    {
+      "namespace": "finance",
+      "name": "reconcile-worker-01",
+      "node": "ip-10-0-2-61.ec2.internal",
+      "labels": {
+        "app": "reconcile-worker"
+      },
+      "ownerReplicas": 3,
+      "annotations": {
+        "karpenter.sh/do-not-disrupt": "true"
+      }
+    },
+    {
+      "namespace": "finance",
+      "name": "reconcile-worker-02",
+      "node": "ip-10-0-2-62.ec2.internal",
+      "labels": {
+        "app": "reconcile-worker"
+      },
+      "ownerReplicas": 3,
+      "annotations": {
+        "karpenter.sh/do-not-disrupt": "true"
+      }
+    }
+  ]
+}

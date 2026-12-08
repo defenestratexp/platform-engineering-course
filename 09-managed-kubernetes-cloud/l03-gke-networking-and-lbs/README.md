@@ -378,6 +378,11 @@ and reachability offline, and dry-runs the objects against the k3d API server.
 
 ## Further reading
 
+- *Mastering Elastic Kubernetes Service on AWS*, 2nd ed. (Orr): ch 7 (networking in EKS),
+  ch 10 (private clusters and advanced networking), ch 18 (load balancing with the AWS Load
+  Balancer Controller).
+- *AWS for Solutions Architects*, 2nd ed.: ch 4 (VPCs, NAT, PrivateLink, Route 53, load
+  balancing at the edge).
 - GKE network isolation and control-plane endpoints (version-sensitive, as of 2026-12):
   https://cloud.google.com/kubernetes-engine/docs/concepts/network-isolation
 - Container-native load balancing:

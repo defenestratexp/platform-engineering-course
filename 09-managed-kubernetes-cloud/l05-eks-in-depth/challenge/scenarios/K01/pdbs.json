@@ -1,0 +1,4 @@
+{
+  "_command": "kubectl get pdb -A -o json | jq (trimmed)",
+  "pdbs": []
+}

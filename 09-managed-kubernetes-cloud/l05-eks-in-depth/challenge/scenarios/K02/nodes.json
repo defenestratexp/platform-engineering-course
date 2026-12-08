@@ -1,0 +1,86 @@
+{
+  "_command": "kubectl get nodes -L karpenter.sh/nodepool,karpenter.sh/capacity-type,node.kubernetes.io/instance-type  + requested CPU from kubectl describe",
+  "nodes": [
+    {
+      "name": "ip-10-0-1-30.ec2.internal",
+      "nodepool": "general",
+      "capacityType": "on-demand",
+      "instanceType": "m5.2xlarge",
+      "allocatableCpu": "7910m",
+      "requestedCpu": "1800m",
+      "age": "9d"
+    },
+    {
+      "name": "ip-10-0-1-31.ec2.internal",
+      "nodepool": "general",
+      "capacityType": "on-demand",
+      "instanceType": "m5.2xlarge",
+      "allocatableCpu": "7910m",
+      "requestedCpu": "1900m",
+      "age": "9d"
+    },
+    {
+      "name": "ip-10-0-1-32.ec2.internal",
+      "nodepool": "general",
+      "capacityType": "on-demand",
+      "instanceType": "m5.2xlarge",
+      "allocatableCpu": "7910m",
+      "requestedCpu": "2000m",
+      "age": "9d"
+    },
+    {
+      "name": "ip-10-0-1-33.ec2.internal",
+      "nodepool": "general",
+      "capacityType": "on-demand",
+      "instanceType": "m5.2xlarge",
+      "allocatableCpu": "7910m",
+      "requestedCpu": "2100m",
+      "age": "9d"
+    },
+    {
+      "name": "ip-10-0-1-34.ec2.internal",
+      "nodepool": "general",
+      "capacityType": "on-demand",
+      "instanceType": "m5.2xlarge",
+      "allocatableCpu": "7910m",
+      "requestedCpu": "2200m",
+      "age": "9d"
+    },
+    {
+      "name": "ip-10-0-1-35.ec2.internal",
+      "nodepool": "general",
+      "capacityType": "on-demand",
+      "instanceType": "m5.2xlarge",
+      "allocatableCpu": "7910m",
+      "requestedCpu": "2300m",
+      "age": "9d"
+    },
+    {
+      "name": "ip-10-0-1-36.ec2.internal",
+      "nodepool": "general",
+      "capacityType": "on-demand",
+      "instanceType": "m5.2xlarge",
+      "allocatableCpu": "7910m",
+      "requestedCpu": "2400m",
+      "age": "9d"
+    },
+    {
+      "name": "ip-10-0-1-37.ec2.internal",
+      "nodepool": "general",
+      "capacityType": "on-demand",
+      "instanceType": "m5.2xlarge",
+      "allocatableCpu": "7910m",
+      "requestedCpu": "2500m",
+      "age": "9d"
+    },
+    {
+      "name": "ip-10-0-1-38.ec2.internal",
+      "nodepool": "general",
+      "capacityType": "on-demand",
+      "instanceType": "m5.2xlarge",
+      "allocatableCpu": "7910m",
+      "requestedCpu": "2600m",
+      "age": "9d"
+    }
+  ]
+}

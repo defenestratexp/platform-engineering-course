@@ -1,0 +1,26 @@
+{
+  "_command": "aws eks list-access-entries --cluster-name nonprod-use1; then describe-access-entry and list-associated-access-policies for each",
+  "accessEntries": [
+    {
+      "accessEntry": {
+        "clusterName": "nonprod-use1",
+        "principalArn": "arn:aws:iam::111122223333:role/orders-dev",
+        "kubernetesGroups": [],
+        "accessEntryArn": "arn:aws:eks:us-east-1:111122223333:access-entry/nonprod-use1/role/111122223333/orders-dev/0ac9a1b2",
+        "username": "orders-dev",
+        "type": "STANDARD"
+      },
+      "associatedAccessPolicies": [
+        {
+          "policyArn": "arn:aws:eks::aws:cluster-access-policy/AmazonEKSEditPolicy",
+          "accessScope": {
+            "type": "namespace",
+            "namespaces": [
+              "orders"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

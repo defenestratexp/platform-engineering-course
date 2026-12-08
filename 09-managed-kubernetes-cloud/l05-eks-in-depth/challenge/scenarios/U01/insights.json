@@ -1,0 +1,48 @@
+{
+  "_command": "aws eks list-insights --cluster-name shop-prod-use1 --filter categories=UPGRADE_READINESS; describe-insight for each",
+  "insights": [
+    {
+      "id": "a1b2c3d4-0001-4e5f-8a9b-0c1d2e3f4a51",
+      "name": "Deprecated APIs removed in Kubernetes v1.32",
+      "category": "UPGRADE_READINESS",
+      "kubernetesVersion": "1.32",
+      "insightStatus": {
+        "status": "ERROR",
+        "reason": "Deprecated API usage detected within the last 30 days"
+      },
+      "deprecationDetails": [
+        {
+          "usage": "/apis/flowcontrol.apiserver.k8s.io/v1beta3/flowschemas",
+          "replacedWith": "/apis/flowcontrol.apiserver.k8s.io/v1/flowschemas",
+          "stopServingVersion": "1.32",
+          "clientStats": [
+            {
+              "userAgent": "helm/v3.11.2",
+              "numberOfRequestsLast30Days": 412
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1b2c3d4-0002-4e5f-8a9b-0c1d2e3f4a52",
+      "name": "Cluster health issues",
+      "category": "UPGRADE_READINESS",
+      "kubernetesVersion": "1.32",
+      "insightStatus": {
+        "status": "PASSING",
+        "reason": "No cluster health issues detected"
+      }
+    },
+    {
+      "id": "a1b2c3d4-0003-4e5f-8a9b-0c1d2e3f4a53",
+      "name": "Deprecated APIs removed in Kubernetes v1.33",
+      "category": "UPGRADE_READINESS",
+      "kubernetesVersion": "1.33",
+      "insightStatus": {
+        "status": "PASSING",
+        "reason": "No deprecated API usage detected"
+      }
+    }
+  ]
+}

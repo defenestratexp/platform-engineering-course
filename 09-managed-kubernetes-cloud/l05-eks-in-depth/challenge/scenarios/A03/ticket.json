@@ -1,0 +1,8 @@
+{
+  "id": "A03",
+  "title": "orders team can deploy to prod namespace but not to staging",
+  "ticket": "On the shared non-prod cluster the orders engineers can edit everything in 'orders' but get Forbidden in 'orders-staging': User \"orders-dev\" cannot create resource \"configmaps\" in API group \"\" in the namespace \"orders-staging\".",
+  "answer_keys": {
+    "code": "the cause, one of the access codes in README.md"
+  }
+}

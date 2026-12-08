@@ -1,0 +1,9 @@
+{
+  "id": "I03",
+  "title": "Prefix delegation on the jobs cluster: will six more nodes fit?",
+  "ticket": "The jobs cluster runs prefix delegation in a single subnet. describe-subnets says there are plenty of free addresses, so we want to add six nodes, about 20 pod IPs each. Do it?",
+  "answer_keys": {
+    "blocks": "/28 prefixes the six new nodes will hold in total",
+    "fits": "yes or no: can the subnet supply them"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "N03",
+  "title": "Legacy node group before the platform migration",
+  "ticket": "The old billing node group still runs on m4.large. Finance wants to pack more pods onto it instead of migrating. What's its ceiling today, and with prefix delegation?",
+  "answer_keys": {
+    "current": "max pods per node with the VPC CNI as it is configured now",
+    "prefix": "max pods per node if prefix delegation were turned on (and max-pods set to match), or the same number if these nodes can't use it"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "_command": "aws eks describe-nodegroup --cluster-name jobs-use1 --nodegroup-name jobs",
+  "nodegroup": {
+    "nodegroupName": "jobs",
+    "clusterName": "jobs-use1",
+    "version": "1.33",
+    "releaseVersion": "1.33.0-20261118",
+    "status": "ACTIVE",
+    "capacityType": "ON_DEMAND",
+    "instanceTypes": [
+      "m5.large"
+    ],
+    "amiType": "AL2023_x86_64_STANDARD",
+    "subnets": [
+      "subnet-0a11aa11aa11aa111"
+    ],
+    "scalingConfig": {
+      "minSize": 1,
+      "maxSize": 32,
+      "desiredSize": 8
+    },
+    "labels": {}
+  }
+}

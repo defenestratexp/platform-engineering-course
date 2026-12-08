@@ -1,0 +1,28 @@
+{
+  "_note": "How each DR strategy is built in this exercise. Fractions are of the workload's primary capacity.",
+  "provision_minutes": 30,
+  "restore_gb_per_minute": 40,
+  "strategies": {
+    "backup_restore": {
+      "standby_app_fraction": 0,    "standby_db_fraction": 0, "storage": "backup",
+      "rto": "provision_minutes + ceil(data_gb / restore_gb_per_minute)",
+      "rpo_minutes": 60,
+      "how": "hourly cross-region backup copies; nothing runs in the DR region until you restore"
+    },
+    "pilot_light": {
+      "standby_app_fraction": 0,    "standby_db_fraction": 1, "storage": "replica",
+      "rto_minutes": 45, "rpo_minutes": 1,
+      "how": "an asynchronous database replica runs in the DR region; app tier is created on failover"
+    },
+    "warm_standby": {
+      "standby_app_fraction": 0.25, "standby_db_fraction": 1, "storage": "replica",
+      "rto_minutes": 15, "rpo_minutes": 1,
+      "how": "replica plus a scaled-down app tier that serves health checks; scale up on failover"
+    },
+    "active_active": {
+      "standby_app_fraction": 1,    "standby_db_fraction": 1, "storage": "replica",
+      "rto_minutes": 1, "rpo_minutes": 0,
+      "how": "both regions serve traffic at full capacity; multi-region database with synchronous commit"
+    }
+  }
+}

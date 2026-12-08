@@ -1,0 +1,11 @@
+{
+  "_command": "kubectl get pdb -A -o json | jq (trimmed)",
+  "pdbs": [
+    {
+      "namespace": "shop",
+      "name": "storefront",
+      "maxUnavailable": 1,
+      "allowedDisruptions": 1
+    }
+  ]
+}

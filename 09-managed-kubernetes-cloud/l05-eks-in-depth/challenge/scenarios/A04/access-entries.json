@@ -1,0 +1,47 @@
+{
+  "_command": "aws eks list-access-entries --cluster-name shop-prod-use1; then describe-access-entry and list-associated-access-policies for each",
+  "accessEntries": [
+    {
+      "accessEntry": {
+        "clusterName": "shop-prod-use1",
+        "principalArn": "arn:aws:iam::111122223333:role/platform-admin",
+        "kubernetesGroups": [],
+        "accessEntryArn": "arn:aws:eks:us-east-1:111122223333:access-entry/shop-prod-use1/role/111122223333/platform-admin/0ac9a1b2",
+        "username": "arn:aws:iam::111122223333:role/platform-admin",
+        "type": "STANDARD"
+      },
+      "associatedAccessPolicies": [
+        {
+          "policyArn": "arn:aws:eks::aws:cluster-access-policy/AmazonEKSClusterAdminPolicy",
+          "accessScope": {
+            "type": "cluster"
+          }
+        }
+      ]
+    },
+    {
+      "accessEntry": {
+        "clusterName": "shop-prod-use1",
+        "principalArn": "arn:aws:iam::111122223333:role/platform-ci",
+        "kubernetesGroups": [
+          "platform-ci"
+        ],
+        "accessEntryArn": "arn:aws:eks:us-east-1:111122223333:access-entry/shop-prod-use1/role/111122223333/platform-ci/0ac9a1b2",
+        "username": "arn:aws:iam::111122223333:role/platform-ci",
+        "type": "STANDARD"
+      },
+      "associatedAccessPolicies": []
+    },
+    {
+      "accessEntry": {
+        "clusterName": "shop-prod-use1",
+        "principalArn": "arn:aws:iam::111122223333:role/eks-node-role",
+        "kubernetesGroups": [],
+        "accessEntryArn": "arn:aws:eks:us-east-1:111122223333:access-entry/x/role/111122223333/eks-node-role/0ac9a1b2",
+        "username": "arn:aws:iam::111122223333:role/eks-node-role",
+        "type": "EC2_LINUX"
+      },
+      "associatedAccessPolicies": []
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "_command": "aws eks describe-addon-versions --addon-name NAME (trimmed; this exercise's data, real lists differ)",
+  "addons": [
+    {
+      "addonName": "vpc-cni",
+      "addonVersions": [
+        {
+          "addonVersion": "v1.16.4-eksbuild.2",
+          "compatibilities": [
+            {
+              "clusterVersion": "1.28",
+              "defaultVersion": false
+            },
+            {
+              "clusterVersion": "1.29",
+              "defaultVersion": false
+            },
+            {
+              "clusterVersion": "1.30",
+              "defaultVersion": false
+            },
+            {
+              "clusterVersion": "1.31",
+              "defaultVersion": false
+            }
+          ]
+        },
+        {
+          "addonVersion": "v1.19.2-eksbuild.1",
+          "compatibilities": [
+            {
+              "clusterVersion": "1.29",
+              "defaultVersion": false
+            },
+            {
+              "clusterVersion": "1.30",
+              "defaultVersion": false
+            },
+            {
+              "clusterVersion": "1.31",
+              "defaultVersion": false
+            },
+            {
+              "clusterVersion": "1.32",
+              "defaultVersion": false
+            },
+            {
+              "clusterVersion": "1.33",
+              "defaultVersion": false
+            }
+          ]
+        },
+        {
+          "addonVersion": "v1.20.1-eksbuild.1",
+          "compatibilities": [
+            {
+              "clusterVersion": "1.30",
+              "defaultVersion": false
+            },
+            {
+              "clusterVersion": "1.31",
+              "defaultVersion": false
+            },
+            {
+              "clusterVersion": "1.32",
+              "defaultVersion": false
+            },
+            {
+              "clusterVersion": "1.33",
+              "defaultVersion": false
+            },
+            {
+              "clusterVersion": "1.34",
+              "defaultVersion": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "addonName": "coredns",
+      "addonVersions": [
+        {
+          "addonVersion": "v1.11.3-eksbuild.1",
+          "compatibilities": [
+            {
+              "clusterVersion": "1.29",
+              "defaultVersion": false
+            },
+            {
+              "clusterVersion": "1.30",
+              "defaultVersion": false
+            },
+            {
+              "clusterVersion": "1.31",
+              "defaultVersion": false
+            }
+          ]
+        },
+        {
+          "addonVersion": "v1.11.4-eksbuild.2",
+          "compatibilities": [
+            {
+              "clusterVersion": "1.31",
+              "defaultVersion": false
+            },
+            {
+              "clusterVersion": "1.32",
+              "defaultVersion": false
+            },
+            {
+              "clusterVersion": "1.33",
+              "defaultVersion": false
+            }
+          ]
+        },
+        {
+          "addonVersion": "v1.12.1-eksbuild.1",
+          "compatibilities": [
+            {
+              "clusterVersion": "1.32",
+              "defaultVersion": false
+            },
+            {
+              "clusterVersion": "1.33",
+              "defaultVersion": false
+            },
+            {
+              "clusterVersion": "1.34",
+              "defaultVersion": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "addonName": "kube-proxy",
+      "addonVersions": [
+        {
+          "addonVersion": "v1.31.3-eksbuild.2",
+          "compatibilities": [
+            {
+              "clusterVersion": "1.31",
+              "defaultVersion": false
+            },
+            {
+              "clusterVersion": "1.32",
+              "defaultVersion": false
+            }
+          ]
+        },
+        {
+          "addonVersion": "v1.32.0-eksbuild.2",
+          "compatibilities": [
+            {
+              "clusterVersion": "1.32",
+              "defaultVersion": false
+            },
+            {
+              "clusterVersion": "1.33",
+              "defaultVersion": false
+            }
+          ]
+        },
+        {
+          "addonVersion": "v1.33.0-eksbuild.2",
+          "compatibilities": [
+            {
+              "clusterVersion": "1.33",
+              "defaultVersion": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "addonName": "aws-ebs-csi-driver",
+      "addonVersions": [
+        {
+          "addonVersion": "v1.35.0-eksbuild.1",
+          "compatibilities": [
+            {
+              "clusterVersion": "1.28",
+              "defaultVersion": false
+            },
+            {
+              "clusterVersion": "1.29",
+              "defaultVersion": false
+            },
+            {
+              "clusterVersion": "1.30",
+              "defaultVersion": false
+            },
+            {
+              "clusterVersion": "1.31",
+              "defaultVersion": false
+            },
+            {
+              "clusterVersion": "1.32",
+              "defaultVersion": false
+            },
+            {
+              "clusterVersion": "1.33",
+              "defaultVersion": false
+            }
+          ]
+        },
+        {
+          "addonVersion": "v1.41.0-eksbuild.1",
+          "compatibilities": [
+            {
+              "clusterVersion": "1.30",
+              "defaultVersion": false
+            },
+            {
+              "clusterVersion": "1.31",
+              "defaultVersion": false
+            },
+            {
+              "clusterVersion": "1.32",
+              "defaultVersion": false
+            },
+            {
+              "clusterVersion": "1.33",
+              "defaultVersion": false
+            },
+            {
+              "clusterVersion": "1.34",
+              "defaultVersion": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

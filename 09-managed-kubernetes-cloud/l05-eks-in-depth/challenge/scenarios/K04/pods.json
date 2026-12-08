@@ -1,0 +1,23 @@
+{
+  "_command": "kubectl get pods -A -o json | jq (trimmed to the pods on these nodes)",
+  "pods": [
+    {
+      "namespace": "search",
+      "name": "query-router-0",
+      "node": "ip-10-0-1-71.ec2.internal",
+      "labels": {
+        "app": "query-router"
+      },
+      "ownerReplicas": 2
+    },
+    {
+      "namespace": "search",
+      "name": "query-router-1",
+      "node": "ip-10-0-1-72.ec2.internal",
+      "labels": {
+        "app": "query-router"
+      },
+      "ownerReplicas": 2
+    }
+  ]
+}

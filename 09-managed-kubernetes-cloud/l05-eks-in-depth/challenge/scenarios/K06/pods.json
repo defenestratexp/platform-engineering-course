@@ -1,0 +1,36 @@
+{
+  "_command": "kubectl get pods -A -o json | jq (trimmed to the pods on these nodes)",
+  "pods": [
+    {
+      "namespace": "jobs",
+      "name": "etl-loader-29010-a1",
+      "node": "ip-10-0-3-20.ec2.internal",
+      "labels": {
+        "app": "etl-loader"
+      },
+      "tolerations": [
+        "batch"
+      ]
+    },
+    {
+      "namespace": "jobs",
+      "name": "report-agg-29010-b2",
+      "node": "ip-10-0-3-21.ec2.internal",
+      "labels": {
+        "app": "report-agg"
+      },
+      "tolerations": [
+        "batch"
+      ]
+    },
+    {
+      "namespace": "shop",
+      "name": "storefront-6d5c-m3",
+      "node": "ip-10-0-1-90.ec2.internal",
+      "labels": {
+        "app": "storefront"
+      },
+      "ownerReplicas": 6
+    }
+  ]
+}

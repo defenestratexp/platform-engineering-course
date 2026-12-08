@@ -1,0 +1,10 @@
+{
+  "id": "I02",
+  "title": "Search node group scale-out after the warm-pool tuning",
+  "ticket": "After last quarter's IP incident we tuned the CNI's warm pool on the search cluster (see aws-node.json). Now we want to go from 9 to 21 nodes, evenly over the three AZs, about 14 pod IPs per new node. Does it fit this time?",
+  "answer_keys": {
+    "per_node": "subnet addresses each NEW node will hold once its pods are running",
+    "subnet": "ID of the subnet with the largest shortfall, or none",
+    "short": "that subnet's shortfall in addresses (0 if none)"
+  }
+}

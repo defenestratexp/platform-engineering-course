@@ -1,0 +1,17 @@
+# kubectl -n kube-system get configmap aws-auth -o yaml (as an admin)
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: aws-auth
+  namespace: kube-system
+data:
+  mapRoles: |
+    - rolearn: arn:aws:iam::111122223333:role/eks-node-role
+      username: system:node:{{EC2PrivateDNSName}}
+      groups:
+        - system:bootstrappers
+        - system:nodes
+    - rolearn: arn:aws:iam::111122223333:role/orders-deployer
+      username: orders-deployer
+      groups:
+        - orders-deployers

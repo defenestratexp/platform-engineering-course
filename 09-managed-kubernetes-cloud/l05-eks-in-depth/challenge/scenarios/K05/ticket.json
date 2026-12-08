@@ -1,0 +1,9 @@
+{
+  "id": "K05",
+  "title": "ledger-writer interrupted twice this week",
+  "ticket": "ledger-writer (one replica, holds a write lease, 4-minute recovery) was killed twice by 'Spot interruption' events. It must never run on Spot. Batch is supposed to be Spot-only and is.",
+  "answer_keys": {
+    "pool": "the NodePool at fault (or whose nodes are affected)",
+    "code": "the cause, one of the Karpenter codes in README.md"
+  }
+}

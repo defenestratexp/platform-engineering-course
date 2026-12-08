@@ -1,0 +1,31 @@
+{
+  "_note": "Fictional prices in USD for this exercise only. Real prices differ by provider, region and date.",
+  "hours_per_month": 730,
+  "days_per_month": 30,
+  "vcpu_hour": {
+    "na-east": 0.040, "na-west": 0.044, "na-central": 0.038,
+    "eu-west": 0.050, "eu-north": 0.046, "eu-central": 0.048,
+    "ap-south": 0.036
+  },
+  "backup_storage_gb_month": {
+    "na-east": 0.020, "na-west": 0.022, "na-central": 0.019,
+    "eu-west": 0.023, "eu-north": 0.024, "eu-central": 0.025,
+    "ap-south": 0.018
+  },
+  "replica_storage_gb_month": {
+    "na-east": 0.100, "na-west": 0.110, "na-central": 0.095,
+    "eu-west": 0.120, "eu-north": 0.115, "eu-central": 0.105,
+    "ap-south": 0.090
+  },
+  "inter_region_transfer_gb": {
+    "_note": "charged per GB leaving the PRIMARY region",
+    "na-east": 0.02, "na-west": 0.02, "na-central": 0.02,
+    "eu-west": 0.02, "eu-north": 0.02, "eu-central": 0.02,
+    "ap-south": 0.09
+  },
+  "network": {
+    "peering":          {"per_gb": 0.01, "max_mesh_links": 10},
+    "transit_hub":      {"attachment_hour": 0.05, "per_gb": 0.02},
+    "private_endpoint": {"endpoint_hour": 0.01, "per_gb": 0.01}
+  }
+}

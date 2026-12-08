@@ -1,0 +1,8 @@
+{
+  "id": "A01",
+  "title": "New SRE role can't reach the orders cluster",
+  "ticket": "We created access entries for the SRE role on orders-use1 last week (Terraform applied cleanly). The SREs still get: error: You must be logged in to the server (Unauthorized).",
+  "answer_keys": {
+    "code": "the cause, one of the access codes in README.md"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "N01",
+  "title": "Sizing a new node group for the internal tools cluster",
+  "ticket": "We're adding a node group for small internal services, about 30 pods per node. Before we pick the instance type: what is the pod ceiling on these nodes today, and what would it be with prefix delegation?",
+  "answer_keys": {
+    "current": "max pods per node with the VPC CNI as it is configured now",
+    "prefix": "max pods per node if prefix delegation were turned on (and max-pods set to match), or the same number if these nodes can't use it"
+  }
+}

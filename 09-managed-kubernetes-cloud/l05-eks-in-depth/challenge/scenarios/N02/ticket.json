@@ -1,0 +1,9 @@
+{
+  "id": "N02",
+  "title": "Pod density on the analytics node group",
+  "ticket": "Analytics nodes run pods from the 100.64.0.0/16 secondary range (custom networking). We want to know their pod ceiling now and with prefix delegation before we buy Savings Plans for them.",
+  "answer_keys": {
+    "current": "max pods per node with the VPC CNI as it is configured now",
+    "prefix": "max pods per node if prefix delegation were turned on (and max-pods set to match), or the same number if these nodes can't use it"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "id": "A04",
+  "title": "on-call can't get into the prod cluster during an incident",
+  "ticket": "Paged at 03:10 for shop-prod-use1. kubectl get pods says: error: You must be logged in to the server (Unauthorized). The admin access entry is right there in Terraform. Fix access, fast.",
+  "answer_keys": {
+    "code": "the cause, one of the access codes in README.md"
+  }
+}

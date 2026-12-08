@@ -1,0 +1,71 @@
+{
+  "_command": "aws ec2 describe-instance-types --instance-types t3.large m4.large m5.large m5.xlarge c5.xlarge m5.8xlarge --query 'InstanceTypes[].{InstanceType:InstanceType,VCpuInfo:VCpuInfo,NetworkInfo:NetworkInfo,Hypervisor:Hypervisor}'  (trimmed)",
+  "InstanceTypes": [
+    {
+      "InstanceType": "t3.large",
+      "Hypervisor": "nitro",
+      "VCpuInfo": {
+        "DefaultVCpus": 2
+      },
+      "NetworkInfo": {
+        "MaximumNetworkInterfaces": 3,
+        "Ipv4AddressesPerInterface": 12
+      }
+    },
+    {
+      "InstanceType": "m4.large",
+      "Hypervisor": "xen",
+      "VCpuInfo": {
+        "DefaultVCpus": 2
+      },
+      "NetworkInfo": {
+        "MaximumNetworkInterfaces": 2,
+        "Ipv4AddressesPerInterface": 10
+      }
+    },
+    {
+      "InstanceType": "m5.large",
+      "Hypervisor": "nitro",
+      "VCpuInfo": {
+        "DefaultVCpus": 2
+      },
+      "NetworkInfo": {
+        "MaximumNetworkInterfaces": 3,
+        "Ipv4AddressesPerInterface": 10
+      }
+    },
+    {
+      "InstanceType": "m5.xlarge",
+      "Hypervisor": "nitro",
+      "VCpuInfo": {
+        "DefaultVCpus": 4
+      },
+      "NetworkInfo": {
+        "MaximumNetworkInterfaces": 4,
+        "Ipv4AddressesPerInterface": 15
+      }
+    },
+    {
+      "InstanceType": "c5.xlarge",
+      "Hypervisor": "nitro",
+      "VCpuInfo": {
+        "DefaultVCpus": 4
+      },
+      "NetworkInfo": {
+        "MaximumNetworkInterfaces": 4,
+        "Ipv4AddressesPerInterface": 15
+      }
+    },
+    {
+      "InstanceType": "m5.8xlarge",
+      "Hypervisor": "nitro",
+      "VCpuInfo": {
+        "DefaultVCpus": 32
+      },
+      "NetworkInfo": {
+        "MaximumNetworkInterfaces": 8,
+        "Ipv4AddressesPerInterface": 30
+      }
+    }
+  ]
+}

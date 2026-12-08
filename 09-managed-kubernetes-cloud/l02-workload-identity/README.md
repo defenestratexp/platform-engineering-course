@@ -435,6 +435,9 @@ labs build the same kind of break on a real GKE or EKS cluster.
 
 ## Further reading
 
+- *Mastering Elastic Kubernetes Service on AWS*, 2nd ed. (Orr): ch 17 (IAM for applications:
+  IRSA and Pod Identity).
+- *AWS for Solutions Architects*, 2nd ed.: ch 8 (IAM roles, STS and policy evaluation).
 - Workload Identity Federation for GKE (concepts, metadata server, limitations):
   https://cloud.google.com/kubernetes-engine/docs/concepts/workload-identity
 - Authenticate to Google Cloud APIs from GKE workloads (both options, step by step):

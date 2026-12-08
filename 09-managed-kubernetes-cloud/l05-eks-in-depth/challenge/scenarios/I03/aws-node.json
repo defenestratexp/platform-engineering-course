@@ -1,0 +1,46 @@
+{
+  "_command": "kubectl -n kube-system get daemonset aws-node -o json | jq '.spec.template.spec.containers[] | select(.name==\"aws-node\") | {image, env}'",
+  "image": "602401143452.dkr.ecr.us-east-1.amazonaws.com/amazon-k8s-cni:v1.20.1-eksbuild.1",
+  "env": [
+    {
+      "name": "ADDITIONAL_ENI_TAGS",
+      "value": "{}"
+    },
+    {
+      "name": "AWS_VPC_CNI_NODE_PORT_SUPPORT",
+      "value": "true"
+    },
+    {
+      "name": "AWS_VPC_K8S_CNI_CUSTOM_NETWORK_CFG",
+      "value": "false"
+    },
+    {
+      "name": "AWS_VPC_K8S_CNI_EXTERNALSNAT",
+      "value": "false"
+    },
+    {
+      "name": "CLUSTER_NAME",
+      "value": "jobs-use1"
+    },
+    {
+      "name": "ENABLE_NETWORK_POLICY",
+      "value": "false"
+    },
+    {
+      "name": "ENABLE_POD_ENI",
+      "value": "false"
+    },
+    {
+      "name": "ENABLE_PREFIX_DELEGATION",
+      "value": "true"
+    },
+    {
+      "name": "WARM_ENI_TARGET",
+      "value": "1"
+    },
+    {
+      "name": "WARM_PREFIX_TARGET",
+      "value": "1"
+    }
+  ]
+}

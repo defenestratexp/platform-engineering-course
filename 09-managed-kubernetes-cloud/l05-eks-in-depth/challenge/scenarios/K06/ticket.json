@@ -1,0 +1,9 @@
+{
+  "id": "K06",
+  "title": "Batch compute bill tripled in November",
+  "ticket": "Nothing changed in the jobs themselves. Batch is meant to run on Spot (every job is idempotent and checkpoints every minute). A GitOps PR in late October 'tidied up' the NodePools.",
+  "answer_keys": {
+    "pool": "the NodePool at fault (or whose nodes are affected)",
+    "code": "the cause, one of the Karpenter codes in README.md"
+  }
+}

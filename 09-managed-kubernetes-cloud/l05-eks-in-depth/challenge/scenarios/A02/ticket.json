@@ -1,0 +1,8 @@
+{
+  "id": "A02",
+  "title": "payments CI can't deploy after the access-entry migration",
+  "ticket": "Since we moved payments-use1 from aws-auth to access entries, the deploy job fails with: Error from server (Forbidden): deployments.apps \"payments-api\" is forbidden: User \"arn:aws:sts::111122223333:assumed-role/payments-ci/gh-run-88123\" cannot patch resource \"deployments\" in API group \"apps\" in the namespace \"payments\"",
+  "answer_keys": {
+    "code": "the cause, one of the access codes in README.md"
+  }
+}

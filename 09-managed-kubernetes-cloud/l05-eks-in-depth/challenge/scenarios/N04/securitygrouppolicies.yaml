@@ -1,0 +1,27 @@
+# kubectl get securitygrouppolicies -A -o yaml (trimmed)
+---
+apiVersion: vpcresources.k8s.aws/v1beta1
+kind: SecurityGroupPolicy
+metadata:
+  name: payments-api
+  namespace: payments
+spec:
+  podSelector:
+    matchLabels:
+      app: payments-api
+  securityGroups:
+    groupIds:
+      - sg-0aa1bb2cc3dd4ee51
+---
+apiVersion: vpcresources.k8s.aws/v1beta1
+kind: SecurityGroupPolicy
+metadata:
+  name: ledger-sync
+  namespace: payments
+spec:
+  podSelector:
+    matchLabels:
+      app: ledger-sync
+  securityGroups:
+    groupIds:
+      - sg-0aa1bb2cc3dd4ee52

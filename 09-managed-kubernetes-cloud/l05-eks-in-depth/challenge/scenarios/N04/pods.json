@@ -1,0 +1,112 @@
+{
+  "_command": "kubectl get pods -A -o wide --field-selector status.phase=Running (trimmed to the payments nodes, before the scale-up)",
+  "nodes": [
+    "ip-10-0-1-21.ec2.internal",
+    "ip-10-0-2-37.ec2.internal"
+  ],
+  "pods": [
+    {
+      "namespace": "payments",
+      "name": "ledger-sync-7d9f8c6b5-a1x2",
+      "labels": {
+        "app": "ledger-sync"
+      },
+      "node": "ip-10-0-1-21.ec2.internal",
+      "status": "Running"
+    },
+    {
+      "namespace": "payments",
+      "name": "ledger-sync-7d9f8c6b5-b3y4",
+      "labels": {
+        "app": "ledger-sync"
+      },
+      "node": "ip-10-0-1-21.ec2.internal",
+      "status": "Running"
+    },
+    {
+      "namespace": "payments",
+      "name": "ledger-sync-7d9f8c6b5-c5z6",
+      "labels": {
+        "app": "ledger-sync"
+      },
+      "node": "ip-10-0-1-21.ec2.internal",
+      "status": "Running"
+    },
+    {
+      "namespace": "payments",
+      "name": "ledger-sync-7d9f8c6b5-d7w8",
+      "labels": {
+        "app": "ledger-sync"
+      },
+      "node": "ip-10-0-1-21.ec2.internal",
+      "status": "Running"
+    },
+    {
+      "namespace": "kube-system",
+      "name": "aws-node-k2l3",
+      "labels": {
+        "k8s-app": "aws-node"
+      },
+      "node": "ip-10-0-1-21.ec2.internal",
+      "status": "Running",
+      "hostNetwork": true
+    },
+    {
+      "namespace": "kube-system",
+      "name": "aws-node-m4n5",
+      "labels": {
+        "k8s-app": "aws-node"
+      },
+      "node": "ip-10-0-2-37.ec2.internal",
+      "status": "Running",
+      "hostNetwork": true
+    },
+    {
+      "namespace": "kube-system",
+      "name": "kube-proxy-p6q7",
+      "labels": {
+        "k8s-app": "kube-proxy"
+      },
+      "node": "ip-10-0-1-21.ec2.internal",
+      "status": "Running",
+      "hostNetwork": true
+    },
+    {
+      "namespace": "kube-system",
+      "name": "kube-proxy-r8s9",
+      "labels": {
+        "k8s-app": "kube-proxy"
+      },
+      "node": "ip-10-0-2-37.ec2.internal",
+      "status": "Running",
+      "hostNetwork": true
+    },
+    {
+      "namespace": "payments",
+      "name": "payments-worker-5c4b3a2-t1u2",
+      "labels": {
+        "app": "payments-worker"
+      },
+      "node": "ip-10-0-1-21.ec2.internal",
+      "status": "Running"
+    },
+    {
+      "namespace": "payments",
+      "name": "payments-worker-5c4b3a2-v3w4",
+      "labels": {
+        "app": "payments-worker"
+      },
+      "node": "ip-10-0-2-37.ec2.internal",
+      "status": "Running"
+    },
+    {
+      "namespace": "payments",
+      "name": "payments-worker-5c4b3a2-x5y6",
+      "labels": {
+        "app": "payments-worker"
+      },
+      "node": "ip-10-0-2-37.ec2.internal",
+      "status": "Running"
+    }
+  ]
+}

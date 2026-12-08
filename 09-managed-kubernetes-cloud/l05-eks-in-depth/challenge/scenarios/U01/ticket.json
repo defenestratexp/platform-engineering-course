@@ -1,0 +1,7 @@
+{
+  "id": "U01",
+  "title": "Get shop-prod-use1 out of extended support",
+  "ticket": "shop-prod-use1 is on 1.31, in extended support since last year, at six times the control-plane price. Plan the in-place upgrade to 1.33 for the change board: every step, in order. Team policy (stricter than upstream): a node group may be at most 2 minor versions behind the control plane at any moment.",
+  "target": "1.33",
+  "maxNodeSkew": 2
+}

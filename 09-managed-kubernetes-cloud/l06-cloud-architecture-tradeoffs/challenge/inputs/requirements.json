@@ -1,0 +1,50 @@
+{
+  "_note": "Signed-off requirements per workload. rto/rpo are maximums, in minutes.",
+  "workloads": [
+    {
+      "name": "checkout",
+      "primary_region": "na-east", "residency": ["US"],
+      "rto_minutes": 20, "rpo_minutes": 5,
+      "peak_rps": 4000, "rps_per_vcpu": 50, "db_vcpu": 16,
+      "data_gb": 400, "change_gb_per_day": 20, "dr_budget_month": 1200,
+      "network": {"vpcs": 3, "needs_transitive": false, "overlapping_cidrs": false,
+                  "one_way_service": false, "azs": 3, "gb_month": 3000}
+    },
+    {
+      "name": "reports",
+      "primary_region": "na-west", "residency": ["US"],
+      "rto_minutes": 1440, "rpo_minutes": 1440,
+      "peak_rps": 200, "rps_per_vcpu": 20, "db_vcpu": 4,
+      "data_gb": 2000, "change_gb_per_day": 50, "dr_budget_month": 300,
+      "network": {"vpcs": 6, "needs_transitive": false, "overlapping_cidrs": false,
+                  "one_way_service": false, "azs": 3, "gb_month": 1000}
+    },
+    {
+      "name": "eu-profile",
+      "primary_region": "eu-west", "residency": ["EU"],
+      "rto_minutes": 60, "rpo_minutes": 5,
+      "peak_rps": 1500, "rps_per_vcpu": 30, "db_vcpu": 8,
+      "data_gb": 300, "change_gb_per_day": 10, "dr_budget_month": 500,
+      "network": {"vpcs": 4, "needs_transitive": true, "overlapping_cidrs": false,
+                  "one_way_service": false, "azs": 3, "gb_month": 500}
+    },
+    {
+      "name": "ledger",
+      "primary_region": "na-east", "residency": ["US"],
+      "rto_minutes": 5, "rpo_minutes": 0,
+      "peak_rps": 3000, "rps_per_vcpu": 60, "db_vcpu": 32,
+      "data_gb": 1000, "change_gb_per_day": 100, "dr_budget_month": 2000,
+      "network": {"vpcs": 3, "needs_transitive": false, "overlapping_cidrs": true,
+                  "one_way_service": true, "azs": 3, "gb_month": 2000}
+    },
+    {
+      "name": "search",
+      "primary_region": "na-central", "residency": ["US"],
+      "rto_minutes": 180, "rpo_minutes": 1440,
+      "peak_rps": 800, "rps_per_vcpu": 40, "db_vcpu": 6,
+      "data_gb": 8000, "change_gb_per_day": 200, "dr_budget_month": 1100,
+      "network": {"vpcs": 2, "needs_transitive": false, "overlapping_cidrs": false,
+                  "one_way_service": false, "azs": 3, "gb_month": 800}
+    }
+  ]
+}

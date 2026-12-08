@@ -1,0 +1,8 @@
+{
+  "_command": "./subnet-blocks.py subnet-0a11aa11aa11aa111  (the platform team's script: walks the subnet's ENI addresses and prefixes and counts free, aligned /28 blocks)",
+  "subnet": "subnet-0a11aa11aa11aa111",
+  "cidr": "10.16.0.0/23",
+  "freeAddresses": 236,
+  "freeAligned28Blocks": 11,
+  "note": "free addresses are scattered: most /28 blocks contain at least one address used by a node, an ENI or a load balancer"
+}

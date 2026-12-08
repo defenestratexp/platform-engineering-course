@@ -1,0 +1,29 @@
+{
+  "_command": "aws eks describe-addon --cluster-name shop-prod-use1 --addon-name NAME, for each installed add-on",
+  "addons": [
+    {
+      "addonName": "vpc-cni",
+      "clusterName": "shop-prod-use1",
+      "addonVersion": "v1.16.4-eksbuild.2",
+      "status": "ACTIVE"
+    },
+    {
+      "addonName": "coredns",
+      "clusterName": "shop-prod-use1",
+      "addonVersion": "v1.11.3-eksbuild.1",
+      "status": "ACTIVE"
+    },
+    {
+      "addonName": "kube-proxy",
+      "clusterName": "shop-prod-use1",
+      "addonVersion": "v1.31.3-eksbuild.2",
+      "status": "ACTIVE"
+    },
+    {
+      "addonName": "aws-ebs-csi-driver",
+      "clusterName": "shop-prod-use1",
+      "addonVersion": "v1.35.0-eksbuild.1",
+      "status": "ACTIVE"
+    }
+  ]
+}

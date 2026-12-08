@@ -1,0 +1,9 @@
+{
+  "id": "K03",
+  "title": "Three general nodes at 10% won't go",
+  "ticket": "Most of general consolidates overnight, except three nodes that stay at about 10%. The only pods on them are the nightly reconciliation workers and DaemonSets.",
+  "answer_keys": {
+    "pool": "the NodePool at fault (or whose nodes are affected)",
+    "code": "the cause, one of the Karpenter codes in README.md"
+  }
+}

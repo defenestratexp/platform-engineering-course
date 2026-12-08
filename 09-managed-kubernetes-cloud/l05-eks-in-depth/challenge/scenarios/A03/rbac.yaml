@@ -1,0 +1,5 @@
+# kubectl get rolebindings -n orders-staging -o yaml (trimmed)
+# No RoleBindings in orders-staging reference user orders-dev or any of its groups.
+apiVersion: v1
+kind: List
+items: []

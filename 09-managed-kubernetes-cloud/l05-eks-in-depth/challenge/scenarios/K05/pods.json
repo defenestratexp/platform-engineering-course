@@ -1,0 +1,34 @@
+{
+  "_command": "kubectl get pods -A -o json | jq (trimmed to the pods on these nodes)",
+  "pods": [
+    {
+      "namespace": "finance",
+      "name": "ledger-writer-0",
+      "node": "ip-10-0-1-80.ec2.internal",
+      "labels": {
+        "app": "ledger-writer"
+      },
+      "ownerReplicas": 1
+    },
+    {
+      "namespace": "shop",
+      "name": "storefront-6d5c-z1",
+      "node": "ip-10-0-1-81.ec2.internal",
+      "labels": {
+        "app": "storefront"
+      },
+      "ownerReplicas": 6
+    },
+    {
+      "namespace": "jobs",
+      "name": "etl-loader-28901-k2",
+      "node": "ip-10-0-3-12.ec2.internal",
+      "labels": {
+        "app": "etl-loader"
+      },
+      "tolerations": [
+        "batch"
+      ]
+    }
+  ]
+}

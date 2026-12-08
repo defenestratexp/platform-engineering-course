@@ -1,0 +1,6 @@
+{
+  "_command": "aws sts get-caller-identity  (from the engineer's shell)",
+  "UserId": "AROAEXAMPLEID0012:jdoe",
+  "Account": "111122223333",
+  "Arn": "arn:aws:sts::111122223333:assumed-role/platform-sre/jdoe"
+}

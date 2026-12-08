@@ -1,0 +1,9 @@
+{
+  "id": "N05",
+  "title": "Bin-packing the checkout node group",
+  "ticket": "To save money we set max-pods to 110 in the node group's launch template so the scheduler packs more pods per node. Next week 30 more pods (no hostNetwork) land on the two checkout nodes, which the scheduler will happily accept. How many of them will end up stuck in ContainerCreating, and what should max-pods be on these nodes in this CNI mode?",
+  "answer_keys": {
+    "stuck": "new pods that will sit in ContainerCreating",
+    "maxpods": "the max-pods value that matches what the VPC CNI can actually serve on these nodes"
+  }
+}

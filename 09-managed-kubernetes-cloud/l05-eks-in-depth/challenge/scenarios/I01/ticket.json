@@ -1,0 +1,10 @@
+{
+  "id": "I01",
+  "title": "Black Friday scale-out for the storefront node group",
+  "ticket": "We'll raise the storefront node group's desired size from 6 to 18 the night before, spread evenly over the three AZs. Each new node will run about 14 pods that need a pod IP (host-network DaemonSets not counted); existing nodes don't change. Will the subnets hold it?",
+  "answer_keys": {
+    "per_node": "subnet addresses each NEW node will hold once its pods are running",
+    "subnet": "ID of the subnet with the largest shortfall, or none",
+    "short": "that subnet's shortfall in addresses (0 if none)"
+  }
+}

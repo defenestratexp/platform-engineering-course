@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# l05 teardown: everything the learner made lives in work/.
+set -uo pipefail
+DRILL_DIR="$(cd "$(dirname "$0")" && pwd)"
+rm -rf "$DRILL_DIR/work"
+echo "work/ removed."

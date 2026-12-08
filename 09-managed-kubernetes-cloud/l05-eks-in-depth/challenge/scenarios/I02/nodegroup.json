@@ -1,0 +1,26 @@
+{
+  "_command": "aws eks describe-nodegroup --cluster-name search-use1 --nodegroup-name search",
+  "nodegroup": {
+    "nodegroupName": "search",
+    "clusterName": "search-use1",
+    "version": "1.33",
+    "releaseVersion": "1.33.0-20261118",
+    "status": "ACTIVE",
+    "capacityType": "ON_DEMAND",
+    "instanceTypes": [
+      "m5.large"
+    ],
+    "amiType": "AL2023_x86_64_STANDARD",
+    "subnets": [
+      "subnet-0a11aa11aa11aa111",
+      "subnet-0b22bb22bb22bb222",
+      "subnet-0c33cc33cc33cc333"
+    ],
+    "scalingConfig": {
+      "minSize": 1,
+      "maxSize": 36,
+      "desiredSize": 9
+    },
+    "labels": {}
+  }
+}

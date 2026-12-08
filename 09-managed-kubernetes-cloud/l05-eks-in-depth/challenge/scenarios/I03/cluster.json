@@ -1,0 +1,31 @@
+{
+  "_command": "aws eks describe-cluster --name jobs-use1",
+  "cluster": {
+    "name": "jobs-use1",
+    "arn": "arn:aws:eks:us-east-1:111122223333:cluster/jobs-use1",
+    "version": "1.33",
+    "platformVersion": "eks.9",
+    "status": "ACTIVE",
+    "endpoint": "https://EXAMPLE0123456789ABCDEF.gr7.us-east-1.eks.amazonaws.com",
+    "resourcesVpcConfig": {
+      "vpcId": "vpc-0a1b2c3d4e5f60789",
+      "subnetIds": [
+        "subnet-0a11aa11aa11aa111"
+      ],
+      "clusterSecurityGroupId": "sg-0c1a2b3c4d5e6f701",
+      "endpointPublicAccess": false,
+      "endpointPrivateAccess": true
+    },
+    "kubernetesNetworkConfig": {
+      "serviceIpv4Cidr": "172.20.0.0/16",
+      "ipFamily": "ipv4"
+    },
+    "accessConfig": {
+      "bootstrapClusterCreatorAdminPermissions": false,
+      "authenticationMode": "API"
+    },
+    "upgradePolicy": {
+      "supportType": "STANDARD"
+    }
+  }
+}

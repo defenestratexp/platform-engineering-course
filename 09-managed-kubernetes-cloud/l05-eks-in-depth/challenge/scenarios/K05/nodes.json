@@ -1,0 +1,32 @@
+{
+  "_command": "kubectl get nodes -L karpenter.sh/nodepool,karpenter.sh/capacity-type,node.kubernetes.io/instance-type  + requested CPU from kubectl describe",
+  "nodes": [
+    {
+      "name": "ip-10-0-1-80.ec2.internal",
+      "nodepool": "general",
+      "capacityType": "spot",
+      "instanceType": "m5.xlarge",
+      "allocatableCpu": "3920m",
+      "requestedCpu": "3100m",
+      "age": "9d"
+    },
+    {
+      "name": "ip-10-0-1-81.ec2.internal",
+      "nodepool": "general",
+      "capacityType": "on-demand",
+      "instanceType": "m5.2xlarge",
+      "allocatableCpu": "7910m",
+      "requestedCpu": "6000m",
+      "age": "9d"
+    },
+    {
+      "name": "ip-10-0-3-12.ec2.internal",
+      "nodepool": "batch",
+      "capacityType": "spot",
+      "instanceType": "c5.4xlarge",
+      "allocatableCpu": "15900m",
+      "requestedCpu": "9000m",
+      "age": "9d"
+    }
+  ]
+}

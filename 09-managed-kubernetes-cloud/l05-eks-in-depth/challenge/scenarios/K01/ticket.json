@@ -1,0 +1,9 @@
+{
+  "id": "K01",
+  "title": "Batch nodes sit at 15% for days",
+  "ticket": "The batch NodePool's nodes are mostly idle between job waves but never go away. General consolidates fine. Cost report attached: batch is 40% of compute spend.",
+  "answer_keys": {
+    "pool": "the NodePool at fault (or whose nodes are affected)",
+    "code": "the cause, one of the Karpenter codes in README.md"
+  }
+}

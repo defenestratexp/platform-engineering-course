@@ -1,0 +1,8 @@
+{
+  "id": "N04",
+  "title": "payments-api rollout stuck Pending",
+  "ticket": "We gave payments-api its own security group (SecurityGroupPolicy below) so the database can allow just these pods, then scaled it to 30 replicas. The node group is pinned at two nodes until the change freeze ends. How many payments-api pods will stay Pending?",
+  "answer_keys": {
+    "pending": "payments-api pods that stay Pending"
+  }
+}

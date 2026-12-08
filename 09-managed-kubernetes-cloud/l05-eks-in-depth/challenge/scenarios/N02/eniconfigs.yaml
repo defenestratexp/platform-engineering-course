@@ -1,0 +1,28 @@
+# kubectl get eniconfigs -o yaml (trimmed)
+---
+apiVersion: crd.k8s.amazonaws.com/v1alpha1
+kind: ENIConfig
+metadata:
+  name: us-east-1a
+spec:
+  subnet: subnet-0d44dd44dd44dd444
+  securityGroups:
+    - sg-0c1a2b3c4d5e6f701
+---
+apiVersion: crd.k8s.amazonaws.com/v1alpha1
+kind: ENIConfig
+metadata:
+  name: us-east-1b
+spec:
+  subnet: subnet-0e55ee55ee55ee555
+  securityGroups:
+    - sg-0c1a2b3c4d5e6f701
+---
+apiVersion: crd.k8s.amazonaws.com/v1alpha1
+kind: ENIConfig
+metadata:
+  name: us-east-1c
+spec:
+  subnet: subnet-0f66ff66ff66ff666
+  securityGroups:
+    - sg-0c1a2b3c4d5e6f701
