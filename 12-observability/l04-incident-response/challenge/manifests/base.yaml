@@ -1,0 +1,114 @@
+# The shop as it ran before the release: pricing (one replica, in-memory price cache)
+# and orders v1 (two replicas) in front of it.
+apiVersion: v1
+kind: LimitRange
+metadata:
+  name: guardrails
+  namespace: m12-l04
+spec:
+  limits:
+    - type: Container
+      max:
+        memory: 128Mi
+        cpu: "1"
+      default:
+        memory: 64Mi
+        cpu: 200m
+      defaultRequest:
+        memory: 32Mi
+        cpu: 20m
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: pricing
+  namespace: m12-l04
+spec:
+  selector: {app: pricing}
+  ports:
+    - {name: http, port: 8080, targetPort: http}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: pricing
+  namespace: m12-l04
+  annotations:
+    kubernetes.io/change-cause: "release 2026.11.30-2: pricing service, 16 MB cache"
+spec:
+  replicas: 1
+  strategy:
+    type: Recreate
+  selector:
+    matchLabels: {app: pricing}
+  template:
+    metadata:
+      labels: {app: pricing}
+    spec:
+      containers:
+        - name: pricing
+          image: python:3.12-alpine
+          command: ["python", "-u", "/app/pricing.py"]
+          env:
+            - {name: CACHE_MB, value: "16"}
+          ports:
+            - {name: http, containerPort: 8080}
+          readinessProbe:
+            httpGet: {path: /healthz, port: http}
+            periodSeconds: 3
+          resources:
+            requests: {memory: 32Mi, cpu: 20m}
+            limits: {memory: 64Mi}
+          volumeMounts:
+            - {name: app, mountPath: /app}
+      volumes:
+        - name: app
+          configMap: {name: pricing-app}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: orders
+  namespace: m12-l04
+spec:
+  selector: {app: orders}
+  ports:
+    - {name: http, port: 80, targetPort: http}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: orders
+  namespace: m12-l04
+  annotations:
+    kubernetes.io/change-cause: "release 2026.11.30-2: orders v1"
+spec:
+  replicas: 2
+  selector:
+    matchLabels: {app: orders}
+  template:
+    metadata:
+      labels: {app: orders}
+    spec:
+      containers:
+        - name: orders
+          image: python:3.12-alpine
+          command: ["python", "-u", "/app/orders.py"]
+          env:
+            - {name: PRICING_URL, value: "http://pricing:8080"}
+          ports:
+            - {name: http, containerPort: 8080}
+          readinessProbe:
+            httpGet: {path: /healthz, port: http}
+            periodSeconds: 3
+          resources:
+            requests: {memory: 32Mi, cpu: 20m}
+            limits: {memory: 64Mi}
+          volumeMounts:
+            - {name: app, mountPath: /app}
+      volumes:
+        - name: app
+          configMap:
+            name: orders-v1
+            items:
+              - {key: orders.py, path: orders.py}

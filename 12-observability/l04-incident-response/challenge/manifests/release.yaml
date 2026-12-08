@@ -1,0 +1,77 @@
+# Release 2026.12.07-1
+#   orders v2: adds sales tax to every order (product wants this live today)
+#   pricing:   larger price cache, to cut p99 latency
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: pricing
+  namespace: m12-l04
+  annotations:
+    kubernetes.io/change-cause: "release 2026.12.07-1: larger price cache"
+spec:
+  replicas: 1
+  strategy:
+    type: Recreate
+  selector:
+    matchLabels: {app: pricing}
+  template:
+    metadata:
+      labels: {app: pricing}
+    spec:
+      containers:
+        - name: pricing
+          image: python:3.12-alpine
+          command: ["python", "-u", "/app/pricing.py"]
+          env:
+            - {name: CACHE_MB, value: "160"}
+          ports:
+            - {name: http, containerPort: 8080}
+          readinessProbe:
+            httpGet: {path: /healthz, port: http}
+            periodSeconds: 3
+          resources:
+            requests: {memory: 32Mi, cpu: 20m}
+            limits: {memory: 64Mi}
+          volumeMounts:
+            - {name: app, mountPath: /app}
+      volumes:
+        - name: app
+          configMap: {name: pricing-app}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: orders
+  namespace: m12-l04
+  annotations:
+    kubernetes.io/change-cause: "release 2026.12.07-1: orders v2 (sales tax)"
+spec:
+  replicas: 2
+  selector:
+    matchLabels: {app: orders}
+  template:
+    metadata:
+      labels: {app: orders}
+    spec:
+      containers:
+        - name: orders
+          image: python:3.12-alpine
+          command: ["python", "-u", "/app/orders.py"]
+          env:
+            - {name: PRICING_URL, value: "http://pricing:8081"}
+          ports:
+            - {name: http, containerPort: 8080}
+          readinessProbe:
+            httpGet: {path: /healthz, port: http}
+            periodSeconds: 3
+          resources:
+            requests: {memory: 32Mi, cpu: 20m}
+            limits: {memory: 64Mi}
+          volumeMounts:
+            - {name: app, mountPath: /app}
+      volumes:
+        - name: app
+          configMap:
+            name: orders-v2
+            items:
+              - {key: orders.py, path: orders.py}

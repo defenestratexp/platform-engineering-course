@@ -1,0 +1,25 @@
+# Your unit tests for slo-rules.yml. Run:  promtool test rules tests.yml
+#
+# Alert tests: query the ALERTS series that rule evaluation writes, for example
+#   ALERTS{alertname="X", alertstate="firing"}       (alertstate is "pending" during `for`)
+# and project the labels you care about with count by (...). An alert_rule_test block
+# also works, but it compares every label and annotation exactly.
+#
+# A 3-day window needs 3 days of data: '0+1000x4320' is 4321 one-minute samples. Long
+# series make tests slow (tens of seconds); that is normal.
+rule_files:
+  - slo-rules.yml
+evaluation_interval: 1m
+tests:
+  - name: a quiet hour
+    interval: 1m
+    input_series:
+      - series: 'http_requests_total{job="shop",service="checkout",instance="a",code="200"}'
+        values: '0+2000x90'
+      - series: 'http_requests_total{job="shop",service="checkout",instance="a",code="500"}'
+        values: '0+0.2x90'
+    promql_expr_test:
+      - expr: count by (severity) (ALERTS{alertname="CheckoutErrorBudgetBurn"})
+        eval_time: 1h
+        exp_samples: []
+  # TODO: a fast burn that pages, a blip that doesn't, a slow burn that opens a ticket.

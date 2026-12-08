@@ -1,0 +1,16 @@
+# Recording rules for the l01 challenge. The contract is in ../README.md.
+# Check the syntax with:   promtool check rules rules.yml
+# Run your tests with:     promtool test rules tests.yml
+groups:
+  - name: l01-recording-rules
+    rules:
+      # Worked example: requests per second per service, over a 5-minute window.
+      - record: service:http_requests:rate5m
+        expr: sum by (service) (rate(http_requests_total[5m]))
+
+      # TODO: service:http_requests_errors:ratio_rate5m
+      # TODO: service:http_request_duration_seconds:p99_5m
+      # TODO: service:http_requests_slow:ratio_rate5m
+      # TODO: service:http_requests_errors:increase1h
+      # TODO: instance:node_cpu_utilisation:ratio_rate5m
+      # TODO: instance:node_load1_per_cpu:ratio

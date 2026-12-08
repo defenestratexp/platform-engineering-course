@@ -1,0 +1,75 @@
+# Your unit tests for rules.yml. Run:  promtool test rules tests.yml
+#
+# input_series use promtool's expanding notation: 'a+bxN' is a, a+b, a+2b ... (N+1 values),
+# one value per `interval`. So '0+120x80' is a counter growing by 120 every minute
+# (2 per second) for 80 minutes.
+#
+# verify.sh grades your rules with its OWN series and expected values, not these. Work out
+# the expected answers below by hand first, then let promtool tell you if you were right.
+rule_files:
+  - rules.yml
+evaluation_interval: 1m
+tests:
+  - interval: 1m
+    input_series:
+      # Two services. "web" runs on two instances; "auth" on one.
+      - series: 'http_requests_total{job="shop",service="web",instance="x",code="200"}'
+        values: '0+120x80'
+      - series: 'http_requests_total{job="shop",service="web",instance="y",code="200"}'
+        values: '0+120x80'
+      - series: 'http_requests_total{job="shop",service="web",instance="y",code="502"}'
+        values: '0+6x80'
+      - series: 'http_requests_total{job="shop",service="auth",instance="x",code="200"}'
+        values: '0+60x80'
+      - series: 'http_requests_total{job="shop",service="auth",instance="x",code="401"}'
+        values: '0+6x80'
+      # A latency histogram (cumulative buckets: each le counts everything at or below it).
+      - series: 'http_request_duration_seconds_bucket{job="shop",service="web",instance="x",le="0.05"}'
+        values: '0+60x80'
+      - series: 'http_request_duration_seconds_bucket{job="shop",service="web",instance="x",le="0.1"}'
+        values: '0+100x80'
+      - series: 'http_request_duration_seconds_bucket{job="shop",service="web",instance="x",le="0.25"}'
+        values: '0+118x80'
+      - series: 'http_request_duration_seconds_bucket{job="shop",service="web",instance="x",le="0.5"}'
+        values: '0+120x80'
+      - series: 'http_request_duration_seconds_bucket{job="shop",service="web",instance="x",le="1"}'
+        values: '0+120x80'
+      - series: 'http_request_duration_seconds_bucket{job="shop",service="web",instance="x",le="+Inf"}'
+        values: '0+120x80'
+      - series: 'http_request_duration_seconds_count{job="shop",service="web",instance="x"}'
+        values: '0+120x80'
+      - series: 'http_request_duration_seconds_bucket{job="shop",service="web",instance="y",le="0.05"}'
+        values: '0+20x80'
+      - series: 'http_request_duration_seconds_bucket{job="shop",service="web",instance="y",le="0.1"}'
+        values: '0+50x80'
+      - series: 'http_request_duration_seconds_bucket{job="shop",service="web",instance="y",le="0.25"}'
+        values: '0+90x80'
+      - series: 'http_request_duration_seconds_bucket{job="shop",service="web",instance="y",le="0.5"}'
+        values: '0+110x80'
+      - series: 'http_request_duration_seconds_bucket{job="shop",service="web",instance="y",le="1"}'
+        values: '0+124x80'
+      - series: 'http_request_duration_seconds_bucket{job="shop",service="web",instance="y",le="+Inf"}'
+        values: '0+126x80'
+      - series: 'http_request_duration_seconds_count{job="shop",service="web",instance="y"}'
+        values: '0+126x80'
+      # One node with two CPUs.
+      - series: 'node_cpu_seconds_total{job="node",instance="n1",cpu="0",mode="idle"}'
+        values: '0+45x80'
+      - series: 'node_cpu_seconds_total{job="node",instance="n1",cpu="0",mode="user"}'
+        values: '0+15x80'
+      - series: 'node_cpu_seconds_total{job="node",instance="n1",cpu="1",mode="idle"}'
+        values: '0+15x80'
+      - series: 'node_cpu_seconds_total{job="node",instance="n1",cpu="1",mode="user"}'
+        values: '0+45x80'
+      - series: 'node_load1{job="node",instance="n1"}'
+        values: '2.5+0x80'
+    promql_expr_test:
+      # Worked example. web: (120 + 120 + 6) per minute = 4.1/s; auth: 66 per minute = 1.1/s.
+      - expr: service:http_requests:rate5m
+        eval_time: 70m
+        exp_samples:
+          - labels: 'service:http_requests:rate5m{service="web"}'
+            value: 4.1
+          - labels: 'service:http_requests:rate5m{service="auth"}'
+            value: 1.1
+      # TODO: one test per rule. Work the expected value out on paper first.

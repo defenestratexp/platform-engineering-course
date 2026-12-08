@@ -1,0 +1,28 @@
+# Alertmanager configuration. The routing contract is in ../README.md.
+#   amtool check-config alertmanager.yml
+#   amtool config routes test --config.file=alertmanager.yml severity=page team=checkout
+#
+# The receivers are already defined; the webhook URLs are placeholders. Don't rename them.
+global:
+  resolve_timeout: 5m
+
+route:
+  receiver: slack-platform
+  # TODO: group_by, timings, child routes.
+
+# TODO: inhibit_rules
+
+receivers:
+  - name: slack-platform
+    webhook_configs: [{url: 'http://alert-sink.example.com/slack-platform'}]
+  - name: slack-checkout
+    webhook_configs: [{url: 'http://alert-sink.example.com/slack-checkout'}]
+  - name: pager-checkout
+    webhook_configs: [{url: 'http://alert-sink.example.com/pager-checkout'}]
+  - name: pager-platform
+    webhook_configs: [{url: 'http://alert-sink.example.com/pager-platform'}]
+  - name: tickets
+    webhook_configs: [{url: 'http://alert-sink.example.com/tickets'}]
+  - name: deadmans-switch
+    webhook_configs: [{url: 'http://alert-sink.example.com/deadmans-switch'}]
+  - name: blackhole   # no configs: alerts routed here are dropped

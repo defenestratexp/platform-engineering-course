@@ -178,6 +178,13 @@ Metrics, logs, traces, Prometheus and alerting, SLOs, incident response and post
 *(Domingus & Arundel; Cade)*
 **Drills** ([12-observability/drills](12-observability/README.md#drills)): *d1*, *d2*, *d3*
 
+| # | Lesson | Status |
+|---|---|---|
+| l01 | [Metrics and Prometheus: what to measure, how it is collected, how to ask it questions](12-observability/l01-metrics-and-prometheus/) | ✅ |
+| l02 | [Alerting and SLOs: page on what users feel, and only when it matters](12-observability/l02-alerting-and-slos/) | ✅ |
+| l03 | [Logs and traces: following one request through many services](12-observability/l03-logs-and-traces/) | ✅ |
+| l04 | [Incident response: stop the bleeding, then fix it, then learn from it](12-observability/l04-incident-response/) | ✅ |
+
 ## 13 Extending Kubernetes with Go
 client-go, informers and work queues, CRDs, controllers and operators. *(Hausenblas &
 Schimanski)*

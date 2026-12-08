@@ -1,0 +1,19 @@
+# SLO recording and alerting rules for checkout. The contract is in ../README.md.
+#   promtool check rules slo-rules.yml
+#   promtool test rules tests.yml
+groups:
+  - name: checkout-slo-sli
+    rules:
+      # Worked example: the error ratio of every service over the last 5 minutes.
+      # You will want the same thing over the other windows the burn-rate table uses.
+      - record: service:http_requests_errors:ratio_rate5m
+        expr: |
+          sum by (service) (rate(http_requests_total{code=~"5.."}[5m]))
+          /
+          sum by (service) (rate(http_requests_total[5m]))
+
+  - name: checkout-slo-alerts
+    rules: []
+      # TODO: CheckoutErrorBudgetBurn, severity "page"   (fast burn: two window pairs)
+      # TODO: CheckoutErrorBudgetBurn, severity "ticket" (slow burn: two window pairs)
+      # TODO: Watchdog (always firing)
