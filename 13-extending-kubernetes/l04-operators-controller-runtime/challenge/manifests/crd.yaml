@@ -1,0 +1,82 @@
+# TenantNamespace for l04, in its own API group so it never collides with your l03 CRD.
+# Installed by setup.sh; don't edit it (verify.sh re-applies this copy). It checks the
+# shape of the object but, on purpose, not whether quota.cpu and quota.memory are valid
+# quantities: real controllers meet objects that predate a validation rule, or that came
+# in through an older API version, and must refuse them gracefully. Yours will.
+apiVersion: apiextensions.k8s.io/v1
+kind: CustomResourceDefinition
+metadata:
+  name: tenantnamespaces.l04.course.example.dev
+  labels:
+    course: platform-engineering
+spec:
+  group: l04.course.example.dev
+  scope: Cluster
+  names:
+    kind: TenantNamespace
+    listKind: TenantNamespaceList
+    plural: tenantnamespaces
+    singular: tenantnamespace
+    shortNames: [tns4]
+  versions:
+  - name: v1alpha1
+    served: true
+    storage: true
+    subresources:
+      status: {}
+    additionalPrinterColumns:
+    - name: Team
+      type: string
+      jsonPath: .spec.team
+    - name: Ready
+      type: string
+      jsonPath: .status.conditions[?(@.type=="Ready")].status
+    - name: Reason
+      type: string
+      jsonPath: .status.conditions[?(@.type=="Ready")].reason
+    - name: Age
+      type: date
+      jsonPath: .metadata.creationTimestamp
+    schema:
+      openAPIV3Schema:
+        type: object
+        required: [spec]
+        x-kubernetes-validations:
+        - rule: self.metadata.name.startsWith('m13-l04-')
+          message: name must start with m13-l04- (it becomes the namespace name)
+        properties:
+          spec:
+            type: object
+            required: [team]
+            properties:
+              team:
+                type: string
+                minLength: 2
+                maxLength: 30
+                pattern: '^[a-z][a-z0-9-]*[a-z0-9]$'
+              quota:
+                type: object
+                default: {}
+                properties:
+                  cpu: {type: string, default: "1", maxLength: 16}
+                  memory: {type: string, default: 1Gi, maxLength: 16}
+                  pods: {type: integer, format: int32, default: 10, minimum: 0, maximum: 500}
+          status:
+            type: object
+            properties:
+              observedGeneration: {type: integer, format: int64}
+              namespace: {type: string}
+              conditions:
+                type: array
+                x-kubernetes-list-type: map
+                x-kubernetes-list-map-keys: [type]
+                items:
+                  type: object
+                  required: [type, status, reason, lastTransitionTime]
+                  properties:
+                    type: {type: string, maxLength: 316}
+                    status: {type: string, enum: ["True", "False", "Unknown"]}
+                    reason: {type: string, maxLength: 1024}
+                    message: {type: string, maxLength: 32768}
+                    observedGeneration: {type: integer, format: int64, minimum: 0}
+                    lastTransitionTime: {type: string, format: date-time}

@@ -191,6 +191,13 @@ Metrics, logs, traces, Prometheus and alerting, SLOs, incident response and post
 client-go, informers and work queues, CRDs, controllers and operators. *(Hausenblas &
 Schimanski)*
 
+| # | Lesson | Status |
+|---|---|---|
+| l01 | [API machinery: groups, versions, kinds, resources, and the rules every client follows](13-extending-kubernetes/l01-api-machinery/) | ✅ |
+| l02 | [client-go: informers, work queues and the controller loop](13-extending-kubernetes/l02-client-go-informers/) | ✅ |
+| l03 | [CustomResourceDefinitions: designing and validating a platform API](13-extending-kubernetes/l03-crds-and-validation/) | ✅ |
+| l04 | [Operators with controller-runtime](13-extending-kubernetes/l04-operators-controller-runtime/) | ✅ |
+
 ## 14 Services in Go
 REST APIs, gRPC, microservice patterns, event-driven design, serverless.
 *(Espino; Babal; Shuiskov; Stack; Labouardy)* · ported: the Snippetbox build track

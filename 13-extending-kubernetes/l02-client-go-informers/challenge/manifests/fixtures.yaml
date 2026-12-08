@@ -1,0 +1,68 @@
+# The starting world for l02. The Pods these Deployments ask for stay Pending on purpose
+# (the nodeSelector matches no node): the controller only reads the Deployments' specs,
+# so nothing needs to run or pull an image.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: web
+  labels:
+    inventory.course.example.dev/track: "true"
+spec:
+  replicas: 2
+  selector:
+    matchLabels: {app: web}
+  template:
+    metadata:
+      labels: {app: web}
+    spec:
+      nodeSelector: {course.example.dev/never: "true"}
+      containers:
+      - name: web
+        image: registry.example.com/web:1.4
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: api
+  labels:
+    inventory.course.example.dev/track: "true"
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: api}
+  template:
+    metadata:
+      labels: {app: api}
+    spec:
+      nodeSelector: {course.example.dev/never: "true"}
+      containers:
+      - name: api
+        image: registry.example.com/api:2.0
+      - name: log-agent
+        image: registry.example.com/log-agent:0.9
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: batch
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: batch}
+  template:
+    metadata:
+      labels: {app: batch}
+    spec:
+      nodeSelector: {course.example.dev/never: "true"}
+      containers:
+      - name: batch
+        image: registry.example.com/batch:5
+---
+# Left over from the old cron script that used to write this by hand: stale, and missing
+# the managed-by label. The controller takes it over.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: inventory
+data:
+  old-service: "1 registry.example.com/old:0.1"

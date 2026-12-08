@@ -1,0 +1,25 @@
+# TenantNamespace: the platform's self-service API for a tenant's namespace.
+# This first draft installs, but it accepts anything: every field is free-form and
+# nothing is checked, defaulted or protected. Make it meet the contract in ../README.md.
+apiVersion: apiextensions.k8s.io/v1
+kind: CustomResourceDefinition
+metadata:
+  name: tenantnamespaces.l03.course.example.dev
+  labels:
+    course: platform-engineering
+spec:
+  group: l03.course.example.dev
+  scope: Cluster
+  names:
+    kind: TenantNamespace
+    listKind: TenantNamespaceList
+    plural: tenantnamespaces
+    singular: tenantnamespace
+  versions:
+  - name: v1alpha1
+    served: true
+    storage: true
+    schema:
+      openAPIV3Schema:
+        type: object
+        x-kubernetes-preserve-unknown-fields: true
