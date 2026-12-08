@@ -1,0 +1,5 @@
+[
+  {"service": "checkout", "version": "v2.14.0", "at": "2026-11-18T14:02:00Z", "by": "ci", "change": "shrink db pool to 10"},
+  {"service": "checkout", "version": "v2.13.2", "at": "2026-11-11T10:15:00Z", "by": "ci", "change": "coupon fixes"},
+  {"service": "payments", "version": "v5.1.0", "at": "2026-11-17T09:00:00Z", "by": "ci", "change": "retry tuning"}
+]

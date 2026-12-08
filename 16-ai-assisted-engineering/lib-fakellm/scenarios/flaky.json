@@ -1,0 +1,5 @@
+[
+  {"status": 429, "headers": {"Retry-After": "2"}, "error": {"type": "rate_limited", "message": "rate limit exceeded, slow down"}},
+  {"status": 503, "error": {"type": "overloaded", "message": "the model is overloaded, try again"}},
+  {"reply": {"message": {"role": "assistant", "content": "Third time lucky."}, "finish_reason": "stop"}}
+]

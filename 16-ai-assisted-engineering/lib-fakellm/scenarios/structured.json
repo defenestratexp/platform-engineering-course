@@ -1,0 +1,4 @@
+[
+  {"reply": {"message": {"role": "assistant", "content": "Sure! Here is the JSON:\n```json\n{\"service\": \"checkout\", \"severity\": \"high\"}\n```"}, "finish_reason": "stop"}},
+  {"reply": {"message": {"role": "assistant", "content": "{\"service\": \"checkout\", \"severity\": \"sev2\", \"summary\": \"5xx after deploy\"}"}, "finish_reason": "stop"}}
+]

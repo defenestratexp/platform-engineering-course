@@ -254,6 +254,13 @@ Internal developer platforms, golden paths, platform as a product, anti-patterns
 Building agents and tools in Go, agentic coding workflows, guardrails for AI in platform work.
 *(Blackwell; Patil & Patil; Crocker; Isberg)*
 
+| # | Lesson | Status |
+|---|---|---|
+| l01 | [LLM fundamentals for engineers: tokens, sampling, tool calls and failure modes](16-ai-assisted-engineering/l01-llm-fundamentals-for-engineers/) | ✅ |
+| l02 | [Building an agent loop: tools, budgets, context, traces and evals](16-ai-assisted-engineering/l02-building-an-agent-loop/) | ✅ |
+| l03 | [MCP and tool servers: publishing platform tools to every agent](16-ai-assisted-engineering/l03-mcp-and-tool-servers/) | ✅ |
+| l04 | [Guardrails and safe agentic workflows](16-ai-assisted-engineering/l04-guardrails-and-safe-agentic-workflows/) | ✅ |
+
 ## 17 Interview and review
 Kubernetes interview drills, anti-pattern reviews, capstones. *(Vedmich & Dovnar)*
 **Drills** ([17-interview-review/drills](17-interview-review/README.md#drills)): *e1*, *e2*, *e3*, system-design (sd01-sd13)

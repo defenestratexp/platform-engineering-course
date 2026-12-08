@@ -1,0 +1,289 @@
+2026-11-18T13:50:00Z INFO checkout request_id=58522765 route=/cart/checkout status=200 latency_ms=70
+2026-11-18T13:50:07Z INFO checkout request_id=74489023 route=/cart/checkout status=200 latency_ms=58
+2026-11-18T13:50:14Z INFO checkout request_id=65962434 route=/cart/checkout status=200 latency_ms=54
+2026-11-18T13:50:21Z INFO checkout request_id=69963012 route=/cart/checkout status=200 latency_ms=40
+2026-11-18T13:50:28Z INFO checkout request_id=64964270 route=/cart/checkout status=200 latency_ms=82
+2026-11-18T13:50:35Z INFO checkout request_id=44742981 route=/cart/checkout status=200 latency_ms=55
+2026-11-18T13:50:42Z INFO checkout request_id=95227710 route=/cart/checkout status=200 latency_ms=54
+2026-11-18T13:50:49Z INFO checkout request_id=11359407 route=/cart/checkout status=200 latency_ms=58
+2026-11-18T13:50:56Z INFO checkout request_id=50539619 route=/cart/checkout status=200 latency_ms=61
+2026-11-18T13:51:00Z INFO checkout request_id=99484981 route=/cart/checkout status=200 latency_ms=49
+2026-11-18T13:51:07Z INFO checkout request_id=90813559 route=/cart/checkout status=200 latency_ms=59
+2026-11-18T13:51:14Z INFO checkout request_id=12977183 route=/cart/checkout status=200 latency_ms=90
+2026-11-18T13:51:21Z INFO checkout request_id=39574966 route=/cart/checkout status=200 latency_ms=78
+2026-11-18T13:51:28Z INFO checkout request_id=44025000 route=/cart/checkout status=200 latency_ms=41
+2026-11-18T13:51:35Z INFO checkout request_id=30664137 route=/cart/checkout status=200 latency_ms=78
+2026-11-18T13:51:42Z INFO checkout request_id=99579457 route=/cart/checkout status=200 latency_ms=80
+2026-11-18T13:51:49Z INFO checkout request_id=13673452 route=/cart/checkout status=200 latency_ms=69
+2026-11-18T13:51:56Z INFO checkout request_id=71309091 route=/cart/checkout status=200 latency_ms=78
+2026-11-18T13:52:00Z INFO checkout request_id=94120793 route=/cart/checkout status=200 latency_ms=85
+2026-11-18T13:52:07Z INFO checkout request_id=49758733 route=/cart/checkout status=200 latency_ms=54
+2026-11-18T13:52:14Z INFO checkout request_id=51579335 route=/cart/checkout status=200 latency_ms=63
+2026-11-18T13:52:21Z INFO checkout request_id=44659721 route=/cart/checkout status=200 latency_ms=66
+2026-11-18T13:52:28Z INFO checkout request_id=21534730 route=/cart/checkout status=200 latency_ms=62
+2026-11-18T13:52:35Z INFO checkout request_id=76342856 route=/cart/checkout status=200 latency_ms=67
+2026-11-18T13:52:42Z INFO checkout request_id=79356101 route=/cart/checkout status=200 latency_ms=81
+2026-11-18T13:52:49Z INFO checkout request_id=33121118 route=/cart/checkout status=200 latency_ms=76
+2026-11-18T13:52:56Z INFO checkout request_id=49328746 route=/cart/checkout status=200 latency_ms=77
+2026-11-18T13:53:00Z INFO checkout request_id=15906466 route=/cart/checkout status=200 latency_ms=58
+2026-11-18T13:53:07Z INFO checkout request_id=21221286 route=/cart/checkout status=200 latency_ms=90
+2026-11-18T13:53:14Z INFO checkout request_id=10829699 route=/cart/checkout status=200 latency_ms=73
+2026-11-18T13:53:21Z INFO checkout request_id=60072348 route=/cart/checkout status=200 latency_ms=55
+2026-11-18T13:53:28Z INFO checkout request_id=75751453 route=/cart/checkout status=200 latency_ms=49
+2026-11-18T13:53:35Z INFO checkout request_id=51456395 route=/cart/checkout status=200 latency_ms=59
+2026-11-18T13:53:42Z INFO checkout request_id=52467550 route=/cart/checkout status=200 latency_ms=69
+2026-11-18T13:53:49Z INFO checkout request_id=70880833 route=/cart/checkout status=200 latency_ms=44
+2026-11-18T13:53:56Z INFO checkout request_id=32046076 route=/cart/checkout status=200 latency_ms=84
+2026-11-18T13:54:00Z INFO checkout request_id=74727015 route=/cart/checkout status=200 latency_ms=86
+2026-11-18T13:54:07Z INFO checkout request_id=11753927 route=/cart/checkout status=200 latency_ms=68
+2026-11-18T13:54:14Z INFO checkout request_id=75972298 route=/cart/checkout status=200 latency_ms=40
+2026-11-18T13:54:21Z INFO checkout request_id=73763919 route=/cart/checkout status=200 latency_ms=84
+2026-11-18T13:54:28Z INFO checkout request_id=26500728 route=/cart/checkout status=200 latency_ms=69
+2026-11-18T13:54:35Z INFO checkout request_id=92279133 route=/cart/checkout status=200 latency_ms=45
+2026-11-18T13:54:42Z INFO checkout request_id=77005838 route=/cart/checkout status=200 latency_ms=81
+2026-11-18T13:54:49Z INFO checkout request_id=13054026 route=/cart/checkout status=200 latency_ms=49
+2026-11-18T13:54:56Z INFO checkout request_id=41173619 route=/cart/checkout status=200 latency_ms=65
+2026-11-18T13:55:00Z INFO checkout request_id=59559751 route=/cart/checkout status=200 latency_ms=42
+2026-11-18T13:55:07Z INFO checkout request_id=82372821 route=/cart/checkout status=200 latency_ms=42
+2026-11-18T13:55:14Z INFO checkout request_id=98498644 route=/cart/checkout status=200 latency_ms=81
+2026-11-18T13:55:21Z INFO checkout request_id=63688558 route=/cart/checkout status=200 latency_ms=78
+2026-11-18T13:55:28Z INFO checkout request_id=52865727 route=/cart/checkout status=200 latency_ms=70
+2026-11-18T13:55:35Z INFO checkout request_id=78601689 route=/cart/checkout status=200 latency_ms=82
+2026-11-18T13:55:42Z INFO checkout request_id=97966726 route=/cart/checkout status=200 latency_ms=44
+2026-11-18T13:55:49Z INFO checkout request_id=40576280 route=/cart/checkout status=200 latency_ms=60
+2026-11-18T13:55:56Z INFO checkout request_id=23543148 route=/cart/checkout status=200 latency_ms=85
+2026-11-18T13:56:00Z INFO checkout request_id=22499408 route=/cart/checkout status=200 latency_ms=74
+2026-11-18T13:56:07Z INFO checkout request_id=26309446 route=/cart/checkout status=200 latency_ms=55
+2026-11-18T13:56:14Z INFO checkout request_id=11226607 route=/cart/checkout status=200 latency_ms=65
+2026-11-18T13:56:21Z INFO checkout request_id=93964064 route=/cart/checkout status=200 latency_ms=42
+2026-11-18T13:56:28Z INFO checkout request_id=25247187 route=/cart/checkout status=200 latency_ms=87
+2026-11-18T13:56:35Z INFO checkout request_id=16472137 route=/cart/checkout status=200 latency_ms=88
+2026-11-18T13:56:42Z INFO checkout request_id=62705186 route=/cart/checkout status=200 latency_ms=49
+2026-11-18T13:56:49Z INFO checkout request_id=95678154 route=/cart/checkout status=200 latency_ms=84
+2026-11-18T13:56:56Z INFO checkout request_id=44289331 route=/cart/checkout status=200 latency_ms=55
+2026-11-18T13:57:00Z INFO checkout request_id=33910454 route=/cart/checkout status=200 latency_ms=77
+2026-11-18T13:57:07Z INFO checkout request_id=11495183 route=/cart/checkout status=200 latency_ms=55
+2026-11-18T13:57:14Z INFO checkout request_id=80518438 route=/cart/checkout status=200 latency_ms=55
+2026-11-18T13:57:21Z INFO checkout request_id=25581674 route=/cart/checkout status=200 latency_ms=46
+2026-11-18T13:57:28Z INFO checkout request_id=96020541 route=/cart/checkout status=200 latency_ms=49
+2026-11-18T13:57:35Z INFO checkout request_id=45916567 route=/cart/checkout status=200 latency_ms=64
+2026-11-18T13:57:42Z INFO checkout request_id=64625554 route=/cart/checkout status=200 latency_ms=42
+2026-11-18T13:57:49Z INFO checkout request_id=64356192 route=/cart/checkout status=200 latency_ms=69
+2026-11-18T13:57:56Z INFO checkout request_id=72599603 route=/cart/checkout status=200 latency_ms=69
+2026-11-18T13:58:00Z INFO checkout request_id=44880033 route=/cart/checkout status=200 latency_ms=42
+2026-11-18T13:58:07Z INFO checkout request_id=17933217 route=/cart/checkout status=200 latency_ms=41
+2026-11-18T13:58:14Z INFO checkout request_id=36602285 route=/cart/checkout status=200 latency_ms=67
+2026-11-18T13:58:21Z INFO checkout request_id=99545015 route=/cart/checkout status=200 latency_ms=56
+2026-11-18T13:58:28Z INFO checkout request_id=77490637 route=/cart/checkout status=200 latency_ms=64
+2026-11-18T13:58:35Z INFO checkout request_id=23863480 route=/cart/checkout status=200 latency_ms=53
+2026-11-18T13:58:42Z INFO checkout request_id=25259189 route=/cart/checkout status=200 latency_ms=66
+2026-11-18T13:58:49Z INFO checkout request_id=94899633 route=/cart/checkout status=200 latency_ms=46
+2026-11-18T13:58:56Z INFO checkout request_id=48086175 route=/cart/checkout status=200 latency_ms=47
+2026-11-18T13:59:00Z INFO checkout request_id=71173241 route=/cart/checkout status=200 latency_ms=67
+2026-11-18T13:59:07Z INFO checkout request_id=28950299 route=/cart/checkout status=200 latency_ms=65
+2026-11-18T13:59:14Z INFO checkout request_id=41881938 route=/cart/checkout status=200 latency_ms=48
+2026-11-18T13:59:21Z INFO checkout request_id=27613697 route=/cart/checkout status=200 latency_ms=65
+2026-11-18T13:59:28Z INFO checkout request_id=68095457 route=/cart/checkout status=200 latency_ms=72
+2026-11-18T13:59:35Z INFO checkout request_id=40182318 route=/cart/checkout status=200 latency_ms=65
+2026-11-18T13:59:42Z INFO checkout request_id=34776734 route=/cart/checkout status=200 latency_ms=63
+2026-11-18T13:59:49Z INFO checkout request_id=99581155 route=/cart/checkout status=200 latency_ms=71
+2026-11-18T13:59:56Z INFO checkout request_id=33373382 route=/cart/checkout status=200 latency_ms=66
+2026-11-18T14:00:00Z INFO checkout request_id=38012210 route=/cart/checkout status=200 latency_ms=82
+2026-11-18T14:00:07Z INFO checkout request_id=67256082 route=/cart/checkout status=200 latency_ms=41
+2026-11-18T14:00:14Z INFO checkout request_id=75527478 route=/cart/checkout status=200 latency_ms=59
+2026-11-18T14:00:21Z INFO checkout request_id=86834830 route=/cart/checkout status=200 latency_ms=58
+2026-11-18T14:00:28Z INFO checkout request_id=26610309 route=/cart/checkout status=200 latency_ms=44
+2026-11-18T14:00:35Z INFO checkout request_id=50932073 route=/cart/checkout status=200 latency_ms=87
+2026-11-18T14:00:42Z INFO checkout request_id=76972535 route=/cart/checkout status=200 latency_ms=55
+2026-11-18T14:00:49Z INFO checkout request_id=81721199 route=/cart/checkout status=200 latency_ms=81
+2026-11-18T14:00:56Z INFO checkout request_id=73377301 route=/cart/checkout status=200 latency_ms=53
+2026-11-18T14:01:00Z INFO checkout request_id=89118593 route=/cart/checkout status=200 latency_ms=68
+2026-11-18T14:01:07Z INFO checkout request_id=77436635 route=/cart/checkout status=200 latency_ms=48
+2026-11-18T14:01:14Z INFO checkout request_id=75809300 route=/cart/checkout status=200 latency_ms=75
+2026-11-18T14:01:21Z INFO checkout request_id=20674909 route=/cart/checkout status=200 latency_ms=88
+2026-11-18T14:01:28Z INFO checkout request_id=94889744 route=/cart/checkout status=200 latency_ms=82
+2026-11-18T14:01:35Z INFO checkout request_id=24405502 route=/cart/checkout status=200 latency_ms=86
+2026-11-18T14:01:42Z INFO checkout request_id=98613361 route=/cart/checkout status=200 latency_ms=60
+2026-11-18T14:01:49Z INFO checkout request_id=17800761 route=/cart/checkout status=200 latency_ms=69
+2026-11-18T14:01:56Z INFO checkout request_id=20805143 route=/cart/checkout status=200 latency_ms=71
+2026-11-18T14:02:04Z INFO checkout deploy: version=v2.14.0 pool_size=10 (was 50) commit=4f1c9a2
+2026-11-18T14:02:05Z INFO checkout request_id=17040981 route=/cart/checkout status=200 latency_ms=72
+2026-11-18T14:02:11Z INFO checkout request_id=54940917 route=/cart/checkout status=200 latency_ms=74
+2026-11-18T14:02:17Z INFO checkout request_id=33013856 route=/cart/checkout status=200 latency_ms=46
+2026-11-18T14:02:23Z INFO checkout request_id=58903449 route=/cart/checkout status=200 latency_ms=65
+2026-11-18T14:02:29Z INFO checkout request_id=48001650 route=/cart/checkout status=200 latency_ms=65
+2026-11-18T14:02:35Z INFO checkout request_id=18694587 route=/cart/checkout status=200 latency_ms=54
+2026-11-18T14:02:41Z INFO checkout request_id=35614390 route=/cart/checkout status=200 latency_ms=69
+2026-11-18T14:02:47Z INFO checkout request_id=38168784 route=/cart/checkout status=200 latency_ms=85
+2026-11-18T14:02:53Z INFO checkout request_id=11754979 route=/cart/checkout status=200 latency_ms=80
+2026-11-18T14:02:59Z INFO checkout request_id=10028346 route=/cart/checkout status=200 latency_ms=54
+2026-11-18T14:03:05Z INFO checkout request_id=54715539 route=/cart/checkout status=200 latency_ms=65
+2026-11-18T14:03:11Z INFO checkout request_id=91446315 route=/cart/checkout status=200 latency_ms=79
+2026-11-18T14:03:17Z INFO checkout request_id=37295901 route=/cart/checkout status=200 latency_ms=43
+2026-11-18T14:03:23Z INFO checkout request_id=46143004 route=/cart/checkout status=200 latency_ms=80
+2026-11-18T14:03:29Z INFO checkout request_id=13077111 route=/cart/checkout status=200 latency_ms=64
+2026-11-18T14:03:35Z INFO checkout request_id=93892870 route=/cart/checkout status=200 latency_ms=43
+2026-11-18T14:03:41Z INFO checkout request_id=29771225 route=/cart/checkout status=200 latency_ms=82
+2026-11-18T14:03:47Z INFO checkout request_id=81878193 route=/cart/checkout status=200 latency_ms=84
+2026-11-18T14:03:53Z INFO checkout request_id=39873948 route=/cart/checkout status=200 latency_ms=53
+2026-11-18T14:03:59Z INFO checkout request_id=77592760 route=/cart/checkout status=200 latency_ms=90
+2026-11-18T14:04:05Z INFO checkout request_id=94293053 route=/cart/checkout status=200 latency_ms=74
+2026-11-18T14:04:11Z INFO checkout request_id=98960271 route=/cart/checkout status=200 latency_ms=80
+2026-11-18T14:04:17Z INFO checkout request_id=45933996 route=/cart/checkout status=200 latency_ms=72
+2026-11-18T14:04:23Z INFO checkout request_id=13790299 route=/cart/checkout status=200 latency_ms=79
+2026-11-18T14:04:29Z INFO checkout request_id=92220944 route=/cart/checkout status=200 latency_ms=72
+2026-11-18T14:04:35Z INFO checkout request_id=39348580 route=/cart/checkout status=200 latency_ms=70
+2026-11-18T14:04:41Z INFO checkout request_id=87916971 route=/cart/checkout status=200 latency_ms=70
+2026-11-18T14:04:47Z INFO checkout request_id=56886475 route=/cart/checkout status=200 latency_ms=48
+2026-11-18T14:04:53Z INFO checkout request_id=71838074 route=/cart/checkout status=200 latency_ms=87
+2026-11-18T14:04:59Z INFO checkout request_id=33188203 route=/cart/checkout status=200 latency_ms=46
+2026-11-18T14:05:05Z ERROR checkout request_id=22338492 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:05:11Z INFO checkout request_id=48488394 route=/cart/checkout status=200 latency_ms=123
+2026-11-18T14:05:17Z INFO checkout request_id=23032302 route=/cart/checkout status=200 latency_ms=59
+2026-11-18T14:05:23Z ERROR checkout request_id=92263548 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:05:29Z INFO checkout request_id=25775723 route=/cart/checkout status=200 latency_ms=132
+2026-11-18T14:05:35Z INFO checkout request_id=40850948 route=/cart/checkout status=200 latency_ms=84
+2026-11-18T14:05:41Z ERROR checkout request_id=68556337 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:05:47Z ERROR checkout request_id=22058287 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:05:53Z INFO checkout request_id=14382953 route=/cart/checkout status=200 latency_ms=113
+2026-11-18T14:05:59Z ERROR checkout request_id=31181929 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:06:05Z INFO checkout request_id=66034795 route=/cart/checkout status=200 latency_ms=45
+2026-11-18T14:06:11Z INFO checkout request_id=25460274 route=/cart/checkout status=200 latency_ms=127
+2026-11-18T14:06:17Z INFO checkout request_id=65027542 route=/cart/checkout status=200 latency_ms=73
+2026-11-18T14:06:23Z ERROR checkout request_id=61438689 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:06:29Z INFO checkout request_id=57465206 route=/cart/checkout status=200 latency_ms=135
+2026-11-18T14:06:35Z INFO checkout request_id=68121912 route=/cart/checkout status=200 latency_ms=42
+2026-11-18T14:06:41Z ERROR checkout request_id=20754330 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:06:47Z ERROR checkout request_id=61491432 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:06:53Z INFO checkout request_id=17347020 route=/cart/checkout status=200 latency_ms=115
+2026-11-18T14:06:59Z ERROR checkout request_id=99655363 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:07:05Z INFO checkout request_id=15840518 route=/cart/checkout status=200 latency_ms=106
+2026-11-18T14:07:11Z INFO checkout request_id=56822738 route=/cart/checkout status=200 latency_ms=42
+2026-11-18T14:07:17Z INFO checkout request_id=65961393 route=/cart/checkout status=200 latency_ms=70
+2026-11-18T14:07:23Z INFO checkout request_id=32410922 route=/cart/checkout status=200 latency_ms=91
+2026-11-18T14:07:29Z ERROR checkout request_id=15712195 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:07:35Z INFO checkout request_id=95619119 route=/cart/checkout status=200 latency_ms=135
+2026-11-18T14:07:41Z INFO checkout request_id=14862377 route=/cart/checkout status=200 latency_ms=58
+2026-11-18T14:07:47Z INFO checkout request_id=10003869 route=/cart/checkout status=200 latency_ms=61
+2026-11-18T14:07:53Z INFO checkout request_id=36173602 route=/cart/checkout status=200 latency_ms=125
+2026-11-18T14:07:59Z INFO checkout request_id=92423323 route=/cart/checkout status=200 latency_ms=125
+2026-11-18T14:08:05Z INFO checkout request_id=65301905 route=/cart/checkout status=200 latency_ms=43
+2026-11-18T14:08:11Z ERROR checkout request_id=79594247 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:08:17Z INFO checkout request_id=10141322 route=/cart/checkout status=200 latency_ms=56
+2026-11-18T14:08:23Z ERROR checkout request_id=92443521 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:08:29Z ERROR checkout request_id=81697960 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:08:35Z ERROR checkout request_id=29678573 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:08:41Z INFO checkout request_id=47972670 route=/cart/checkout status=200 latency_ms=112
+2026-11-18T14:08:47Z INFO checkout request_id=64829536 route=/cart/checkout status=200 latency_ms=108
+2026-11-18T14:08:53Z ERROR checkout request_id=29906280 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:08:59Z INFO checkout request_id=49961902 route=/cart/checkout status=200 latency_ms=73
+2026-11-18T14:09:05Z ERROR checkout request_id=69622639 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:09:11Z INFO checkout request_id=52396364 route=/cart/checkout status=200 latency_ms=49
+2026-11-18T14:09:17Z INFO checkout request_id=94349496 route=/cart/checkout status=200 latency_ms=73
+2026-11-18T14:09:23Z INFO checkout request_id=97263291 route=/cart/checkout status=200 latency_ms=112
+2026-11-18T14:09:29Z INFO checkout request_id=12925601 route=/cart/checkout status=200 latency_ms=55
+2026-11-18T14:09:35Z ERROR checkout request_id=63933072 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:09:41Z ERROR checkout request_id=70359141 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:09:47Z ERROR checkout request_id=39305092 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:09:53Z ERROR checkout request_id=11904774 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:09:59Z INFO checkout request_id=10551467 route=/cart/checkout status=200 latency_ms=132
+2026-11-18T14:10:05Z ERROR checkout request_id=21062684 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:10:11Z INFO checkout request_id=30886839 route=/cart/checkout status=200 latency_ms=115
+2026-11-18T14:10:17Z INFO checkout request_id=55091560 route=/cart/checkout status=200 latency_ms=92
+2026-11-18T14:10:23Z INFO checkout request_id=24513039 route=/cart/checkout status=200 latency_ms=135
+2026-11-18T14:10:29Z INFO checkout request_id=45868843 route=/cart/checkout status=200 latency_ms=137
+2026-11-18T14:10:35Z ERROR checkout request_id=32786821 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:10:41Z INFO checkout request_id=88808875 route=/cart/checkout status=200 latency_ms=77
+2026-11-18T14:10:47Z INFO checkout request_id=38824280 route=/cart/checkout status=200 latency_ms=60
+2026-11-18T14:10:53Z INFO checkout request_id=80267869 route=/cart/checkout status=200 latency_ms=45
+2026-11-18T14:10:59Z INFO checkout request_id=47362097 route=/cart/checkout status=200 latency_ms=40
+2026-11-18T14:11:05Z INFO checkout request_id=83933309 route=/cart/checkout status=200 latency_ms=52
+2026-11-18T14:11:11Z INFO checkout request_id=46097641 route=/cart/checkout status=200 latency_ms=64
+2026-11-18T14:11:17Z ERROR checkout request_id=76803763 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:11:23Z INFO checkout request_id=12993470 route=/cart/checkout status=200 latency_ms=40
+2026-11-18T14:11:29Z INFO checkout request_id=44077426 route=/cart/checkout status=200 latency_ms=127
+2026-11-18T14:11:35Z INFO checkout request_id=25844056 route=/cart/checkout status=200 latency_ms=82
+2026-11-18T14:11:41Z INFO checkout request_id=74941746 route=/cart/checkout status=200 latency_ms=88
+2026-11-18T14:11:47Z INFO checkout request_id=91733251 route=/cart/checkout status=200 latency_ms=65
+2026-11-18T14:11:53Z ERROR checkout request_id=39888639 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:11:59Z INFO checkout request_id=33238811 route=/cart/checkout status=200 latency_ms=89
+2026-11-18T14:12:05Z INFO checkout request_id=57386762 route=/cart/checkout status=200 latency_ms=49
+2026-11-18T14:12:11Z ERROR checkout request_id=96559332 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:12:17Z ERROR checkout request_id=29349371 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:12:23Z INFO checkout request_id=94999078 route=/cart/checkout status=200 latency_ms=92
+2026-11-18T14:12:29Z ERROR checkout request_id=45438593 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:12:35Z INFO checkout request_id=48806115 route=/cart/checkout status=200 latency_ms=94
+2026-11-18T14:12:41Z ERROR checkout request_id=53649172 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:12:47Z INFO checkout request_id=63148593 route=/cart/checkout status=200 latency_ms=65
+2026-11-18T14:12:53Z ERROR checkout request_id=71701644 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:12:59Z ERROR checkout request_id=12559478 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:13:05Z INFO checkout request_id=68890036 route=/cart/checkout status=200 latency_ms=109
+2026-11-18T14:13:11Z INFO checkout request_id=65033224 route=/cart/checkout status=200 latency_ms=115
+2026-11-18T14:13:17Z ERROR checkout request_id=29003307 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:13:23Z INFO checkout request_id=81431408 route=/cart/checkout status=200 latency_ms=71
+2026-11-18T14:13:29Z ERROR checkout request_id=15800641 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:13:35Z ERROR checkout request_id=39423066 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:13:41Z INFO checkout request_id=14751787 route=/cart/checkout status=200 latency_ms=103
+2026-11-18T14:13:47Z INFO checkout request_id=42838135 route=/cart/checkout status=200 latency_ms=80
+2026-11-18T14:13:53Z INFO checkout request_id=94870993 route=/cart/checkout status=200 latency_ms=87
+2026-11-18T14:13:59Z INFO checkout request_id=42725694 route=/cart/checkout status=200 latency_ms=77
+2026-11-18T14:14:05Z INFO checkout request_id=11324343 route=/cart/checkout status=200 latency_ms=92
+2026-11-18T14:14:11Z INFO checkout request_id=37484050 route=/cart/checkout status=200 latency_ms=120
+2026-11-18T14:14:17Z INFO checkout request_id=95504203 route=/cart/checkout status=200 latency_ms=59
+2026-11-18T14:14:23Z ERROR checkout request_id=91580982 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:14:29Z INFO checkout request_id=98744843 route=/cart/checkout status=200 latency_ms=57
+2026-11-18T14:14:35Z ERROR checkout request_id=22934782 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:14:41Z INFO checkout request_id=37024633 route=/cart/checkout status=200 latency_ms=118
+2026-11-18T14:14:47Z ERROR checkout request_id=63503300 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:14:53Z ERROR checkout request_id=71776389 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:14:59Z ERROR checkout request_id=53121629 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:15:05Z INFO checkout request_id=51964235 route=/cart/checkout status=200 latency_ms=128
+2026-11-18T14:15:11Z ERROR checkout request_id=43133999 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:15:17Z ERROR checkout request_id=80313616 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:15:23Z ERROR checkout request_id=44511290 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:15:29Z ERROR checkout request_id=57080552 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:15:35Z ERROR checkout request_id=20807459 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:15:41Z INFO checkout request_id=50237142 route=/cart/checkout status=200 latency_ms=120
+2026-11-18T14:15:47Z INFO checkout request_id=46075568 route=/cart/checkout status=200 latency_ms=90
+2026-11-18T14:15:53Z INFO checkout request_id=48436276 route=/cart/checkout status=200 latency_ms=105
+2026-11-18T14:15:59Z ERROR checkout request_id=56674502 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:16:05Z INFO checkout request_id=39335563 route=/cart/checkout status=200 latency_ms=85
+2026-11-18T14:16:11Z ERROR checkout request_id=53153911 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:16:17Z ERROR checkout request_id=67582829 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:16:23Z INFO checkout request_id=43033276 route=/cart/checkout status=200 latency_ms=117
+2026-11-18T14:16:29Z INFO checkout request_id=35684757 route=/cart/checkout status=200 latency_ms=118
+2026-11-18T14:16:35Z INFO checkout request_id=91447646 route=/cart/checkout status=200 latency_ms=122
+2026-11-18T14:16:41Z INFO checkout request_id=89305819 route=/cart/checkout status=200 latency_ms=56
+2026-11-18T14:16:47Z INFO checkout request_id=67499444 route=/cart/checkout status=200 latency_ms=110
+2026-11-18T14:16:53Z ERROR checkout request_id=85069064 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:16:59Z INFO checkout request_id=27042087 route=/cart/checkout status=200 latency_ms=65
+2026-11-18T14:17:05Z INFO checkout request_id=39254929 route=/cart/checkout status=200 latency_ms=129
+2026-11-18T14:17:11Z INFO checkout request_id=90134791 route=/cart/checkout status=200 latency_ms=99
+2026-11-18T14:17:17Z INFO checkout request_id=37401453 route=/cart/checkout status=200 latency_ms=58
+2026-11-18T14:17:23Z INFO checkout request_id=48726989 route=/cart/checkout status=200 latency_ms=44
+2026-11-18T14:17:29Z ERROR checkout request_id=97043120 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:17:35Z INFO checkout request_id=84968406 route=/cart/checkout status=200 latency_ms=77
+2026-11-18T14:17:41Z ERROR checkout request_id=17507349 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:17:47Z INFO checkout request_id=11848710 route=/cart/checkout status=200 latency_ms=51
+2026-11-18T14:17:53Z INFO checkout request_id=23414508 route=/cart/checkout status=200 latency_ms=60
+2026-11-18T14:17:59Z INFO checkout request_id=14486270 route=/cart/checkout status=200 latency_ms=89
+2026-11-18T14:18:05Z INFO checkout request_id=51071946 route=/cart/checkout status=200 latency_ms=69
+2026-11-18T14:18:11Z INFO checkout request_id=34092092 route=/cart/checkout status=200 latency_ms=83
+2026-11-18T14:18:17Z INFO checkout request_id=93978720 route=/cart/checkout status=200 latency_ms=119
+2026-11-18T14:18:23Z INFO checkout request_id=89483428 route=/cart/checkout status=200 latency_ms=93
+2026-11-18T14:18:29Z INFO checkout request_id=41848570 route=/cart/checkout status=200 latency_ms=108
+2026-11-18T14:18:35Z ERROR checkout request_id=30588368 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:18:41Z ERROR checkout request_id=24504191 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:18:47Z INFO checkout request_id=61293207 route=/cart/checkout status=200 latency_ms=102
+2026-11-18T14:18:53Z INFO checkout request_id=60690631 route=/cart/checkout status=200 latency_ms=71
+2026-11-18T14:18:59Z INFO checkout request_id=87587047 route=/cart/checkout status=200 latency_ms=95
+2026-11-18T14:19:05Z INFO checkout request_id=96456805 route=/cart/checkout status=200 latency_ms=63
+2026-11-18T14:19:11Z ERROR checkout request_id=83689153 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:19:17Z INFO checkout request_id=91097579 route=/cart/checkout status=200 latency_ms=88
+2026-11-18T14:19:23Z INFO checkout request_id=23813543 route=/cart/checkout status=200 latency_ms=41
+2026-11-18T14:19:29Z INFO checkout request_id=42715842 route=/cart/checkout status=200 latency_ms=99
+2026-11-18T14:19:35Z INFO checkout request_id=58170256 route=/cart/checkout status=200 latency_ms=98
+2026-11-18T14:19:41Z ERROR checkout request_id=89928188 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:19:47Z INFO checkout request_id=34448819 route=/cart/checkout status=200 latency_ms=76
+2026-11-18T14:19:53Z ERROR checkout request_id=92744113 route=/cart/checkout status=503 err="db: connection pool exhausted (10/10 in use, waited 2000ms)"
+2026-11-18T14:19:59Z INFO checkout request_id=55583981 route=/cart/checkout status=200 latency_ms=118

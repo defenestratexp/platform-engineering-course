@@ -1,0 +1,6 @@
+[
+  {"reply": {"message": {"role": "assistant", "content": "Let me check the deploys first.", "tool_calls": [
+     {"id": "call_1", "name": "list_deploys", "arguments": "{\"service\": \"checkout\", \"limit\": 3}"}]},
+   "finish_reason": "tool_calls"}},
+  {"reply": {"message": {"role": "assistant", "content": "checkout v2.14.0 went out 9 minutes before the errors started."}, "finish_reason": "stop"}}
+]

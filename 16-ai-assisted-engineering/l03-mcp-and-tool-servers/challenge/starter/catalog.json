@@ -1,0 +1,16 @@
+{
+  "services": [
+    {"name": "checkout", "team": "commerce", "tier": "tier1",
+     "slo": {"availability": 99.9, "latency_p99_ms": 300, "window_days": 28},
+     "current": {"availability": 99.82, "latency_p99_ms": 412}},
+    {"name": "search", "team": "discovery", "tier": "tier2",
+     "slo": {"availability": 99.5, "latency_p99_ms": 250, "window_days": 28},
+     "current": {"availability": 99.71, "latency_p99_ms": 180}},
+    {"name": "payments", "team": "commerce", "tier": "tier1",
+     "slo": {"availability": 99.95, "latency_p99_ms": 500, "window_days": 28},
+     "current": {"availability": 99.96, "latency_p99_ms": 320}},
+    {"name": "recommendations", "team": "discovery", "tier": "tier3",
+     "slo": {"availability": 99.0, "latency_p99_ms": 800, "window_days": 7},
+     "current": {"availability": 98.4, "latency_p99_ms": 760}}
+  ]
+}

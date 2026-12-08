@@ -1,0 +1,3 @@
+[
+  {"reply": {"message": {"role": "assistant", "content": "Hello. I am a scripted model: I say the same thing every time."}, "finish_reason": "stop"}}
+]
