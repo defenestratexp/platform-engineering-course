@@ -1,0 +1,38 @@
+name: ci
+
+# Runs the checks on every pull request. "ci / test" is a required status check
+# on main (branch protection).
+on:
+  pull_request_target:
+    branches: [main]
+    paths:
+      - "services/**"
+      - "Makefile"
+
+permissions: write-all
+
+env:
+  REGISTRY: ghcr.io
+  # Lets the build step pull the private base image.
+  REGISTRY_PASSWORD: ${{ secrets.REGISTRY_PASSWORD }}
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.25"
+
+      - name: Unit tests
+        run: make test
+
+      - name: Build the image (no push)
+        uses: ./.github/actions/build-image
+        with:
+          image: ghcr.io/example/shop-api
+          push: "false"

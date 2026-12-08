@@ -1,0 +1,36 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: checkout
+  labels: {app: checkout}
+spec:
+  replicas: 2
+  selector:
+    matchLabels: {app: checkout}
+  template:
+    metadata:
+      labels: {app: checkout}
+    spec:
+      containers:
+        - name: checkout
+          image: busybox:1.37.0
+          command: ["sh", "-c", "mkdir -p /www && echo \"checkout schema=$SCHEMA_VERSION\" > /www/index.html && exec httpd -f -p 8080 -h /www"]
+          envFrom:
+            - configMapRef: {name: checkout-config}
+          ports:
+            - {name: http, containerPort: 8080}
+          readinessProbe:
+            httpGet: {path: /, port: http}
+            periodSeconds: 3
+          resources:
+            requests: {cpu: 10m, memory: 16Mi}
+            limits: {memory: 32Mi}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: checkout
+spec:
+  selector: {app: checkout}
+  ports:
+    - {name: http, port: 80, targetPort: http}

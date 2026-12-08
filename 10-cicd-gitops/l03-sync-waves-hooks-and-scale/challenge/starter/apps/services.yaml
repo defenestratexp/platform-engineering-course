@@ -1,0 +1,31 @@
+# One Application per service directory under services/.
+apiVersion: argoproj.io/v1alpha1
+kind: ApplicationSet
+metadata:
+  name: m10-l03-services
+  namespace: argocd
+spec:
+  goTemplate: true
+  goTemplateOptions: ["missingkey=error"]
+  generators:
+    - git:
+        repoURL: git://git.course-git.svc.cluster.local/m10-l03.git
+        revision: main
+        directories:
+          - path: services/*
+  template:
+    metadata:
+      name: m10-l03-svc
+      finalizers: [resources-finalizer.argocd.argoproj.io]
+    spec:
+      project: default
+      source:
+        repoURL: git://git.course-git.svc.cluster.local/m10-l03.git
+        targetRevision: main
+        path: '{{.path.path}}'
+      destination:
+        server: https://kubernetes.default.svc
+        namespace: '{{.path.path}}'
+      syncPolicy:
+        automated: {prune: true, selfHeal: true}
+        syncOptions: [CreateNamespace=true]

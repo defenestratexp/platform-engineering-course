@@ -1,0 +1,34 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: REPLACE_ME
+  labels: {app: REPLACE_ME}
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: REPLACE_ME}
+  template:
+    metadata:
+      labels: {app: REPLACE_ME}
+    spec:
+      containers:
+        - name: REPLACE_ME
+          image: busybox:1.37.0
+          command: ["sh", "-c", "mkdir -p /www && echo REPLACE_ME > /www/index.html && exec httpd -f -p 8080 -h /www"]
+          ports:
+            - {name: http, containerPort: 8080}
+          readinessProbe:
+            httpGet: {path: /, port: http}
+            periodSeconds: 3
+          resources:
+            requests: {cpu: 10m, memory: 16Mi}
+            limits: {memory: 32Mi}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: REPLACE_ME
+spec:
+  selector: {app: REPLACE_ME}
+  ports:
+    - {name: http, port: 80, targetPort: http}

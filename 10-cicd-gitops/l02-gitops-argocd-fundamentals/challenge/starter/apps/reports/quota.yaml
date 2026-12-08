@@ -1,0 +1,10 @@
+# Added by the reports team so their namespace "can't eat the cluster".
+apiVersion: v1
+kind: ResourceQuota
+metadata:
+  name: reports
+spec:
+  hard:
+    requests.cpu: "2"
+    requests.memory: 2Gi
+    pods: "10"

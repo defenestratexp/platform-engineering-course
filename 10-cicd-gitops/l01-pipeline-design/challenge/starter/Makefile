@@ -1,0 +1,3 @@
+.PHONY: test
+test:
+	cd services/api && go test ./...

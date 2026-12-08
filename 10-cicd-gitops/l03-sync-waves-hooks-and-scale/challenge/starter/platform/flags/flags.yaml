@@ -1,0 +1,16 @@
+apiVersion: course.example.com/v1
+kind: FeatureFlag
+metadata:
+  name: new-checkout-flow
+spec:
+  enabled: true
+  percent: 10
+  owner: checkout
+---
+apiVersion: course.example.com/v1
+kind: FeatureFlag
+metadata:
+  name: catalog-search-v2
+spec:
+  enabled: false
+  owner: catalog

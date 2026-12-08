@@ -1,0 +1,28 @@
+# The AppProject for the storefront team. Owned by the platform team: it says which
+# repository the team may deploy from, where to, and which kinds it may not touch.
+apiVersion: argoproj.io/v1alpha1
+kind: AppProject
+metadata:
+  name: m10-l02
+  namespace: argocd
+spec:
+  description: Storefront team (lesson m10-l02)
+  sourceRepos:
+    - git://git.course-git.svc.cluster.local/m10-l02.git
+  destinations:
+    - server: https://kubernetes.default.svc
+      namespace: m10-l02-web
+    - server: https://kubernetes.default.svc
+      namespace: m10-l02-api
+    - server: https://kubernetes.default.svc
+      namespace: m10-l02-worker
+  # No cluster-scoped kinds for tenants.
+  clusterResourceWhitelist: []
+  # Quotas, limit ranges and network policies are set by the platform team.
+  namespaceResourceBlacklist:
+    - group: ""
+      kind: ResourceQuota
+    - group: ""
+      kind: LimitRange
+    - group: networking.k8s.io
+      kind: NetworkPolicy

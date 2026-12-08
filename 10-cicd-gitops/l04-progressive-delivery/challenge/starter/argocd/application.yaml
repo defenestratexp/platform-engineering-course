@@ -1,0 +1,19 @@
+# Applied by setup.sh. Re-apply after changing: kubectl --context k3d-course-argo apply -f argocd/application.yaml
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: m10-l04-checkout
+  namespace: argocd
+  finalizers: [resources-finalizer.argocd.argoproj.io]
+spec:
+  project: default
+  source:
+    repoURL: git://git.course-git.svc.cluster.local/m10-l04.git
+    targetRevision: main
+    path: apps/checkout
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: m10-l04
+  syncPolicy:
+    automated: {prune: true, selfHeal: true}
+    syncOptions: [CreateNamespace=true]

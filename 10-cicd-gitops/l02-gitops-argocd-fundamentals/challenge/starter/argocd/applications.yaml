@@ -1,0 +1,74 @@
+# One Application per service. Applied with kubectl by the platform team (setup.sh
+# did it once); re-apply this file after you change it:
+#   kubectl --context k3d-course-argo apply -f argocd/applications.yaml
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: m10-l02-web
+  namespace: argocd
+  finalizers: [resources-finalizer.argocd.argoproj.io]
+spec:
+  project: m10-l02
+  source:
+    repoURL: git://git.course-git.svc.cluster.local/m10-l02.git
+    targetRevision: main
+    path: apps/web
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: m10-l02-web
+  syncPolicy:
+    automated: {prune: true, selfHeal: true}
+---
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: m10-l02-api
+  namespace: argocd
+  finalizers: [resources-finalizer.argocd.argoproj.io]
+spec:
+  project: m10-l02
+  source:
+    repoURL: git://git.course-git.svc.cluster.local/m10-l02.git
+    targetRevision: main
+    path: apps/api
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: m10-l02-api
+  syncPolicy:
+    automated: {prune: true, selfHeal: true}
+---
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: m10-l02-worker
+  namespace: argocd
+  finalizers: [resources-finalizer.argocd.argoproj.io]
+spec:
+  project: m10-l02
+  source:
+    repoURL: git://git.course-git.svc.cluster.local/m10-l02.git
+    targetRevision: main
+    path: apps/worker
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: m10-l02-worker
+  syncPolicy:
+    automated: {prune: true, selfHeal: true}
+---
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: m10-l02-reports
+  namespace: argocd
+  finalizers: [resources-finalizer.argocd.argoproj.io]
+spec:
+  project: m10-l02
+  source:
+    repoURL: git://git.course-git.svc.cluster.local/m10-l02.git
+    targetRevision: main
+    path: apps/reports
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: m10-l02-reports
+  syncPolicy:
+    automated: {prune: true, selfHeal: true}

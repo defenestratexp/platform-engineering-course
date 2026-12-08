@@ -152,6 +152,13 @@ Pipelines, Argo CD, progressive delivery, promotion between environments.
 *(Domingus & Arundel; Berton)*
 **Drills** ([10-cicd-gitops/drills](10-cicd-gitops/README.md#drills)): g1, g2, *g3*
 
+| # | Lesson | Status |
+|---|---|---|
+| l01 | [Pipeline design: stages, gates, artifacts and supply chain](10-cicd-gitops/l01-pipeline-design/) | ✅ |
+| l02 | [GitOps and Argo CD fundamentals](10-cicd-gitops/l02-gitops-argocd-fundamentals/) | ✅ |
+| l03 | [Sync waves, hooks and Argo CD at scale](10-cicd-gitops/l03-sync-waves-hooks-and-scale/) | ✅ |
+| l04 | [Progressive delivery with Argo Rollouts](10-cicd-gitops/l04-progressive-delivery/) | ✅ |
+
 ## 11 DevSecOps
 Supply chain (SBOMs, signing, admission), secrets management, policy as code, scanning in
 pipelines, compliance environments. *(Swaraj; Rosso et al.)*

@@ -1,0 +1,70 @@
+name: release
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  packages: write
+  id-token: write
+  deployments: write
+
+env:
+  IMAGE: ghcr.io/example/shop-api
+
+jobs:
+  build-staging:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and push
+        uses: ./.github/actions/build-image
+        with:
+          image: ${{ env.IMAGE }}
+          tag: staging
+          push: "true"
+
+  deploy-staging:
+    needs: build-staging
+    runs-on: ubuntu-latest
+    environment: staging
+    steps:
+      - uses: actions/checkout@v4
+      - uses: google-github-actions/auth@v2
+        with:
+          credentials_json: ${{ secrets.GCP_SA_KEY }}
+      - uses: google-github-actions/get-gke-credentials@v2
+        with:
+          cluster_name: shop-staging
+          location: europe-west1
+      - name: Deploy
+        run: ./scripts/deploy.sh staging "${IMAGE}:staging"
+
+  build-prod:
+    needs: deploy-staging
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and push
+        uses: ./.github/actions/build-image
+        with:
+          image: ${{ env.IMAGE }}
+          tag: prod
+          push: "true"
+
+  deploy-prod:
+    needs: build-prod
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+      - uses: google-github-actions/auth@v2
+        with:
+          credentials_json: ${{ secrets.GCP_SA_KEY }}
+      - uses: google-github-actions/get-gke-credentials@v2
+        with:
+          cluster_name: shop-prod
+          location: europe-west1
+      - name: Deploy
+        run: ./scripts/deploy.sh production "${IMAGE}:prod"

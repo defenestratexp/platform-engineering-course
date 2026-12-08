@@ -1,0 +1,17 @@
+# Schema migration. Must finish before any checkout pod of the new release starts.
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: db-migrate
+spec:
+  backoffLimit: 1
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: migrate
+          image: busybox:1.37.0
+          command: ["sh", "-c", "echo migrating schema to 42; sleep 8; echo done"]
+          resources:
+            requests: {cpu: 10m, memory: 16Mi}
+            limits: {memory: 32Mi}
