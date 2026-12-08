@@ -264,3 +264,10 @@ Building agents and tools in Go, agentic coding workflows, guardrails for AI in 
 ## 17 Interview and review
 Kubernetes interview drills, anti-pattern reviews, capstones. *(Vedmich & Dovnar)*
 **Drills** ([17-interview-review/drills](17-interview-review/README.md#drills)): *e1*, *e2*, *e3*, system-design (sd01-sd13)
+
+| # | Lesson | Status |
+|---|---|---|
+| l01 | [Kubernetes deep review: the answers that separate senior from staff](17-interview-review/l01-kubernetes-deep-review/) | ✅ |
+| l02 | [Troubleshooting gauntlet: many faults, one clock](17-interview-review/l02-troubleshooting-gauntlet/) | ✅ |
+| l03 | [System design for platforms: running the discussion](17-interview-review/l03-system-design-for-platforms/) | ✅ |
+| l04 | [The first 90 days: ramping on a large platform as a staff engineer](17-interview-review/l04-first-90-days/) | ✅ |

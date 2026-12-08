@@ -1,0 +1,25 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: m17-batch
+  labels:
+    course: platform-engineering
+    m17-gauntlet: "true"
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: batch, namespace: m17-batch}
+spec:
+  replicas: 1
+  selector: {matchLabels: {app: batch}}
+  template:
+    metadata: {labels: {app: batch}}
+    spec:
+      nodeSelector: {m17-gauntlet/pool: batch}
+      tolerations:
+      - {key: m17-gauntlet/pool, operator: Equal, value: btch, effect: NoSchedule}
+      containers:
+      - name: worker
+        image: busybox:1.36.1
+        command: ["sleep", "86400"]
+        resources: {requests: {cpu: 10m, memory: 16Mi}, limits: {memory: 64Mi}}

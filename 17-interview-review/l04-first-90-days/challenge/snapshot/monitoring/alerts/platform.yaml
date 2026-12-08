@@ -1,0 +1,29 @@
+groups:
+- name: platform
+  rules:
+  - alert: NodePoolCPUSaturation
+    expr: avg by (cluster, nodepool) (1 - rate(node_cpu_seconds_total{mode="idle"}[5m])) > 0.9
+    for: 30m
+    labels: {severity: ticket, team: platform}
+    annotations:
+      summary: a node pool is CPU-saturated
+      runbook_url: runbooks/node-pool-saturation.md
+  - alert: ClusterCertExpirySoon
+    expr: min by (cluster) (apiserver_client_certificate_expiration_seconds_bucket) < 14 * 86400
+    labels: {severity: ticket, team: platform}
+    annotations:
+      summary: a cluster certificate expires within 14 days
+  - alert: ArgoCDSyncFailing
+    expr: sum by (name) (argocd_app_info{sync_status="OutOfSync"}) > 0
+    for: 30m
+    labels: {severity: ticket, team: platform}
+    annotations:
+      summary: an Argo CD application has been out of sync for 30 minutes
+      runbook_url: runbooks/argocd-sync.md
+  - alert: KubeAPIErrorRate
+    expr: sum(rate(apiserver_request_total{code=~"5.."}[5m])) / sum(rate(apiserver_request_total[5m])) > 0.03
+    for: 10m
+    labels: {severity: page, team: platform}
+    annotations:
+      summary: the Kubernetes API is returning errors
+      runbook_url: runbooks/kube-api-errors.md

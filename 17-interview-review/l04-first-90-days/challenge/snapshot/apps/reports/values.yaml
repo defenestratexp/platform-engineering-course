@@ -1,0 +1,4 @@
+image: {repository: registry.example.com/larkspur/reports, tag: "1.0.0"}
+replicas: 1
+dependencies:
+  - {kind: postgres, name: reports-db}

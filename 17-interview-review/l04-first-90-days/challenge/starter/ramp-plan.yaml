@@ -1,0 +1,40 @@
+# Your first-90-days plan for the Larkspur platform. See README.md for each field.
+
+# Every app Argo CD deploys -> every Terraform module instance (the label in
+# `module "<label>"`) it depends on, directly or through another module.
+dependency_map:
+  # app: [module_label, ...]
+
+# Dependencies apps declare that no Terraform module creates.
+unmanaged_references:
+  # - {app: ..., name: ...}
+
+# Terraform module instances no deployed app depends on.
+orphan_modules: []
+
+# The 3 alerts without a usable runbook that cost the most incident minutes, worst first.
+runbook_gaps: []
+
+plan:
+  days_30:
+    goals: []
+    deliverables: []
+    measures: []
+  days_60:
+    goals: []
+    deliverables: []
+    measures: []
+  days_90:
+    goals: []
+    deliverables: []
+    measures: []
+
+rfc:
+  title: ""
+  problem: ""
+  due: ""          # days_60 or days_90
+
+quick_wins:
+  # - {summary: ..., evidence: path/relative/to/snapshot[:line]}
+
+oncall_readiness: []

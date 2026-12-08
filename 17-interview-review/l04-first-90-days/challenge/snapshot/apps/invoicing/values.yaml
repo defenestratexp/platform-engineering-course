@@ -1,0 +1,5 @@
+image: {repository: registry.example.com/larkspur/invoicing, tag: "1.8.0"}
+replicas: 2
+dependencies:
+  - {kind: postgres, name: ledger-db}
+  - {kind: gcs-bucket, name: lark-invoices}

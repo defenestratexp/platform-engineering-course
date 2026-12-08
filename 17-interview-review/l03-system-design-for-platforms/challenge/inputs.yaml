@@ -1,0 +1,14 @@
+# Given numbers for the design prompt (read-only). Units: 1 GB = 1000 MB, 1 TB = 1000 GB,
+# 1 Gbps = 1000 Mbps; a byte is 8 bits.
+regions: 3
+clusters_per_region: 4
+nodes_per_cluster: 220
+peak_pulls_per_node_per_hour: 15     # image pulls per node per hour at the daily peak
+mb_per_pull: 140                     # MB a pull transfers from the mirror (after the node's own layer cache)
+mirror_hit_ratio: 0.93               # fraction of pulled bytes the regional mirror serves from its cache
+unique_image_versions: 5200          # image versions each regional mirror must retain
+mb_per_image_version: 380            # average stored size of one image version, after layer dedupe
+storage_headroom: 0.30               # extra storage on top of the retained set
+replica_throughput_gbps: 2.5         # sustained egress one mirror replica can serve
+availability_slo_percent: 99.95      # pulls served successfully, per region
+slo_window_days: 30

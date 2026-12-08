@@ -1,0 +1,18 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: orders
+  namespace: argocd
+spec:
+  project: commerce
+  source:
+    repoURL: https://git.example.com/larkspur/deploy.git
+    targetRevision: main
+    path: charts/service
+    helm:
+      valueFiles: [../../apps/orders/values.yaml]
+  destination:
+    name: lark-prod-use1
+    namespace: orders
+  syncPolicy:
+    automated: {prune: true, selfHeal: true}

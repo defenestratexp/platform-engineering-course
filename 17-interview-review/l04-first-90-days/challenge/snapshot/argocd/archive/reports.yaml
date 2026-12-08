@@ -1,0 +1,17 @@
+# Decommissioned 2026-03 when reporting moved to the warehouse. Kept for reference; not synced.
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: reports
+  namespace: argocd
+spec:
+  project: commerce
+  source:
+    repoURL: https://git.example.com/larkspur/deploy.git
+    targetRevision: main
+    path: charts/service
+    helm:
+      valueFiles: [../../apps/reports/values.yaml]
+  destination:
+    name: lark-prod-use1
+    namespace: reports

@@ -1,0 +1,30 @@
+groups:
+- name: data
+  rules:
+  - alert: OrdersDBConnectionsHigh
+    expr: sum(pg_stat_activity_count{instance="orders-db"}) / max(pg_settings_max_connections{instance="orders-db"}) > 0.85
+    for: 10m
+    labels: {severity: page, team: checkout}
+    annotations:
+      summary: orders-db is above 85% of max connections
+      runbook_url: runbooks/orders-db-connections.md
+  - alert: OrdersDBReplicationLag
+    expr: max(pg_replication_lag_seconds{instance="orders-db"}) > 30
+    for: 5m
+    labels: {severity: page, team: checkout}
+    annotations:
+      summary: orders-db replica is more than 30s behind
+      runbook_url: runbooks/orders-db-replication.md
+  - alert: SessionCacheEvictions
+    expr: rate(redis_evicted_keys_total{instance="session-cache"}[5m]) > 50
+    for: 15m
+    labels: {severity: ticket, team: web}
+    annotations:
+      summary: session-cache is evicting keys
+  - alert: SessionCacheDown
+    expr: up{job="redis-exporter", instance="session-cache"} == 0
+    for: 2m
+    labels: {severity: page, team: web}
+    annotations:
+      summary: session-cache is unreachable
+      runbook_url: runbooks/session-cache-down.md

@@ -1,0 +1,5 @@
+image: {repository: registry.example.com/larkspur/search, tag: "3.1.2"}
+replicas: 3
+# The Elasticsearch cluster was built by hand during the 2025 migration.
+dependencies:
+  - {kind: elasticsearch, name: search-es-prod}

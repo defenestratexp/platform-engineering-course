@@ -1,0 +1,632 @@
+# The oral exam. Read-only: answer in work/answers.yaml.
+#
+# Answer formats (see README.md):
+#   choice  one letter                      q01: b
+#   multi   a list of letters, any order    q02: [a, d]
+#   order   a list of ALL letters, in order q03: [c, a, d, b]
+#   token   one short value, as asked       q04: 13
+#
+# Every question is a scenario. Answer what the system would DO, not what the docs call it.
+
+topics:
+  request-path:
+    title: The request path, the API server, admission and etcd
+    review: [17-interview-review/l01-kubernetes-deep-review, 05-kubernetes-core/l04-control-plane, 05-kubernetes-core/l05-etcd-watches, 07-kubernetes-production/l02-admission-and-policy]
+  scheduling:
+    title: Scheduling, placement and disruption
+    review: [17-interview-review/l01-kubernetes-deep-review, 05-kubernetes-core/l04-control-plane, 07-kubernetes-production/l04-autoscaling-and-capacity]
+  workloads:
+    title: Pod lifecycle, probes and workload controllers
+    review: [05-kubernetes-core/l03-kubelet-lifecycle, 05-kubernetes-core/l07-workload-controllers, 14-services-in-go/l19-probes-shutdown]
+  networking:
+    title: Services, DNS, the packet path and NetworkPolicy
+    review: [06-kubernetes-networking/l03-services-kube-proxy, 06-kubernetes-networking/l04-cluster-dns, 06-kubernetes-networking/l06-network-policy, 06-kubernetes-networking/l08-debugging-network-at-scale]
+  storage:
+    title: Volumes, claims and topology
+    review: [05-kubernetes-core/l06-storage]
+  security:
+    title: RBAC, secrets and admission policy
+    review: [07-kubernetes-production/l01-multi-tenancy-and-rbac, 07-kubernetes-production/l03-secrets-management, 11-devsecops/l04-hardening-clusters-and-workloads]
+  resources:
+    title: Requests, limits, QoS, eviction and autoscaling
+    review: [05-kubernetes-core/l02-resources-qos, 07-kubernetes-production/l04-autoscaling-and-capacity]
+  reliability:
+    title: Failure modes, blast radius, delivery and SLOs
+    review: [07-kubernetes-production/l05-day2-operations, 10-cicd-gitops/l02-gitops-argocd-fundamentals, 12-observability/l02-alerting-and-slos, 12-observability/l04-incident-response]
+
+questions:
+
+# ------------------------------------------------------------ request path ----
+- id: q01
+  topic: request-path
+  type: order
+  prompt: >
+    You run `kubectl apply` for a brand-new Deployment. Put these steps in the order they
+    FIRST happen, ending with the container being started.
+  options:
+    a: the scheduler writes a Binding for the Pod
+    b: mutating admission runs on the Deployment
+    c: the API server authenticates the request
+    d: the container runtime calls the CNI plugin for the Pod sandbox
+    e: the Deployment controller creates a ReplicaSet
+    f: the Deployment is persisted to etcd
+    g: RBAC authorizes the request
+    h: validating admission runs on the Deployment
+    i: the ReplicaSet controller creates a Pod
+
+- id: q02
+  topic: request-path
+  type: choice
+  prompt: >
+    A validating webhook (failurePolicy: Fail) matches Pod CREATE in every namespace,
+    including the namespace its own two replicas run in. Both replicas were on one node, and
+    that node has just died. What happens?
+  options:
+    a: Existing Pods in every matched namespace are evicted.
+    b: The webhook's replacement Pods are rejected by the webhook itself, so no matched Pod anywhere can be created until someone changes the webhook configuration.
+    c: The ReplicaSet recreates the webhook Pods on another node and everything recovers within a minute.
+    d: The API server notices the webhook is down and skips it until it recovers.
+
+- id: q03
+  topic: request-path
+  type: choice
+  prompt: >
+    A 3-member etcd cluster loses two members during a traffic spike. Workloads have an HPA.
+    Which statement is true for the next ten minutes?
+  options:
+    a: All Pods are stopped because the kubelets lose their source of truth.
+    b: The API server serves writes from its watch cache and syncs them later.
+    c: The remaining member becomes leader and accepts writes in degraded mode.
+    d: Running Pods keep serving, but nothing can change state - no scaling, rescheduling or deploys.
+
+- id: q04
+  topic: request-path
+  type: token
+  prompt: >
+    During maintenance someone adds a fourth member to a healthy 3-member etcd cluster. How
+    many member failures can the 4-member cluster survive and still accept writes? (a number)
+
+- id: q05
+  topic: request-path
+  type: choice
+  prompt: >
+    Your controller's watch on Pods returns HTTP 410 Gone ("too old resource version"). What
+    should the controller do?
+  options:
+    a: Retry the same watch with the same resourceVersion after a back-off.
+    b: Exit; 410 means the resource type was removed.
+    c: Read the missing events from etcd directly.
+    d: List the resources again to get a fresh state and resourceVersion, then start a new watch from it.
+
+- id: q06
+  topic: request-path
+  type: choice
+  prompt: >
+    A mutating webhook adds a sidecar to Pods. A validating webhook rejects Pods with more
+    than 2 containers. A Pod with 2 containers is created. What does the validating webhook see?
+  options:
+    a: The Pod as the user sent it (2 containers), so it is admitted.
+    b: Both versions, and it admits if either passes.
+    c: The Pod after mutation (3 containers), so it is rejected.
+    d: Nothing; validating and mutating webhooks run in parallel.
+
+- id: q07
+  topic: request-path
+  type: choice
+  prompt: >
+    kube-controller-manager runs as three replicas. The current leader's node is cut off from
+    the API server but keeps running. What happens?
+  options:
+    a: All three replicas act at once until the partition heals.
+    b: The leader cannot renew its Lease; once the lease expires another replica acquires it, and the old leader stops acting when it fails to renew.
+    c: etcd elects a new controller-manager leader.
+    d: The cluster has no controllers until the partitioned node returns.
+
+# --------------------------------------------------------------- scheduling ----
+- id: q08
+  topic: scheduling
+  type: choice
+  prompt: >
+    A Pod requesting 2Gi of memory is Pending with "Insufficient memory" on every node.
+    `kubectl top nodes` shows each node at about 30% memory use. Why?
+  options:
+    a: The kubelet reserves 70% of memory for system daemons.
+    b: The scheduler places by the sum of requests already on each node, not by actual usage.
+    c: metrics-server is out of date, so the scheduler sees stale usage.
+    d: The Pod also needs 2Gi of limits free.
+
+- id: q09
+  topic: scheduling
+  type: choice
+  prompt: >
+    A Deployment has 3 replicas with REQUIRED pod anti-affinity on kubernetes.io/hostname, on a
+    3-node cluster, strategy maxSurge 1 and maxUnavailable 0. You change the image. What happens?
+  options:
+    a: The scheduler temporarily ignores the anti-affinity for surge Pods.
+    b: The rollout completes normally, one Pod at a time.
+    c: The surge Pod stays Pending and the rollout stalls.
+    d: The Deployment controller switches to Recreate.
+
+- id: q10
+  topic: scheduling
+  type: choice
+  prompt: >
+    You add the taint `maintenance=true:NoSchedule` to a node that runs 20 Pods, none of which
+    tolerate it. What happens to those 20 Pods?
+  options:
+    a: They are evicted after 300 seconds.
+    b: They keep running; only new Pods are kept off the node.
+    c: They are restarted in place.
+    d: They are evicted immediately.
+
+- id: q11
+  topic: scheduling
+  type: choice
+  prompt: >
+    A Deployment uses a topology spread constraint on zones a, b and c with maxSkew 1 and
+    whenUnsatisfiable DoNotSchedule. Current matching Pods: a=2, b=2, c=1. Zone c's nodes are
+    full; a and b have plenty of room. You scale up by one. Where does the new Pod go?
+  options:
+    a: Any zone, because DoNotSchedule only applies at creation of the Deployment.
+    b: Zone a or b, whichever scores higher.
+    c: Zone c, evicting a lower-priority Pod if it has to.
+    d: It stays Pending.
+
+- id: q12
+  topic: scheduling
+  type: choice
+  prompt: >
+    A high-priority Pod is Pending. The only way to fit it is to preempt Pods protected by a
+    PodDisruptionBudget that currently allows 0 disruptions. What does the scheduler do?
+  options:
+    a: Prefers victims whose PDBs allow it, but preempts in violation of the PDB if there is no other choice.
+    b: Asks the cluster autoscaler for a node instead and never preempts.
+    c: Never preempts Pods covered by a PDB; the Pod stays Pending forever.
+    d: Preempts only BestEffort Pods.
+
+- id: q13
+  topic: scheduling
+  type: choice
+  prompt: >
+    A Pod is Pending. The node it must run on has the taint `gpu=true:NoSchedule`, and the Pod
+    tolerates it. The event says the node "didn't match Pod's node affinity/selector". What is
+    the actual problem?
+  options:
+    a: The toleration is wrong; tolerations must also match the node's labels.
+    b: The taint effect should be NoExecute.
+    c: The scheduler cannot place Pods on tainted nodes at all.
+    d: Tolerations only permit; the Pod's nodeSelector or affinity names labels this node doesn't have.
+
+- id: q14
+  topic: scheduling
+  type: token
+  prompt: >
+    A Deployment has 10 replicas and the default rolling-update strategy (maxSurge 25%,
+    maxUnavailable 25%). What is the MAXIMUM total number of Pods that can exist during a
+    rollout? (a number)
+
+- id: q15
+  topic: scheduling
+  type: token
+  prompt: >
+    Same Deployment (10 replicas, 25% / 25%). What is the MINIMUM number of available Pods the
+    rollout guarantees? (a number)
+
+- id: q16
+  topic: scheduling
+  type: choice
+  prompt: >
+    A node drain hangs forever on one Pod. Its Deployment has 2 replicas and a PDB with
+    minAvailable 2. Which change lets the drain complete while still protecting the service?
+  options:
+    a: Delete the PDB for the duration of maintenance, then recreate it.
+    b: Change the PDB to maxUnavailable 1 (or run more replicas than minAvailable).
+    c: Use kubectl drain --force.
+    d: Add a NoExecute taint so the Pod is evicted without the Eviction API.
+
+# ---------------------------------------------------------------- workloads ----
+- id: q17
+  topic: workloads
+  type: choice
+  prompt: >
+    Every replica of a service has a liveness probe that queries the database. The database
+    fails over and is unreachable for 40 seconds. What is the most likely effect?
+  options:
+    a: Nothing; probes are not run during a failover.
+    b: Requests fail for 40 seconds, then recover on their own.
+    c: The Pods are removed from the Service endpoints but not restarted.
+    d: Every replica is restarted at about the same time, turning a 40-second dependency blip into a longer, total outage.
+
+- id: q18
+  topic: workloads
+  type: choice
+  prompt: >
+    You deploy a new version (maxSurge 1, maxUnavailable 0). The new Pods start but never pass
+    readiness. progressDeadlineSeconds is 600. What is the state 15 minutes later?
+  options:
+    a: The Deployment automatically rolled back to the previous ReplicaSet.
+    b: The new Pods have been restarted until they passed.
+    c: Old Pods still serve all traffic; the Progressing condition is False with ProgressDeadlineExceeded, and nothing rolls back by itself.
+    d: All old Pods are gone and the service is down.
+
+- id: q19
+  topic: workloads
+  type: choice
+  prompt: >
+    A container shows Last State Terminated, exit code 137, reason Error (not OOMKilled). Its
+    events show "Liveness probe failed" just before. What killed it?
+  options:
+    a: The kubelet, through the runtime, after the liveness probe failed; the process did not exit on SIGTERM within the grace period.
+    b: The scheduler, to make room.
+    c: kube-proxy, because the probe port was closed.
+    d: The kernel OOM killer.
+
+- id: q20
+  topic: workloads
+  type: token
+  prompt: >
+    A Pod is deleted. terminationGracePeriodSeconds is 30, the container has a preStop hook
+    that takes 10 seconds, and the app ignores SIGTERM. How many seconds after the deletion
+    does the container get SIGKILL? (a number)
+
+- id: q21
+  topic: workloads
+  type: choice
+  prompt: >
+    A StatefulSet Pod db-1 runs on a node that suddenly becomes unreachable (powered off, but
+    nobody has told the cluster). What happens to db-1?
+  options:
+    a: Its PVC is deleted and a new one is provisioned.
+    b: It is recreated on a healthy node within a minute.
+    c: db-2 is renamed to db-1.
+    d: It is marked for deletion but stays Terminating; the StatefulSet will not start a new db-1 until the old one is confirmed gone, to avoid two Pods with one identity.
+
+- id: q22
+  topic: workloads
+  type: choice
+  prompt: >
+    A Job runs a container that writes its result and exits 0, plus an old-style log-shipper
+    sidecar declared as a second entry in `containers`. The Job never completes. Why?
+  options:
+    a: The Job's backoffLimit is too low.
+    b: The sidecar never exits, so the Pod never succeeds; declare it as a native sidecar (an init container with restartPolicy Always).
+    c: Jobs cannot have more than one container.
+    d: Jobs need restartPolicy Always.
+
+# --------------------------------------------------------------- networking ----
+- id: q23
+  topic: networking
+  type: order
+  prompt: >
+    Pod A on node 1 opens http://api.shop:8080/ (a ClusterIP Service) whose only ready endpoint
+    is Pod B on node 2. Put these in order.
+  options:
+    a: node 1's Service rules rewrite the destination to Pod B's IP and targetPort
+    b: CoreDNS returns the Service's ClusterIP
+    c: the packet is routed or encapsulated from node 1 to node 2
+    d: the resolver in Pod A queries the cluster DNS Service using the search list
+    e: the SYN leaves Pod A's network namespace through its veth
+    f: node 2 delivers the packet to Pod B's veth
+
+- id: q24
+  topic: networking
+  type: choice
+  prompt: >
+    `kubectl get pods` shows three Running 1/1 Pods for the app, but the Service's
+    EndpointSlice has no endpoints. Most likely cause?
+  options:
+    a: The Service's selector does not match the Pods' labels.
+    b: CoreDNS has a stale record.
+    c: The targetPort is wrong.
+    d: kube-proxy is down on the nodes.
+
+- id: q25
+  topic: networking
+  type: choice
+  prompt: >
+    The Service has three ready endpoints, DNS works, and clients get "connection refused".
+    Most likely cause?
+  options:
+    a: The Pods are not ready.
+    b: A NetworkPolicy is dropping the traffic.
+    c: The selector does not match.
+    d: The Service's targetPort does not match the port the container listens on (or the app listens only on 127.0.0.1).
+
+- id: q26
+  topic: networking
+  type: choice
+  prompt: >
+    A gRPC service is scaled by its HPA from 3 to 10 replicas. The 7 new Pods are Ready but get
+    almost no traffic, and the old 3 stay hot. Why?
+  options:
+    a: kube-proxy round-robins only between Pods of the same ReplicaSet.
+    b: The new Pods failed readiness.
+    c: The HPA does not update the Service.
+    d: Service balancing is per connection; long-lived HTTP/2 connections stay on the Pods they first reached.
+
+- id: q27
+  topic: networking
+  type: choice
+  prompt: >
+    A team adds a default-deny egress NetworkPolicy plus a rule allowing egress to their
+    database Pods on TCP 5432. Now the app logs "lookup db.data.svc.cluster.local: i/o timeout".
+    What is missing?
+  options:
+    a: Egress to the cluster DNS Pods on port 53, UDP and TCP.
+    b: A Service for the database.
+    c: An ingress rule on the database.
+    d: hostNetwork on the app Pods.
+
+- id: q28
+  topic: networking
+  type: token
+  prompt: >
+    A Pod in namespace shop has the default resolv.conf (three search domains, ndots:5). It
+    looks up `api.example.com` (A records only, no trailing dot). How many queries are sent
+    BEFORE the query for `api.example.com.` itself? (a number)
+
+- id: q29
+  topic: networking
+  type: choice
+  prompt: >
+    A NetworkPolicy on the api Pods has ONE ingress `from` entry containing both a
+    namespaceSelector (team=a) and a podSelector (role=client) in the same list item. Who may
+    connect?
+  options:
+    a: Only Pods labelled role=client in the api's own namespace.
+    b: Any Pod in a team=a namespace, plus any Pod labelled role=client in any namespace.
+    c: Only Pods labelled role=client that are in a team=a namespace.
+    d: Nobody; you cannot combine selectors.
+
+- id: q30
+  topic: networking
+  type: choice
+  prompt: >
+    Small requests to a service work, but TLS handshakes and large responses between Pods on
+    different nodes hang. The cluster uses a VXLAN overlay. Most likely cause?
+  options:
+    a: A NetworkPolicy that only allows small packets.
+    b: kube-proxy is in IPVS mode.
+    c: CoreDNS returns the wrong IP for large responses.
+    d: The Pod MTU is not lowered for the encapsulation overhead, so large packets are dropped.
+
+- id: q31
+  topic: networking
+  type: choice
+  prompt: >
+    An app behind a LoadBalancer Service enforces an IP allowlist, but it sees node IPs instead
+    of client IPs. Which change keeps the client source IP?
+  options:
+    a: sessionAffinity ClientIP
+    b: externalTrafficPolicy Local
+    c: A headless Service
+    d: internalTrafficPolicy Cluster
+
+- id: q32
+  topic: networking
+  type: choice
+  prompt: >
+    An Ingress in namespace web must send /api to Service api in namespace backend. What works
+    with networking.k8s.io/v1 Ingress?
+  options:
+    a: Create the Ingress (or a second one for /api) in namespace backend, or use Gateway API with a ReferenceGrant.
+    b: Label the backend namespace with the IngressClass.
+    c: Set backend.service.namespace to backend.
+    d: Use the Service's FQDN as the backend name.
+
+# ------------------------------------------------------------------ storage ----
+- id: q33
+  topic: storage
+  type: choice
+  prompt: >
+    A single-replica StatefulSet uses a zonal ReadWriteOnce disk in zone a. Zone a fails. The
+    Pod is rescheduled. What happens?
+  options:
+    a: The disk is reattached in zone b.
+    b: A new empty disk is created in zone b and the Pod starts.
+    c: The StatefulSet controller copies the data across zones.
+    d: The Pod cannot run in another zone because the PV's node affinity pins it to zone a; it waits until zone a returns or the data is restored elsewhere.
+
+- id: q34
+  topic: storage
+  type: choice
+  prompt: >
+    A PVC with a StorageClass using volumeBindingMode WaitForFirstConsumer has been Pending for
+    an hour. No Pod references it. What is wrong?
+  options:
+    a: Nothing; the volume is provisioned only when a Pod using the claim is scheduled, so it can be created in that Pod's zone.
+    b: The provisioner is broken.
+    c: The PVC needs ReadWriteMany.
+    d: The StorageClass needs allowVolumeExpansion.
+
+- id: q35
+  topic: storage
+  type: choice
+  prompt: >
+    Someone deletes a namespace. Its PVCs were bound to dynamically provisioned PVs whose
+    reclaimPolicy is Delete. What happens to the data?
+  options:
+    a: The PVs become Released and keep the data until an admin deletes them.
+    b: Nothing; PVs are cluster-scoped and survive.
+    c: The PVs and their backing disks are deleted.
+    d: The data is moved to a snapshot.
+
+# ----------------------------------------------------------------- security ----
+- id: q36
+  topic: security
+  type: choice
+  prompt: >
+    A user may create Pods in namespace pay but has no permission on Secrets. Can they read the
+    value of Secret pay-db in that namespace?
+  options:
+    a: Yes; they can create a Pod that mounts or injects the Secret and read it from inside the Pod.
+    b: No; RBAC on Secrets is enforced for every access path.
+    c: Only cluster admins can ever read Secrets.
+    d: Only if they are also allowed to exec.
+
+- id: q37
+  topic: security
+  type: choice
+  prompt: >
+    A RoleBinding in namespace dev binds user ana to the ClusterRole admin. Where is ana an
+    admin?
+  options:
+    a: Nowhere; a RoleBinding cannot reference a ClusterRole.
+    b: Cluster-wide, including cluster-scoped resources.
+    c: Only in namespace dev.
+    d: In every namespace, because the role is a ClusterRole.
+
+- id: q38
+  topic: security
+  type: choice
+  prompt: >
+    Pods in namespace secure fail with ImagePullBackOff from a private registry. The pull
+    Secret exists in namespace default and is valid. What is wrong?
+  options:
+    a: Secrets are namespaced; the Pod (or its ServiceAccount) must reference a pull Secret in its own namespace.
+    b: Pull Secrets must be in kube-system.
+    c: The registry needs a NetworkPolicy.
+    d: The kubelet caches failed pulls for 24 hours.
+
+- id: q39
+  topic: security
+  type: choice
+  prompt: >
+    You set the namespace label pod-security.kubernetes.io/enforce=restricted on a namespace
+    whose Deployment runs privileged Pods. Then you restart the Deployment. Where does the
+    error appear?
+  options:
+    a: On the new ReplicaSet, as FailedCreate events; the old Pods keep running until replaced.
+    b: In the kubelet logs only.
+    c: The existing Pods are evicted immediately.
+    d: On the Pods, as CreateContainerError.
+
+- id: q40
+  topic: security
+  type: multi
+  prompt: >
+    A Secret's value is rotated. Which consumers in RUNNING Pods see the new value without a
+    restart? Choose all that apply.
+  options:
+    a: a single key mounted with subPath
+    b: a Secret volume mounted at a directory
+    c: an environment variable from secretKeyRef
+    d: envFrom with secretRef
+
+# ---------------------------------------------------------------- resources ----
+- id: q41
+  topic: resources
+  type: choice
+  prompt: >
+    A node hits memory pressure. Same priority for all. Pod X is Guaranteed (1Gi request and
+    limit, using 900Mi). Pod Y is Burstable (100Mi request, using 600Mi). Pod Z is BestEffort
+    (using 50Mi). Which Pod does the kubelet evict first?
+  options:
+    a: Y, because it exceeds its request by the most.
+    b: None; the kernel OOM killer handles memory pressure.
+    c: X, because it uses the most memory.
+    d: Z, because BestEffort is always evicted first.
+
+- id: q42
+  topic: resources
+  type: choice
+  prompt: >
+    An HPA on CPU utilisation shows `<unknown>/70%`. `kubectl top pods` works. The app
+    container has a CPU request. What is the likely cause?
+  options:
+    a: The Deployment has fewer than 2 replicas.
+    b: The HPA needs a memory target too.
+    c: metrics-server only reports nodes.
+    d: Another container in the Pod (for example a sidecar) has no CPU request, so utilisation cannot be computed.
+
+- id: q43
+  topic: resources
+  type: choice
+  prompt: >
+    p99 latency doubled after a release. Pods are not restarting, there are no events, and the
+    node is at 40% CPU. Container CPU usage sits flat at exactly its limit. Most likely cause?
+  options:
+    a: The node's kubelet is overloaded.
+    b: Memory pressure eviction.
+    c: The liveness probe is too aggressive.
+    d: CFS throttling at the CPU limit.
+
+- id: q44
+  topic: resources
+  type: choice
+  prompt: >
+    A namespace has a ResourceQuota on requests.cpu and limits.memory, and no LimitRange. A
+    new Deployment's Pods specify no resources. What do you see?
+  options:
+    a: No Pods at all; the ReplicaSet reports FailedCreate because the Pods must specify those resources.
+    b: Pods Pending with FailedScheduling.
+    c: Pods run as BestEffort outside the quota.
+    d: The quota assigns defaults.
+
+- id: q45
+  topic: resources
+  type: choice
+  prompt: >
+    Pods are Pending for lack of capacity. The cluster autoscaler is healthy but adds no nodes.
+    The Pods have a nodeSelector for a label that no node group's template has. Why?
+  options:
+    a: The autoscaler waits for 24 hours of Pending.
+    b: The autoscaler ignores Pods with nodeSelectors entirely.
+    c: The autoscaler only scales up for Pods a new node from some group would actually fit; none would.
+    d: The autoscaler needs the HPA to ask for nodes.
+
+# -------------------------------------------------------------- reliability ----
+- id: q46
+  topic: reliability
+  type: choice
+  prompt: >
+    Which single change has the largest blast radius if it is wrong?
+  options:
+    a: An edit to the cluster DNS (CoreDNS) configuration.
+    b: A kubelet flag change on one node.
+    c: A bad ConfigMap value in one team's namespace.
+    d: A new image tag for one Deployment.
+
+- id: q47
+  topic: reliability
+  type: choice
+  prompt: >
+    An app is managed by Argo CD with automated sync and self-heal. A bad release is live.
+    Someone runs `kubectl rollout undo`. What happens?
+  options:
+    a: Argo CD detects drift from Git and re-applies the bad version; the rollback has to be made in Git.
+    b: The rollback sticks until the next commit.
+    c: The rollout is blocked by admission.
+    d: Argo CD disables auto-sync for that app.
+
+- id: q48
+  topic: reliability
+  type: token
+  prompt: >
+    An SLO is 99.9% of minutes good over a 30-day window. How many minutes of full outage does
+    the error budget allow per window? (a number, e.g. 12.5)
+
+- id: q49
+  topic: reliability
+  type: order
+  prompt: >
+    Users report the site is unreachable from the internet. Pods look Running. Order these
+    checks the way you would walk them, outside in.
+  options:
+    a: the Ingress rule's host, path and backend Service name and port
+    b: public DNS for the hostname and the load balancer's address
+    c: the Service's selector and its ready endpoints
+    d: the Ingress controller Pods and their logs
+    e: the container's listening port against the Service's targetPort
+
+- id: q50
+  topic: reliability
+  type: multi
+  prompt: >
+    Which of these keep serving existing traffic while ALL API servers are down? Choose all
+    that apply.
+  options:
+    a: Service traffic using kube-proxy rules already programmed on the nodes
+    b: HPA scale-ups
+    c: running Pods and their containers
+    d: rescheduling Pods from a node that dies

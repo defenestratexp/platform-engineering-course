@@ -1,0 +1,68 @@
+# Answer sheet. One line per question; leave blank to skip.
+#   choice: q02: c    multi: q40: [a, d]    order: q01: [c, a, ...]    token: q04: 7
+
+# request-path
+q01:
+q02:
+q03:
+q04:
+q05:
+q06:
+q07:
+
+# scheduling
+q08:
+q09:
+q10:
+q11:
+q12:
+q13:
+q14:
+q15:
+q16:
+
+# workloads
+q17:
+q18:
+q19:
+q20:
+q21:
+q22:
+
+# networking
+q23:
+q24:
+q25:
+q26:
+q27:
+q28:
+q29:
+q30:
+q31:
+q32:
+
+# storage
+q33:
+q34:
+q35:
+
+# security
+q36:
+q37:
+q38:
+q39:
+q40:
+
+# resources
+q41:
+q42:
+q43:
+q44:
+q45:
+
+# reliability
+q46:
+q47:
+q48:
+q49:
+q50:

@@ -1,0 +1,7 @@
+services:
+  - {name: orders,     team: checkout,  tier: 1, slack: "#checkout-oncall"}
+  - {name: ledger,     team: payments,  tier: 1, slack: "#payments-oncall"}
+  - {name: invoicing,  team: payments,  tier: 2, slack: "#payments-oncall"}
+  - {name: storefront, team: web,       tier: 1, slack: "#web-oncall"}
+  - {name: notifier,   team: messaging, tier: 2, slack: "#messaging"}
+  - {name: search,     team: discovery, tier: 2}

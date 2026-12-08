@@ -1,0 +1,18 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: notifier
+  namespace: argocd
+spec:
+  project: commerce
+  source:
+    repoURL: https://git.example.com/larkspur/deploy.git
+    targetRevision: main
+    path: charts/service
+    helm:
+      valueFiles: [../../apps/notifier/values.yaml]
+  destination:
+    name: lark-prod-euw1
+    namespace: notifier
+  syncPolicy:
+    automated: {prune: true, selfHeal: true}

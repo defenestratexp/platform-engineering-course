@@ -1,0 +1,6 @@
+image: {repository: registry.example.com/larkspur/storefront, tag: "9.0.4"}
+replicas: 10
+dependencies:
+  - {kind: redis, name: session-cache}
+upstreams:
+  orders: http://orders.orders.svc.cluster.local

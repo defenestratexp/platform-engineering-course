@@ -1,0 +1,27 @@
+groups:
+- name: services
+  rules:
+  - alert: LedgerAPIErrorBudgetBurn
+    expr: slo:ledger_api_errors:burnrate1h > 14.4 and slo:ledger_api_errors:burnrate5m > 14.4
+    labels: {severity: page, team: payments}
+    annotations:
+      summary: ledger API is burning its monthly error budget fast
+      runbook_url: runbooks/ledger-slo-burn.md
+  - alert: OrderEventsBacklog
+    expr: pubsub_subscription_num_undelivered_messages{subscription=~"order-events.*"} > 10000
+    for: 10m
+    labels: {severity: page, team: payments}
+    annotations:
+      summary: order-events consumers are falling behind
+      runbook_url: runbooks/order-events-backlog.md
+  - alert: OrderEventsDeadLetters
+    expr: increase(pubsub_dead_letter_messages_total{topic="order-events"}[15m]) > 0
+    labels: {severity: page, team: payments}
+    annotations:
+      summary: order events are being dead-lettered
+  - alert: InvoiceExportFailed
+    expr: increase(invoicing_export_failures_total[1h]) > 3
+    labels: {severity: ticket, team: payments}
+    annotations:
+      summary: invoice export to lark-invoices is failing
+      runbook_url: runbooks/invoice-export.md
