@@ -3,8 +3,40 @@
 Internal developer platforms, golden paths, platform as a product, anti-patterns.
 *(Oliver et al.; Korbacher et al.; Bachlmayr et al.)*
 
-Lessons for this module are 📋 planned; see [CURRICULUM.md](../CURRICULUM.md). The drills below
-are ready now.
+The lessons are about reasoning like a platform architect: deciding what to build from
+evidence, designing the interface developers write against, measuring whether any of it
+worked, and reviewing an existing platform honestly. They are written for a large estate
+(hundreds of microservices on GKE, under FedRAMP) but the ideas hold at any size. The
+drills that follow are the build side: the SDKs, CLIs, libraries and templates a platform
+team ships.
+
+## Lessons
+
+| # | Lesson | Challenge | Needs |
+|---|---|---|---|
+| l01 | [Platform as a product: IDPs, Team Topologies, cognitive load, thinnest viable platform, golden paths vs guardrails vs gates, roadmaps, maturity](l01-platform-as-a-product/) | build: a prioritised roadmap and paved-road proposal from tickets, incidents, a survey and the service catalog, every claim checked against the data | Python 3 |
+| l02 | [Platform architecture and control planes: layers, Kubernetes as a control plane, CRDs, Crossplane, KRO, catalogs, tenancy, API versioning](l02-platform-architecture-and-control-planes/) | build: a `WebService` platform API (CRD with a field budget) and a renderer that turns it into policy-compliant Deployment, Service, HPA, PDB and NetworkPolicy | k3d `practice`, kubectl, Python 3 (or Go 1.25+) |
+| l03 | [Measuring platforms: DORA, SPACE, DevEx, surveys, adoption, cost, toil, Goodhart's law](l03-measuring-platforms/) | build: a DORA calculator from deploy, commit and incident events, graded on eight event sets full of edge cases | Python 3 (or Go 1.25+) |
+| l04 | [Anti-patterns and technical debt: reviewing a platform, choosing debt, FinOps, strangler fig](l04-anti-patterns-and-tech-debt/) | build: an architecture review with evidence pointers and a per-team capacity-waste analysis, graded against hashed answers | Python 3 |
+
+Order: l01 to l04. l02 is the only one that needs a cluster. None of the lessons repeats
+a drill: l01 prioritises (p7 builds a golden-path template), l02 designs the runtime API
+(p1-p3 version an HTTP API and its SDK), l03 measures delivery (p8 measures adoption).
+
+## Prerequisites
+
+- [07/l01](../07-kubernetes-production/l01-multi-tenancy-and-rbac/) and
+  [07/l02](../07-kubernetes-production/l02-admission-and-policy/): tenancy, RBAC and
+  admission, which l02 builds on.
+- [10 CI/CD and GitOps](../10-cicd-gitops/): Argo CD and ApplicationSets, the delivery path
+  the l02 renderer would run in.
+- [11/l01](../11-devsecops/l01-threat-modeling-and-controls/): controls, which l01's gates
+  and l04's findings refer to.
+- [12/l02](../12-observability/l02-alerting-and-slos/): SLOs, used in l01 and l03.
+- [13/l03](../13-extending-kubernetes/l03-crds-and-validation/) and
+  [13/l04](../13-extending-kubernetes/l04-operators-controller-runtime/): CRD design and
+  operators; l02 is the architecture view of the same tools, and deliberately does not
+  build another operator.
 
 ## Drills
 

@@ -1,0 +1,11 @@
+apiVersion: l02.course.example.dev/v1alpha1
+kind: WebService
+metadata:
+  name: ledger-api
+  namespace: m15-l02-payments
+spec:
+  image: registry.example.com/payments/ledger-api@sha256:3b8a7f1d0c2e4a6b8d9e0f1a2b3c4d5e6f708192a3b4c5d6e7f8091a2b3c4d5e
+  port: 8443
+  tier: critical
+  size: m
+  exposure: public

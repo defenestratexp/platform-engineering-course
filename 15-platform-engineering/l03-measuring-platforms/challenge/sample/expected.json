@@ -1,0 +1,33 @@
+{
+  "overall": {
+    "change_failure_rate": 0.3333,
+    "deployments": 3,
+    "deploys_per_week": 1.5,
+    "lead_time_hours_p50": 24.0,
+    "rework_rate": 0.25,
+    "time_to_restore_hours_p50": 0.75
+  },
+  "services": {
+    "checkout": {
+      "change_failure_rate": 0.5,
+      "deployments": 2,
+      "deploys_per_week": 1.0,
+      "lead_time_hours_p50": 24.0,
+      "rework_rate": 0.3333,
+      "time_to_restore_hours_p50": 0.75
+    },
+    "search": {
+      "change_failure_rate": 0.0,
+      "deployments": 1,
+      "deploys_per_week": 0.5,
+      "lead_time_hours_p50": 28.0,
+      "rework_rate": 0.0,
+      "time_to_restore_hours_p50": null
+    }
+  },
+  "window": {
+    "days": 14,
+    "end": "2026-10-15",
+    "start": "2026-10-01"
+  }
+}

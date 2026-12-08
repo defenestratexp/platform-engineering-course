@@ -221,6 +221,13 @@ Internal developer platforms, golden paths, platform as a product, anti-patterns
 *(Oliver et al.; Korbacher et al.; Bachlmayr et al.)*
 **Drills** ([15-platform-engineering/drills](15-platform-engineering/README.md#drills)): p1, p2, p3, p4, p5, p6, p7, p8
 
+| # | Lesson | Status |
+|---|---|---|
+| l01 | [Platform as a product: users, team shapes, golden paths and a roadmap from evidence](15-platform-engineering/l01-platform-as-a-product/) | ✅ |
+| l02 | [Platform architecture: layers, control planes and the platform API](15-platform-engineering/l02-platform-architecture-and-control-planes/) | ✅ |
+| l03 | [Measuring platforms: DORA, SPACE, developer experience and honest numbers](15-platform-engineering/l03-measuring-platforms/) | ✅ |
+| l04 | [Anti-patterns, technical debt and cost: reviewing a platform like an architect](15-platform-engineering/l04-anti-patterns-and-tech-debt/) | ✅ |
+
 ## 16 AI-assisted engineering and agents
 Building agents and tools in Go, agentic coding workflows, guardrails for AI in platform work.
 *(Blackwell; Patil & Patil; Crocker; Isberg)*

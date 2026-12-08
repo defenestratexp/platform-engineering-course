@@ -1,0 +1,18 @@
+{
+  "findings": [
+    {
+      "id": "AP-00",
+      "evidence": ["design.md:1"],
+      "severity": "high",
+      "recommendation": ""
+    }
+  ],
+  "cost": {
+    "waste_usd_by_team": {},
+    "total_waste_usd": 0,
+    "idle_workloads": []
+  },
+  "debt_register": [
+    {"item": "", "decision": "accept", "interest_hours_per_month": 0, "revisit_by": "2027-01-01"}
+  ]
+}

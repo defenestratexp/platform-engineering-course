@@ -1,0 +1,49 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: orders-api
+  namespace: orders-prod
+  labels:
+    app.kubernetes.io/name: orders-api
+spec:
+  replicas: 6
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: orders-api
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: orders-api
+    spec:
+      containers:
+      - name: app
+        image: us-east4-docker.pkg.dev/example-kestrel/apps/orders-api:3.18.2
+        ports:
+        - containerPort: 8080
+        env:
+        - name: LOG_LEVEL
+          value: debug
+        - name: DB_HOST
+          value: core.sql.internal
+        - name: DB_NAME
+          value: core
+        - name: DB_USER
+          value: orders
+        - name: DB_PASSWORD
+          value: "Orders-2025-Spring!"
+        - name: BILLING_URL
+          value: http://billing-api.billing-prod.svc.cluster.local
+        - name: SHIPPING_URL
+          value: http://shipping-api.shipping-prod.svc.cluster.local
+        - name: HTTP_CLIENT_TIMEOUT
+          value: 2s
+        - name: HTTP_CLIENT_MAX_RETRIES
+          value: "2"
+        resources:
+          requests:
+            cpu: "2"
+            memory: 4Gi
+          limits:
+            memory: 4Gi
+        readinessProbe:
+          httpGet: {path: /healthz, port: 8080}

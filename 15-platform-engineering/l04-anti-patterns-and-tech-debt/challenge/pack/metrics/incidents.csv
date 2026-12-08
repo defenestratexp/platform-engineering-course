@@ -1,0 +1,10 @@
+id,opened,resolved,service,severity,detected_by,summary
+INC-301,2026-07-03T14:10:00Z,2026-07-03T16:55:00Z,orders-api,sev2,customer,checkout returns 502 after billing slowdown
+INC-305,2026-07-11T09:00:00Z,2026-07-11T09:40:00Z,shipping-api,sev3,alert,pod restarts after OOM
+INC-309,2026-07-24T18:30:00Z,2026-07-25T01:10:00Z,billing-api,sev1,customer,invoices missing for orders placed after 18:00
+INC-312,2026-08-02T07:15:00Z,2026-08-02T08:05:00Z,orders-api,sev2,customer,order status stuck at packed
+INC-318,2026-08-14T11:00:00Z,2026-08-14T15:30:00Z,shipping-api,sev2,customer,labels printed for cancelled orders
+INC-321,2026-08-29T20:00:00Z,2026-08-29T20:25:00Z,report-jobs,sev3,alert,nightly report late
+INC-327,2026-09-06T13:45:00Z,2026-09-06T17:00:00Z,orders-api,sev1,customer,all three APIs down during release train
+INC-330,2026-09-18T10:20:00Z,2026-09-18T12:00:00Z,billing-api,sev2,customer,duplicate invoices
+INC-334,2026-09-27T05:00:00Z,2026-09-27T06:30:00Z,orders-api,sev2,customer,orders slow; took 50 minutes to find which service was the cause

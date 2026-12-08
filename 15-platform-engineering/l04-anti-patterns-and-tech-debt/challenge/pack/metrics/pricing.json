@@ -1,0 +1,10 @@
+{
+  "currency": "USD",
+  "hours_per_month": 730,
+  "node_pools": {
+    "standard": {"vcpu_hour": 0.0356, "gib_hour": 0.0048, "committed_use_discount": 0.37},
+    "highmem":  {"vcpu_hour": 0.0356, "gib_hour": 0.0048, "committed_use_discount": 0.0},
+    "spot":     {"vcpu_hour": 0.0107, "gib_hour": 0.0014, "committed_use_discount": 0.0}
+  },
+  "notes": "Prices for this exercise. The committed-use discount applies to every core and GiB in that pool."
+}

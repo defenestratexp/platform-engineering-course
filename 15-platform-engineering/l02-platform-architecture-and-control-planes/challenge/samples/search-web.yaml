@@ -1,0 +1,9 @@
+apiVersion: l02.course.example.dev/v1alpha1
+kind: WebService
+metadata:
+  name: search-web
+  namespace: m15-l02-search
+spec:
+  image: registry.example.com:5000/search/web:1.9.0
+  size: l
+  exposure: public

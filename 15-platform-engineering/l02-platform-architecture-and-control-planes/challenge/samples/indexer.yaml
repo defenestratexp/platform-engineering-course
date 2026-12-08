@@ -1,0 +1,7 @@
+apiVersion: l02.course.example.dev/v1alpha1
+kind: WebService
+metadata:
+  name: indexer
+  namespace: m15-l02-search
+spec:
+  image: registry.example.com/search/indexer:0.3.2

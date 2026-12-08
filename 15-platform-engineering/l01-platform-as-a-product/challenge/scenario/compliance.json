@@ -1,0 +1,29 @@
+{
+  "controls": [
+    {
+      "id": "AC-2",
+      "title": "Account management",
+      "what_auditors_ask": "Show that every account with access to production was approved, is reviewed on a schedule, and is removed when no longer needed."
+    },
+    {
+      "id": "AU-2",
+      "title": "Event logging",
+      "what_auditors_ask": "Show which events are logged for each system, and that the list was decided deliberately."
+    },
+    {
+      "id": "CM-3",
+      "title": "Configuration change control",
+      "what_auditors_ask": "Show that every production change was reviewed and approved before it was made, and that the record can be retrieved."
+    },
+    {
+      "id": "RA-5",
+      "title": "Vulnerability monitoring and scanning",
+      "what_auditors_ask": "Show that what runs in production is scanned, and that findings above the agreed severity were fixed within the agreed time."
+    },
+    {
+      "id": "SC-13",
+      "title": "Cryptographic protection",
+      "what_auditors_ask": "Show that data in transit and at rest is protected with approved (FIPS-validated) cryptography."
+    }
+  ]
+}

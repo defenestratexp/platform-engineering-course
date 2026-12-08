@@ -1,0 +1,7 @@
+{"id": "x0", "service": "billing", "env": "prod", "time": "2026-09-30T18:00:00Z", "status": "succeeded", "kind": "normal", "commits": ["m0", "m1"]}
+{"id": "x1", "service": "billing", "env": "prod", "time": "2026-10-01T10:00:00Z", "status": "failed", "kind": "normal", "commits": ["m0", "m1", "m2"]}
+{"id": "x2", "service": "billing", "env": "prod", "time": "2026-10-01T13:30:00Z", "status": "succeeded", "kind": "normal", "commits": ["m0", "m1", "m2", "m3"]}
+{"id": "x3", "service": "billing", "env": "prod", "time": "2026-10-02T09:00:00Z", "status": "succeeded", "kind": "normal", "commits": ["m3", "m4"]}
+{"id": "x4", "service": "billing", "env": "prod", "time": "2026-10-03T09:15:00Z", "status": "succeeded", "kind": "normal", "commits": ["m5", "zz-unknown"]}
+{"id": "x5", "service": "billing", "env": "prod", "time": "2026-10-03T09:45:00Z", "status": "succeeded", "kind": "normal", "commits": ["m5"]}
+{"id": "y1", "service": "ledger", "env": "prod", "time": "2026-10-12T07:00:00Z", "status": "succeeded", "kind": "normal", "commits": ["n0", "n1"]}

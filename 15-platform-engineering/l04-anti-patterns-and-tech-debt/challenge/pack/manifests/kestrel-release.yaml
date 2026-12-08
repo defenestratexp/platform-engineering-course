@@ -1,0 +1,24 @@
+# One Argo CD application for all three services, so the release train syncs them in order.
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: kestrel-release
+  namespace: argocd
+spec:
+  project: kestrel
+  source:
+    repoURL: https://git.example.com/kestrel/gitops.git
+    targetRevision: release-train
+    path: releases/current
+  destination:
+    server: https://kubernetes.default.svc
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: false
+---
+# releases/current/kustomization.yaml (excerpt): sync waves fix the order
+# - migrations/job.yaml        argocd.argoproj.io/sync-wave: "0"
+# - orders-api.yaml            argocd.argoproj.io/sync-wave: "1"
+# - billing-api.yaml           argocd.argoproj.io/sync-wave: "2"
+# - shipping-api.yaml          argocd.argoproj.io/sync-wave: "3"

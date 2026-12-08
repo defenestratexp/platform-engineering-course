@@ -1,0 +1,4 @@
+{"sha": "a1", "service": "checkout", "time": "2026-10-01T09:00:00Z"}
+{"sha": "a2", "service": "checkout", "time": "2026-10-01T15:00:00Z"}
+{"sha": "a3", "service": "checkout", "time": "2026-10-05T10:00:00Z"}
+{"sha": "b1", "service": "search", "time": "2026-10-07T08:00:00Z"}

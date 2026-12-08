@@ -1,0 +1,68 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: orders-prod
+  labels:
+    platform.example.dev/team: orders
+    env: prod
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: orders-staging
+  labels:
+    platform.example.dev/team: orders
+    env: staging
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: billing-prod
+  labels:
+    platform.example.dev/team: billing
+    env: prod
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: billing-staging
+  labels:
+    env: staging
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: shipping-prod
+  labels:
+    platform.example.dev/team: shipping
+    env: prod
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: shipping-staging
+  labels:
+    platform.example.dev/team: shipping
+    env: staging
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: data-prod
+  labels:
+    env: prod
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: ml-poc
+  labels:
+    env: dev
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: platform-tools
+  labels:
+    platform.example.dev/team: platform
+    env: prod

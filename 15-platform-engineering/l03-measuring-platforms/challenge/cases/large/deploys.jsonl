@@ -1,0 +1,483 @@
+{"id": "cart-495", "service": "cart", "env": "prod", "time": "2026-10-31T19:37:00-07:00", "status": "failed", "kind": "normal", "commits": ["c00495"]}
+{"id": "api-52-stg", "service": "api", "env": "staging", "time": "2026-10-08T02:27:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "geo-763", "service": "geo", "env": "prod", "time": "2026-09-25T11:12:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["g00761", "g00762", "g00763"]}
+{"id": "api-22", "service": "api", "env": "prod", "time": "2026-09-29T02:38:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00018", "a00019", "a00020", "a00021", "a00022"]}
+{"id": "api-44", "service": "api", "env": "prod", "time": "2026-10-06T07:19:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00042", "a00043", "a00044"]}
+{"id": "feed-681-stg", "service": "feed", "env": "staging", "time": "2026-10-28T12:52:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "geo-827", "service": "geo", "env": "prod", "time": "2026-10-17T05:21:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["g00814", "g00815", "g00816", "g00817", "g00818", "g00819", "g00820", "g00821", "g00822", "g00823", "g00824", "g00825", "g00826", "g00827"]}
+{"id": "auth-313", "service": "auth", "env": "prod", "time": "2026-10-31T06:33:00Z", "status": "failed", "kind": "normal", "commits": ["a00311", "a00312", "a00313"]}
+{"id": "geo-783", "service": "geo", "env": "prod", "time": "2026-10-01T08:46:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["g00783"]}
+{"id": "auth-210", "service": "auth", "env": "prod", "time": "2026-09-27T08:25:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00209", "a00210"]}
+{"id": "feed-685-stg", "service": "feed", "env": "staging", "time": "2026-10-29T14:31:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "auth-359-rb", "service": "auth", "env": "prod", "time": "2026-11-16T00:03:00Z", "status": "succeeded", "kind": "rollback", "commits": [], "rollback_of": "auth-359"}
+{"id": "geo-859", "service": "geo", "env": "prod", "time": "2026-10-26T13:43:00Z", "status": "succeeded", "kind": "normal", "commits": ["g00857", "g00858", "g00859"]}
+{"id": "api-114", "service": "api", "env": "prod", "time": "2026-10-27T22:25:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00106", "a00107", "a00108", "a00109", "a00110", "a00111", "a00112", "a00113", "a00114"]}
+{"id": "cart-533", "service": "cart", "env": "prod", "time": "2026-11-11T02:24:00Z", "status": "succeeded", "kind": "normal", "commits": ["c00532", "c00533"]}
+{"id": "cart-423-stg", "service": "cart", "env": "staging", "time": "2026-10-06T00:42:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "cart-487", "service": "cart", "env": "prod", "time": "2026-10-29T03:34:00Z", "status": "succeeded", "kind": "normal", "commits": ["c00487"]}
+{"id": "cart-486-stg", "service": "cart", "env": "staging", "time": "2026-10-28T07:44:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "geo-798", "service": "geo", "env": "prod", "time": "2026-10-05T18:09:00Z", "status": "succeeded", "kind": "normal", "commits": ["g00796", "g00797", "g00798"]}
+{"id": "geo-765", "service": "geo", "env": "prod", "time": "2026-09-26T02:52:00Z", "status": "succeeded", "kind": "normal", "commits": ["g00764", "g00765"]}
+{"id": "auth-257", "service": "auth", "env": "prod", "time": "2026-10-12T15:25:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00254", "a00255", "a00256", "a00257"]}
+{"id": "geo-897", "service": "geo", "env": "prod", "time": "2026-11-05T10:53:00Z", "status": "succeeded", "kind": "normal", "commits": ["g00897"]}
+{"id": "cart-413", "service": "cart", "env": "prod", "time": "2026-10-03T08:39:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["c00399", "c00400", "c00401", "c00402", "c00403", "c00404", "c00405", "c00406", "c00407", "c00408", "c00409", "c00410", "c00411", "c00412", "c00413"]}
+{"id": "auth-292-stg", "service": "auth", "env": "staging", "time": "2026-10-24T12:17:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "auth-220", "service": "auth", "env": "prod", "time": "2026-09-30T19:13:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00220"]}
+{"id": "feed-698", "service": "feed", "env": "prod", "time": "2026-11-03T22:37:00-07:00", "status": "failed", "kind": "normal", "commits": ["f00698"]}
+{"id": "cart-534-stg", "service": "cart", "env": "staging", "time": "2026-11-11T04:27:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "api-37-rb", "service": "api", "env": "prod", "time": "2026-10-04T08:43:00Z", "status": "succeeded", "kind": "rollback", "commits": [], "rollback_of": "api-37"}
+{"id": "api-67-stg", "service": "api", "env": "staging", "time": "2026-10-14T02:09:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "geo-831-stg", "service": "geo", "env": "staging", "time": "2026-10-18T00:10:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "api-98", "service": "api", "env": "prod", "time": "2026-10-22T02:46:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00097", "a00098"]}
+{"id": "geo-839", "service": "geo", "env": "prod", "time": "2026-10-20T19:47:00+01:00", "status": "failed", "kind": "normal", "commits": ["g00839"]}
+{"id": "api-119-stg", "service": "api", "env": "staging", "time": "2026-10-31T02:06:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "api-101", "service": "api", "env": "prod", "time": "2026-10-24T10:38:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00099", "a00100", "a00101"]}
+{"id": "api-165", "service": "api", "env": "prod", "time": "2026-11-14T06:39:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00161", "a00162", "a00163", "a00164", "a00165"]}
+{"id": "cart-482", "service": "cart", "env": "prod", "time": "2026-10-26T14:26:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["c00482"]}
+{"id": "api-189", "service": "api", "env": "prod", "time": "2026-11-21T19:25:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00186", "a00187", "a00188", "a00189"]}
+{"id": "api-14", "service": "api", "env": "prod", "time": "2026-09-26T23:16:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00014"]}
+{"id": "api-96", "service": "api", "env": "prod", "time": "2026-10-22T00:23:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00093", "a00094", "a00095", "a00096"]}
+{"id": "api-118", "service": "api", "env": "prod", "time": "2026-10-29T18:11:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00117", "a00118"]}
+{"id": "geo-887", "service": "geo", "env": "prod", "time": "2026-11-02T22:20:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["g00886", "g00887"]}
+{"id": "auth-280", "service": "auth", "env": "prod", "time": "2026-10-19T21:30:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00274", "a00275", "a00276", "a00277", "a00278", "a00279", "a00280"]}
+{"id": "geo-881", "service": "geo", "env": "prod", "time": "2026-11-02T17:20:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["g00880", "g00881"]}
+{"id": "auth-227-rb", "service": "auth", "env": "prod", "time": "2026-10-03T00:18:00Z", "status": "succeeded", "kind": "rollback", "commits": [], "rollback_of": "auth-227"}
+{"id": "feed-561-stg", "service": "feed", "env": "staging", "time": "2026-09-21T20:54:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "cart-431", "service": "cart", "env": "prod", "time": "2026-10-09T07:02:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["c00431"]}
+{"id": "cart-466", "service": "cart", "env": "prod", "time": "2026-10-20T22:49:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["c00463", "c00464", "c00465", "c00466"]}
+{"id": "feed-610-stg", "service": "feed", "env": "staging", "time": "2026-10-06T15:52:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "geo-924-stg", "service": "geo", "env": "staging", "time": "2026-11-14T17:37:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "feed-646", "service": "feed", "env": "prod", "time": "2026-10-18T09:56:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["f00642", "f00643", "f00644", "f00645", "f00646"]}
+{"id": "auth-317", "service": "auth", "env": "prod", "time": "2026-11-01T08:43:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00317"]}
+{"id": "geo-813-stg", "service": "geo", "env": "staging", "time": "2026-10-12T02:51:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "auth-227", "service": "auth", "env": "prod", "time": "2026-10-02T23:53:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00227"]}
+{"id": "feed-650", "service": "feed", "env": "prod", "time": "2026-10-20T00:18:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["f00648", "f00649", "f00650"]}
+{"id": "auth-250", "service": "auth", "env": "prod", "time": "2026-10-10T12:38:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00249", "a00250"]}
+{"id": "api-25", "service": "api", "env": "prod", "time": "2026-09-29T23:37:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00023", "a00024", "a00025"]}
+{"id": "cart-468", "service": "cart", "env": "prod", "time": "2026-10-22T11:36:00Z", "status": "succeeded", "kind": "normal", "commits": ["c00467", "c00468"]}
+{"id": "geo-884", "service": "geo", "env": "prod", "time": "2026-11-03T18:32:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["g00882", "g00883", "g00884"]}
+{"id": "cart-427", "service": "cart", "env": "prod", "time": "2026-10-08T00:07:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["c00424", "c00425", "c00426", "c00427"]}
+{"id": "api-77", "service": "api", "env": "prod", "time": "2026-10-17T23:25:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00077"]}
+{"id": "geo-775", "service": "geo", "env": "prod", "time": "2026-09-29T08:30:00+01:00", "status": "failed", "kind": "normal", "commits": ["g00773", "g00774", "g00775"]}
+{"id": "api-35", "service": "api", "env": "prod", "time": "2026-10-04T07:13:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00031", "a00032", "a00033", "a00034", "a00035"]}
+{"id": "api-70", "service": "api", "env": "prod", "time": "2026-10-14T23:32:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00068", "a00069", "a00070"]}
+{"id": "api-174", "service": "api", "env": "prod", "time": "2026-11-17T08:29:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00172", "a00173", "a00174"]}
+{"id": "auth-196", "service": "auth", "env": "prod", "time": "2026-09-23T10:01:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00196"]}
+{"id": "feed-683", "service": "feed", "env": "prod", "time": "2026-10-30T19:21:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["f00682", "f00683"]}
+{"id": "geo-861", "service": "geo", "env": "prod", "time": "2026-10-27T15:55:00Z", "status": "succeeded", "kind": "normal", "commits": ["g00860", "g00861"]}
+{"id": "feed-678-stg", "service": "feed", "env": "staging", "time": "2026-10-28T17:25:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "feed-625", "service": "feed", "env": "prod", "time": "2026-10-11T05:03:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["f00623", "f00624", "f00625"]}
+{"id": "feed-606", "service": "feed", "env": "prod", "time": "2026-10-05T11:45:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["f00598", "f00599", "f00600", "f00601", "f00602", "f00603", "f00604", "f00605", "f00606"]}
+{"id": "auth-215", "service": "auth", "env": "prod", "time": "2026-09-28T13:09:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00215"]}
+{"id": "geo-778-stg", "service": "geo", "env": "staging", "time": "2026-09-28T13:40:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "api-49-stg", "service": "api", "env": "staging", "time": "2026-10-07T01:53:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "auth-270", "service": "auth", "env": "prod", "time": "2026-10-15T22:44:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00270"]}
+{"id": "geo-942", "service": "geo", "env": "prod", "time": "2026-11-21T21:53:00-07:00", "status": "failed", "kind": "normal", "commits": ["g00942"]}
+{"id": "feed-687", "service": "feed", "env": "prod", "time": "2026-11-01T00:56:00+01:00", "status": "succeeded", "kind": "hotfix", "commits": ["f00686", "f00687"]}
+{"id": "auth-363", "service": "auth", "env": "prod", "time": "2026-11-16T05:54:00Z", "status": "succeeded", "kind": "hotfix", "commits": ["a00361", "a00362", "a00363"]}
+{"id": "cart-481", "service": "cart", "env": "prod", "time": "2026-10-26T08:31:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["c00478", "c00479", "c00480", "c00481"]}
+{"id": "feed-616", "service": "feed", "env": "prod", "time": "2026-10-07T02:58:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["f00611", "f00612", "f00613", "f00614", "f00615", "f00616"]}
+{"id": "cart-547", "service": "cart", "env": "prod", "time": "2026-11-16T03:03:00Z", "status": "succeeded", "kind": "normal", "commits": ["c00547"]}
+{"id": "feed-689", "service": "feed", "env": "prod", "time": "2026-11-01T14:59:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["f00688", "f00689"]}
+{"id": "api-66-stg", "service": "api", "env": "staging", "time": "2026-10-12T22:23:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "auth-207", "service": "auth", "env": "prod", "time": "2026-09-24T18:45:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00207"]}
+{"id": "feed-707", "service": "feed", "env": "prod", "time": "2026-11-06T17:53:00Z", "status": "failed", "kind": "normal", "commits": ["f00703", "f00704", "f00705", "f00706", "f00707"]}
+{"id": "cart-511-stg", "service": "cart", "env": "staging", "time": "2026-11-06T13:12:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "auth-304", "service": "auth", "env": "prod", "time": "2026-10-27T00:04:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00300", "a00301", "a00302", "a00303", "a00304"]}
+{"id": "auth-225-rb", "service": "auth", "env": "prod", "time": "2026-10-01T20:54:00Z", "status": "succeeded", "kind": "rollback", "commits": [], "rollback_of": "auth-225"}
+{"id": "api-127", "service": "api", "env": "prod", "time": "2026-11-01T08:04:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00127"]}
+{"id": "feed-741", "service": "feed", "env": "prod", "time": "2026-11-17T05:43:00Z", "status": "succeeded", "kind": "normal", "commits": ["f00740", "f00741"]}
+{"id": "cart-535-rb", "service": "cart", "env": "prod", "time": "2026-11-13T12:36:00Z", "status": "succeeded", "kind": "rollback", "commits": [], "rollback_of": "cart-535"}
+{"id": "geo-896-stg", "service": "geo", "env": "staging", "time": "2026-11-05T03:42:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "cart-458", "service": "cart", "env": "prod", "time": "2026-10-18T08:28:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["c00458"]}
+{"id": "api-48", "service": "api", "env": "prod", "time": "2026-10-06T12:39:00+01:00", "status": "failed", "kind": "normal", "commits": ["a00047", "a00048"]}
+{"id": "auth-342", "service": "auth", "env": "prod", "time": "2026-11-09T11:33:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00335", "a00336", "a00337", "a00338", "a00339", "a00340", "a00341", "a00342"]}
+{"id": "api-91", "service": "api", "env": "prod", "time": "2026-10-20T09:29:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00086", "a00087", "a00088", "a00089", "a00090", "a00091"]}
+{"id": "cart-494", "service": "cart", "env": "prod", "time": "2026-10-30T09:33:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["c00488", "c00489", "c00490", "c00491", "c00492", "c00493", "c00494"]}
+{"id": "cart-554", "service": "cart", "env": "prod", "time": "2026-11-17T19:34:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["c00553", "c00554"]}
+{"id": "feed-690", "service": "feed", "env": "prod", "time": "2026-10-31T21:51:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["f00690"]}
+{"id": "cart-533-stg", "service": "cart", "env": "staging", "time": "2026-11-11T01:54:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "feed-685", "service": "feed", "env": "prod", "time": "2026-10-29T15:01:00Z", "status": "succeeded", "kind": "normal", "commits": ["f00684", "f00685"]}
+{"id": "api-55", "service": "api", "env": "prod", "time": "2026-10-09T05:05:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00054", "a00055"]}
+{"id": "auth-325", "service": "auth", "env": "prod", "time": "2026-11-03T02:11:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00325"]}
+{"id": "api-119", "service": "api", "env": "prod", "time": "2026-10-31T02:36:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00119"]}
+{"id": "feed-671", "service": "feed", "env": "prod", "time": "2026-10-25T13:35:00Z", "status": "succeeded", "kind": "normal", "commits": ["f00671"]}
+{"id": "geo-839-stg", "service": "geo", "env": "staging", "time": "2026-10-20T18:17:00Z", "status": "succeeded", "kind": "normal", "commits": ["g00839"]}
+{"id": "geo-866-stg", "service": "geo", "env": "staging", "time": "2026-10-28T06:26:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "geo-929-rb", "service": "geo", "env": "prod", "time": "2026-11-18T04:30:00Z", "status": "succeeded", "kind": "rollback", "commits": [], "rollback_of": "geo-929"}
+{"id": "feed-675", "service": "feed", "env": "prod", "time": "2026-10-28T01:51:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["f00673", "f00674", "f00675"]}
+{"id": "geo-941-stg", "service": "geo", "env": "staging", "time": "2026-11-21T02:26:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "auth-265", "service": "auth", "env": "prod", "time": "2026-10-15T01:00:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00258", "a00259", "a00260", "a00261", "a00262", "a00263", "a00264", "a00265"]}
+{"id": "cart-433", "service": "cart", "env": "prod", "time": "2026-10-09T19:51:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["c00432", "c00433"]}
+{"id": "cart-514-rb", "service": "cart", "env": "prod", "time": "2026-11-06T08:21:00Z", "status": "succeeded", "kind": "rollback", "commits": [], "rollback_of": "cart-514"}
+{"id": "feed-675-stg", "service": "feed", "env": "staging", "time": "2026-10-28T08:21:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "auth-298", "service": "auth", "env": "prod", "time": "2026-10-25T10:04:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00294", "a00295", "a00296", "a00297", "a00298"]}
+{"id": "auth-356", "service": "auth", "env": "prod", "time": "2026-11-14T03:47:00+01:00", "status": "succeeded", "kind": "hotfix", "commits": ["a00347", "a00348", "a00349", "a00350", "a00351", "a00352", "a00353", "a00354", "a00355", "a00356"]}
+{"id": "auth-315", "service": "auth", "env": "prod", "time": "2026-11-01T08:35:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00315"]}
+{"id": "feed-628", "service": "feed", "env": "prod", "time": "2026-10-11T15:02:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["f00627", "f00628"]}
+{"id": "geo-827-stg", "service": "geo", "env": "staging", "time": "2026-10-17T11:51:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "api-17", "service": "api", "env": "prod", "time": "2026-09-27T01:14:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00016", "a00017"]}
+{"id": "api-64", "service": "api", "env": "prod", "time": "2026-10-13T04:53:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00064"]}
+{"id": "cart-487-stg", "service": "cart", "env": "staging", "time": "2026-10-29T03:04:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "geo-831", "service": "geo", "env": "prod", "time": "2026-10-18T01:40:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["g00830", "g00831"]}
+{"id": "api-46", "service": "api", "env": "prod", "time": "2026-10-07T08:02:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00046"]}
+{"id": "feed-695", "service": "feed", "env": "prod", "time": "2026-11-02T01:25:00Z", "status": "succeeded", "kind": "normal", "commits": ["f00694", "f00695"]}
+{"id": "auth-214", "service": "auth", "env": "prod", "time": "2026-09-29T17:58:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00211", "a00212", "a00213", "a00214"]}
+{"id": "feed-567", "service": "feed", "env": "prod", "time": "2026-09-22T15:36:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["f00562", "f00563", "f00564", "f00565", "f00566", "f00567"]}
+{"id": "feed-693", "service": "feed", "env": "prod", "time": "2026-11-02T10:24:00Z", "status": "succeeded", "kind": "normal", "commits": ["f00691", "f00692", "f00693"]}
+{"id": "cart-507", "service": "cart", "env": "prod", "time": "2026-11-03T09:27:00Z", "status": "failed", "kind": "normal", "commits": ["c00502", "c00503", "c00504", "c00505", "c00506", "c00507"]}
+{"id": "feed-574-stg", "service": "feed", "env": "staging", "time": "2026-09-25T22:44:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "auth-202", "service": "auth", "env": "prod", "time": "2026-09-24T23:40:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00202"]}
+{"id": "geo-838-stg", "service": "geo", "env": "staging", "time": "2026-10-19T01:41:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "auth-205", "service": "auth", "env": "prod", "time": "2026-09-26T05:41:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00205"]}
+{"id": "auth-360", "service": "auth", "env": "prod", "time": "2026-11-16T07:12:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00360"]}
+{"id": "cart-513-stg", "service": "cart", "env": "staging", "time": "2026-11-05T21:00:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "api-73", "service": "api", "env": "prod", "time": "2026-10-15T10:41:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00071", "a00072", "a00073"]}
+{"id": "cart-477", "service": "cart", "env": "prod", "time": "2026-10-25T11:33:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["c00474", "c00475", "c00476", "c00477"]}
+{"id": "api-80", "service": "api", "env": "prod", "time": "2026-10-18T11:32:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00078", "a00079", "a00080"]}
+{"id": "auth-345", "service": "auth", "env": "prod", "time": "2026-11-11T23:46:00+01:00", "status": "failed", "kind": "normal", "commits": ["a00345"]}
+{"id": "api-66", "service": "api", "env": "prod", "time": "2026-10-12T22:53:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00066"]}
+{"id": "cart-535", "service": "cart", "env": "prod", "time": "2026-11-13T12:53:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["c00535"]}
+{"id": "feed-719-rb", "service": "feed", "env": "prod", "time": "2026-11-10T23:10:00Z", "status": "succeeded", "kind": "rollback", "commits": [], "rollback_of": "feed-719"}
+{"id": "cart-552", "service": "cart", "env": "prod", "time": "2026-11-18T06:42:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["c00548", "c00549", "c00550", "c00551", "c00552"]}
+{"id": "auth-327-stg", "service": "auth", "env": "staging", "time": "2026-11-05T14:24:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "cart-485", "service": "cart", "env": "prod", "time": "2026-10-28T18:53:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["c00483", "c00484", "c00485"]}
+{"id": "cart-423", "service": "cart", "env": "prod", "time": "2026-10-06T01:12:00Z", "status": "succeeded", "kind": "normal", "commits": ["c00420", "c00421", "c00422", "c00423"]}
+{"id": "auth-288-stg", "service": "auth", "env": "staging", "time": "2026-10-21T05:33:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "auth-215-stg", "service": "auth", "env": "staging", "time": "2026-09-28T12:39:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "api-65", "service": "api", "env": "prod", "time": "2026-10-11T16:52:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00065"]}
+{"id": "api-5", "service": "api", "env": "prod", "time": "2026-09-22T02:43:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00003", "a00004", "a00005"]}
+{"id": "cart-508", "service": "cart", "env": "prod", "time": "2026-11-05T13:36:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["c00502", "c00503", "c00504", "c00505", "c00506", "c00507", "c00508"]}
+{"id": "geo-772", "service": "geo", "env": "prod", "time": "2026-09-28T01:11:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["g00769", "g00770", "g00771", "g00772"]}
+{"id": "api-131", "service": "api", "env": "prod", "time": "2026-11-02T04:09:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00131"]}
+{"id": "cart-501", "service": "cart", "env": "prod", "time": "2026-11-02T06:31:00Z", "status": "succeeded", "kind": "hotfix", "commits": ["c00499", "c00500", "c00501"]}
+{"id": "cart-417", "service": "cart", "env": "prod", "time": "2026-10-05T01:21:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["c00416", "c00417"]}
+{"id": "geo-853", "service": "geo", "env": "prod", "time": "2026-10-23T16:29:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["g00852", "g00853"]}
+{"id": "api-130", "service": "api", "env": "prod", "time": "2026-11-01T12:40:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00128", "a00129", "a00130"]}
+{"id": "auth-253", "service": "auth", "env": "prod", "time": "2026-10-11T12:42:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00252", "a00253"]}
+{"id": "geo-754", "service": "geo", "env": "prod", "time": "2026-09-21T13:08:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["g00754"]}
+{"id": "geo-768", "service": "geo", "env": "prod", "time": "2026-09-26T20:31:00Z", "status": "succeeded", "kind": "normal", "commits": ["g00767", "g00768"]}
+{"id": "cart-513", "service": "cart", "env": "prod", "time": "2026-11-05T22:30:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["c00512", "c00513"]}
+{"id": "api-30", "service": "api", "env": "prod", "time": "2026-10-02T10:33:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00030"]}
+{"id": "feed-570", "service": "feed", "env": "prod", "time": "2026-09-24T05:17:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["f00568", "f00569", "f00570"]}
+{"id": "geo-760", "service": "geo", "env": "prod", "time": "2026-09-24T01:43:00Z", "status": "succeeded", "kind": "normal", "commits": ["g00757", "g00758", "g00759", "g00760"]}
+{"id": "feed-580", "service": "feed", "env": "prod", "time": "2026-09-28T02:10:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["f00579", "f00580"]}
+{"id": "geo-776-stg", "service": "geo", "env": "staging", "time": "2026-09-27T17:23:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "geo-779", "service": "geo", "env": "prod", "time": "2026-09-30T09:32:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["g00779"]}
+{"id": "auth-360-stg", "service": "auth", "env": "staging", "time": "2026-11-16T05:42:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "feed-697-stg", "service": "feed", "env": "staging", "time": "2026-11-02T03:54:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "geo-848-stg", "service": "geo", "env": "staging", "time": "2026-10-22T16:32:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "api-92-stg", "service": "api", "env": "staging", "time": "2026-10-20T23:12:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "api-45", "service": "api", "env": "prod", "time": "2026-10-05T21:48:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00045"]}
+{"id": "cart-546", "service": "cart", "env": "prod", "time": "2026-11-15T19:50:00Z", "status": "succeeded", "kind": "normal", "commits": ["c00545", "c00546"]}
+{"id": "auth-225-stg", "service": "auth", "env": "staging", "time": "2026-10-01T19:40:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "api-51", "service": "api", "env": "prod", "time": "2026-10-08T23:27:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00050", "a00051"]}
+{"id": "cart-526", "service": "cart", "env": "prod", "time": "2026-11-10T14:11:00Z", "status": "succeeded", "kind": "normal", "commits": ["c00522", "c00523", "c00524", "c00525", "c00526"]}
+{"id": "feed-627", "service": "feed", "env": "prod", "time": "2026-10-10T21:26:00+01:00", "status": "failed", "kind": "normal", "commits": ["f00627"]}
+{"id": "geo-866", "service": "geo", "env": "prod", "time": "2026-10-28T06:56:00Z", "status": "succeeded", "kind": "normal", "commits": ["g00863", "g00864", "g00865", "g00866"]}
+{"id": "cart-442-stg", "service": "cart", "env": "staging", "time": "2026-10-11T23:34:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "geo-888-rb", "service": "geo", "env": "prod", "time": "2026-11-03T10:49:00Z", "status": "succeeded", "kind": "rollback", "commits": [], "rollback_of": "geo-888"}
+{"id": "cart-514-stg", "service": "cart", "env": "staging", "time": "2026-11-06T06:48:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "geo-799", "service": "geo", "env": "prod", "time": "2026-10-07T10:40:00Z", "status": "succeeded", "kind": "normal", "commits": ["g00799"]}
+{"id": "geo-850", "service": "geo", "env": "prod", "time": "2026-10-23T17:48:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["g00849", "g00850"]}
+{"id": "feed-629", "service": "feed", "env": "prod", "time": "2026-10-12T07:20:00Z", "status": "failed", "kind": "normal", "commits": ["f00629"]}
+{"id": "auth-229", "service": "auth", "env": "prod", "time": "2026-10-04T16:30:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00228", "a00229"]}
+{"id": "feed-670", "service": "feed", "env": "prod", "time": "2026-10-26T23:26:00Z", "status": "succeeded", "kind": "normal", "commits": ["f00657", "f00658", "f00659", "f00660", "f00661", "f00662", "f00663", "f00664", "f00665", "f00666", "f00667", "f00668", "f00669", "f00670"]}
+{"id": "auth-286", "service": "auth", "env": "prod", "time": "2026-10-21T01:44:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00286"]}
+{"id": "auth-245-stg", "service": "auth", "env": "staging", "time": "2026-10-08T17:45:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "geo-925", "service": "geo", "env": "prod", "time": "2026-11-15T16:34:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["g00925"]}
+{"id": "cart-457", "service": "cart", "env": "prod", "time": "2026-10-18T11:38:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["c00456", "c00457"]}
+{"id": "auth-324", "service": "auth", "env": "prod", "time": "2026-11-03T21:25:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00321", "a00322", "a00323", "a00324"]}
+{"id": "cart-446", "service": "cart", "env": "prod", "time": "2026-10-14T01:03:00Z", "status": "failed", "kind": "normal", "commits": ["c00443", "c00444", "c00445", "c00446"]}
+{"id": "geo-775-stg", "service": "geo", "env": "staging", "time": "2026-09-29T07:00:00Z", "status": "succeeded", "kind": "normal", "commits": ["g00773", "g00774", "g00775"]}
+{"id": "auth-308-stg", "service": "auth", "env": "staging", "time": "2026-10-29T17:14:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "feed-626-stg", "service": "feed", "env": "staging", "time": "2026-10-11T12:09:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "api-126", "service": "api", "env": "prod", "time": "2026-11-01T04:00:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00125", "a00126"]}
+{"id": "auth-315-rb", "service": "auth", "env": "prod", "time": "2026-11-01T08:36:00Z", "status": "succeeded", "kind": "rollback", "commits": [], "rollback_of": "auth-315"}
+{"id": "feed-561", "service": "feed", "env": "prod", "time": "2026-09-21T14:24:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["f00561"]}
+{"id": "cart-473", "service": "cart", "env": "prod", "time": "2026-10-23T04:34:00Z", "status": "succeeded", "kind": "normal", "commits": ["c00471", "c00472", "c00473"]}
+{"id": "api-44-rb", "service": "api", "env": "prod", "time": "2026-10-06T07:04:00Z", "status": "succeeded", "kind": "rollback", "commits": [], "rollback_of": "api-44"}
+{"id": "feed-592-stg", "service": "feed", "env": "staging", "time": "2026-09-30T11:25:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "feed-562", "service": "feed", "env": "prod", "time": "2026-09-21T19:09:00Z", "status": "failed", "kind": "normal", "commits": ["f00562"]}
+{"id": "cart-521", "service": "cart", "env": "prod", "time": "2026-11-08T23:15:00Z", "status": "succeeded", "kind": "normal", "commits": ["c00520", "c00521"]}
+{"id": "api-104-stg", "service": "api", "env": "staging", "time": "2026-10-24T05:56:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "auth-350", "service": "auth", "env": "prod", "time": "2026-11-11T19:32:00Z", "status": "failed", "kind": "normal", "commits": ["a00347", "a00348", "a00349", "a00350"]}
+{"id": "cart-462", "service": "cart", "env": "prod", "time": "2026-10-19T20:26:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["c00459", "c00460", "c00461", "c00462"]}
+{"id": "geo-838", "service": "geo", "env": "prod", "time": "2026-10-19T02:11:00Z", "status": "succeeded", "kind": "normal", "commits": ["g00833", "g00834", "g00835", "g00836", "g00837", "g00838"]}
+{"id": "cart-392", "service": "cart", "env": "prod", "time": "2026-09-27T21:31:00+01:00", "status": "succeeded", "kind": "hotfix", "commits": ["c00385", "c00386", "c00387", "c00388", "c00389", "c00390", "c00391", "c00392"]}
+{"id": "auth-222-stg", "service": "auth", "env": "staging", "time": "2026-09-30T19:10:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "feed-578", "service": "feed", "env": "prod", "time": "2026-09-27T10:07:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["f00575", "f00576", "f00577", "f00578"]}
+{"id": "cart-520", "service": "cart", "env": "prod", "time": "2026-11-08T17:20:00+01:00", "status": "failed", "kind": "normal", "commits": ["c00520"]}
+{"id": "auth-308", "service": "auth", "env": "prod", "time": "2026-10-29T17:44:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00307", "a00308"]}
+{"id": "api-159", "service": "api", "env": "prod", "time": "2026-11-13T03:56:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00154", "a00155", "a00156", "a00157", "a00158", "a00159"]}
+{"id": "geo-778", "service": "geo", "env": "prod", "time": "2026-09-28T15:10:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["g00777", "g00778"]}
+{"id": "auth-270-stg", "service": "auth", "env": "staging", "time": "2026-10-15T21:14:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "auth-276-stg", "service": "auth", "env": "staging", "time": "2026-10-18T22:18:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00274", "a00275", "a00276"]}
+{"id": "geo-901", "service": "geo", "env": "prod", "time": "2026-11-08T07:57:00Z", "status": "succeeded", "kind": "normal", "commits": ["g00898", "g00899", "g00900", "g00901"]}
+{"id": "api-40", "service": "api", "env": "prod", "time": "2026-10-05T21:51:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00040"]}
+{"id": "feed-616-stg", "service": "feed", "env": "staging", "time": "2026-10-07T01:28:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "feed-581", "service": "feed", "env": "prod", "time": "2026-09-27T07:19:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["f00581"]}
+{"id": "feed-739", "service": "feed", "env": "prod", "time": "2026-11-16T09:24:00Z", "status": "succeeded", "kind": "normal", "commits": ["f00737", "f00738", "f00739"]}
+{"id": "api-2", "service": "api", "env": "prod", "time": "2026-09-21T10:46:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00002"]}
+{"id": "api-39", "service": "api", "env": "prod", "time": "2026-10-04T16:49:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00038", "a00039"]}
+{"id": "api-39-stg", "service": "api", "env": "staging", "time": "2026-10-04T23:19:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "cart-559-stg", "service": "cart", "env": "staging", "time": "2026-11-20T04:51:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "cart-415", "service": "cart", "env": "prod", "time": "2026-10-04T15:25:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["c00414", "c00415"]}
+{"id": "feed-734-stg", "service": "feed", "env": "staging", "time": "2026-11-14T01:14:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "geo-917", "service": "geo", "env": "prod", "time": "2026-11-12T10:30:00-07:00", "status": "succeeded", "kind": "hotfix", "commits": ["g00917"]}
+{"id": "api-123", "service": "api", "env": "prod", "time": "2026-10-30T05:10:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00121", "a00122", "a00123"]}
+{"id": "api-22-stg", "service": "api", "env": "staging", "time": "2026-09-29T09:08:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "geo-808", "service": "geo", "env": "prod", "time": "2026-10-10T13:15:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["g00800", "g00801", "g00802", "g00803", "g00804", "g00805", "g00806", "g00807", "g00808"]}
+{"id": "geo-934", "service": "geo", "env": "prod", "time": "2026-11-18T21:36:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["g00930", "g00931", "g00932", "g00933", "g00934"]}
+{"id": "api-180-stg", "service": "api", "env": "staging", "time": "2026-11-17T12:50:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "api-25-stg", "service": "api", "env": "staging", "time": "2026-09-29T22:07:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "feed-626", "service": "feed", "env": "prod", "time": "2026-10-11T05:39:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["f00626"]}
+{"id": "auth-207-stg", "service": "auth", "env": "staging", "time": "2026-09-24T17:15:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "api-115", "service": "api", "env": "prod", "time": "2026-10-28T10:39:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00115"]}
+{"id": "auth-373-stg", "service": "auth", "env": "staging", "time": "2026-11-20T19:53:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "api-138", "service": "api", "env": "prod", "time": "2026-11-05T01:58:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00134", "a00135", "a00136", "a00137", "a00138"]}
+{"id": "cart-396", "service": "cart", "env": "prod", "time": "2026-09-29T13:30:00Z", "status": "succeeded", "kind": "normal", "commits": ["c00396"]}
+{"id": "api-76", "service": "api", "env": "prod", "time": "2026-10-16T04:51:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00074", "a00075", "a00076"]}
+{"id": "cart-449", "service": "cart", "env": "prod", "time": "2026-10-15T02:56:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["c00443", "c00444", "c00445", "c00446", "c00447", "c00448", "c00449"]}
+{"id": "api-41", "service": "api", "env": "prod", "time": "2026-10-05T13:19:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00041"]}
+{"id": "auth-199", "service": "auth", "env": "prod", "time": "2026-09-22T15:03:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00197", "a00198", "a00199"]}
+{"id": "geo-930", "service": "geo", "env": "prod", "time": "2026-11-18T02:19:00Z", "status": "failed", "kind": "normal", "commits": ["g00930"]}
+{"id": "auth-314-rb", "service": "auth", "env": "prod", "time": "2026-10-30T19:09:00Z", "status": "succeeded", "kind": "rollback", "commits": [], "rollback_of": "auth-314"}
+{"id": "api-180", "service": "api", "env": "prod", "time": "2026-11-17T14:20:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00175", "a00176", "a00177", "a00178", "a00179", "a00180"]}
+{"id": "auth-273", "service": "auth", "env": "prod", "time": "2026-10-16T06:44:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00272", "a00273"]}
+{"id": "feed-736", "service": "feed", "env": "prod", "time": "2026-11-14T15:55:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["f00735", "f00736"]}
+{"id": "geo-941", "service": "geo", "env": "prod", "time": "2026-11-20T19:56:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["g00935", "g00936", "g00937", "g00938", "g00939", "g00940", "g00941"]}
+{"id": "geo-780", "service": "geo", "env": "prod", "time": "2026-09-29T21:02:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["g00780"]}
+{"id": "auth-219-stg", "service": "auth", "env": "staging", "time": "2026-09-30T02:10:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "auth-352", "service": "auth", "env": "prod", "time": "2026-11-14T04:55:00+01:00", "status": "failed", "kind": "normal", "commits": ["a00347", "a00348", "a00349", "a00350", "a00351", "a00352"]}
+{"id": "auth-222", "service": "auth", "env": "prod", "time": "2026-09-30T20:40:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00222"]}
+{"id": "geo-848", "service": "geo", "env": "prod", "time": "2026-10-22T10:02:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["g00839", "g00840", "g00841", "g00842", "g00843", "g00844", "g00845", "g00846", "g00847", "g00848"]}
+{"id": "geo-927", "service": "geo", "env": "prod", "time": "2026-11-16T06:47:00Z", "status": "succeeded", "kind": "normal", "commits": ["g00926", "g00927"]}
+{"id": "api-124", "service": "api", "env": "prod", "time": "2026-10-31T10:39:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00124"]}
+{"id": "api-104", "service": "api", "env": "prod", "time": "2026-10-23T23:26:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00102", "a00103", "a00104"]}
+{"id": "api-133", "service": "api", "env": "prod", "time": "2026-11-02T21:31:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00132", "a00133"]}
+{"id": "api-116", "service": "api", "env": "prod", "time": "2026-10-28T06:32:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00116"]}
+{"id": "geo-766-rb", "service": "geo", "env": "prod", "time": "2026-09-26T21:09:00Z", "status": "succeeded", "kind": "rollback", "commits": [], "rollback_of": "geo-766"}
+{"id": "auth-225", "service": "auth", "env": "prod", "time": "2026-10-01T21:10:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00223", "a00224", "a00225"]}
+{"id": "feed-689-stg", "service": "feed", "env": "staging", "time": "2026-11-01T21:29:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "feed-587", "service": "feed", "env": "prod", "time": "2026-09-30T07:48:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["f00583", "f00584", "f00585", "f00586", "f00587"]}
+{"id": "feed-681", "service": "feed", "env": "prod", "time": "2026-10-28T14:22:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["f00681"]}
+{"id": "geo-776", "service": "geo", "env": "prod", "time": "2026-09-27T17:53:00Z", "status": "succeeded", "kind": "normal", "commits": ["g00773", "g00774", "g00775", "g00776"]}
+{"id": "api-85", "service": "api", "env": "prod", "time": "2026-10-19T17:23:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00081", "a00082", "a00083", "a00084", "a00085"]}
+{"id": "auth-334", "service": "auth", "env": "prod", "time": "2026-11-07T18:37:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00331", "a00332", "a00333", "a00334"]}
+{"id": "cart-531", "service": "cart", "env": "prod", "time": "2026-11-10T23:36:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["c00531"]}
+{"id": "cart-514", "service": "cart", "env": "prod", "time": "2026-11-06T08:18:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["c00514"]}
+{"id": "api-33-stg", "service": "api", "env": "staging", "time": "2026-10-02T17:46:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00031", "a00032", "a00033"]}
+{"id": "geo-759", "service": "geo", "env": "prod", "time": "2026-09-23T04:32:00Z", "status": "failed", "kind": "normal", "commits": ["g00757", "g00758", "g00759"]}
+{"id": "api-124-stg", "service": "api", "env": "staging", "time": "2026-10-31T10:09:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "auth-253-stg", "service": "auth", "env": "staging", "time": "2026-10-11T11:12:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "feed-730", "service": "feed", "env": "prod", "time": "2026-11-13T01:54:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["f00720", "f00721", "f00722", "f00723", "f00724", "f00725", "f00726", "f00727", "f00728", "f00729", "f00730"]}
+{"id": "geo-829", "service": "geo", "env": "prod", "time": "2026-10-17T02:24:00-07:00", "status": "succeeded", "kind": "hotfix", "commits": ["g00828", "g00829"]}
+{"id": "api-153", "service": "api", "env": "prod", "time": "2026-11-11T03:46:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00151", "a00152", "a00153"]}
+{"id": "api-171", "service": "api", "env": "prod", "time": "2026-11-15T11:06:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00166", "a00167", "a00168", "a00169", "a00170", "a00171"]}
+{"id": "cart-500", "service": "cart", "env": "prod", "time": "2026-11-02T09:14:00-07:00", "status": "failed", "kind": "normal", "commits": ["c00499", "c00500"]}
+{"id": "cart-498-stg", "service": "cart", "env": "staging", "time": "2026-10-31T12:40:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "api-37", "service": "api", "env": "prod", "time": "2026-10-04T08:15:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00036", "a00037"]}
+{"id": "auth-195-stg", "service": "auth", "env": "staging", "time": "2026-09-22T00:11:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "auth-292", "service": "auth", "env": "prod", "time": "2026-10-24T13:47:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00289", "a00290", "a00291", "a00292"]}
+{"id": "api-53", "service": "api", "env": "prod", "time": "2026-10-09T01:15:00-07:00", "status": "succeeded", "kind": "hotfix", "commits": ["a00053"]}
+{"id": "auth-293", "service": "auth", "env": "prod", "time": "2026-10-23T01:33:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00293"]}
+{"id": "geo-897-stg", "service": "geo", "env": "staging", "time": "2026-11-05T10:23:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "feed-609", "service": "feed", "env": "prod", "time": "2026-10-05T07:46:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["f00609"]}
+{"id": "auth-313-stg", "service": "auth", "env": "staging", "time": "2026-10-31T06:03:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00311", "a00312", "a00313"]}
+{"id": "api-56", "service": "api", "env": "prod", "time": "2026-10-09T23:50:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00056"]}
+{"id": "geo-888", "service": "geo", "env": "prod", "time": "2026-11-03T02:41:00-07:00", "status": "succeeded", "kind": "hotfix", "commits": ["g00888"]}
+{"id": "cart-511", "service": "cart", "env": "prod", "time": "2026-11-06T13:42:00Z", "status": "succeeded", "kind": "normal", "commits": ["c00511"]}
+{"id": "auth-325-stg", "service": "auth", "env": "staging", "time": "2026-11-03T08:41:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "api-49", "service": "api", "env": "prod", "time": "2026-10-07T02:23:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00047", "a00048", "a00049"]}
+{"id": "feed-697", "service": "feed", "env": "prod", "time": "2026-11-02T05:24:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["f00696", "f00697"]}
+{"id": "auth-251", "service": "auth", "env": "prod", "time": "2026-10-09T20:39:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00251"]}
+{"id": "auth-314", "service": "auth", "env": "prod", "time": "2026-10-30T18:44:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00311", "a00312", "a00313", "a00314"]}
+{"id": "cart-498", "service": "cart", "env": "prod", "time": "2026-10-31T06:10:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["c00495", "c00496", "c00497", "c00498"]}
+{"id": "cart-462-stg", "service": "cart", "env": "staging", "time": "2026-10-20T02:56:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "auth-229-stg", "service": "auth", "env": "staging", "time": "2026-10-04T23:00:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "auth-201", "service": "auth", "env": "prod", "time": "2026-09-24T18:13:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00200", "a00201"]}
+{"id": "auth-217-stg", "service": "auth", "env": "staging", "time": "2026-09-29T17:36:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "geo-929", "service": "geo", "env": "prod", "time": "2026-11-18T03:07:00Z", "status": "succeeded", "kind": "normal", "commits": ["g00929"]}
+{"id": "geo-851", "service": "geo", "env": "prod", "time": "2026-10-23T18:53:00-07:00", "status": "succeeded", "kind": "hotfix", "commits": ["g00851"]}
+{"id": "api-105-stg", "service": "api", "env": "staging", "time": "2026-10-25T12:53:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "cart-539", "service": "cart", "env": "prod", "time": "2026-11-12T13:51:00Z", "status": "succeeded", "kind": "normal", "commits": ["c00538", "c00539"]}
+{"id": "api-131-rb", "service": "api", "env": "prod", "time": "2026-11-02T11:43:00Z", "status": "succeeded", "kind": "rollback", "commits": [], "rollback_of": "api-131"}
+{"id": "geo-904", "service": "geo", "env": "prod", "time": "2026-11-08T23:37:00Z", "status": "succeeded", "kind": "normal", "commits": ["g00902", "g00903", "g00904"]}
+{"id": "api-174-stg", "service": "api", "env": "staging", "time": "2026-11-17T07:59:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "auth-316", "service": "auth", "env": "prod", "time": "2026-11-01T09:00:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00316"]}
+{"id": "api-56-stg", "service": "api", "env": "staging", "time": "2026-10-09T23:20:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "cart-543-stg", "service": "cart", "env": "staging", "time": "2026-11-13T17:46:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "cart-531-stg", "service": "cart", "env": "staging", "time": "2026-11-10T22:06:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "cart-537", "service": "cart", "env": "prod", "time": "2026-11-13T05:33:00Z", "status": "succeeded", "kind": "normal", "commits": ["c00536", "c00537"]}
+{"id": "auth-217", "service": "auth", "env": "prod", "time": "2026-09-29T19:06:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00216", "a00217"]}
+{"id": "cart-486", "service": "cart", "env": "prod", "time": "2026-10-28T01:14:00-07:00", "status": "succeeded", "kind": "hotfix", "commits": ["c00486"]}
+{"id": "api-53-stg", "service": "api", "env": "staging", "time": "2026-10-09T07:45:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "feed-610", "service": "feed", "env": "prod", "time": "2026-10-06T16:22:00Z", "status": "succeeded", "kind": "normal", "commits": ["f00610"]}
+{"id": "geo-772-stg", "service": "geo", "env": "staging", "time": "2026-09-28T07:41:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "auth-195-rb", "service": "auth", "env": "prod", "time": "2026-09-22T01:28:00Z", "status": "succeeded", "kind": "rollback", "commits": [], "rollback_of": "auth-195"}
+{"id": "feed-621", "service": "feed", "env": "prod", "time": "2026-10-08T19:36:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["f00621"]}
+{"id": "cart-430", "service": "cart", "env": "prod", "time": "2026-10-08T04:08:00Z", "status": "succeeded", "kind": "normal", "commits": ["c00428", "c00429", "c00430"]}
+{"id": "api-34", "service": "api", "env": "prod", "time": "2026-10-04T02:05:00Z", "status": "failed", "kind": "hotfix", "commits": ["a00031", "a00032", "a00033", "a00034"]}
+{"id": "cart-433-rb", "service": "cart", "env": "prod", "time": "2026-10-10T04:12:00Z", "status": "succeeded", "kind": "rollback", "commits": [], "rollback_of": "cart-433"}
+{"id": "auth-226", "service": "auth", "env": "prod", "time": "2026-10-03T14:47:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00226"]}
+{"id": "auth-204", "service": "auth", "env": "prod", "time": "2026-09-25T06:21:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00203", "a00204"]}
+{"id": "cart-490", "service": "cart", "env": "prod", "time": "2026-10-30T16:36:00+01:00", "status": "failed", "kind": "normal", "commits": ["c00488", "c00489", "c00490"]}
+{"id": "cart-438", "service": "cart", "env": "prod", "time": "2026-10-12T03:01:00+01:00", "status": "failed", "kind": "normal", "commits": ["c00434", "c00435", "c00436", "c00437", "c00438"]}
+{"id": "feed-734", "service": "feed", "env": "prod", "time": "2026-11-14T01:44:00Z", "status": "succeeded", "kind": "normal", "commits": ["f00731", "f00732", "f00733", "f00734"]}
+{"id": "auth-285", "service": "auth", "env": "prod", "time": "2026-10-20T07:24:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00281", "a00282", "a00283", "a00284", "a00285"]}
+{"id": "feed-718", "service": "feed", "env": "prod", "time": "2026-11-09T18:47:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["f00703", "f00704", "f00705", "f00706", "f00707", "f00708", "f00709", "f00710", "f00711", "f00712", "f00713", "f00714", "f00715", "f00716", "f00717", "f00718"]}
+{"id": "feed-570-stg", "service": "feed", "env": "staging", "time": "2026-09-24T11:47:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "feed-656", "service": "feed", "env": "prod", "time": "2026-10-22T02:49:00Z", "status": "succeeded", "kind": "normal", "commits": ["f00651", "f00652", "f00653", "f00654", "f00655", "f00656"]}
+{"id": "auth-202-stg", "service": "auth", "env": "staging", "time": "2026-09-24T23:10:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "auth-195", "service": "auth", "env": "prod", "time": "2026-09-22T00:41:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00195"]}
+{"id": "api-120", "service": "api", "env": "prod", "time": "2026-10-30T22:09:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00120"]}
+{"id": "auth-318", "service": "auth", "env": "prod", "time": "2026-10-31T23:37:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00318"]}
+{"id": "cart-442", "service": "cart", "env": "prod", "time": "2026-10-12T00:04:00Z", "status": "succeeded", "kind": "normal", "commits": ["c00441", "c00442"]}
+{"id": "feed-752", "service": "feed", "env": "prod", "time": "2026-11-20T17:46:00Z", "status": "succeeded", "kind": "normal", "commits": ["f00742", "f00743", "f00744", "f00745", "f00746", "f00747", "f00748", "f00749", "f00750", "f00751", "f00752"]}
+{"id": "api-92", "service": "api", "env": "prod", "time": "2026-10-21T00:42:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00092"]}
+{"id": "auth-327", "service": "auth", "env": "prod", "time": "2026-11-05T07:54:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00326", "a00327"]}
+{"id": "auth-245", "service": "auth", "env": "prod", "time": "2026-10-08T18:15:00Z", "status": "succeeded", "kind": "hotfix", "commits": ["a00230", "a00231", "a00232", "a00233", "a00234", "a00235", "a00236", "a00237", "a00238", "a00239", "a00240", "a00241", "a00242", "a00243", "a00244", "a00245"]}
+{"id": "api-13", "service": "api", "env": "prod", "time": "2026-09-26T08:51:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00006", "a00007", "a00008", "a00009", "a00010", "a00011", "a00012", "a00013"]}
+{"id": "geo-879", "service": "geo", "env": "prod", "time": "2026-11-01T19:41:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["g00867", "g00868", "g00869", "g00870", "g00871", "g00872", "g00873", "g00874", "g00875", "g00876", "g00877", "g00878", "g00879"]}
+{"id": "feed-588", "service": "feed", "env": "prod", "time": "2026-09-29T01:51:00Z", "status": "succeeded", "kind": "normal", "commits": ["f00588"]}
+{"id": "auth-288", "service": "auth", "env": "prod", "time": "2026-10-20T23:03:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00287", "a00288"]}
+{"id": "auth-309", "service": "auth", "env": "prod", "time": "2026-10-28T17:47:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00309"]}
+{"id": "api-77-stg", "service": "api", "env": "staging", "time": "2026-10-17T22:55:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "feed-597-rb", "service": "feed", "env": "prod", "time": "2026-10-01T11:27:00Z", "status": "succeeded", "kind": "rollback", "commits": [], "rollback_of": "feed-597"}
+{"id": "cart-398", "service": "cart", "env": "prod", "time": "2026-09-27T19:13:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["c00397", "c00398"]}
+{"id": "feed-641", "service": "feed", "env": "prod", "time": "2026-10-16T11:22:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["f00638", "f00639", "f00640", "f00641"]}
+{"id": "auth-261", "service": "auth", "env": "prod", "time": "2026-10-14T04:50:00-07:00", "status": "failed", "kind": "normal", "commits": ["a00258", "a00259", "a00260", "a00261"]}
+{"id": "cart-500-stg", "service": "cart", "env": "staging", "time": "2026-11-02T15:44:00Z", "status": "succeeded", "kind": "normal", "commits": ["c00499", "c00500"]}
+{"id": "cart-440", "service": "cart", "env": "prod", "time": "2026-10-11T23:41:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["c00434", "c00435", "c00436", "c00437", "c00438", "c00439", "c00440"]}
+{"id": "cart-510-stg", "service": "cart", "env": "staging", "time": "2026-11-05T10:49:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "cart-518", "service": "cart", "env": "prod", "time": "2026-11-08T06:43:00Z", "status": "succeeded", "kind": "normal", "commits": ["c00518"]}
+{"id": "geo-928", "service": "geo", "env": "prod", "time": "2026-11-16T05:05:00+01:00", "status": "succeeded", "kind": "hotfix", "commits": ["g00928"]}
+{"id": "geo-856", "service": "geo", "env": "prod", "time": "2026-10-25T14:27:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["g00854", "g00855", "g00856"]}
+{"id": "cart-426", "service": "cart", "env": "prod", "time": "2026-10-07T02:31:00+01:00", "status": "failed", "kind": "normal", "commits": ["c00424", "c00425", "c00426"]}
+{"id": "geo-795", "service": "geo", "env": "prod", "time": "2026-10-04T19:49:00Z", "status": "succeeded", "kind": "normal", "commits": ["g00791", "g00792", "g00793", "g00794", "g00795"]}
+{"id": "auth-276", "service": "auth", "env": "prod", "time": "2026-10-18T15:48:00-07:00", "status": "failed", "kind": "normal", "commits": ["a00274", "a00275", "a00276"]}
+{"id": "geo-894", "service": "geo", "env": "prod", "time": "2026-11-04T11:08:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["g00894"]}
+{"id": "geo-893", "service": "geo", "env": "prod", "time": "2026-11-05T15:03:00Z", "status": "succeeded", "kind": "normal", "commits": ["g00889", "g00890", "g00891", "g00892", "g00893"]}
+{"id": "api-1-stg", "service": "api", "env": "staging", "time": "2026-09-21T05:35:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "auth-304-rb", "service": "auth", "env": "prod", "time": "2026-10-27T08:19:00Z", "status": "succeeded", "kind": "rollback", "commits": [], "rollback_of": "auth-304"}
+{"id": "geo-756", "service": "geo", "env": "prod", "time": "2026-09-22T22:43:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["g00755", "g00756"]}
+{"id": "cart-485-stg", "service": "cart", "env": "staging", "time": "2026-10-29T01:23:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "geo-843", "service": "geo", "env": "prod", "time": "2026-10-21T08:58:00+01:00", "status": "failed", "kind": "normal", "commits": ["g00839", "g00840", "g00841", "g00842", "g00843"]}
+{"id": "api-85-stg", "service": "api", "env": "staging", "time": "2026-10-19T16:53:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "geo-885", "service": "geo", "env": "prod", "time": "2026-11-04T09:42:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["g00885"]}
+{"id": "geo-916", "service": "geo", "env": "prod", "time": "2026-11-13T18:54:00Z", "status": "succeeded", "kind": "normal", "commits": ["g00907", "g00908", "g00909", "g00910", "g00911", "g00912", "g00913", "g00914", "g00915", "g00916"]}
+{"id": "cart-537-rb", "service": "cart", "env": "prod", "time": "2026-11-13T06:06:00Z", "status": "succeeded", "kind": "rollback", "commits": [], "rollback_of": "cart-537"}
+{"id": "feed-620", "service": "feed", "env": "prod", "time": "2026-10-09T06:10:00Z", "status": "succeeded", "kind": "normal", "commits": ["f00617", "f00618", "f00619", "f00620"]}
+{"id": "geo-920", "service": "geo", "env": "prod", "time": "2026-11-13T08:35:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["g00918", "g00919", "g00920"]}
+{"id": "api-133-rb", "service": "api", "env": "prod", "time": "2026-11-02T21:57:00Z", "status": "succeeded", "kind": "rollback", "commits": [], "rollback_of": "api-133"}
+{"id": "feed-671-stg", "service": "feed", "env": "staging", "time": "2026-10-25T13:05:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "geo-896", "service": "geo", "env": "prod", "time": "2026-11-05T04:12:00Z", "status": "succeeded", "kind": "normal", "commits": ["g00895", "g00896"]}
+{"id": "api-27", "service": "api", "env": "prod", "time": "2026-10-01T01:28:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00026", "a00027"]}
+{"id": "auth-218", "service": "auth", "env": "prod", "time": "2026-09-29T08:36:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00218"]}
+{"id": "api-10", "service": "api", "env": "prod", "time": "2026-09-23T17:02:00-07:00", "status": "failed", "kind": "normal", "commits": ["a00006", "a00007", "a00008", "a00009", "a00010"]}
+{"id": "feed-637", "service": "feed", "env": "prod", "time": "2026-10-14T08:57:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["f00637"]}
+{"id": "auth-320", "service": "auth", "env": "prod", "time": "2026-11-02T05:15:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00319", "a00320"]}
+{"id": "api-67", "service": "api", "env": "prod", "time": "2026-10-14T03:39:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00067"]}
+{"id": "geo-832", "service": "geo", "env": "prod", "time": "2026-10-18T10:52:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["g00832"]}
+{"id": "auth-221", "service": "auth", "env": "prod", "time": "2026-10-02T02:40:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00221"]}
+{"id": "feed-590", "service": "feed", "env": "prod", "time": "2026-09-30T01:26:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["f00589", "f00590"]}
+{"id": "api-63", "service": "api", "env": "prod", "time": "2026-10-12T19:10:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00057", "a00058", "a00059", "a00060", "a00061", "a00062", "a00063"]}
+{"id": "geo-810", "service": "geo", "env": "prod", "time": "2026-10-09T13:31:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["g00809", "g00810"]}
+{"id": "feed-739-stg", "service": "feed", "env": "staging", "time": "2026-11-16T08:54:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "api-105", "service": "api", "env": "prod", "time": "2026-10-25T13:23:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00105"]}
+{"id": "auth-208", "service": "auth", "env": "prod", "time": "2026-09-24T23:11:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00208"]}
+{"id": "auth-194", "service": "auth", "env": "prod", "time": "2026-09-23T07:36:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00190", "a00191", "a00192", "a00193", "a00194"]}
+{"id": "feed-730-stg", "service": "feed", "env": "staging", "time": "2026-11-13T00:24:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "feed-702", "service": "feed", "env": "prod", "time": "2026-11-04T02:33:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["f00698", "f00699", "f00700", "f00701", "f00702"]}
+{"id": "cart-477-stg", "service": "cart", "env": "staging", "time": "2026-10-25T10:03:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "api-123-stg", "service": "api", "env": "staging", "time": "2026-10-30T04:40:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "cart-544", "service": "cart", "env": "prod", "time": "2026-11-13T22:19:00Z", "status": "succeeded", "kind": "normal", "commits": ["c00544"]}
+{"id": "api-15", "service": "api", "env": "prod", "time": "2026-09-26T12:07:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00015"]}
+{"id": "geo-906", "service": "geo", "env": "prod", "time": "2026-11-08T22:50:00Z", "status": "succeeded", "kind": "normal", "commits": ["g00905", "g00906"]}
+{"id": "auth-271", "service": "auth", "env": "prod", "time": "2026-10-17T09:33:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00271"]}
+{"id": "feed-678", "service": "feed", "env": "prod", "time": "2026-10-28T18:55:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["f00676", "f00677", "f00678"]}
+{"id": "auth-269", "service": "auth", "env": "prod", "time": "2026-10-16T20:08:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00266", "a00267", "a00268", "a00269"]}
+{"id": "feed-597", "service": "feed", "env": "prod", "time": "2026-10-01T11:18:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["f00593", "f00594", "f00595", "f00596", "f00597"]}
+{"id": "api-33", "service": "api", "env": "prod", "time": "2026-10-02T19:16:00+01:00", "status": "failed", "kind": "hotfix", "commits": ["a00031", "a00032", "a00033"]}
+{"id": "cart-455", "service": "cart", "env": "prod", "time": "2026-10-17T05:46:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["c00450", "c00451", "c00452", "c00453", "c00454", "c00455"]}
+{"id": "api-1", "service": "api", "env": "prod", "time": "2026-09-21T06:05:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00001"]}
+{"id": "api-73-stg", "service": "api", "env": "staging", "time": "2026-10-15T17:11:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "cart-419-stg", "service": "cart", "env": "staging", "time": "2026-10-04T06:34:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "cart-559", "service": "cart", "env": "prod", "time": "2026-11-20T06:21:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["c00556", "c00557", "c00558", "c00559"]}
+{"id": "cart-384", "service": "cart", "env": "prod", "time": "2026-09-25T13:53:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["c00382", "c00383", "c00384"]}
+{"id": "auth-346", "service": "auth", "env": "prod", "time": "2026-11-11T12:17:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00345", "a00346"]}
+{"id": "feed-622", "service": "feed", "env": "prod", "time": "2026-10-09T06:19:00+01:00", "status": "succeeded", "kind": "hotfix", "commits": ["f00622"]}
+{"id": "feed-592", "service": "feed", "env": "prod", "time": "2026-09-30T11:55:00Z", "status": "succeeded", "kind": "normal", "commits": ["f00591", "f00592"]}
+{"id": "cart-381", "service": "cart", "env": "prod", "time": "2026-09-22T06:57:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["c00376", "c00377", "c00378", "c00379", "c00380", "c00381"]}
+{"id": "api-185", "service": "api", "env": "prod", "time": "2026-11-19T19:18:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00181", "a00182", "a00183", "a00184", "a00185"]}
+{"id": "geo-813", "service": "geo", "env": "prod", "time": "2026-10-11T20:21:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["g00811", "g00812", "g00813"]}
+{"id": "api-46-stg", "service": "api", "env": "staging", "time": "2026-10-07T14:32:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "cart-555", "service": "cart", "env": "prod", "time": "2026-11-18T09:55:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["c00555"]}
+{"id": "cart-546-rb", "service": "cart", "env": "prod", "time": "2026-11-15T21:11:00Z", "status": "succeeded", "kind": "rollback", "commits": [], "rollback_of": "cart-546"}
+{"id": "geo-779-rb", "service": "geo", "env": "prod", "time": "2026-09-30T09:22:00Z", "status": "succeeded", "kind": "rollback", "commits": [], "rollback_of": "geo-779"}
+{"id": "auth-344", "service": "auth", "env": "prod", "time": "2026-11-11T00:52:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00343", "a00344"]}
+{"id": "api-30-stg", "service": "api", "env": "staging", "time": "2026-10-02T09:03:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "auth-194-stg", "service": "auth", "env": "staging", "time": "2026-09-23T06:06:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "auth-306", "service": "auth", "env": "prod", "time": "2026-10-28T22:49:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00305", "a00306"]}
+{"id": "geo-788", "service": "geo", "env": "prod", "time": "2026-10-03T15:35:00-07:00", "status": "failed", "kind": "normal", "commits": ["g00784", "g00785", "g00786", "g00787", "g00788"]}
+{"id": "cart-392-stg", "service": "cart", "env": "staging", "time": "2026-09-27T20:01:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "api-40-stg", "service": "api", "env": "staging", "time": "2026-10-05T21:21:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "api-29", "service": "api", "env": "prod", "time": "2026-10-01T08:08:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00028", "a00029"]}
+{"id": "cart-431-stg", "service": "cart", "env": "staging", "time": "2026-10-09T13:32:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "feed-582-stg", "service": "feed", "env": "staging", "time": "2026-09-28T20:13:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "auth-248", "service": "auth", "env": "prod", "time": "2026-10-09T20:35:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00246", "a00247", "a00248"]}
+{"id": "auth-328", "service": "auth", "env": "prod", "time": "2026-11-05T12:04:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00328"]}
+{"id": "api-150", "service": "api", "env": "prod", "time": "2026-11-09T10:48:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00139", "a00140", "a00141", "a00142", "a00143", "a00144", "a00145", "a00146", "a00147", "a00148", "a00149", "a00150"]}
+{"id": "geo-788-stg", "service": "geo", "env": "staging", "time": "2026-10-03T22:05:00Z", "status": "succeeded", "kind": "normal", "commits": ["g00784", "g00785", "g00786", "g00787", "g00788"]}
+{"id": "geo-753", "service": "geo", "env": "prod", "time": "2026-09-21T12:52:00Z", "status": "succeeded", "kind": "normal", "commits": ["g00753"]}
+{"id": "geo-862", "service": "geo", "env": "prod", "time": "2026-10-27T21:55:00Z", "status": "succeeded", "kind": "normal", "commits": ["g00862"]}
+{"id": "geo-924", "service": "geo", "env": "prod", "time": "2026-11-14T19:07:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["g00924"]}
+{"id": "api-65-stg", "service": "api", "env": "staging", "time": "2026-10-11T16:22:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "auth-219", "service": "auth", "env": "prod", "time": "2026-09-29T19:40:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00219"]}
+{"id": "cart-509", "service": "cart", "env": "prod", "time": "2026-11-03T20:17:00Z", "status": "succeeded", "kind": "normal", "commits": ["c00509"]}
+{"id": "feed-647", "service": "feed", "env": "prod", "time": "2026-10-17T23:36:00Z", "status": "succeeded", "kind": "normal", "commits": ["f00647"]}
+{"id": "feed-719", "service": "feed", "env": "prod", "time": "2026-11-10T22:39:00Z", "status": "succeeded", "kind": "normal", "commits": ["f00719"]}
+{"id": "cart-395", "service": "cart", "env": "prod", "time": "2026-09-28T17:03:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["c00393", "c00394", "c00395"]}
+{"id": "cart-419", "service": "cart", "env": "prod", "time": "2026-10-04T08:04:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["c00418", "c00419"]}
+{"id": "cart-519", "service": "cart", "env": "prod", "time": "2026-11-08T14:44:00Z", "status": "succeeded", "kind": "normal", "commits": ["c00519"]}
+{"id": "geo-790", "service": "geo", "env": "prod", "time": "2026-10-03T17:16:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["g00784", "g00785", "g00786", "g00787", "g00788", "g00789", "g00790"]}
+{"id": "auth-282", "service": "auth", "env": "prod", "time": "2026-10-19T21:06:00Z", "status": "failed", "kind": "normal", "commits": ["a00281", "a00282"]}
+{"id": "auth-345-stg", "service": "auth", "env": "staging", "time": "2026-11-11T22:16:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00345"]}
+{"id": "feed-608", "service": "feed", "env": "prod", "time": "2026-10-03T18:17:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["f00607", "f00608"]}
+{"id": "cart-526-stg", "service": "cart", "env": "staging", "time": "2026-11-10T13:41:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "cart-534", "service": "cart", "env": "prod", "time": "2026-11-10T21:57:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["c00534"]}
+{"id": "api-153-stg", "service": "api", "env": "staging", "time": "2026-11-11T02:16:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "auth-310", "service": "auth", "env": "prod", "time": "2026-10-30T17:40:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00310"]}
+{"id": "api-13-stg", "service": "api", "env": "staging", "time": "2026-09-26T07:21:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "geo-826", "service": "geo", "env": "prod", "time": "2026-10-16T13:55:00Z", "status": "failed", "kind": "normal", "commits": ["g00814", "g00815", "g00816", "g00817", "g00818", "g00819", "g00820", "g00821", "g00822", "g00823", "g00824", "g00825", "g00826"]}
+{"id": "auth-330", "service": "auth", "env": "prod", "time": "2026-11-04T20:00:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00329", "a00330"]}
+{"id": "auth-206", "service": "auth", "env": "prod", "time": "2026-09-25T08:57:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["a00206"]}
+{"id": "cart-511-rb", "service": "cart", "env": "prod", "time": "2026-11-06T14:04:00Z", "status": "succeeded", "kind": "rollback", "commits": [], "rollback_of": "cart-511"}
+{"id": "feed-734-rb", "service": "feed", "env": "prod", "time": "2026-11-14T03:02:00Z", "status": "succeeded", "kind": "rollback", "commits": [], "rollback_of": "feed-734"}
+{"id": "cart-470", "service": "cart", "env": "prod", "time": "2026-10-21T19:48:00Z", "status": "succeeded", "kind": "normal", "commits": ["c00469", "c00470"]}
+{"id": "auth-299", "service": "auth", "env": "prod", "time": "2026-10-26T09:52:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00299"]}
+{"id": "api-37-stg", "service": "api", "env": "staging", "time": "2026-10-04T06:45:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "cart-468-stg", "service": "cart", "env": "staging", "time": "2026-10-22T11:06:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "geo-923", "service": "geo", "env": "prod", "time": "2026-11-14T23:47:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["g00921", "g00922", "g00923"]}
+{"id": "cart-510", "service": "cart", "env": "prod", "time": "2026-11-05T11:19:00Z", "status": "succeeded", "kind": "normal", "commits": ["c00510"]}
+{"id": "feed-636", "service": "feed", "env": "prod", "time": "2026-10-15T06:25:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["f00629", "f00630", "f00631", "f00632", "f00633", "f00634", "f00635", "f00636"]}
+{"id": "geo-766-stg", "service": "geo", "env": "staging", "time": "2026-09-26T19:26:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "feed-680", "service": "feed", "env": "prod", "time": "2026-10-29T20:47:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["f00679", "f00680"]}
+{"id": "cart-517", "service": "cart", "env": "prod", "time": "2026-11-07T19:40:00Z", "status": "succeeded", "kind": "normal", "commits": ["c00516", "c00517"]}
+{"id": "geo-766", "service": "geo", "env": "prod", "time": "2026-09-26T19:56:00Z", "status": "succeeded", "kind": "normal", "commits": ["g00766"]}
+{"id": "auth-218-stg", "service": "auth", "env": "staging", "time": "2026-09-29T15:06:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "cart-555-rb", "service": "cart", "env": "prod", "time": "2026-11-18T17:18:00Z", "status": "succeeded", "kind": "rollback", "commits": [], "rollback_of": "cart-555"}
+{"id": "cart-417-stg", "service": "cart", "env": "staging", "time": "2026-10-05T07:51:00Z", "status": "succeeded", "kind": "normal", "commits": []}
+{"id": "geo-782", "service": "geo", "env": "prod", "time": "2026-09-29T09:53:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["g00781", "g00782"]}
+{"id": "cart-530", "service": "cart", "env": "prod", "time": "2026-11-10T06:50:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["c00527", "c00528", "c00529", "c00530"]}
+{"id": "api-160", "service": "api", "env": "prod", "time": "2026-11-12T01:57:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00160"]}
+{"id": "auth-373", "service": "auth", "env": "prod", "time": "2026-11-20T21:23:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00364", "a00365", "a00366", "a00367", "a00368", "a00369", "a00370", "a00371", "a00372", "a00373"]}
+{"id": "auth-359", "service": "auth", "env": "prod", "time": "2026-11-15T23:15:00Z", "status": "succeeded", "kind": "normal", "commits": ["a00357", "a00358", "a00359"]}
+{"id": "api-52", "service": "api", "env": "prod", "time": "2026-10-08T03:57:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["a00052"]}
+{"id": "feed-574", "service": "feed", "env": "prod", "time": "2026-09-26T00:14:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["f00571", "f00572", "f00573", "f00574"]}
+{"id": "cart-515", "service": "cart", "env": "prod", "time": "2026-11-07T05:40:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["c00515"]}
+{"id": "feed-672", "service": "feed", "env": "prod", "time": "2026-10-26T18:07:00+01:00", "status": "succeeded", "kind": "normal", "commits": ["f00672"]}
+{"id": "cart-543", "service": "cart", "env": "prod", "time": "2026-11-13T11:16:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["c00540", "c00541", "c00542", "c00543"]}
+{"id": "feed-582", "service": "feed", "env": "prod", "time": "2026-09-28T20:43:00Z", "status": "succeeded", "kind": "normal", "commits": ["f00582"]}
+{"id": "auth-361", "service": "auth", "env": "prod", "time": "2026-11-14T23:15:00-07:00", "status": "failed", "kind": "normal", "commits": ["a00361"]}

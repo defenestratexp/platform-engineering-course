@@ -1,0 +1,5 @@
+{"id": "d1", "service": "checkout", "env": "prod", "time": "2026-10-02T09:00:00Z", "status": "succeeded", "kind": "normal", "commits": ["a1", "a2"]}
+{"id": "d2", "service": "checkout", "env": "prod", "time": "2026-10-06T10:00:00Z", "status": "succeeded", "kind": "normal", "commits": ["a3"]}
+{"id": "d3", "service": "checkout", "env": "prod", "time": "2026-10-06T11:00:00Z", "status": "succeeded", "kind": "rollback", "commits": [], "rollback_of": "d2"}
+{"id": "d4", "service": "search", "env": "staging", "time": "2026-10-07T12:00:00Z", "status": "succeeded", "kind": "normal", "commits": ["b1"]}
+{"id": "d5", "service": "search", "env": "prod", "time": "2026-10-08T12:00:00Z", "status": "succeeded", "kind": "normal", "commits": ["b1"]}

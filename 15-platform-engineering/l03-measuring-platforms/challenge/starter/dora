@@ -1,0 +1,31 @@
+#!/usr/bin/env python3
+"""DORA metrics from deploy, commit and incident events.
+
+Usage: dora <events-dir> <start YYYY-MM-DD> <end YYYY-MM-DD>
+
+Reads commits.jsonl, deploys.jsonl and incidents.jsonl from <events-dir> and prints the
+JSON report described in ../README.md. This draft prints the right shape with every
+metric empty. You may rewrite it in any language; verify.sh runs work/dora (or builds
+work/ with `go build` if work/go.mod exists).
+"""
+import datetime as dt
+import json
+import sys
+
+
+def main():
+    if len(sys.argv) != 4:
+        print("usage: dora <events-dir> <start> <end>", file=sys.stderr)
+        sys.exit(2)
+    events, start, end = sys.argv[1:]
+    days = (dt.date.fromisoformat(end) - dt.date.fromisoformat(start)).days
+    empty = {"deployments": 0, "deploys_per_week": 0.0, "lead_time_hours_p50": None,
+             "change_failure_rate": None, "time_to_restore_hours_p50": None, "rework_rate": None}
+    report = {"window": {"start": start, "end": end, "days": days},
+              "services": {}, "overall": dict(empty)}
+    json.dump(report, sys.stdout, indent=2, sort_keys=True)
+    print()
+
+
+if __name__ == "__main__":
+    main()

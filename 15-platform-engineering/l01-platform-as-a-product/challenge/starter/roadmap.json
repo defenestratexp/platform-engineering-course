@@ -1,0 +1,40 @@
+{
+  "vision": "",
+  "users": [
+    {"persona": "", "needs": ""}
+  ],
+  "problems": [
+    {"pain_area": "example-area", "hours_lost_per_quarter": 0}
+  ],
+  "roadmap": [
+    {
+      "id": "R1",
+      "title": "",
+      "horizon": "now",
+      "pain_area": "example-area",
+      "kind": "golden-path",
+      "interaction_mode": "x-as-a-service",
+      "evidence": ["tickets.csv#TCK-0000"],
+      "success_metric": {"name": "hours_lost_per_quarter", "baseline": 0, "target": 0}
+    }
+  ],
+  "not_doing": [
+    {"request": "", "reason": "", "evidence": []}
+  ],
+  "deprecations": [
+    {"what": "", "replacement": "", "announce": "2026-10-01", "remove": "2026-10-02"}
+  ],
+  "paved_road": {
+    "name": "",
+    "steps": [],
+    "pilot_teams": [
+      {"team": "", "lead_time_p50_hours": 0, "willing_respondents": 0}
+    ],
+    "adoption_baseline": 0,
+    "guardrails": [],
+    "gates": [],
+    "escape_hatch": "",
+    "platform_owns": [],
+    "team_owns": []
+  }
+}

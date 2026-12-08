@@ -1,0 +1,8 @@
+apiVersion: l02.course.example.dev/v1alpha1
+kind: WebService
+metadata:
+  name: ledger-worker
+  namespace: m15-l02-payments
+spec:
+  image: registry.example.com/payments/ledger-worker:2.14.1
+  tier: batch

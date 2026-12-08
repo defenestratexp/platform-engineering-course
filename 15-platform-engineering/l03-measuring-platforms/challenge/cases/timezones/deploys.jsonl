@@ -1,0 +1,4 @@
+{"id": "tz0", "service": "maps", "env": "prod", "time": "2026-10-01T06:00:00+05:30", "status": "succeeded", "kind": "normal", "commits": ["t0"]}
+{"id": "tz1", "service": "maps", "env": "prod", "time": "2026-10-10T19:10:00-05:00", "status": "succeeded", "kind": "normal", "commits": ["t1"]}
+{"id": "tz2", "service": "maps", "env": "prod", "time": "2026-10-31T23:30:00-07:00", "status": "succeeded", "kind": "normal", "commits": ["t2"]}
+{"id": "tz3", "service": "maps", "env": "prod", "time": "2026-10-01T01:45:00+02:00", "status": "succeeded", "kind": "normal", "commits": ["t3"]}

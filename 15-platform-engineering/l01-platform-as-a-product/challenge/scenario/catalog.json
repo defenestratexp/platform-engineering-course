@@ -1,0 +1,4005 @@
+{
+ "as_of": "2026-10-01",
+ "services": [
+  {
+   "name": "case-mgmt-api-95",
+   "team": "case-mgmt",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 167.8,
+   "deploys_30d": 1,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "case-mgmt-batch-22",
+   "team": "case-mgmt",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 182.5,
+   "deploys_30d": 4,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "case-mgmt-events-26",
+   "team": "case-mgmt",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 184.6,
+   "deploys_30d": 12,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "case-mgmt-export-38",
+   "team": "case-mgmt",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 209.4,
+   "deploys_30d": 1,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "case-mgmt-files-87",
+   "team": "case-mgmt",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 137.0,
+   "deploys_30d": 4,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "case-mgmt-import-21",
+   "team": "case-mgmt",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 251.6,
+   "deploys_30d": 3,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "case-mgmt-indexer-1",
+   "team": "case-mgmt",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 134.5,
+   "deploys_30d": 5,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "case-mgmt-notifier-11",
+   "team": "case-mgmt",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 235.6,
+   "deploys_30d": 6,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "case-mgmt-profile-98",
+   "team": "case-mgmt",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 138.6,
+   "deploys_30d": 2,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "case-mgmt-queue-59",
+   "team": "case-mgmt",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 151.5,
+   "deploys_30d": 5,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "case-mgmt-reader-82",
+   "team": "case-mgmt",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 239.7,
+   "deploys_30d": 1,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "case-mgmt-router-34",
+   "team": "case-mgmt",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 247.6,
+   "deploys_30d": 5,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "case-mgmt-rules-49",
+   "team": "case-mgmt",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 275.3,
+   "deploys_30d": 7,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "case-mgmt-search-97",
+   "team": "case-mgmt",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 207.2,
+   "deploys_30d": 8,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "case-mgmt-session-8",
+   "team": "case-mgmt",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 139.1,
+   "deploys_30d": 0,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "case-mgmt-stream-23",
+   "team": "case-mgmt",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 201.2,
+   "deploys_30d": 8,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "case-mgmt-stream-98",
+   "team": "case-mgmt",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 130.2,
+   "deploys_30d": 5,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "case-mgmt-sync-65",
+   "team": "case-mgmt",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 153.3,
+   "deploys_30d": 1,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "case-mgmt-sync-84",
+   "team": "case-mgmt",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 249.7,
+   "deploys_30d": 7,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "case-mgmt-sync-97",
+   "team": "case-mgmt",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 180.9,
+   "deploys_30d": 5,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "case-mgmt-token-8",
+   "team": "case-mgmt",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 163.4,
+   "deploys_30d": 9,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "case-mgmt-token-84",
+   "team": "case-mgmt",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 287.0,
+   "deploys_30d": 10,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "case-mgmt-web-50",
+   "team": "case-mgmt",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 231.0,
+   "deploys_30d": 0,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "case-mgmt-web-92",
+   "team": "case-mgmt",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 227.9,
+   "deploys_30d": 7,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "case-mgmt-worker-13",
+   "team": "case-mgmt",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 190.8,
+   "deploys_30d": 7,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "case-mgmt-worker-37",
+   "team": "case-mgmt",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 242.1,
+   "deploys_30d": 10,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "case-mgmt-worker-95",
+   "team": "case-mgmt",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 262.2,
+   "deploys_30d": 1,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "case-mgmt-writer-38",
+   "team": "case-mgmt",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 210.5,
+   "deploys_30d": 1,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "case-mgmt-writer-72",
+   "team": "case-mgmt",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 204.1,
+   "deploys_30d": 8,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "catalog-admin-28",
+   "team": "catalog",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 132.7,
+   "deploys_30d": 7,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "catalog-admin-76",
+   "team": "catalog",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 125.9,
+   "deploys_30d": 8,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "catalog-api-91",
+   "team": "catalog",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 114.0,
+   "deploys_30d": 4,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "catalog-auth-16",
+   "team": "catalog",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 175.7,
+   "deploys_30d": 1,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "catalog-auth-2",
+   "team": "catalog",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 80.7,
+   "deploys_30d": 9,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "catalog-auth-47",
+   "team": "catalog",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 166.7,
+   "deploys_30d": 9,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "catalog-batch-11",
+   "team": "catalog",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 173.3,
+   "deploys_30d": 5,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "catalog-cache-12",
+   "team": "catalog",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 141.4,
+   "deploys_30d": 3,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "catalog-cache-89",
+   "team": "catalog",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 169.8,
+   "deploys_30d": 11,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "catalog-files-3",
+   "team": "catalog",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 101.4,
+   "deploys_30d": 12,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "catalog-files-41",
+   "team": "catalog",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 132.2,
+   "deploys_30d": 7,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "catalog-import-27",
+   "team": "catalog",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 108.5,
+   "deploys_30d": 9,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "catalog-indexer-91",
+   "team": "catalog",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 155.5,
+   "deploys_30d": 6,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "catalog-ledger-4",
+   "team": "catalog",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 98.5,
+   "deploys_30d": 10,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "catalog-ledger-45",
+   "team": "catalog",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 115.5,
+   "deploys_30d": 6,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "catalog-ledger-7",
+   "team": "catalog",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 151.2,
+   "deploys_30d": 8,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "catalog-ledger-78",
+   "team": "catalog",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 144.3,
+   "deploys_30d": 6,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "catalog-notifier-57",
+   "team": "catalog",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 158.0,
+   "deploys_30d": 8,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "catalog-queue-48",
+   "team": "catalog",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 172.0,
+   "deploys_30d": 2,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "catalog-queue-79",
+   "team": "catalog",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 176.7,
+   "deploys_30d": 11,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "catalog-reader-21",
+   "team": "catalog",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 91.3,
+   "deploys_30d": 7,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "catalog-reader-97",
+   "team": "catalog",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 138.5,
+   "deploys_30d": 12,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "catalog-reports-34",
+   "team": "catalog",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 92.5,
+   "deploys_30d": 5,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "catalog-reports-88",
+   "team": "catalog",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 142.7,
+   "deploys_30d": 7,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "catalog-rules-86",
+   "team": "catalog",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 139.1,
+   "deploys_30d": 12,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "catalog-search-30",
+   "team": "catalog",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 151.9,
+   "deploys_30d": 1,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "catalog-search-90",
+   "team": "catalog",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 125.5,
+   "deploys_30d": 13,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "catalog-session-54",
+   "team": "catalog",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 142.1,
+   "deploys_30d": 1,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "catalog-sync-32",
+   "team": "catalog",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 120.3,
+   "deploys_30d": 15,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "catalog-token-14",
+   "team": "catalog",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 93.0,
+   "deploys_30d": 7,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "catalog-worker-26",
+   "team": "catalog",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 162.9,
+   "deploys_30d": 10,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "checkout-audit-40",
+   "team": "checkout",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 37.3,
+   "deploys_30d": 14,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "checkout-audit-55",
+   "team": "checkout",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 65.5,
+   "deploys_30d": 13,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "checkout-audit-84",
+   "team": "checkout",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 45.4,
+   "deploys_30d": 8,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "checkout-auth-20",
+   "team": "checkout",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 32.5,
+   "deploys_30d": 9,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "checkout-batch-29",
+   "team": "checkout",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 61.4,
+   "deploys_30d": 14,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "checkout-events-80",
+   "team": "checkout",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 63.6,
+   "deploys_30d": 13,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "checkout-files-14",
+   "team": "checkout",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 49.4,
+   "deploys_30d": 8,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "checkout-gateway-46",
+   "team": "checkout",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 66.5,
+   "deploys_30d": 9,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "checkout-import-42",
+   "team": "checkout",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 72.0,
+   "deploys_30d": 18,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "checkout-import-57",
+   "team": "checkout",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 47.0,
+   "deploys_30d": 6,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "checkout-indexer-39",
+   "team": "checkout",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 50.3,
+   "deploys_30d": 11,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "checkout-ledger-59",
+   "team": "checkout",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 56.9,
+   "deploys_30d": 14,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "checkout-ledger-99",
+   "team": "checkout",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 72.7,
+   "deploys_30d": 18,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "checkout-notifier-26",
+   "team": "checkout",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 55.5,
+   "deploys_30d": 14,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "checkout-notifier-52",
+   "team": "checkout",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 41.3,
+   "deploys_30d": 14,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "checkout-pricing-1",
+   "team": "checkout",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 52.7,
+   "deploys_30d": 10,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "checkout-pricing-42",
+   "team": "checkout",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 74.0,
+   "deploys_30d": 13,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "checkout-reports-13",
+   "team": "checkout",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 41.0,
+   "deploys_30d": 14,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "checkout-router-15",
+   "team": "checkout",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 40.8,
+   "deploys_30d": 10,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "checkout-router-33",
+   "team": "checkout",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 73.9,
+   "deploys_30d": 4,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "checkout-rules-15",
+   "team": "checkout",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 67.0,
+   "deploys_30d": 15,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "checkout-scheduler-55",
+   "team": "checkout",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 46.8,
+   "deploys_30d": 15,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "checkout-search-44",
+   "team": "checkout",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 36.4,
+   "deploys_30d": 14,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "checkout-session-27",
+   "team": "checkout",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 31.2,
+   "deploys_30d": 12,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "checkout-worker-11",
+   "team": "checkout",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 57.3,
+   "deploys_30d": 11,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "checkout-worker-97",
+   "team": "checkout",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 74.0,
+   "deploys_30d": 17,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "data-ingest-audit-32",
+   "team": "data-ingest",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 24.5,
+   "deploys_30d": 18,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "data-ingest-audit-78",
+   "team": "data-ingest",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 41.4,
+   "deploys_30d": 22,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "data-ingest-auth-81",
+   "team": "data-ingest",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 25.1,
+   "deploys_30d": 19,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "data-ingest-auth-88",
+   "team": "data-ingest",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 24.6,
+   "deploys_30d": 22,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "data-ingest-batch-89",
+   "team": "data-ingest",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 29.3,
+   "deploys_30d": 15,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "data-ingest-cache-22",
+   "team": "data-ingest",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 42.4,
+   "deploys_30d": 22,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "data-ingest-cache-27",
+   "team": "data-ingest",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 25.8,
+   "deploys_30d": 19,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "data-ingest-events-45",
+   "team": "data-ingest",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 35.8,
+   "deploys_30d": 18,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "data-ingest-export-58",
+   "team": "data-ingest",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 37.0,
+   "deploys_30d": 13,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "data-ingest-import-95",
+   "team": "data-ingest",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 18.7,
+   "deploys_30d": 15,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "data-ingest-indexer-81",
+   "team": "data-ingest",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 32.6,
+   "deploys_30d": 16,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "data-ingest-ledger-17",
+   "team": "data-ingest",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 41.2,
+   "deploys_30d": 16,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "data-ingest-ledger-50",
+   "team": "data-ingest",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 22.3,
+   "deploys_30d": 16,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "data-ingest-pricing-22",
+   "team": "data-ingest",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 25.2,
+   "deploys_30d": 18,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "data-ingest-profile-18",
+   "team": "data-ingest",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 46.4,
+   "deploys_30d": 19,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "data-ingest-profile-5",
+   "team": "data-ingest",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 31.0,
+   "deploys_30d": 20,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "data-ingest-queue-15",
+   "team": "data-ingest",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 40.1,
+   "deploys_30d": 12,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "data-ingest-reader-2",
+   "team": "data-ingest",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 35.4,
+   "deploys_30d": 22,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "data-ingest-reports-19",
+   "team": "data-ingest",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 34.2,
+   "deploys_30d": 19,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "data-ingest-reports-54",
+   "team": "data-ingest",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 19.2,
+   "deploys_30d": 17,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "data-ingest-router-46",
+   "team": "data-ingest",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 25.4,
+   "deploys_30d": 21,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "data-ingest-scheduler-51",
+   "team": "data-ingest",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 39.4,
+   "deploys_30d": 19,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "data-ingest-scheduler-75",
+   "team": "data-ingest",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 20.7,
+   "deploys_30d": 20,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "data-ingest-session-11",
+   "team": "data-ingest",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 36.0,
+   "deploys_30d": 18,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "data-ingest-session-82",
+   "team": "data-ingest",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 21.4,
+   "deploys_30d": 24,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "data-ingest-stream-55",
+   "team": "data-ingest",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 22.8,
+   "deploys_30d": 21,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "data-ingest-sync-73",
+   "team": "data-ingest",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 24.5,
+   "deploys_30d": 18,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "data-ingest-token-12",
+   "team": "data-ingest",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 38.8,
+   "deploys_30d": 23,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "data-ingest-token-2",
+   "team": "data-ingest",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 23.4,
+   "deploys_30d": 16,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "data-ingest-token-50",
+   "team": "data-ingest",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 36.9,
+   "deploys_30d": 17,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "data-ingest-token-58",
+   "team": "data-ingest",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 35.1,
+   "deploys_30d": 17,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "data-ingest-web-42",
+   "team": "data-ingest",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 38.9,
+   "deploys_30d": 20,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "data-ingest-writer-55",
+   "team": "data-ingest",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 31.8,
+   "deploys_30d": 19,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "fraud-admin-40",
+   "team": "fraud",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 32.2,
+   "deploys_30d": 24,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "fraud-admin-98",
+   "team": "fraud",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 18.6,
+   "deploys_30d": 19,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "fraud-audit-90",
+   "team": "fraud",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 17.0,
+   "deploys_30d": 20,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "fraud-batch-59",
+   "team": "fraud",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 31.9,
+   "deploys_30d": 19,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "fraud-cache-34",
+   "team": "fraud",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 27.7,
+   "deploys_30d": 19,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "fraud-export-94",
+   "team": "fraud",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 15.1,
+   "deploys_30d": 25,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "fraud-gateway-88",
+   "team": "fraud",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 20.3,
+   "deploys_30d": 19,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "fraud-import-3",
+   "team": "fraud",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 25.5,
+   "deploys_30d": 19,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "fraud-import-41",
+   "team": "fraud",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 26.7,
+   "deploys_30d": 24,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "fraud-import-82",
+   "team": "fraud",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 16.5,
+   "deploys_30d": 21,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "fraud-import-86",
+   "team": "fraud",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 28.4,
+   "deploys_30d": 20,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "fraud-ledger-55",
+   "team": "fraud",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 24.6,
+   "deploys_30d": 19,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "fraud-ledger-95",
+   "team": "fraud",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 28.2,
+   "deploys_30d": 24,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "fraud-notifier-51",
+   "team": "fraud",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 32.6,
+   "deploys_30d": 18,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "fraud-notifier-9",
+   "team": "fraud",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 18.4,
+   "deploys_30d": 15,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "fraud-profile-32",
+   "team": "fraud",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 19.8,
+   "deploys_30d": 19,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "fraud-profile-38",
+   "team": "fraud",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 21.8,
+   "deploys_30d": 21,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "fraud-queue-20",
+   "team": "fraud",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 27.6,
+   "deploys_30d": 23,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "fraud-reports-1",
+   "team": "fraud",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 17.0,
+   "deploys_30d": 27,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "fraud-reports-53",
+   "team": "fraud",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 25.1,
+   "deploys_30d": 23,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "fraud-router-80",
+   "team": "fraud",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 15.9,
+   "deploys_30d": 18,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "fraud-rules-17",
+   "team": "fraud",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 23.5,
+   "deploys_30d": 23,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "fraud-scheduler-70",
+   "team": "fraud",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 30.1,
+   "deploys_30d": 23,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "fraud-scheduler-77",
+   "team": "fraud",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 27.3,
+   "deploys_30d": 26,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "identity-admin-45",
+   "team": "identity",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 65.2,
+   "deploys_30d": 13,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "identity-admin-92",
+   "team": "identity",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 75.3,
+   "deploys_30d": 9,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "identity-api-31",
+   "team": "identity",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 97.1,
+   "deploys_30d": 15,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "identity-api-5",
+   "team": "identity",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 96.3,
+   "deploys_30d": 10,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "identity-audit-65",
+   "team": "identity",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 73.1,
+   "deploys_30d": 8,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "identity-batch-13",
+   "team": "identity",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 143.5,
+   "deploys_30d": 11,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "identity-batch-17",
+   "team": "identity",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 65.9,
+   "deploys_30d": 11,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "identity-cache-3",
+   "team": "identity",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 137.2,
+   "deploys_30d": 9,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "identity-export-37",
+   "team": "identity",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 142.9,
+   "deploys_30d": 3,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "identity-files-46",
+   "team": "identity",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 129.0,
+   "deploys_30d": 8,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "identity-files-48",
+   "team": "identity",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 131.7,
+   "deploys_30d": 10,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "identity-files-49",
+   "team": "identity",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 107.2,
+   "deploys_30d": 7,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "identity-import-4",
+   "team": "identity",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 80.9,
+   "deploys_30d": 11,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "identity-ledger-87",
+   "team": "identity",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 110.0,
+   "deploys_30d": 12,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "identity-notifier-35",
+   "team": "identity",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 65.9,
+   "deploys_30d": 9,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "identity-pricing-13",
+   "team": "identity",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 78.1,
+   "deploys_30d": 6,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "identity-profile-14",
+   "team": "identity",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 149.1,
+   "deploys_30d": 19,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "identity-profile-28",
+   "team": "identity",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 93.6,
+   "deploys_30d": 11,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "identity-profile-59",
+   "team": "identity",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 93.6,
+   "deploys_30d": 6,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "identity-queue-6",
+   "team": "identity",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 65.9,
+   "deploys_30d": 8,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "identity-reader-98",
+   "team": "identity",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 90.4,
+   "deploys_30d": 12,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "identity-reports-25",
+   "team": "identity",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 100.2,
+   "deploys_30d": 16,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "identity-scheduler-29",
+   "team": "identity",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 142.0,
+   "deploys_30d": 5,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "identity-session-39",
+   "team": "identity",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 112.3,
+   "deploys_30d": 6,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "identity-session-5",
+   "team": "identity",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 67.9,
+   "deploys_30d": 6,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "identity-sync-25",
+   "team": "identity",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 72.6,
+   "deploys_30d": 8,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "identity-worker-86",
+   "team": "identity",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 121.0,
+   "deploys_30d": 6,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "identity-writer-68",
+   "team": "identity",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 126.3,
+   "deploys_30d": 9,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "identity-writer-81",
+   "team": "identity",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 78.4,
+   "deploys_30d": 9,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "identity-writer-91",
+   "team": "identity",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 105.7,
+   "deploys_30d": 10,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "ledger-admin-84",
+   "team": "ledger",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 7.2,
+   "deploys_30d": 33,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "ledger-audit-68",
+   "team": "ledger",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 5.8,
+   "deploys_30d": 29,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "ledger-auth-12",
+   "team": "ledger",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 11.3,
+   "deploys_30d": 26,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "ledger-auth-62",
+   "team": "ledger",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 12.9,
+   "deploys_30d": 32,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "ledger-batch-56",
+   "team": "ledger",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 9.9,
+   "deploys_30d": 26,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "ledger-batch-87",
+   "team": "ledger",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 13.4,
+   "deploys_30d": 32,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "ledger-cache-28",
+   "team": "ledger",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 6.8,
+   "deploys_30d": 30,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "ledger-events-43",
+   "team": "ledger",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 13.3,
+   "deploys_30d": 27,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "ledger-export-75",
+   "team": "ledger",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 5.5,
+   "deploys_30d": 27,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "ledger-files-90",
+   "team": "ledger",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 8.0,
+   "deploys_30d": 26,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "ledger-notifier-48",
+   "team": "ledger",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 11.7,
+   "deploys_30d": 32,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "ledger-notifier-58",
+   "team": "ledger",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 10.3,
+   "deploys_30d": 27,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "ledger-profile-15",
+   "team": "ledger",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 6.3,
+   "deploys_30d": 31,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "ledger-profile-46",
+   "team": "ledger",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 5.9,
+   "deploys_30d": 29,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "ledger-queue-15",
+   "team": "ledger",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 6.6,
+   "deploys_30d": 28,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "ledger-reader-16",
+   "team": "ledger",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 8.0,
+   "deploys_30d": 33,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "ledger-reader-9",
+   "team": "ledger",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 10.5,
+   "deploys_30d": 31,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "ledger-search-85",
+   "team": "ledger",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 7.4,
+   "deploys_30d": 32,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "ledger-sync-2",
+   "team": "ledger",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 10.1,
+   "deploys_30d": 30,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "ledger-token-47",
+   "team": "ledger",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 12.0,
+   "deploys_30d": 32,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "ledger-token-52",
+   "team": "ledger",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 11.6,
+   "deploys_30d": 33,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "ledger-web-95",
+   "team": "ledger",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 6.2,
+   "deploys_30d": 35,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "ledger-worker-31",
+   "team": "ledger",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 6.6,
+   "deploys_30d": 35,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "ledger-worker-33",
+   "team": "ledger",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 11.1,
+   "deploys_30d": 31,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "ledger-writer-21",
+   "team": "ledger",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 8.8,
+   "deploys_30d": 28,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "ledger-writer-52",
+   "team": "ledger",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 9.1,
+   "deploys_30d": 30,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "ledger-writer-82",
+   "team": "ledger",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 5.9,
+   "deploys_30d": 34,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "mobile-api-admin-37",
+   "team": "mobile-api",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 17.1,
+   "deploys_30d": 22,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "mobile-api-api-15",
+   "team": "mobile-api",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 16.6,
+   "deploys_30d": 28,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "mobile-api-audit-30",
+   "team": "mobile-api",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 22.6,
+   "deploys_30d": 23,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "mobile-api-audit-76",
+   "team": "mobile-api",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 17.3,
+   "deploys_30d": 25,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "mobile-api-auth-58",
+   "team": "mobile-api",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 15.7,
+   "deploys_30d": 25,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "mobile-api-batch-66",
+   "team": "mobile-api",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 22.3,
+   "deploys_30d": 22,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "mobile-api-cache-38",
+   "team": "mobile-api",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 13.3,
+   "deploys_30d": 21,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "mobile-api-events-83",
+   "team": "mobile-api",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 11.6,
+   "deploys_30d": 27,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "mobile-api-events-9",
+   "team": "mobile-api",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 17.9,
+   "deploys_30d": 25,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "mobile-api-export-67",
+   "team": "mobile-api",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 21.5,
+   "deploys_30d": 23,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "mobile-api-files-27",
+   "team": "mobile-api",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 12.9,
+   "deploys_30d": 26,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "mobile-api-ledger-40",
+   "team": "mobile-api",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 11.8,
+   "deploys_30d": 26,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "mobile-api-notifier-47",
+   "team": "mobile-api",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 15.8,
+   "deploys_30d": 22,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "mobile-api-pricing-74",
+   "team": "mobile-api",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 18.9,
+   "deploys_30d": 24,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "mobile-api-profile-91",
+   "team": "mobile-api",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 11.7,
+   "deploys_30d": 23,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "mobile-api-queue-5",
+   "team": "mobile-api",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 14.8,
+   "deploys_30d": 24,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "mobile-api-queue-57",
+   "team": "mobile-api",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 16.7,
+   "deploys_30d": 25,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "mobile-api-reader-41",
+   "team": "mobile-api",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 26.6,
+   "deploys_30d": 23,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "mobile-api-router-28",
+   "team": "mobile-api",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 13.3,
+   "deploys_30d": 33,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "mobile-api-session-25",
+   "team": "mobile-api",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 24.0,
+   "deploys_30d": 29,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "mobile-api-session-53",
+   "team": "mobile-api",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 12.4,
+   "deploys_30d": 25,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "mobile-api-session-83",
+   "team": "mobile-api",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 15.6,
+   "deploys_30d": 23,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "mobile-api-sync-61",
+   "team": "mobile-api",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 13.1,
+   "deploys_30d": 23,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "mobile-api-token-39",
+   "team": "mobile-api",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 11.5,
+   "deploys_30d": 22,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "mobile-api-token-60",
+   "team": "mobile-api",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 20.7,
+   "deploys_30d": 30,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "mobile-api-web-47",
+   "team": "mobile-api",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 17.4,
+   "deploys_30d": 24,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "mobile-api-web-80",
+   "team": "mobile-api",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 14.1,
+   "deploys_30d": 27,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "mobile-api-worker-47",
+   "team": "mobile-api",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 16.1,
+   "deploys_30d": 22,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "notifications-admin-93",
+   "team": "notifications",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 25.2,
+   "deploys_30d": 18,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "notifications-api-35",
+   "team": "notifications",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 45.2,
+   "deploys_30d": 20,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "notifications-batch-24",
+   "team": "notifications",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 57.8,
+   "deploys_30d": 14,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "notifications-export-3",
+   "team": "notifications",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 41.0,
+   "deploys_30d": 20,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "notifications-export-77",
+   "team": "notifications",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 32.0,
+   "deploys_30d": 21,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "notifications-files-36",
+   "team": "notifications",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 50.3,
+   "deploys_30d": 13,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "notifications-files-57",
+   "team": "notifications",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 47.1,
+   "deploys_30d": 13,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "notifications-gateway-75",
+   "team": "notifications",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 51.6,
+   "deploys_30d": 19,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "notifications-import-32",
+   "team": "notifications",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 38.6,
+   "deploys_30d": 19,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "notifications-import-49",
+   "team": "notifications",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 58.4,
+   "deploys_30d": 15,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "notifications-indexer-4",
+   "team": "notifications",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 53.3,
+   "deploys_30d": 15,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "notifications-ledger-21",
+   "team": "notifications",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 42.7,
+   "deploys_30d": 17,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "notifications-pricing-26",
+   "team": "notifications",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 55.1,
+   "deploys_30d": 17,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "notifications-pricing-43",
+   "team": "notifications",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 54.0,
+   "deploys_30d": 13,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "notifications-pricing-51",
+   "team": "notifications",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 24.5,
+   "deploys_30d": 16,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "notifications-profile-42",
+   "team": "notifications",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 40.5,
+   "deploys_30d": 10,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "notifications-reader-44",
+   "team": "notifications",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 53.7,
+   "deploys_30d": 16,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "notifications-reader-94",
+   "team": "notifications",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 33.3,
+   "deploys_30d": 17,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "notifications-router-91",
+   "team": "notifications",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 44.4,
+   "deploys_30d": 14,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "notifications-rules-24",
+   "team": "notifications",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 30.4,
+   "deploys_30d": 14,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "notifications-rules-3",
+   "team": "notifications",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 28.9,
+   "deploys_30d": 19,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "notifications-rules-74",
+   "team": "notifications",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 38.0,
+   "deploys_30d": 20,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "notifications-scheduler-46",
+   "team": "notifications",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 44.0,
+   "deploys_30d": 14,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "notifications-scheduler-50",
+   "team": "notifications",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 43.5,
+   "deploys_30d": 19,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "notifications-search-9",
+   "team": "notifications",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 50.7,
+   "deploys_30d": 15,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "notifications-session-25",
+   "team": "notifications",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 38.9,
+   "deploys_30d": 16,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "notifications-session-78",
+   "team": "notifications",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 32.1,
+   "deploys_30d": 20,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "notifications-stream-23",
+   "team": "notifications",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 59.1,
+   "deploys_30d": 17,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "notifications-stream-95",
+   "team": "notifications",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 54.7,
+   "deploys_30d": 14,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "notifications-stream-97",
+   "team": "notifications",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 55.9,
+   "deploys_30d": 10,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "notifications-web-43",
+   "team": "notifications",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 53.7,
+   "deploys_30d": 13,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "notifications-worker-81",
+   "team": "notifications",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 48.2,
+   "deploys_30d": 14,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "partner-api-admin-35",
+   "team": "partner-api",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 15.1,
+   "deploys_30d": 32,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "partner-api-admin-47",
+   "team": "partner-api",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 19.2,
+   "deploys_30d": 31,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "partner-api-batch-93",
+   "team": "partner-api",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 17.1,
+   "deploys_30d": 23,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "partner-api-export-28",
+   "team": "partner-api",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 19.2,
+   "deploys_30d": 23,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "partner-api-files-28",
+   "team": "partner-api",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 10.7,
+   "deploys_30d": 24,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "partner-api-files-42",
+   "team": "partner-api",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 7.9,
+   "deploys_30d": 29,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "partner-api-import-46",
+   "team": "partner-api",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 13.8,
+   "deploys_30d": 30,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "partner-api-import-61",
+   "team": "partner-api",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 16.7,
+   "deploys_30d": 23,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "partner-api-import-66",
+   "team": "partner-api",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 15.1,
+   "deploys_30d": 21,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "partner-api-import-83",
+   "team": "partner-api",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 8.0,
+   "deploys_30d": 32,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "partner-api-ledger-30",
+   "team": "partner-api",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 12.1,
+   "deploys_30d": 25,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "partner-api-pricing-26",
+   "team": "partner-api",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 11.6,
+   "deploys_30d": 31,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "partner-api-profile-23",
+   "team": "partner-api",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 19.3,
+   "deploys_30d": 28,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "partner-api-queue-39",
+   "team": "partner-api",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 17.1,
+   "deploys_30d": 30,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "partner-api-queue-94",
+   "team": "partner-api",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 13.0,
+   "deploys_30d": 20,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "partner-api-reader-4",
+   "team": "partner-api",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 12.4,
+   "deploys_30d": 30,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "partner-api-reader-98",
+   "team": "partner-api",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 19.5,
+   "deploys_30d": 27,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "partner-api-router-78",
+   "team": "partner-api",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 9.8,
+   "deploys_30d": 25,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "partner-api-scheduler-63",
+   "team": "partner-api",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 15.1,
+   "deploys_30d": 33,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "partner-api-session-52",
+   "team": "partner-api",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 17.3,
+   "deploys_30d": 27,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "partner-api-sync-3",
+   "team": "partner-api",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 14.2,
+   "deploys_30d": 27,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "partner-api-token-97",
+   "team": "partner-api",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 13.7,
+   "deploys_30d": 30,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "partner-api-web-36",
+   "team": "partner-api",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 12.9,
+   "deploys_30d": 33,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "partner-api-writer-17",
+   "team": "partner-api",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 12.5,
+   "deploys_30d": 30,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "partner-api-writer-75",
+   "team": "partner-api",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 8.7,
+   "deploys_30d": 30,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "payments-admin-37",
+   "team": "payments",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 71.7,
+   "deploys_30d": 19,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "payments-admin-76",
+   "team": "payments",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 55.8,
+   "deploys_30d": 9,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "payments-auth-21",
+   "team": "payments",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 121.2,
+   "deploys_30d": 8,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "payments-auth-92",
+   "team": "payments",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 77.6,
+   "deploys_30d": 11,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "payments-batch-77",
+   "team": "payments",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 95.1,
+   "deploys_30d": 5,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "payments-cache-93",
+   "team": "payments",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 58.9,
+   "deploys_30d": 14,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "payments-events-62",
+   "team": "payments",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 103.5,
+   "deploys_30d": 6,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "payments-export-46",
+   "team": "payments",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 101.0,
+   "deploys_30d": 12,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "payments-export-60",
+   "team": "payments",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 119.4,
+   "deploys_30d": 11,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "payments-files-89",
+   "team": "payments",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 123.5,
+   "deploys_30d": 14,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "payments-gateway-12",
+   "team": "payments",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 107.7,
+   "deploys_30d": 12,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "payments-gateway-45",
+   "team": "payments",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 88.2,
+   "deploys_30d": 11,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "payments-pricing-18",
+   "team": "payments",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 125.6,
+   "deploys_30d": 10,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "payments-pricing-64",
+   "team": "payments",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 69.1,
+   "deploys_30d": 12,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "payments-router-16",
+   "team": "payments",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 53.6,
+   "deploys_30d": 10,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "payments-router-22",
+   "team": "payments",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 121.1,
+   "deploys_30d": 9,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "payments-router-33",
+   "team": "payments",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 114.3,
+   "deploys_30d": 11,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "payments-rules-73",
+   "team": "payments",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 120.9,
+   "deploys_30d": 8,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "payments-rules-95",
+   "team": "payments",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 54.1,
+   "deploys_30d": 10,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "payments-scheduler-14",
+   "team": "payments",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 110.7,
+   "deploys_30d": 6,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "payments-scheduler-18",
+   "team": "payments",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 88.8,
+   "deploys_30d": 6,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "payments-search-1",
+   "team": "payments",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 117.6,
+   "deploys_30d": 9,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "payments-search-34",
+   "team": "payments",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 54.8,
+   "deploys_30d": 9,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "payments-session-54",
+   "team": "payments",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 71.9,
+   "deploys_30d": 11,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "payments-session-58",
+   "team": "payments",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 109.0,
+   "deploys_30d": 13,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "payments-sync-31",
+   "team": "payments",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 100.6,
+   "deploys_30d": 7,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "payments-sync-37",
+   "team": "payments",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 78.6,
+   "deploys_30d": 9,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "payments-worker-16",
+   "team": "payments",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 110.6,
+   "deploys_30d": 9,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "payments-worker-28",
+   "team": "payments",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 70.4,
+   "deploys_30d": 6,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "payments-writer-40",
+   "team": "payments",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 116.8,
+   "deploys_30d": 18,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "records-admin-26",
+   "team": "records",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 236.0,
+   "deploys_30d": 4,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "records-admin-43",
+   "team": "records",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 168.1,
+   "deploys_30d": 7,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "records-admin-5",
+   "team": "records",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 146.8,
+   "deploys_30d": 3,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "records-audit-17",
+   "team": "records",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 246.6,
+   "deploys_30d": 5,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "records-batch-28",
+   "team": "records",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 135.3,
+   "deploys_30d": 7,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "records-batch-3",
+   "team": "records",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 221.7,
+   "deploys_30d": 7,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "records-batch-30",
+   "team": "records",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 256.1,
+   "deploys_30d": 6,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "records-events-4",
+   "team": "records",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 241.2,
+   "deploys_30d": 5,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "records-export-30",
+   "team": "records",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 145.7,
+   "deploys_30d": 5,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "records-files-68",
+   "team": "records",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 148.2,
+   "deploys_30d": 2,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "records-import-36",
+   "team": "records",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 157.7,
+   "deploys_30d": 6,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "records-import-67",
+   "team": "records",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 229.7,
+   "deploys_30d": 8,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "records-import-81",
+   "team": "records",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 177.3,
+   "deploys_30d": 0,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "records-import-94",
+   "team": "records",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 197.8,
+   "deploys_30d": 5,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "records-ledger-31",
+   "team": "records",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 163.3,
+   "deploys_30d": 7,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "records-pricing-68",
+   "team": "records",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 234.1,
+   "deploys_30d": 4,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "records-reader-11",
+   "team": "records",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 124.3,
+   "deploys_30d": 3,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "records-reader-13",
+   "team": "records",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 123.1,
+   "deploys_30d": 0,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "records-reader-60",
+   "team": "records",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 169.3,
+   "deploys_30d": 4,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "records-reports-49",
+   "team": "records",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 242.1,
+   "deploys_30d": 7,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "records-reports-96",
+   "team": "records",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 251.9,
+   "deploys_30d": 0,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "records-router-20",
+   "team": "records",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 146.5,
+   "deploys_30d": 1,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "records-router-61",
+   "team": "records",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 236.6,
+   "deploys_30d": 9,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "records-scheduler-93",
+   "team": "records",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 194.0,
+   "deploys_30d": 10,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "records-session-89",
+   "team": "records",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 137.0,
+   "deploys_30d": 7,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "records-stream-10",
+   "team": "records",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 221.7,
+   "deploys_30d": 3,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "records-stream-2",
+   "team": "records",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 129.5,
+   "deploys_30d": 9,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "records-web-36",
+   "team": "records",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 217.1,
+   "deploys_30d": 3,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "records-writer-54",
+   "team": "records",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 206.0,
+   "deploys_30d": 2,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "reporting-audit-99",
+   "team": "reporting",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 49.5,
+   "deploys_30d": 14,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "reporting-auth-98",
+   "team": "reporting",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 78.0,
+   "deploys_30d": 9,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "reporting-export-70",
+   "team": "reporting",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 40.8,
+   "deploys_30d": 13,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "reporting-gateway-20",
+   "team": "reporting",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 48.0,
+   "deploys_30d": 13,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "reporting-gateway-68",
+   "team": "reporting",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 80.5,
+   "deploys_30d": 14,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "reporting-gateway-72",
+   "team": "reporting",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 43.5,
+   "deploys_30d": 11,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "reporting-indexer-90",
+   "team": "reporting",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 67.2,
+   "deploys_30d": 11,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "reporting-notifier-3",
+   "team": "reporting",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 98.0,
+   "deploys_30d": 7,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "reporting-pricing-77",
+   "team": "reporting",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 52.5,
+   "deploys_30d": 16,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "reporting-queue-81",
+   "team": "reporting",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 87.7,
+   "deploys_30d": 11,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "reporting-reader-52",
+   "team": "reporting",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 42.5,
+   "deploys_30d": 9,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "reporting-reader-70",
+   "team": "reporting",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 40.3,
+   "deploys_30d": 14,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "reporting-reports-40",
+   "team": "reporting",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 70.1,
+   "deploys_30d": 7,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "reporting-router-83",
+   "team": "reporting",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 55.2,
+   "deploys_30d": 11,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "reporting-router-89",
+   "team": "reporting",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 57.9,
+   "deploys_30d": 13,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "reporting-rules-23",
+   "team": "reporting",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 48.0,
+   "deploys_30d": 12,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "reporting-scheduler-18",
+   "team": "reporting",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 67.1,
+   "deploys_30d": 13,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "reporting-scheduler-90",
+   "team": "reporting",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 90.6,
+   "deploys_30d": 11,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "reporting-stream-35",
+   "team": "reporting",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 46.7,
+   "deploys_30d": 9,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "reporting-stream-48",
+   "team": "reporting",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 39.7,
+   "deploys_30d": 10,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "reporting-stream-58",
+   "team": "reporting",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 67.1,
+   "deploys_30d": 14,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "reporting-sync-68",
+   "team": "reporting",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 80.9,
+   "deploys_30d": 11,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "reporting-token-21",
+   "team": "reporting",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 52.4,
+   "deploys_30d": 8,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "reporting-token-3",
+   "team": "reporting",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 92.6,
+   "deploys_30d": 13,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "reporting-token-71",
+   "team": "reporting",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 71.4,
+   "deploys_30d": 8,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "reporting-web-24",
+   "team": "reporting",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 59.8,
+   "deploys_30d": 19,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "reporting-worker-21",
+   "team": "reporting",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 54.5,
+   "deploys_30d": 17,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "reporting-worker-4",
+   "team": "reporting",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 40.6,
+   "deploys_30d": 16,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "search-admin-36",
+   "team": "search",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 147.0,
+   "deploys_30d": 5,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "search-api-19",
+   "team": "search",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 214.6,
+   "deploys_30d": 2,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "search-audit-17",
+   "team": "search",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 115.8,
+   "deploys_30d": 3,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "search-audit-9",
+   "team": "search",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 99.1,
+   "deploys_30d": 3,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "search-auth-14",
+   "team": "search",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 151.9,
+   "deploys_30d": 3,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "search-auth-20",
+   "team": "search",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 169.0,
+   "deploys_30d": 12,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "search-auth-27",
+   "team": "search",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 105.4,
+   "deploys_30d": 3,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "search-export-12",
+   "team": "search",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 126.3,
+   "deploys_30d": 4,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "search-gateway-70",
+   "team": "search",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 128.3,
+   "deploys_30d": 7,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "search-import-81",
+   "team": "search",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 197.1,
+   "deploys_30d": 7,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "search-indexer-56",
+   "team": "search",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 145.1,
+   "deploys_30d": 9,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "search-indexer-66",
+   "team": "search",
+   "tier": "batch",
+   "golden_path": false,
+   "lead_time_p50_hours": 139.3,
+   "deploys_30d": 13,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "search-ledger-61",
+   "team": "search",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 171.3,
+   "deploys_30d": 3,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "search-notifier-68",
+   "team": "search",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 153.0,
+   "deploys_30d": 0,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "search-profile-19",
+   "team": "search",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 175.5,
+   "deploys_30d": 4,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "search-queue-63",
+   "team": "search",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 197.4,
+   "deploys_30d": 8,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "search-queue-80",
+   "team": "search",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 198.3,
+   "deploys_30d": 2,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "search-reports-15",
+   "team": "search",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 135.2,
+   "deploys_30d": 8,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "search-reports-61",
+   "team": "search",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 160.0,
+   "deploys_30d": 12,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "search-rules-23",
+   "team": "search",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 168.1,
+   "deploys_30d": 1,
+   "has_slo": true,
+   "has_runbook": false
+  },
+  {
+   "name": "search-scheduler-81",
+   "team": "search",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 185.4,
+   "deploys_30d": 5,
+   "has_slo": false,
+   "has_runbook": false
+  },
+  {
+   "name": "search-search-59",
+   "team": "search",
+   "tier": "critical",
+   "golden_path": false,
+   "lead_time_p50_hours": 206.9,
+   "deploys_30d": 4,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "search-session-61",
+   "team": "search",
+   "tier": "critical",
+   "golden_path": true,
+   "lead_time_p50_hours": 128.3,
+   "deploys_30d": 5,
+   "has_slo": true,
+   "has_runbook": true
+  },
+  {
+   "name": "search-session-63",
+   "team": "search",
+   "tier": "standard",
+   "golden_path": false,
+   "lead_time_p50_hours": 200.0,
+   "deploys_30d": 8,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "search-stream-59",
+   "team": "search",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 117.6,
+   "deploys_30d": 10,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "search-sync-33",
+   "team": "search",
+   "tier": "batch",
+   "golden_path": true,
+   "lead_time_p50_hours": 95.8,
+   "deploys_30d": 8,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "search-token-48",
+   "team": "search",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 141.7,
+   "deploys_30d": 5,
+   "has_slo": false,
+   "has_runbook": true
+  },
+  {
+   "name": "search-token-82",
+   "team": "search",
+   "tier": "standard",
+   "golden_path": true,
+   "lead_time_p50_hours": 99.7,
+   "deploys_30d": 8,
+   "has_slo": false,
+   "has_runbook": true
+  }
+ ]
+}

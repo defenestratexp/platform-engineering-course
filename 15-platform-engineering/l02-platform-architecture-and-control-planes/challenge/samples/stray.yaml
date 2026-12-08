@@ -1,0 +1,8 @@
+# In a namespace with no team label: the renderer must refuse it.
+apiVersion: l02.course.example.dev/v1alpha1
+kind: WebService
+metadata:
+  name: stray
+  namespace: m15-l02-orphan
+spec:
+  image: registry.example.com/unknown/stray:1.0.0

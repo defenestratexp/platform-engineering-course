@@ -1,0 +1,84 @@
+{
+  "pain_areas": {
+    "env-provisioning": {
+      "ticket_categories": [
+        "namespace-request",
+        "quota-increase"
+      ],
+      "incident_causes": [
+        "quota-exhausted"
+      ],
+      "survey_question": "q_env"
+    },
+    "database-provisioning": {
+      "ticket_categories": [
+        "db-provision",
+        "db-access"
+      ],
+      "incident_causes": [],
+      "survey_question": "q_db"
+    },
+    "dns-and-certs": {
+      "ticket_categories": [
+        "dns-record",
+        "cert-renewal"
+      ],
+      "incident_causes": [
+        "cert-expiry"
+      ],
+      "survey_question": "q_dns"
+    },
+    "access-management": {
+      "ticket_categories": [
+        "access-request",
+        "group-change"
+      ],
+      "incident_causes": [],
+      "survey_question": "q_access"
+    },
+    "ci-reliability": {
+      "ticket_categories": [
+        "pipeline-broken",
+        "runner-capacity"
+      ],
+      "incident_causes": [],
+      "survey_question": "q_ci"
+    },
+    "deploy-safety": {
+      "ticket_categories": [
+        "rollback-help"
+      ],
+      "incident_causes": [
+        "bad-deploy",
+        "config-drift"
+      ],
+      "survey_question": "q_deploy"
+    },
+    "secrets": {
+      "ticket_categories": [
+        "secret-rotation"
+      ],
+      "incident_causes": [
+        "secret-expired"
+      ],
+      "survey_question": "q_secrets"
+    },
+    "observability": {
+      "ticket_categories": [
+        "dashboard-request",
+        "alert-tuning"
+      ],
+      "incident_causes": [
+        "missed-alert"
+      ],
+      "survey_question": "q_obs"
+    },
+    "compliance-evidence": {
+      "ticket_categories": [
+        "audit-evidence"
+      ],
+      "incident_causes": [],
+      "survey_question": "q_compliance"
+    }
+  }
+}

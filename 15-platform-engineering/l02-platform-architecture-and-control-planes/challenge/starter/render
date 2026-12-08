@@ -1,0 +1,42 @@
+#!/usr/bin/env python3
+"""WebService renderer: turns one WebService into the Kubernetes objects the platform runs.
+
+stdin:  {"webService": <the WebService as the API server returns it>,
+         "namespace":  <its Namespace as the API server returns it>}
+stdout: {"apiVersion": "v1", "kind": "List", "items": [...]}
+
+This draft emits a bare Deployment and nothing else. See ../README.md for the contract.
+You may rewrite it in any language; verify.sh runs work/render (or builds work/ with
+`go build` if work/go.mod exists).
+"""
+import json
+import sys
+
+
+def render(ws, ns):
+    name = ws["metadata"]["name"]
+    spec = ws["spec"]
+    deploy = {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "metadata": {"name": name, "namespace": ws["metadata"]["namespace"]},
+        "spec": {
+            "selector": {"matchLabels": {"app.kubernetes.io/name": name}},
+            "template": {
+                "metadata": {"labels": {"app.kubernetes.io/name": name}},
+                "spec": {"containers": [{"name": "app", "image": spec["image"]}]},
+            },
+        },
+    }
+    return [deploy]
+
+
+def main():
+    doc = json.load(sys.stdin)
+    items = render(doc["webService"], doc["namespace"])
+    json.dump({"apiVersion": "v1", "kind": "List", "items": items}, sys.stdout, indent=2)
+    print()
+
+
+if __name__ == "__main__":
+    main()
