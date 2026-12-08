@@ -175,6 +175,13 @@ Supply chain (SBOMs, signing, admission), secrets management, policy as code, sc
 pipelines, compliance environments. *(Swaraj; Rosso et al.)*
 **Drills** ([11-devsecops/drills](11-devsecops/README.md#drills)): j1, j2
 
+| # | Lesson | Status |
+|---|---|---|
+| l01 | [Threat modeling, controls and evidence](11-devsecops/l01-threat-modeling-and-controls/) | ✅ |
+| l02 | [Scanning in pipelines](11-devsecops/l02-scanning-in-pipelines/) | ✅ |
+| l03 | [Supply chain: SBOMs, provenance, signing and admission](11-devsecops/l03-supply-chain/) | ✅ |
+| l04 | [Hardening clusters and workloads](11-devsecops/l04-hardening-clusters-and-workloads/) | ✅ |
+
 ## 12 Observability and incidents
 Metrics, logs, traces, Prometheus and alerting, SLOs, incident response and postmortems.
 *(Domingus & Arundel; Cade)*

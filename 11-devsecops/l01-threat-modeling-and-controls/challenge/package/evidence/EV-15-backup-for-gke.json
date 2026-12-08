@@ -1,0 +1,14 @@
+{
+  "_evidence": "EV-15: gcloud beta container backup-restore backup-plans describe tenants-daily, and restore list, 2026-11-15",
+  "backupPlan": {
+    "name": "projects/example-harbor-prod/locations/us-east4/backupPlans/tenants-daily",
+    "cluster": "projects/example-harbor-prod/locations/us-east4/clusters/prod-us-east4",
+    "backupConfig": {"selectedNamespaces": {"namespaces": ["tenant-case-intake", "tenant-case-review", "tenant-records", "tenant-notify"]},
+                     "includeVolumeData": true, "includeSecrets": true,
+                     "encryptionKey": {"gcpKmsEncryptionKey": "projects/example-harbor-sec/locations/us-east4/keyRings/harbor/cryptoKeys/backups"}},
+    "backupSchedule": {"cronSchedule": "0 3 * * *"},
+    "retentionPolicy": {"backupRetainDays": 30, "locked": false}
+  },
+  "lastSuccessfulBackup": "2026-11-15T03:11:42Z",
+  "restores": []
+}

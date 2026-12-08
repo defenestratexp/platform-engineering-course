@@ -1,0 +1,5 @@
+# EV-12: POA&M export from the GRC tool, 2026-11-15 (last updated 2026-11-01)
+poam_id,control,weakness,source,severity,detected,scheduled_completion,status,owner
+POAM-0039,AC-2,Quarterly access review for tenant-notify missed,assessment,MODERATE,2026-07-10,2026-10-30,closed,harbor-security
+POAM-0042,SI-2,CVE-2026-20004 in notify image; vendor fix pending upstream rebuild,scan,MODERATE,2026-08-20,2026-11-18,open,tenant-notify
+POAM-0044,CM-6,Two CIS benchmark items on node pools need a COS image update,scan,LOW,2026-09-12,2027-03-01,open,platform

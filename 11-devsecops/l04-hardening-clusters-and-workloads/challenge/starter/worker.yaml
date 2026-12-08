@@ -1,0 +1,31 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: worker
+  namespace: m11-l04
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: worker}
+  template:
+    metadata:
+      labels: {app: worker}
+    spec:
+      containers:
+      - name: worker
+        image: busybox:1.36.1
+        # Polls the api every 5 seconds; keeps the last answer and a heartbeat in /var/lib/worker.
+        command:
+        - sh
+        - -c
+        - |
+          mkdir -p /var/lib/worker
+          while true; do
+            if wget -q -T 3 -O /var/lib/worker/last.tmp http://api:8080/status.json; then
+              mv /var/lib/worker/last.tmp /var/lib/worker/last
+            fi
+            date +%s > /var/lib/worker/heartbeat
+            sleep 5
+          done
+        securityContext:
+          privileged: true

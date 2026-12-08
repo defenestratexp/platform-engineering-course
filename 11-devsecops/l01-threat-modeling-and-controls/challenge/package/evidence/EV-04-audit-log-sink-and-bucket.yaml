@@ -1,0 +1,15 @@
+# EV-04: gcloud logging sinks describe harbor-audit --folder=000000000000, and
+#        gcloud logging buckets describe harbor-audit --location=us --project=example-harbor-logs, 2026-11-15
+sink:
+  name: harbor-audit
+  destination: logging.googleapis.com/projects/example-harbor-logs/locations/us/buckets/harbor-audit
+  filter: logName:"cloudaudit.googleapis.com"
+  includeChildren: true
+  writerIdentity: serviceAccount:service-folder-000000000000@gcp-sa-logging.iam.gserviceaccount.com
+bucket:
+  name: projects/example-harbor-logs/locations/us/buckets/harbor-audit
+  retentionDays: 400
+  locked: true
+  lifecycleState: ACTIVE
+  cmekSettings:
+    kmsKeyName: projects/example-harbor-sec/locations/us/keyRings/logs/cryptoKeys/log-bucket

@@ -1,0 +1,112 @@
+# Platform-owned objects for m11-l04: content, the syncer's identity and RBAC, and the
+# edge namespace's workloads. Applied by setup.sh. Not part of your work.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: frontend-site
+  namespace: m11-l04
+data:
+  index.html: |
+    <!doctype html><title>case portal</title><h1>Case portal</h1><p>m11-frontend-ok</p>
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: api-content
+  namespace: m11-l04
+data:
+  status.json: |
+    {"service": "api", "marker": "m11-api-ok"}
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: feature-flags
+  namespace: m11-l04
+data:
+  exports: "on"
+  nonce: "initial"
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: syncer
+  namespace: m11-l04
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: syncer-read-flags
+  namespace: m11-l04
+rules:
+- apiGroups: [""]
+  resources: ["configmaps"]
+  resourceNames: ["feature-flags"]
+  verbs: ["get"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: syncer-read-flags
+  namespace: m11-l04
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: syncer-read-flags
+subjects:
+- kind: ServiceAccount
+  name: syncer
+  namespace: m11-l04
+---
+# The edge: stands in for the ingress gateway that sends user traffic to the frontend.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: edge
+  namespace: m11-l04-edge
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: edge}
+  template:
+    metadata:
+      labels: {app: edge}
+    spec:
+      terminationGracePeriodSeconds: 1
+      containers:
+      - name: edge
+        image: curlimages/curl:8.11.1
+        command: ["sh", "-c", "sleep infinity"]
+---
+# Something outside the namespace that nothing in m11-l04 should be able to reach.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: outside
+  namespace: m11-l04-edge
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: outside}
+  template:
+    metadata:
+      labels: {app: outside}
+    spec:
+      terminationGracePeriodSeconds: 1
+      containers:
+      - name: outside
+        image: busybox:1.36.1
+        command: ["sh", "-c", "mkdir -p /www && echo m11-outside > /www/index.html && httpd -f -p 8080 -h /www"]
+        ports:
+        - containerPort: 8080
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: outside
+  namespace: m11-l04-edge
+spec:
+  selector: {app: outside}
+  ports:
+  - port: 8080
+    targetPort: 8080

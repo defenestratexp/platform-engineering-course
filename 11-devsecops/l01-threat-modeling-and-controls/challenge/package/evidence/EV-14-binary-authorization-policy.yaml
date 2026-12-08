@@ -1,0 +1,14 @@
+# EV-14: gcloud container binauthz policy export --project=example-harbor-prod, 2026-11-15
+globalPolicyEvaluationMode: ENABLE
+defaultAdmissionRule:
+  evaluationMode: REQUIRE_ATTESTATION
+  enforcementMode: ENFORCED_BLOCK_AND_AUDIT_LOG
+  requireAttestationsBy:
+  - projects/example-harbor-prod/attestors/built-by-ci
+clusterAdmissionRules:
+  us-east4.dev-us-east4:
+    evaluationMode: REQUIRE_ATTESTATION
+    enforcementMode: DRYRUN_AUDIT_LOG_ONLY
+    requireAttestationsBy:
+    - projects/example-harbor-prod/attestors/built-by-ci
+name: projects/example-harbor-prod/policy

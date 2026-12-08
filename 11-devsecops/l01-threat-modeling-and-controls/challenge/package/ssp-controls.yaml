@@ -1,0 +1,85 @@
+# Control implementation statements from the Harbor System Security Plan (excerpt).
+# Each entry says what Harbor commits to for that control. Judge each control against
+# THIS statement: "met" means the evidence shows the statement is true today.
+# Control text paraphrased from NIST SP 800-53 Rev. 5; the statements are Harbor's own.
+controls:
+  AC-4:
+    title: Information flow enforcement
+    statement: >-
+      Tenant namespaces deny all pod ingress and egress by default; only flows declared
+      by the tenant and reviewed by the platform team are allowed.
+  AC-6:
+    title: Least privilege
+    statement: >-
+      No individual user holds a standing administrative role (owner, editor, or
+      container.admin) on in-scope projects. Administrative access is granted through
+      the break-glass group only, time-bound, and logged.
+  AU-2:
+    title: Event logging
+    statement: >-
+      Admin Activity and Data Access audit logs (ADMIN_READ, DATA_READ, DATA_WRITE) are
+      enabled for all services in the folder, with no exempted members.
+  AU-9:
+    title: Protection of audit information
+    statement: >-
+      Audit logs are stored in a separate logging project in a bucket whose retention
+      policy is locked, so no one (including platform admins) can delete or shorten it.
+  AU-11:
+    title: Audit record retention
+    statement: >-
+      Audit records are retained for at least 365 days.
+  CA-5:
+    title: Plan of action and milestones
+    statement: >-
+      Every open weakness found by scanning or assessment that is not fixed within its
+      remediation window is tracked in the POA&M with an owner and a scheduled
+      completion date. The POA&M is updated monthly.
+  CM-3:
+    title: Configuration change control
+    statement: >-
+      Every change to tenant workloads and platform configuration goes through a reviewed
+      pull request (two approvals) on deploy-config and is applied by Argo CD.
+  CM-7:
+    title: Least functionality
+    statement: >-
+      Every tenant namespace enforces the Kubernetes Pod Security Standard "restricted".
+  CP-9:
+    title: System backup
+    statement: >-
+      Tenant namespaces and their volumes are backed up daily, backups are retained for
+      30 days, and a restore is tested at least every 90 days.
+  RA-5:
+    title: Vulnerability monitoring and scanning
+    statement: >-
+      Every image in artifact-registry is scanned on push and rescanned continuously for
+      new vulnerabilities; results are retained.
+  SC-7:
+    title: Boundary protection
+    statement: >-
+      GKE nodes have no external IP addresses; the control-plane endpoint is private and
+      reachable only from the admin subnet 10.20.0.0/24.
+  SC-8:
+    title: Transmission confidentiality and integrity
+    statement: >-
+      All traffic carrying CUI is encrypted in transit: TLS 1.2 or later at the edge, and
+      mutual TLS (STRICT) between pods in every tenant namespace.
+  SC-28:
+    title: Protection of information at rest
+    statement: >-
+      CUI at rest is encrypted with customer-managed keys in Cloud KMS, protected by HSM,
+      rotated at least every 90 days.
+  SI-2:
+    title: Flaw remediation
+    statement: >-
+      Critical and high vulnerabilities in running images are remediated within 30 days of
+      discovery; moderate within 90; low within 180.
+  SI-4:
+    title: System monitoring
+    statement: >-
+      Threat detection is enabled for the folder and changes to IAM policy, audit
+      configuration, or log sinks raise an alert to the on-call security engineer.
+  SI-7:
+    title: Software, firmware, and information integrity
+    statement: >-
+      The production cluster admits only images carrying a valid attestation from the
+      CI attestor; anything else is blocked and logged.

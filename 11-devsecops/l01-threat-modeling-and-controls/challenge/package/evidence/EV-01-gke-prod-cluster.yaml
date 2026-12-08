@@ -1,0 +1,40 @@
+# EV-01: gcloud container clusters describe prod-us-east4 --format=yaml (excerpt), 2026-11-15
+name: prod-us-east4
+location: us-east4
+releaseChannel:
+  channel: REGULAR
+currentMasterVersion: 1.34.3-gke.1000
+privateClusterConfig:
+  enablePrivateNodes: true
+  enablePrivateEndpoint: true
+  privateEndpoint: 172.16.0.2
+masterAuthorizedNetworksConfig:
+  enabled: true
+  cidrBlocks:
+  - displayName: admin-subnet
+    cidrBlock: 10.20.0.0/24
+  gcpPublicCidrsAccessEnabled: false
+shieldedNodes:
+  enabled: true
+workloadIdentityConfig:
+  workloadPool: example-harbor-prod.svc.id.goog
+networkConfig:
+  datapathProvider: ADVANCED_DATAPATH
+databaseEncryption:
+  state: ENCRYPTED
+  keyName: projects/example-harbor-sec/locations/us-east4/keyRings/harbor/cryptoKeys/gke-secrets
+binaryAuthorization:
+  evaluationMode: PROJECT_SINGLETON_POLICY_ENFORCE
+loggingConfig:
+  componentConfig:
+    enableComponents: [SYSTEM_COMPONENTS, APISERVER, WORKLOADS]
+nodePools:
+- name: tenant-pool
+  config:
+    imageType: COS_CONTAINERD
+    shieldedInstanceConfig:
+      enableSecureBoot: true
+      enableIntegrityMonitoring: true
+    bootDiskKmsKey: projects/example-harbor-sec/locations/us-east4/keyRings/harbor/cryptoKeys/gke-disks
+    workloadMetadataConfig:
+      mode: GKE_METADATA

@@ -1,0 +1,13 @@
+# EV-05: gcloud org-policies list --folder=000000000000 --show-unset=false, then describe each, 2026-11-15
+- constraint: constraints/gcp.resourceLocations
+  listPolicy: {allowedValues: ["in:us-locations"]}
+- constraint: constraints/compute.vmExternalIpAccess
+  listPolicy: {allValues: DENY}
+- constraint: constraints/iam.disableServiceAccountKeyCreation
+  booleanPolicy: {enforced: true}
+- constraint: constraints/storage.publicAccessPrevention
+  booleanPolicy: {enforced: true}
+- constraint: constraints/storage.uniformBucketLevelAccess
+  booleanPolicy: {enforced: true}
+- constraint: constraints/gcp.restrictNonCmekServices
+  listPolicy: {deniedValues: ["storage.googleapis.com", "container.googleapis.com", "compute.googleapis.com"]}

@@ -1,0 +1,21 @@
+# EV-06: kubectl get namespaces -l platform.example.com/tenant -o yaml (labels only), prod-us-east4, 2026-11-15
+- name: tenant-case-intake
+  labels:
+    platform.example.com/tenant: case-intake
+    pod-security.kubernetes.io/enforce: restricted
+    pod-security.kubernetes.io/enforce-version: v1.34
+- name: tenant-case-review
+  labels:
+    platform.example.com/tenant: case-review
+    pod-security.kubernetes.io/enforce: restricted
+    pod-security.kubernetes.io/enforce-version: v1.34
+- name: tenant-records
+  labels:
+    platform.example.com/tenant: records
+    pod-security.kubernetes.io/enforce: restricted
+    pod-security.kubernetes.io/enforce-version: v1.34
+- name: tenant-notify
+  labels:
+    platform.example.com/tenant: notify
+    pod-security.kubernetes.io/enforce: restricted
+    pod-security.kubernetes.io/enforce-version: v1.34

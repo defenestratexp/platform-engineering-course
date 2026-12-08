@@ -1,0 +1,20 @@
+# EV-10: kubectl get peerauthentication -A -o yaml (excerpt), prod-us-east4, 2026-11-15
+apiVersion: security.istio.io/v1
+kind: PeerAuthentication
+metadata:
+  name: default
+  namespace: istio-system
+spec:
+  mtls:
+    mode: STRICT
+---
+apiVersion: security.istio.io/v1
+kind: PeerAuthentication
+metadata:
+  name: legacy-batch-client
+  namespace: tenant-records
+  annotations:
+    harbor.example.com/reason: "nightly batch from a non-mesh job; temporary, 2026-06"
+spec:
+  mtls:
+    mode: PERMISSIVE

@@ -1,0 +1,7 @@
+{
+  "_evidence": "EV-13: deploy-config merged PRs 2026-10-15..2026-11-15 joined with Argo CD sync history (prod-us-east4), 2026-11-15",
+  "branchProtection": {"branch": "main", "requiredApprovals": 2, "dismissStaleReviews": true,
+                       "requireCodeOwnerReview": true, "allowForcePush": false, "enforceAdmins": true},
+  "argocd": {"autoSync": true, "selfHeal": true, "manualSyncsInPeriod": 0},
+  "changes": {"mergedPRs": 63, "withTwoOrMoreApprovals": 63, "syncsMatchedToMergedCommit": 63, "syncsWithoutPR": 0}
+}

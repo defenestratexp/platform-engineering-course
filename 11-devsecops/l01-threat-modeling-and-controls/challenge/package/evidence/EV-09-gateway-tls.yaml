@@ -1,0 +1,35 @@
+# EV-09: kubectl get gateway,gcpgatewaypolicy -n gateway -o yaml (excerpt) and the SSL policy it names, 2026-11-15
+apiVersion: gateway.networking.k8s.io/v1
+kind: Gateway
+metadata:
+  name: harbor-external
+  namespace: gateway
+spec:
+  gatewayClassName: gke-l7-global-external-managed
+  listeners:
+  - name: https
+    protocol: HTTPS
+    port: 443
+    tls:
+      mode: Terminate
+      options:
+        networking.gke.io/pre-shared-certs: harbor-edge-cert
+---
+apiVersion: networking.gke.io/v1
+kind: GCPGatewayPolicy
+metadata:
+  name: harbor-external
+  namespace: gateway
+spec:
+  default:
+    sslPolicy: harbor-modern-tls12
+  targetRef:
+    group: gateway.networking.k8s.io
+    kind: Gateway
+    name: harbor-external
+---
+# gcloud compute ssl-policies describe harbor-modern-tls12
+sslPolicy:
+  name: harbor-modern-tls12
+  profile: MODERN
+  minTlsVersion: TLS_1_2

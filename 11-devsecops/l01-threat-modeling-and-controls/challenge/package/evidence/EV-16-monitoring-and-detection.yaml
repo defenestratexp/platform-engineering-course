@@ -1,0 +1,15 @@
+# EV-16: Security Command Center settings for the folder, and Cloud Monitoring alert policies on
+#        the logging project (excerpt), 2026-11-15
+securityCommandCenter:
+  tier: PREMIUM
+  services:
+    eventThreatDetection: ENABLED
+    containerThreatDetection: ENABLED
+    securityHealthAnalytics: ENABLED
+alertPolicies:
+- displayName: iam-policy-changed
+  condition: {logMatch: 'protoPayload.methodName="SetIamPolicy"'}
+  notificationChannels: [security-oncall-pager]
+- displayName: audit-config-or-sink-changed
+  condition: {logMatch: 'protoPayload.methodName=("google.logging.v2.ConfigServiceV2.UpdateSink" OR "google.logging.v2.ConfigServiceV2.DeleteSink" OR "SetIamPolicy" AND protoPayload.serviceData.policyDelta.auditConfigDeltas:*)'}
+  notificationChannels: [security-oncall-pager]

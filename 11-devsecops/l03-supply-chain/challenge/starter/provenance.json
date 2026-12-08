@@ -1,0 +1,23 @@
+{
+  "buildDefinition": {
+    "buildType": "REPLACE: a URI naming how this kind of build works",
+    "externalParameters": {
+      "source": "REPLACE: where the source came from (repository and commit)",
+      "dockerfile": "app/Dockerfile"
+    },
+    "internalParameters": {},
+    "resolvedDependencies": [
+      {
+        "uri": "REPLACE: the base image",
+        "digest": { "sha256": "REPLACE" }
+      }
+    ]
+  },
+  "runDetails": {
+    "builder": { "id": "REPLACE" },
+    "metadata": {
+      "invocationId": "REPLACE: an ID for this build run",
+      "startedOn": "2026-01-01T00:00:00Z"
+    }
+  }
+}

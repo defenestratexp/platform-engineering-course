@@ -1,0 +1,32 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: syncer
+  namespace: m11-l04
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: syncer}
+  template:
+    metadata:
+      labels: {app: syncer}
+    spec:
+      serviceAccountName: syncer
+      containers:
+      - name: syncer
+        image: curlimages/curl:8.11.1
+        # Reads the feature-flags ConfigMap through the Kubernetes API every 5 seconds
+        # and keeps a copy in /tmp/flags.json.
+        command:
+        - sh
+        - -c
+        - |
+          SA=/var/run/secrets/kubernetes.io/serviceaccount
+          while true; do
+            if curl -sS --fail -m 5 --cacert $SA/ca.crt -H "Authorization: Bearer $(cat $SA/token)" \
+                 -o /tmp/flags.json.tmp \
+                 https://kubernetes.default.svc/api/v1/namespaces/m11-l04/configmaps/feature-flags; then
+              mv /tmp/flags.json.tmp /tmp/flags.json
+            fi
+            sleep 5
+          done

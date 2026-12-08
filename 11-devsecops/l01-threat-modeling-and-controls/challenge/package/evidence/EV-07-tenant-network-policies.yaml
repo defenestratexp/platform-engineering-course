@@ -1,0 +1,13 @@
+# EV-07: kubectl get networkpolicy -A -l platform.example.com/baseline=true -o yaml (excerpt), prod-us-east4, 2026-11-15
+# One identical default-deny policy exists in each of the four tenant-* namespaces; tenant
+# allow-rules are reviewed in deploy-config (see EV-13). One shown.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: default-deny-all
+  namespace: tenant-case-intake
+  labels:
+    platform.example.com/baseline: "true"
+spec:
+  podSelector: {}
+  policyTypes: [Ingress, Egress]

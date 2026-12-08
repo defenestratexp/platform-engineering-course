@@ -1,0 +1,12 @@
+{
+  "_evidence": "EV-02: gcloud projects get-iam-policy example-harbor-prod --format=json (excerpt), 2026-11-15",
+  "bindings": [
+    {"role": "roles/container.developer", "members": ["group:tenant-case-intake@example.com", "group:tenant-case-review@example.com"]},
+    {"role": "roles/container.admin", "members": ["group:harbor-breakglass@example.com"],
+     "condition": {"title": "breakglass-window", "expression": "request.time < timestamp(\"2026-11-15T18:00:00Z\")"}},
+    {"role": "roles/owner", "members": ["user:j.rivera@example.com"]},
+    {"role": "roles/artifactregistry.writer", "members": ["principalSet://iam.googleapis.com/projects/000000000000/locations/global/workloadIdentityPools/ci/attribute.repository/example/deploy-config"]},
+    {"role": "roles/logging.viewer", "members": ["group:harbor-security@example.com"]}
+  ],
+  "etag": "BwYexample="
+}

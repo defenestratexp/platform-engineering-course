@@ -1,0 +1,14 @@
+{
+  "_evidence": "EV-08: gcloud kms keys list --keyring=harbor --location=us-east4 --project=example-harbor-sec --format=json (excerpt), 2026-11-15",
+  "keys": [
+    {"name": "projects/example-harbor-sec/locations/us-east4/keyRings/harbor/cryptoKeys/gke-secrets",
+     "purpose": "ENCRYPT_DECRYPT", "rotationPeriod": "7776000s", "nextRotationTime": "2026-12-20T00:00:00Z",
+     "versionTemplate": {"algorithm": "GOOGLE_SYMMETRIC_ENCRYPTION", "protectionLevel": "HSM"}},
+    {"name": "projects/example-harbor-sec/locations/us-east4/keyRings/harbor/cryptoKeys/gke-disks",
+     "purpose": "ENCRYPT_DECRYPT", "rotationPeriod": "7776000s", "nextRotationTime": "2026-12-20T00:00:00Z",
+     "versionTemplate": {"algorithm": "GOOGLE_SYMMETRIC_ENCRYPTION", "protectionLevel": "HSM"}},
+    {"name": "projects/example-harbor-sec/locations/us-east4/keyRings/harbor/cryptoKeys/case-exports",
+     "purpose": "ENCRYPT_DECRYPT", "rotationPeriod": "7776000s", "nextRotationTime": "2026-12-02T00:00:00Z",
+     "versionTemplate": {"algorithm": "GOOGLE_SYMMETRIC_ENCRYPTION", "protectionLevel": "HSM"}}
+  ]
+}
