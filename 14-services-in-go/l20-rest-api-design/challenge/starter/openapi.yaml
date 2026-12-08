@@ -1,0 +1,316 @@
+openapi: 3.1.0
+info:
+  title: Inventory API
+  version: 1.0.0
+  description: |
+    Stock records for a small warehouse. This file is the contract for the l20 challenge:
+    every status code, header and body shape below is checked by verify.sh.
+
+    Conventions that apply to every operation:
+
+    - Request and response bodies are JSON (`application/json`). Requests with a body must
+      say so in `Content-Type` (parameters such as `charset` are allowed), or get 415.
+    - Request bodies larger than 1 MiB get 413.
+    - Every error response (4xx and 5xx produced by this API) is an RFC 9457 problem
+      details object, `Content-Type: application/problem+json`, whose `status` member
+      equals the HTTP status code. Unknown paths and wrong methods are the exception:
+      404 for an unknown path and 405 (with `Allow`) for a known path with the wrong
+      method may use any body.
+    - Each client is identified by its `X-Client-ID` header, or by its IP address when the
+      header is absent. Every client gets at most `RateLimit` requests per `RateWindow`
+      (both set by the server's configuration; a limit of 0 means no limit). Over the
+      limit: 429 with `Retry-After` in whole seconds (at least 1), saying when the next
+      request will be accepted.
+servers:
+  - url: http://127.0.0.1:8080
+tags:
+  - name: items
+paths:
+  /v1/items:
+    get:
+      operationId: listItems
+      tags: [items]
+      summary: List items, ordered by SKU, one page at a time
+      description: |
+        Items come back in ascending `sku` order (byte-wise string comparison). Paging is by
+        cursor: pass the previous page's `next_cursor` as `cursor` to get the next page.
+        A cursor stays valid when items are created or deleted between requests: walking
+        every page returns each item that existed for the whole walk exactly once, no
+        item twice, and no gaps. Items created during the walk with a SKU after the
+        cursor's position appear; ones created before it don't.
+
+        `next_cursor` is present only when at least one more item follows the page at the
+        time of the request. A cursor is opaque to clients: they must not build or edit
+        one.
+      parameters:
+        - name: limit
+          in: query
+          description: Page size.
+          schema: {type: integer, minimum: 1, maximum: 100, default: 20}
+        - name: cursor
+          in: query
+          description: The `next_cursor` from the previous page. Anything else is 400.
+          schema: {type: string}
+        - name: sku_prefix
+          in: query
+          description: Only items whose SKU starts with this string.
+          schema: {type: string}
+      responses:
+        "200":
+          description: A page of items.
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/ItemPage"}
+        "400": {$ref: "#/components/responses/BadRequest"}
+        "429": {$ref: "#/components/responses/TooManyRequests"}
+    post:
+      operationId: createItem
+      tags: [items]
+      summary: Create an item
+      description: |
+        The server assigns `id`, `created_at` and `updated_at`. SKUs are unique: creating
+        a second item with an existing SKU is 409.
+
+        **Idempotency-Key.** A client that may retry a create sends an `Idempotency-Key`
+        header (1 to 255 characters; empty or longer is 400). The server remembers the
+        outcome of the first request with each key, for at least 24 hours:
+
+        - Same key, same request body (byte for byte): the server does not create anything
+          and returns the stored response again: same status, same body, same `Location`
+          and `ETag`, plus `Idempotent-Replayed: true`.
+        - Same key, a different body: 422, nothing created.
+        - Same key while the first request with it is still being processed: 409.
+
+        Only responses the operation produced are stored (2xx and 4xx other than 429). A
+        request rejected by the rate limiter was never processed, so its key stays unused.
+      parameters:
+        - name: Idempotency-Key
+          in: header
+          schema: {type: string, minLength: 1, maxLength: 255}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {$ref: "#/components/schemas/ItemInput"}
+      responses:
+        "201":
+          description: Created.
+          headers:
+            Location:
+              description: "`/v1/items/{id}` of the new item."
+              schema: {type: string}
+            ETag: {$ref: "#/components/headers/ETag"}
+            Idempotent-Replayed:
+              description: "`true` when this is a stored response being replayed."
+              schema: {type: string, enum: ["true"]}
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/Item"}
+        "400": {$ref: "#/components/responses/BadRequest"}
+        "409": {$ref: "#/components/responses/Conflict"}
+        "413": {$ref: "#/components/responses/TooLarge"}
+        "415": {$ref: "#/components/responses/UnsupportedMediaType"}
+        "422": {$ref: "#/components/responses/Unprocessable"}
+        "429": {$ref: "#/components/responses/TooManyRequests"}
+  /v1/items/{id}:
+    parameters:
+      - name: id
+        in: path
+        required: true
+        schema: {type: string}
+    get:
+      operationId: getItem
+      tags: [items]
+      summary: Get one item
+      description: |
+        Supports conditional GET: when `If-None-Match` lists the item's current ETag (or
+        is `*`), the answer is 304 with the `ETag` header and no body. The response may be
+        stored by caches but must be revalidated before every use.
+      parameters:
+        - name: If-None-Match
+          in: header
+          schema: {type: string}
+      responses:
+        "200":
+          description: The item.
+          headers:
+            ETag: {$ref: "#/components/headers/ETag"}
+            Cache-Control:
+              description: Contains `no-cache`.
+              schema: {type: string}
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/Item"}
+        "304":
+          description: Not modified.
+          headers:
+            ETag: {$ref: "#/components/headers/ETag"}
+        "404": {$ref: "#/components/responses/NotFound"}
+        "429": {$ref: "#/components/responses/TooManyRequests"}
+    put:
+      operationId: replaceItem
+      tags: [items]
+      summary: Replace an item (optimistic concurrency)
+      description: |
+        Replaces `sku`, `name` and `quantity`. PUT never creates: an unknown id is 404.
+        `If-Match` is required, so that one client cannot silently overwrite another's
+        change (the lost-update problem):
+
+        - unknown id: 404 (checked first; preconditions are ignored for a request that
+          would fail anyway, RFC 9110 §13.2.1)
+        - no `If-Match`: 428
+        - `If-Match` lists no current ETag of the item (`*` matches any): 412, nothing changed
+        - then the body is checked as for create (415, 400, 422, 409 for a SKU another
+          item has)
+
+        Check-and-write is atomic: of several concurrent PUTs carrying the same current
+        ETag, exactly one succeeds and the others get 412.
+      parameters:
+        - name: If-Match
+          in: header
+          schema: {type: string}
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {$ref: "#/components/schemas/ItemInput"}
+      responses:
+        "200":
+          description: Replaced. The ETag is new.
+          headers:
+            ETag: {$ref: "#/components/headers/ETag"}
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/Item"}
+        "400": {$ref: "#/components/responses/BadRequest"}
+        "404": {$ref: "#/components/responses/NotFound"}
+        "409": {$ref: "#/components/responses/Conflict"}
+        "412": {$ref: "#/components/responses/PreconditionFailed"}
+        "413": {$ref: "#/components/responses/TooLarge"}
+        "415": {$ref: "#/components/responses/UnsupportedMediaType"}
+        "422": {$ref: "#/components/responses/Unprocessable"}
+        "428": {$ref: "#/components/responses/PreconditionRequired"}
+        "429": {$ref: "#/components/responses/TooManyRequests"}
+    delete:
+      operationId: deleteItem
+      tags: [items]
+      summary: Delete an item
+      description: "`If-Match` is optional; when present and not matching, 412."
+      parameters:
+        - name: If-Match
+          in: header
+          schema: {type: string}
+      responses:
+        "204": {description: Deleted. No body.}
+        "404": {$ref: "#/components/responses/NotFound"}
+        "412": {$ref: "#/components/responses/PreconditionFailed"}
+        "429": {$ref: "#/components/responses/TooManyRequests"}
+components:
+  headers:
+    ETag:
+      description: |
+        A strong entity tag (quoted, no `W/` prefix). It changes whenever the item changes
+        and stays the same while it doesn't.
+      schema: {type: string, pattern: '^"[^"]*"$'}
+  schemas:
+    ItemInput:
+      type: object
+      required: [sku, name, quantity]
+      description: |
+        Members not listed here are ignored. A body that is not valid JSON, is not an
+        object, or has a member of the wrong JSON type is 400. A well-formed body that
+        breaks a rule below (including a missing member) is 422, listing every broken
+        rule, each with a JSON Pointer to the member (`/sku`, `/name`, `/quantity`).
+      properties:
+        sku: {type: string, pattern: '^[A-Z0-9][A-Z0-9-]{2,31}$'}
+        name: {type: string, minLength: 1, maxLength: 100}
+        quantity: {type: integer, minimum: 0, maximum: 1000000}
+    Item:
+      type: object
+      required: [id, sku, name, quantity, created_at, updated_at]
+      properties:
+        id: {type: string, description: Server-assigned and never reused.}
+        sku: {type: string}
+        name: {type: string}
+        quantity: {type: integer}
+        created_at: {type: string, format: date-time}
+        updated_at: {type: string, format: date-time}
+    ItemPage:
+      type: object
+      required: [items]
+      properties:
+        items:
+          type: array
+          items: {$ref: "#/components/schemas/Item"}
+        next_cursor:
+          type: [string, "null"]
+          description: Absent or null on the last page.
+    Problem:
+      type: object
+      description: RFC 9457 problem details.
+      required: [type, title, status]
+      properties:
+        type: {type: string, format: uri-reference, description: Identifies the kind of problem.}
+        title: {type: string, description: Short summary of the kind of problem.}
+        status: {type: integer, description: The HTTP status code.}
+        detail: {type: string, description: This occurrence, for a human.}
+        instance: {type: string, format: uri-reference}
+        errors:
+          type: array
+          description: Present on validation failures (422).
+          items:
+            type: object
+            required: [pointer, detail]
+            properties:
+              pointer: {type: string, description: "JSON Pointer to the member, e.g. /quantity."}
+              detail: {type: string}
+  responses:
+    BadRequest:
+      description: Malformed request (bad query parameter, cursor, header or JSON).
+      content:
+        application/problem+json:
+          schema: {$ref: "#/components/schemas/Problem"}
+    NotFound:
+      description: No item with this id.
+      content:
+        application/problem+json:
+          schema: {$ref: "#/components/schemas/Problem"}
+    Conflict:
+      description: SKU already used by another item, or the Idempotency-Key is in use by a request still in progress.
+      content:
+        application/problem+json:
+          schema: {$ref: "#/components/schemas/Problem"}
+    PreconditionFailed:
+      description: If-Match did not match the item's current ETag.
+      content:
+        application/problem+json:
+          schema: {$ref: "#/components/schemas/Problem"}
+    PreconditionRequired:
+      description: The request needs an If-Match header.
+      content:
+        application/problem+json:
+          schema: {$ref: "#/components/schemas/Problem"}
+    TooLarge:
+      description: Request body over 1 MiB.
+      content:
+        application/problem+json:
+          schema: {$ref: "#/components/schemas/Problem"}
+    UnsupportedMediaType:
+      description: The body is not declared as application/json.
+      content:
+        application/problem+json:
+          schema: {$ref: "#/components/schemas/Problem"}
+    Unprocessable:
+      description: Validation failed, or an Idempotency-Key was reused with a different body.
+      content:
+        application/problem+json:
+          schema: {$ref: "#/components/schemas/Problem"}
+    TooManyRequests:
+      description: Over the client's rate limit.
+      headers:
+        Retry-After:
+          description: Seconds until the next request will be accepted (integer, at least 1).
+          schema: {type: integer, minimum: 1}
+      content:
+        application/problem+json:
+          schema: {$ref: "#/components/schemas/Problem"}

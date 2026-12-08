@@ -14,9 +14,12 @@ incident ("why did every pod restart when the database blipped?", "why does this
 running for 30 seconds after the deploy?", "who can read that session cookie?") are answered
 by the details these lessons build.
 
-Lessons on REST API design, gRPC, microservice patterns, event-driven design and serverless
-will be added later, from the remaining books listed for this module in
-[CURRICULUM.md](../CURRICULUM.md).
+The second part (l20-l23) is about the space *between* services, and each lesson builds a
+small service or tool of its own, independent of notebin: a REST API held to an OpenAPI
+contract, a gRPC service that passes deadlines and cancellation downstream, an order flow
+that survives duplicate, reordered and lost messages, and a consumer-driven contract
+verifier. A lesson on serverless will be added later, from the remaining books listed for
+this module in [CURRICULUM.md](../CURRICULUM.md).
 
 ## Lessons
 
@@ -41,9 +44,17 @@ will be added later, from the remaining books listed for this module in
 | l17 | [A CI pipeline for the service](l17-ci-pipeline/) | build: a GitHub Actions workflow, reviewed offline | Go 1.25+, Python 3 + PyYAML |
 | l18 | [Deploying to Kubernetes](l18-deploy-k3d/) | build: a hardened Deployment and Service on k3d, secrets from Secrets | k3d `practice`, kubectl, Docker |
 | l19 | [Health endpoints, probes and graceful shutdown](l19-probes-shutdown/) | build: liveness vs readiness, explicit probe timeouts, a clean SIGTERM | k3d `practice`, kubectl, Docker |
+| l20 | [REST API design](l20-rest-api-design/) | build: an inventory API to an OpenAPI contract: problem+json, ETag/If-Match, idempotency keys, stable cursors, 429 | Go 1.25+ |
+| l21 | [gRPC services](l21-grpc-services/) | build: a catalog service with auth interceptors, status details, deadline propagation, streaming and health | Go 1.25+ (vendored gRPC, no protoc) |
+| l22 | [Microservice communication](l22-microservice-communication/) | build: outbox, relay and idempotent consumer under chaos, plus a client with a retry budget and circuit breaker | Go 1.25+ |
+| l23 | [Testing APIs between services](l23-api-and-service-testing/) | build: a consumer-driven contract verifier with matchers and provider states | Go 1.25+ |
 
 Order: l01 to l19. Each lesson builds on the one before, but each challenge starts on its own
 (see below), so you can jump in anywhere. The tutorials are the place to read in order.
+l20-l23 can follow l15 (they need HTTP handlers and tests, not containers or Kubernetes);
+read them in order, since each refers back to the one before. Their challenges don't use
+notebin or the lab database: each `setup.sh` copies a starter module to `work/`, and each
+`verify.sh` adds its own tests to a copy of your module and runs them offline.
 
 ## Prerequisites
 
@@ -56,6 +67,9 @@ Order: l01 to l19. Each lesson builds on the one before, but each challenge star
 - [10/l01 Pipeline design](../10-cicd-gitops/l01-pipeline-design/) before l17: l17 applies
   it to this service rather than repeating it.
 - Basic SQL (`CREATE TABLE`, `SELECT ... WHERE`, `INSERT`).
+- [03/l07 Designing for failure](../03-go-devops-tooling/l07-designing-for-failure/) before
+  l22 (backoff, idempotency keys and breakers from the client side), and
+  [02/l06](../02-go-concurrency/l06-concurrency-at-scale/) (rate limiting) before l20.
 
 ## How the challenges work
 
@@ -126,6 +140,9 @@ removed from the cluster's nodes too.
   its own code and its own design choices; each lesson cites the chapters it draws on.
 - *Learning Go*, 2nd ed. (Jon Bodner): ch. 13 (the standard library), ch. 14 (context),
   ch. 15 (tests).
+- l20-l23: *Modern REST API Development in Go* (Jesús Espino), *gRPC Microservices in Go*
+  (Hüseyin Babal), *Microservices with Go*, 2nd ed. (Alexander Shuiskov); each lesson cites
+  the chapters it draws on.
 - [net/http](https://pkg.go.dev/net/http), [database/sql](https://pkg.go.dev/database/sql),
   [html/template](https://pkg.go.dev/html/template), [log/slog](https://pkg.go.dev/log/slog),
   [embed](https://pkg.go.dev/embed).

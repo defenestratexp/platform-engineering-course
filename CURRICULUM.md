@@ -237,6 +237,10 @@ REST APIs, gRPC, microservice patterns, event-driven design, serverless.
 | l17 | [A CI pipeline: test, build, push by commit](14-services-in-go/l17-ci-pipeline/) | ✅ |
 | l18 | [Run it on Kubernetes](14-services-in-go/l18-deploy-k3d/) | ✅ |
 | l19 | [Health endpoints, probes and graceful shutdown](14-services-in-go/l19-probes-shutdown/) | ✅ |
+| l20 | [REST API design: resources, HTTP semantics and a contract you can test](14-services-in-go/l20-rest-api-design/) | ✅ |
+| l21 | [gRPC services: protobuf contracts, deadlines, status codes and load balancing](14-services-in-go/l21-grpc-services/) | ✅ |
+| l22 | [Microservice communication: calls, events, and the failures between them](14-services-in-go/l22-microservice-communication/) | ✅ |
+| l23 | [Testing APIs between services: contracts, fuzzing and load](14-services-in-go/l23-api-and-service-testing/) | ✅ |
 
 ## 15 Platform engineering
 Internal developer platforms, golden paths, platform as a product, anti-patterns.

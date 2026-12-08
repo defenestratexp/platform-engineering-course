@@ -1,0 +1,52 @@
+// The service you implement in the l21 challenge. The rules each RPC must follow are in
+// ../../../../README.md ("The contract"); the comments here say what the messages mean.
+syntax = "proto3";
+
+package catalog.v1;
+
+import "google/protobuf/timestamp.proto";
+import "pricing/v1/pricing.proto";
+
+option go_package = "example.com/catalog/gen/catalog/v1;catalogv1";
+
+service CatalogService {
+  // GetProduct returns one product with its current price.
+  rpc GetProduct(GetProductRequest) returns (GetProductResponse);
+  // ListProducts streams every product in one category, in ascending id order, each with
+  // its current price.
+  rpc ListProducts(ListProductsRequest) returns (stream ListProductsResponse);
+}
+
+message Product {
+  // Field 4 was `string legacy_sku`, removed in v1.3. Its number and name stay reserved
+  // so that nobody reuses them with another meaning: old clients still decode field 4
+  // as a string.
+  reserved 4;
+  reserved "legacy_sku";
+
+  string id = 1; // "p-" followed by 1 to 8 digits
+  string name = 2;
+  string category = 3;
+  // Unset (nil in Go) when pricing has no price for the product. A message field has
+  // presence, so "no price" and "free" (units 0) are different things.
+  pricing.v1.Money price = 5;
+  google.protobuf.Timestamp updated_at = 6;
+}
+
+// Every RPC has its own request and response message, even when it carries one field,
+// so that fields can be added later without changing the method's signature.
+message GetProductRequest {
+  string id = 1;
+}
+
+message GetProductResponse {
+  Product product = 1;
+}
+
+message ListProductsRequest {
+  string category = 1;
+}
+
+message ListProductsResponse {
+  Product product = 1;
+}

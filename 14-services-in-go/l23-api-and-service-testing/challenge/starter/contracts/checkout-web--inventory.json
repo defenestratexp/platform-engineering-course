@@ -1,0 +1,46 @@
+{
+  "consumer": "checkout-web",
+  "provider": "inventory",
+  "interactions": [
+    {
+      "description": "create an item",
+      "request": {
+        "method": "POST",
+        "path": "/v1/items",
+        "body": {"sku": "CT-BOLT-M6", "name": "M6 bolt", "quantity": 120}
+      },
+      "response": {
+        "status": 201,
+        "headers": {"Content-Type": "application/json"},
+        "body": {"id": "itm_000001", "sku": "CT-BOLT-M6", "quantity": 120},
+        "matchers": {
+          "body.id": {"match": "regex", "regex": "^[A-Za-z0-9_-]+$"}
+        }
+      }
+    },
+    {
+      "description": "list items by SKU prefix",
+      "provider_state": "an item with SKU CT-BOLT-M6 exists",
+      "request": {"method": "GET", "path": "/v1/items?sku_prefix=CT-BOLT-"},
+      "response": {
+        "status": 200,
+        "headers": {"Content-Type": "application/json"},
+        "body": {"items": [{"id": "itm_000001", "sku": "CT-BOLT-M6", "quantity": 120}]},
+        "matchers": {
+          "body.items": {"match": "type", "min": 1},
+          "body.items[*].sku": {"match": "regex", "regex": "^CT-BOLT-"}
+        }
+      }
+    },
+    {
+      "description": "a missing item is a problem+json 404",
+      "request": {"method": "GET", "path": "/v1/items/no-such-item"},
+      "response": {
+        "status": 404,
+        "headers": {"Content-Type": "application/problem+json"},
+        "body": {"status": 404, "title": "Not found"},
+        "matchers": {"body.title": {"match": "type"}}
+      }
+    }
+  ]
+}

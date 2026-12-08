@@ -1,0 +1,29 @@
+// The pricing service the catalog depends on. The course provides a fake of it
+// (cmd/pricing), and verify.sh starts its own.
+syntax = "proto3";
+
+package pricing.v1;
+
+option go_package = "example.com/catalog/gen/pricing/v1;pricingv1";
+
+service PricingService {
+  // GetPrice returns the current price of a product. NOT_FOUND when the product has no
+  // price.
+  rpc GetPrice(GetPriceRequest) returns (GetPriceResponse);
+}
+
+// An amount of money: units plus nanos (10^-9 units) of one currency. Integers, never a
+// float: 0.1 + 0.2 is not 0.3 in binary floating point.
+message Money {
+  string currency_code = 1; // ISO 4217, e.g. "EUR"
+  int64 units = 2;
+  int32 nanos = 3;
+}
+
+message GetPriceRequest {
+  string product_id = 1;
+}
+
+message GetPriceResponse {
+  Money price = 1;
+}
