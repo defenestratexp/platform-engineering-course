@@ -1,0 +1,14 @@
+# markdownlint-cli2 config for this repo. markdownlint-cli2 doesn't read a
+# config from above the repo, so ~/.markdownlint-cli2.yaml doesn't apply here.
+# Defaults, minus the rules that fight long-form lesson prose.
+config:
+  default: true
+  MD013: false          # line length: prose wraps in the editor
+  MD033:                # inline HTML: allow the common bits
+    allowed_elements: [br, details, summary, img, kbd]
+  MD041: false          # first line need not be a top-level heading (front matter)
+  MD024:
+    siblings_only: true # repeated headings OK under different parents
+  MD010:
+    code_blocks: false  # Go samples are gofmt'd, and gofmt uses tabs
+  MD060: false          # table pipe alignment: cosmetic, noisy on hand-written tables
