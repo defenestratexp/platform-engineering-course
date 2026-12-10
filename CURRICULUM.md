@@ -329,7 +329,7 @@ Releases and their stored state, chart authoring and values schemas, dependencie
 and OCI registries (Artifact Registry), chart testing and hooks, Kustomize overlays, components,
 patches and generators, how Argo CD, Flux and Config Sync render each, and the upgrade traps
 (immutable fields, CRDs, renames, ownership) that decide whether a packaging change ships.
-_(Butcher, Farina & Dolitsky; Domingus & Arundel; Rosso et al.)_
+*(Butcher, Farina & Dolitsky; Domingus & Arundel; Rosso et al.)*
 
 | # | Lesson | Status |
 |---|---|---|
