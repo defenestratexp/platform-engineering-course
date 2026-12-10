@@ -1,0 +1,15 @@
+# app name -> owning team. Keys match the `app.kubernetes.io/name` label on Deployments and
+# the `app` label on buckets.
+checkout: payments
+search-api: search
+web: web-team
+metrics: sre
+late-arrival: payments
+svc-01: platform
+svc-02: platform
+svc-03: platform
+svc-04: platform
+svc-05: platform
+svc-06: platform
+svc-07: platform
+svc-08: platform

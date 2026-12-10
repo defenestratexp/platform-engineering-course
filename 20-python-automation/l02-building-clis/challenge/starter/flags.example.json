@@ -1,0 +1,8 @@
+{
+  "flags": [
+    {"name": "new-checkout", "enabled": true, "rollout": 25, "owner": "payments", "ticket": "PAY-88"},
+    {"name": "dark-mode", "enabled": false, "rollout": 0, "owner": "web"},
+    {"name": "search-v2", "enabled": true, "rollout": 100, "owner": "search"},
+    {"name": "bulk-export", "enabled": true, "rollout": 5, "owner": "payments"}
+  ]
+}

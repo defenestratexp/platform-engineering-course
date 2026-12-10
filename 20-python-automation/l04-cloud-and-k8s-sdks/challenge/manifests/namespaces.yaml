@@ -1,0 +1,14 @@
+# Namespaces for the m20 l04 challenge (teardown.sh deletes them).
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: m20-l04
+  labels:
+    course: platform-engineering
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: m20-l04-other
+  labels:
+    course: platform-engineering

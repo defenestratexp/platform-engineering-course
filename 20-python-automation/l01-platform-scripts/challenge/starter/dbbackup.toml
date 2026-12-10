@@ -1,0 +1,5 @@
+# Example config. Relative paths are relative to this file's directory.
+output_dir = "backups"
+timeout_seconds = 30
+dump_command = "dumpdb"
+databases = ["orders", "billing", "customer accounts"]

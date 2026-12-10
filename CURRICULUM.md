@@ -337,7 +337,19 @@ KMS), with AWS equivalents. Builds on f02's TLS section.
 
 ## 20 Python for automation
 
-Scripts and CLIs, cloud SDKs, testing with pytest, packaging. 📋 planned
+Platform scripts that fail loudly and safely, CLIs people can trust, HTTP APIs with retries and
+pagination, the Google Cloud and Kubernetes SDKs, testing with pytest (graded by mutation), and
+shipping a tool as a locked package, a slim non-root image and a least-privilege CronJob.
+*(Gift, Behrman, Deza & Gheorghiu; Okken)*
+
+| # | Lesson | Status |
+|---|---|---|
+| l01 | [Python for platform scripts: layout, subprocess, logging, config](20-python-automation/l01-platform-scripts/) | ✅ |
+| l02 | [Building CLIs: argparse, click and Typer, output formats, dry runs, signals](20-python-automation/l02-building-clis/) | ✅ |
+| l03 | [Working with data and APIs: JSON, YAML, HTTP clients, retries and pagination](20-python-automation/l03-data-and-apis/) | ✅ |
+| l04 | [Cloud and Kubernetes SDKs: credentials, pagination, retries, patch and watch](20-python-automation/l04-cloud-and-k8s-sdks/) | ✅ |
+| l05 | [Testing with pytest: fixtures, parametrize, fakes at the boundary, coverage](20-python-automation/l05-testing-with-pytest/) | ✅ |
+| l06 | [Shipping Python tools: packaging, locks, CI gates, images and CronJobs](20-python-automation/l06-shipping-python-tools/) | ✅ |
 
 ## 21 Cloud cost and FinOps
 

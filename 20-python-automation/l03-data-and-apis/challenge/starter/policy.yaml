@@ -1,0 +1,9 @@
+# Which labels every instance must carry, and where instances may run.
+required_labels:
+  - owner
+  - env
+allowed_zones:
+  - us-central1-a
+  - us-central1-b
+  - us-central1-c
+  - europe-west1-b

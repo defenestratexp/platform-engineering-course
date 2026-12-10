@@ -1,0 +1,9 @@
+[project]
+name = "podreaper"
+version = "1.0.0"
+description = "Delete finished pods in one namespace."
+dependencies = ["kubernetes"]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"

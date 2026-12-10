@@ -1,0 +1,48 @@
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: podreaper
+  namespace: m20-l06
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: m20-l06-podreaper
+  labels:
+    course: platform-engineering
+rules:
+  - apiGroups: [""]
+    resources: ["pods"]
+    verbs: ["*"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: m20-l06-podreaper
+  labels:
+    course: platform-engineering
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: m20-l06-podreaper
+subjects:
+  - kind: ServiceAccount
+    name: podreaper
+    namespace: m20-l06
+---
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: podreaper
+  namespace: m20-l06
+spec:
+  schedule: "*/5 * * * *"
+  jobTemplate:
+    spec:
+      template:
+        spec:
+          serviceAccountName: podreaper
+          restartPolicy: OnFailure
+          containers:
+            - name: podreaper
+              image: podreaper:dev
