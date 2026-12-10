@@ -78,7 +78,7 @@ exit code** exactly. Each case's arguments and your output are left in
 Keep notes in `MY-NOTES.md`. Be ready to say out loud what `find -mtime +1` and
 `find -size +10M` actually mean, and why piping `ls` into anything is a bad idea.
 
-## Rules
+## How to work
 
 - **No AI assistance.**
 - Restate the problem before you type. Test on the sample tree before running verify.

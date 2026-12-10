@@ -1,6 +1,6 @@
 # Design: regional image mirror
 
-Author: <you> · Status: draft for review · Reviewers: <who>
+Author: [you] · Status: draft for review · Reviewers: [who]
 
 Replace every TODO. Keep the headings; `verify.sh` finds sections by them.
 

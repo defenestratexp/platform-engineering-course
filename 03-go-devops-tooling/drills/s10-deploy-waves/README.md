@@ -104,7 +104,7 @@ Keep notes in `MY-NOTES.md`. Be ready to say out loud what the running time of y
 approach is, and why rescanning every unplaced service on every wave is too slow on a long
 chain.
 
-## Rules
+## How to work
 
 - **No AI assistance.**
 - Restate the problem and name your data structures before you type.

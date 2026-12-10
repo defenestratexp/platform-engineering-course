@@ -69,10 +69,10 @@ import re, sys
 
 text = open(sys.argv[1], encoding="utf-8").read()
 problems = []
-if "<fill in" in text:
-    problems.append("placeholders are left (search for '<fill in').")
+if "[fill in" in text:
+    problems.append("placeholders are left (search for '[fill in').")
 # grade only what was written: drop every placeholder, even one spanning several lines
-text = re.sub(r"<fill in[^>]*>", "", text, flags=re.S)
+text = re.sub(r"\[fill in[^\]]*\]", "", text, flags=re.S)
 
 sections, current = {}, None
 for line in text.splitlines():

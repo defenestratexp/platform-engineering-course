@@ -99,7 +99,7 @@ output are left in `.verify-last/`.
 Keep notes in `MY-NOTES.md`. Be ready to say out loud why `1 == True` in Python bites here,
 and how you'd handle arrays where order doesn't matter (a list of hosts, say).
 
-## Rules
+## How to work
 
 - **No AI assistance.**
 - Restate the problem and name your data structure before you type.

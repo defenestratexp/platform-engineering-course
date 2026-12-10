@@ -25,7 +25,7 @@ the shared remote. Everything on its `main` has been pulled by other people.
 > Please find the commit that introduced it and write its full hash into
 > `work/first-bad.txt` (that's `../first-bad.txt` from inside your clone). Then fix `main`.
 > Other people have already pulled `main`, so **don't rewrite published history**.
-
+<!-- next ticket -->
 > **HUM-44: where did `--si` go?**
 >
 > Yesterday you finished `--si` (decimal units: `humanize --si 1500` prints `1.5kB`) on a

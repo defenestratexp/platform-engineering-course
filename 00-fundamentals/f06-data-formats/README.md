@@ -104,9 +104,9 @@ A **chomping indicator** after the style controls the final newline:
 
 | Header | Trailing newlines |
 |---|---|
-| `|` (clip, default) | exactly one |
-| `|-` (strip) | none |
-| `|+` (keep) | all of them |
+| `\|` (clip, default) | exactly one |
+| `\|-` (strip) | none |
+| `\|+` (keep) | all of them |
 
 ```yaml
 script: |
@@ -178,7 +178,7 @@ lines.
 | `.items[]` | each element of an array, as separate outputs |
 | `.items[0]`, `.items[-1]` | one element |
 | `select(cond)` | pass the input through only if `cond` is true |
-| `map(f)` | `[.[] | f]` |
+| `map(f)` | `[.[] \| f]` |
 | `{name: .metadata.name}` | build an object |
 | `[ ... ]` | collect outputs into an array |
 | `a // b` | `a`, unless it is `null`, `false` or produces nothing; then `b` |

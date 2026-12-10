@@ -95,7 +95,7 @@ arguments and your output are left in `.verify-last/<case>/`; the directories ar
 Keep notes in `MY-NOTES.md`. Be ready to say out loud why `rm $f` without quotes or `--`
 is dangerous here, and how you'd make this safe to run from two cron hosts at once.
 
-## Rules
+## How to work
 
 - **No AI assistance.**
 - Restate the problem before you type. Get the dry run right before you let it delete.

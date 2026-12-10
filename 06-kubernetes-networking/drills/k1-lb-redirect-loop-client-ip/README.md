@@ -9,7 +9,7 @@ Two tickets landed the day after TLS moved off login-web and onto the new load b
 
 > **HELP-2207 (from support):** "Users can't sign in. The browser spins and then shows
 > *ERR_TOO_MANY_REDIRECTS*. Clearing cookies does nothing."
-
+<!-- next ticket -->
 > **SEC-118 (from the security team):** "The login audit trail is useless since yesterday:
 > every single request is logged as coming from `172.31.72.10`. We need the real user's
 > address for lockouts and investigations. And before anyone 'fixes' it by trusting

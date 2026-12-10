@@ -9,10 +9,10 @@ host (not Docker Desktop: you will read the host's `/proc`), `python3` and `curl
 > **OPS-3101** · gateway · Every deploy of the gateway takes ten seconds longer than it
 > should, per instance, and the logs always end without the "stopped cleanly" line the
 > service prints on SIGTERM. The developers say the shutdown handler is there and tested.
-
+<!-- next ticket -->
 > **OPS-3107** · batch · The nightly reconciliation dies within seconds of starting. Its
 > log just stops. Nobody changed the code.
-
+<!-- next ticket -->
 > **OPS-3112** · spooler · The node's process count climbs all day while the spooler runs,
 > and it takes ten seconds to stop.
 
