@@ -4,7 +4,7 @@
 ignores:
   - "**/vendor/**"      # third-party Go module docs in challenge starters
   - "**/node_modules/**"
-  - "**/MY-NOTES.md"    # Troy's own scratch notes: no style rules
+  - "**/MY-NOTES*.md"   # Troy's own notes (MY-NOTES.md and MY-NOTES.local.md): no style rules
 config:
   default: true
   MD013: false          # line length: prose wraps in the editor
