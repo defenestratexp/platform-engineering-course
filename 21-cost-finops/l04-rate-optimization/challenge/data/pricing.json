@@ -1,0 +1,22 @@
+{
+  "note": "Illustrative prices and discounts for the exercise, not a provider's current price list.",
+  "on_demand_vcpu_hour_usd": 0.03,
+  "resource_based_discount": {
+    "1y": 0.37,
+    "3y": 0.55
+  },
+  "spend_based_discount": {
+    "1y": 0.28,
+    "3y": 0.46
+  },
+  "spot_discount": 0.65,
+  "spot_rerun_overhead": 0.1,
+  "hours": 720,
+  "existing_commitment": {
+    "fleet": "web",
+    "type": "resource-based",
+    "term": "1y",
+    "vcpu": 330,
+    "expires": "2026-11-30"
+  }
+}

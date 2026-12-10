@@ -1,0 +1,18 @@
+{
+  "shared_cost_rules": {
+    "support-plan": "proportional",
+    "gke-shared-platform": "proportional",
+    "security-tooling": "even"
+  },
+  "rules": {
+    "proportional": "split across the product teams in proportion to each team's direct cost that month",
+    "even": "split equally across the product teams"
+  },
+  "product_teams": [
+    "checkout",
+    "search",
+    "catalog",
+    "notifications"
+  ],
+  "flat_band_pct": 5.0
+}

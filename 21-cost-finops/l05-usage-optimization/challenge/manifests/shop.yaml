@@ -1,0 +1,236 @@
+# Namespace m21-l05 as the teams run it today. The configmap with app.py is created by
+# setup.sh.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: web
+  namespace: m21-l05
+  labels: {app: web, team: storefront}
+spec:
+  replicas: 3
+  selector:
+    matchLabels: {app: web}
+  template:
+    metadata:
+      labels: {app: web, team: storefront}
+    spec:
+      terminationGracePeriodSeconds: 2
+      containers:
+        - name: web
+          image: python:3.12-alpine
+          imagePullPolicy: IfNotPresent
+          command: ["python3", "-u", "/app/app.py"]
+          env:
+            - {name: APP, value: web}
+            - {name: LOG_LEVEL, value: info}
+          ports:
+            - {name: http, containerPort: 8080}
+          readinessProbe:
+            httpGet: {path: /, port: http}
+            periodSeconds: 5
+          resources:
+            requests: {cpu: 500m, memory: 512Mi}
+          volumeMounts:
+            - {name: app, mountPath: /app}
+      volumes:
+        - name: app
+          configMap: {name: shop-app}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: web
+  namespace: m21-l05
+  labels: {app: web, team: storefront}
+spec:
+  type: LoadBalancer
+  selector: {app: web}
+  ports:
+    - {name: http, port: 18151, targetPort: http}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: api
+  namespace: m21-l05
+  labels: {app: api, team: storefront}
+spec:
+  replicas: 6
+  selector:
+    matchLabels: {app: api}
+  template:
+    metadata:
+      labels: {app: api, team: storefront}
+    spec:
+      terminationGracePeriodSeconds: 2
+      containers:
+        - name: api
+          image: python:3.12-alpine
+          imagePullPolicy: IfNotPresent
+          command: ["python3", "-u", "/app/app.py"]
+          env:
+            - {name: APP, value: api}
+            - {name: LOG_LEVEL, value: debug}
+          ports:
+            - {name: http, containerPort: 8080}
+          readinessProbe:
+            httpGet: {path: /, port: http}
+            periodSeconds: 5
+          resources:
+            requests: {cpu: 500m, memory: 768Mi}
+          volumeMounts:
+            - {name: app, mountPath: /app}
+      volumes:
+        - name: app
+          configMap: {name: shop-app}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: api
+  namespace: m21-l05
+  labels: {app: api, team: storefront}
+spec:
+  type: LoadBalancer
+  selector: {app: api}
+  ports:
+    - {name: http, port: 18152, targetPort: http}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: reports
+  namespace: m21-l05
+  labels: {app: reports, team: storefront}
+spec:
+  replicas: 2
+  selector:
+    matchLabels: {app: reports}
+  template:
+    metadata:
+      labels: {app: reports, team: storefront}
+    spec:
+      terminationGracePeriodSeconds: 2
+      containers:
+        - name: reports
+          image: python:3.12-alpine
+          imagePullPolicy: IfNotPresent
+          command: ["python3", "-u", "/app/app.py"]
+          env:
+            - {name: APP, value: reports}
+            - {name: LOG_LEVEL, value: info}
+          ports:
+            - {name: http, containerPort: 8080}
+          resources:
+            requests: {cpu: 250m, memory: 256Mi}
+          volumeMounts:
+            - {name: app, mountPath: /app}
+      volumes:
+        - name: app
+          configMap: {name: shop-app}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: reports
+  namespace: m21-l05
+  labels: {app: reports, team: storefront}
+spec:
+  type: LoadBalancer
+  selector: {app: reports}
+  ports:
+    - {name: http, port: 18153, targetPort: http}
+---
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: ledger
+  namespace: m21-l05
+  labels: {app: ledger, team: storefront}
+spec:
+  serviceName: ledger
+  replicas: 1
+  selector:
+    matchLabels: {app: ledger}
+  template:
+    metadata:
+      labels: {app: ledger, team: storefront}
+    spec:
+      terminationGracePeriodSeconds: 2
+      containers:
+        - name: ledger
+          image: python:3.12-alpine
+          imagePullPolicy: IfNotPresent
+          command: ["python3", "-u", "/app/app.py"]
+          env:
+            - {name: APP, value: ledger}
+            - {name: LOG_LEVEL, value: info}
+            - {name: DATA_DIR, value: /data}
+          ports:
+            - {name: http, containerPort: 8080}
+          readinessProbe:
+            httpGet: {path: /, port: http}
+            periodSeconds: 5
+          resources:
+            requests: {cpu: 250m, memory: 256Mi}
+          volumeMounts:
+            - {name: app, mountPath: /app}
+            - {name: data, mountPath: /data}
+      volumes:
+        - name: app
+          configMap: {name: shop-app}
+  volumeClaimTemplates:
+    - metadata:
+        name: data
+        labels: {app: ledger, team: storefront}
+      spec:
+        accessModes: [ReadWriteOnce]
+        resources:
+          requests: {storage: 20Gi}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: ledger
+  namespace: m21-l05
+  labels: {app: ledger, team: storefront}
+spec:
+  selector: {app: ledger}
+  ports:
+    - {name: http, port: 8080, targetPort: http}
+---
+# A copy of the ledger taken before last quarter's schema migration. The migration
+# finished in August.
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: ledger-migration-backup
+  namespace: m21-l05
+  labels: {app: ledger, team: storefront}
+  annotations:
+    example.com/created-for: "ledger schema migration, 2026-08"
+spec:
+  accessModes: [ReadWriteOnce]
+  resources:
+    requests: {storage: 500Gi}
+---
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: ledger-migration
+  namespace: m21-l05
+spec:
+  backoffLimit: 2
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: copy
+          image: busybox:1.37
+          imagePullPolicy: IfNotPresent
+          command: ["sh", "-c", "echo 'pre-migration snapshot' > /backup/README && sleep 1"]
+          volumeMounts:
+            - {name: backup, mountPath: /backup}
+      volumes:
+        - name: backup
+          persistentVolumeClaim: {claimName: ledger-migration-backup}

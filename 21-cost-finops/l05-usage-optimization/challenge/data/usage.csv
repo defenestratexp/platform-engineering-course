@@ -1,0 +1,5 @@
+workload,kind,requests_30d,cpu_p95_total_m,mem_p95_per_pod_mi,min_ready_replicas,notes
+web,Deployment,4210000,180,90,2,internet-facing storefront; two replicas for availability
+api,Deployment,3980000,420,110,3,"called only by web and by jobs inside the cluster; N+1 at peak means three replicas"
+reports,Deployment,0,0,0,0,"quarterly report UI; no requests since the reporting tool replaced it in July"
+ledger,StatefulSet,820000,60,120,1,single writer; its data volume must survive

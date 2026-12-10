@@ -1,0 +1,14 @@
+{
+  "fully_loaded": {
+    "2026-09": {"checkout": null, "search": null, "catalog": null, "notifications": null},
+    "2026-10": {"checkout": null, "search": null, "catalog": null, "notifications": null},
+    "2026-11": {"checkout": null, "search": null, "catalog": null, "notifications": null}
+  },
+  "unit_cost": {
+    "2026-09": {"checkout": null, "search": null, "catalog": null, "notifications": null},
+    "2026-10": {"checkout": null, "search": null, "catalog": null, "notifications": null},
+    "2026-11": {"checkout": null, "search": null, "catalog": null, "notifications": null}
+  },
+  "total_change_pct": null,
+  "verdicts": {"checkout": null, "search": null, "catalog": null, "notifications": null}
+}

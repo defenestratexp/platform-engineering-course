@@ -1,0 +1,9 @@
+{
+  "budget_alerts": {
+    "shop-checkout-prod": {"actual-50": null, "actual-90": null, "forecasted-100": null},
+    "shop-payments-prod": {"actual-50": null, "actual-90": null, "forecasted-100": null},
+    "shop-analytics":     {"actual-50": null, "actual-90": null, "forecasted-100": null},
+    "shop-sandbox-7":     {"actual-50": null, "actual-90": null, "forecasted-100": null}
+  },
+  "anomalies": []
+}

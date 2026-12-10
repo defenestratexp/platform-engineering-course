@@ -1,0 +1,82 @@
+{
+  "month": "2026-12",
+  "days_in_month": 31,
+  "budgets": {
+    "shop-checkout-prod": {
+      "amount_usd": 60000,
+      "thresholds": [
+        {
+          "percent": 50,
+          "basis": "actual"
+        },
+        {
+          "percent": 90,
+          "basis": "actual"
+        },
+        {
+          "percent": 100,
+          "basis": "forecasted"
+        }
+      ]
+    },
+    "shop-payments-prod": {
+      "amount_usd": 30000,
+      "thresholds": [
+        {
+          "percent": 50,
+          "basis": "actual"
+        },
+        {
+          "percent": 90,
+          "basis": "actual"
+        },
+        {
+          "percent": 100,
+          "basis": "forecasted"
+        }
+      ]
+    },
+    "shop-analytics": {
+      "amount_usd": 45000,
+      "thresholds": [
+        {
+          "percent": 50,
+          "basis": "actual"
+        },
+        {
+          "percent": 90,
+          "basis": "actual"
+        },
+        {
+          "percent": 100,
+          "basis": "forecasted"
+        }
+      ]
+    },
+    "shop-sandbox-7": {
+      "amount_usd": 2000,
+      "thresholds": [
+        {
+          "percent": 50,
+          "basis": "actual"
+        },
+        {
+          "percent": 90,
+          "basis": "actual"
+        },
+        {
+          "percent": 100,
+          "basis": "forecasted"
+        }
+      ]
+    }
+  },
+  "anomaly": {
+    "window_days": 7,
+    "ratio": 1.5,
+    "min_increase_usd": 500
+  },
+  "forecast": {
+    "first_day": 3
+  }
+}

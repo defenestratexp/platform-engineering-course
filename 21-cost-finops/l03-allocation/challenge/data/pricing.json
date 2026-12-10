@@ -1,0 +1,7 @@
+{
+  "note": "Illustrative prices for the exercise, not any provider's list price.",
+  "vcpu_hour_usd": 0.03,
+  "gib_hour_usd": 0.004,
+  "hours_per_month": 730,
+  "node_pool": {"vcpu": 2, "memory_gib": 4}
+}

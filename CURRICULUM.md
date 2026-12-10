@@ -317,7 +317,20 @@ Scripts and CLIs, cloud SDKs, testing with pytest, packaging. 📋 planned
 
 ## 21 Cloud cost and FinOps
 
-Reading the bill, allocation, rate and usage optimization, budgets and guardrails. 🚧 in progress
+Reading a cloud bill, allocating it to owners, paying less per unit and using fewer units, and running
+all of it as a routine. GCP and GKE first, with the AWS equivalent in every lesson. Builds to one
+conversation: "the bill went up; why, who owns it, and what do we change?" Runs locally on synthetic
+billing data and the `practice` cluster.
+*(Storment & Fuller; Bachlmayr et al.; Korbacher et al.; Orr)*
+
+| # | Lesson | Status |
+|---|---|---|
+| l01 | [The FinOps model: who owns cloud cost, and how to tell good spend from bad](21-cost-finops/l01-finops-model/) | ✅ |
+| l02 | [Reading the bill: the billing export, credits, and "what changed this month?"](21-cost-finops/l02-reading-the-bill/) | ✅ |
+| l03 | [Allocation: projects, labels, and who pays for a shared cluster](21-cost-finops/l03-allocation/) | ✅ |
+| l04 | [Rate optimization: committed use discounts, sustained use, Spot, and when not to commit](21-cost-finops/l04-rate-optimization/) | ✅ |
+| l05 | [Usage optimization: rightsizing, bin-packing, idle resources and the hidden lines](21-cost-finops/l05-usage-optimization/) | ✅ |
+| l06 | [Operating it: budgets, anomaly alerts, guardrails and the monthly cost review](21-cost-finops/l06-operating-finops/) | ✅ |
 
 ## 22 Linux performance and debugging
 

@@ -1,0 +1,3 @@
+# Your guardrail: a ValidatingAdmissionPolicy and its binding (see README.md for the rules).
+# Label both objects with course=platform-engineering and course-lesson=m21-l06, then:
+#   kubectl --context k3d-practice apply -f work/guardrail.yaml

@@ -1,0 +1,8 @@
+namespace,app,container,kind,cpu_p95_m,mem_p95_mi
+m21-l03-shop,checkout-api,api,container,60,90
+m21-l03-shop,checkout-api,log-shipper,container,10,20
+m21-l03-shop,catalog-api,api,container,40,70
+m21-l03-shop,catalog-indexer,warm-cache,init,100,128
+m21-l03-shop,catalog-indexer,indexer,container,80,200
+m21-l03-search,search-api,api,container,120,150
+m21-l03-shared,edge-proxy,proxy,container,30,40

@@ -1,0 +1,10 @@
+{
+  "note": "Illustrative monthly prices for the exercise, not any provider's list price.",
+  "vcpu_month_usd": 21.90,
+  "gib_month_usd": 2.92,
+  "disk_gib_month_usd": 0.10,
+  "load_balancer_month_usd": 18.25,
+  "log_ingestion_gib_usd": 0.50,
+  "seconds_per_month": 2592000,
+  "budget_month_usd": 45.00
+}

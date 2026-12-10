@@ -1,0 +1,13 @@
+{
+  "existing": {
+    "coverage_pct": null,
+    "utilization_pct": null,
+    "savings_usd": null,
+    "unused_commitment_usd": null
+  },
+  "fleets": {
+    "web":   {"plan": null, "commit_vcpu": null, "monthly_savings_usd": null},
+    "batch": {"plan": null, "commit_vcpu": null, "monthly_savings_usd": null},
+    "ci":    {"plan": null, "commit_vcpu": null, "monthly_savings_usd": null}
+  }
+}

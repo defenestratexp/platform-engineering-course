@@ -1,0 +1,134 @@
+# The shop's workloads as they run today, in three namespaces. Teams wrote these by hand
+# over two years; nobody has checked them against the CMDB or the usage data.
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: m21-l03-shop
+  labels: {course: platform-engineering}
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: m21-l03-search
+  labels: {course: platform-engineering}
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: m21-l03-shared
+  labels: {course: platform-engineering}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: checkout-api
+  namespace: m21-l03-shop
+  labels: {app.kubernetes.io/name: checkout-api, team: Checkout}
+spec:
+  replicas: 2
+  selector:
+    matchLabels: {app.kubernetes.io/name: checkout-api}
+  template:
+    metadata:
+      labels: {app.kubernetes.io/name: checkout-api, team: Checkout}
+    spec:
+      terminationGracePeriodSeconds: 1
+      containers:
+        - name: api
+          image: rancher/mirrored-pause:3.6
+          imagePullPolicy: IfNotPresent
+        - name: log-shipper
+          image: rancher/mirrored-pause:3.6
+          imagePullPolicy: IfNotPresent
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: catalog-api
+  namespace: m21-l03-shop
+  labels: {app.kubernetes.io/name: catalog-api}
+spec:
+  replicas: 2
+  selector:
+    matchLabels: {app.kubernetes.io/name: catalog-api}
+  template:
+    metadata:
+      labels: {app.kubernetes.io/name: catalog-api, owner: catalog, cost-center: CC-1300}
+    spec:
+      terminationGracePeriodSeconds: 1
+      containers:
+        - name: api
+          image: rancher/mirrored-pause:3.6
+          imagePullPolicy: IfNotPresent
+          resources:
+            requests: {cpu: 200m}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: catalog-indexer
+  namespace: m21-l03-shop
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app.kubernetes.io/name: catalog-indexer}
+  template:
+    metadata:
+      labels: {app.kubernetes.io/name: catalog-indexer}
+    spec:
+      terminationGracePeriodSeconds: 1
+      initContainers:
+        - name: warm-cache
+          image: busybox:1.37
+          imagePullPolicy: IfNotPresent
+          command: ["true"]
+      containers:
+        - name: indexer
+          image: rancher/mirrored-pause:3.6
+          imagePullPolicy: IfNotPresent
+          resources:
+            requests: {cpu: "1", memory: 2Gi}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: search-api
+  namespace: m21-l03-search
+  labels: {app.kubernetes.io/name: search-api, team: search}
+spec:
+  replicas: 3
+  selector:
+    matchLabels: {app.kubernetes.io/name: search-api}
+  template:
+    metadata:
+      labels: {app.kubernetes.io/name: search-api, team: search, cost-center: CC-4410}
+    spec:
+      terminationGracePeriodSeconds: 1
+      containers:
+        - name: api
+          image: rancher/mirrored-pause:3.6
+          imagePullPolicy: IfNotPresent
+          resources:
+            requests: {cpu: 50m, memory: 64Mi}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: edge-proxy
+  namespace: m21-l03-shared
+  labels: {app.kubernetes.io/name: edge-proxy, team: platform}
+spec:
+  replicas: 2
+  selector:
+    matchLabels: {app.kubernetes.io/name: edge-proxy}
+  template:
+    metadata:
+      labels: {app.kubernetes.io/name: edge-proxy, team: platform, cost-center: cc-9000}
+    spec:
+      terminationGracePeriodSeconds: 1
+      containers:
+        - name: proxy
+          image: rancher/mirrored-pause:3.6
+          imagePullPolicy: IfNotPresent
+          resources:
+            requests: {cpu: 500m, memory: 512Mi}

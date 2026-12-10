@@ -1,0 +1,17 @@
+{
+  "months": {
+    "2026-10": {"gross": null, "credits": null, "net": null},
+    "2026-11": {"gross": null, "credits": null, "net": null}
+  },
+  "net_change_pct": null,
+  "net_per_day_change_pct": null,
+  "credits_by_type": {
+    "2026-10": {},
+    "2026-11": {}
+  },
+  "causes": [
+    {"service": null, "kind": null, "team": null, "net_change_usd": null},
+    {"service": null, "kind": null, "team": null, "net_change_usd": null}
+  ],
+  "unattributed_net_2026_11": null
+}

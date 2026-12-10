@@ -1,0 +1,6 @@
+app,team,cost_center,product_team,notes
+checkout-api,checkout,cc-1200,yes,
+catalog-api,catalog,cc-1300,yes,
+catalog-indexer,catalog,cc-1300,yes,batch indexer for the catalog
+search-api,search,cc-4410,yes,
+edge-proxy,platform,cc-9000,no,shared ingress for every product team

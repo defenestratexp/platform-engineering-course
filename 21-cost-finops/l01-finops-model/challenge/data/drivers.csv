@@ -1,0 +1,13 @@
+month,team,driver,unit,volume
+2026-09,checkout,orders,order,1204000
+2026-09,search,queries,thousand queries,410200
+2026-09,catalog,active_listings,listing,2402000
+2026-09,notifications,messages,thousand messages,50120
+2026-10,checkout,orders,order,1498500
+2026-10,search,queries,thousand queries,418900
+2026-10,catalog,active_listings,listing,2051000
+2026-10,notifications,messages,thousand messages,66300
+2026-11,checkout,orders,order,1921300
+2026-11,search,queries,thousand queries,430100
+2026-11,catalog,active_listings,listing,1679500
+2026-11,notifications,messages,thousand messages,80410
