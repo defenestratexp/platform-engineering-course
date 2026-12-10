@@ -308,8 +308,20 @@ and Cloud Deploy, Artifact Registry, Config Connector. 📋 planned
 
 ## 19 PKI, TLS and secrets
 
-Private CAs and chains, debugging TLS, mTLS, cert-manager, secrets in Kubernetes and Secret Manager,
-rotation and expiry. 🚧 in progress
+Certificate authorities and chains, debugging TLS, mutual TLS and workload identity, cert-manager,
+secret stores with per-tenant identity, and the day-2 work of expiry monitoring, rotation and leak
+response. GCP first (CAS, Certificate Manager, Secret Manager, Workload Identity Federation, Cloud
+KMS), with AWS equivalents. Builds on f02's TLS section.
+*(Soto Bueno & Block; Rosso et al.; Strong & Lancey; Domingus & Arundel)*
+
+| # | Lesson | Status |
+|---|---|---|
+| l01 | [PKI from the ground up: CAs, chains, constraints, key usage, lifetimes, revocation](19-pki-tls-secrets/l01-pki-fundamentals/) | ✅ |
+| l02 | [Debugging TLS: reading s_client, chains, names, clocks, trust stores in images](19-pki-tls-secrets/l02-debugging-tls/) | ✅ |
+| l03 | [Mutual TLS and workload identity: who verifies whom, SPIFFE IDs, meshes](19-pki-tls-secrets/l03-mtls/) | ✅ |
+| l04 | [cert-manager: issuers, Certificates, Ingress, renewal, trust distribution](19-pki-tls-secrets/l04-cert-manager/) | ✅ |
+| l05 | [Secrets: stores, identity and delivery (Secret Manager, Workload Identity, ESO, CSI, KMS)](19-pki-tls-secrets/l05-secrets-delivery/) | ✅ |
+| l06 | [Operating PKI and secrets: expiry monitoring, rotation runbooks, leak response, design review](19-pki-tls-secrets/l06-operating-pki-and-secrets/) | ✅ |
 
 ## 20 Python for automation
 

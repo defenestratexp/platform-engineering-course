@@ -1,0 +1,60 @@
+# Platform team: how workloads get credentials from the secret store.
+#
+# On this cluster the namespace m19-l05-sm plays the part of the cloud secret manager:
+# each Secret in it is one secret entry, with its value under the key "value", and each
+# entry is owned by one team (label owner=<team>). Reading an entry through the
+# Kubernetes API from another namespace stands in for calling the secret manager's API,
+# and an RBAC grant on m19-l05-sm stands in for an IAM grant on the entry.
+#
+# v1 of the platform: one store every namespace can use, with one identity that can read
+# the whole store. Quick to set up.
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: eso-shared
+  namespace: m19-l05-sm
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: eso-shared-reader
+  namespace: m19-l05-sm
+rules:
+  - apiGroups: [""]
+    resources: ["secrets"]
+    verbs: ["get", "list", "watch"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: eso-shared-reader
+  namespace: m19-l05-sm
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: eso-shared-reader
+subjects:
+  - kind: ServiceAccount
+    name: eso-shared
+    namespace: m19-l05-sm
+---
+apiVersion: external-secrets.io/v1
+kind: ClusterSecretStore
+metadata:
+  name: m19-l05-shared
+  labels:
+    course: platform-engineering
+spec:
+  provider:
+    kubernetes:
+      remoteNamespace: m19-l05-sm
+      server:
+        caProvider:
+          type: ConfigMap
+          name: kube-root-ca.crt
+          key: ca.crt
+          namespace: m19-l05-sm
+      auth:
+        serviceAccount:
+          name: eso-shared
+          namespace: m19-l05-sm

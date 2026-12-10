@@ -73,7 +73,7 @@ wait_for() {
 
 check_cmd()       { "$@" >/dev/null 2>&1; }
 check_resolves()  { getent hosts "$1" >/dev/null 2>&1; }
-check_port()      { local h=$1 p=$2 t=${3:-3}; (exec 3<>"/dev/tcp/$h/$p") 2>/dev/null && exec 3>&- 2>/dev/null; }
+check_port()      { local h=$1 p=$2; ( exec 3<>"/dev/tcp/$h/$p" ) 2>/dev/null; }
 check_http() {
     local url=$1 want=${2:-200} t=${3:-5}
     require_cmd curl >/dev/null 2>&1 || return 1

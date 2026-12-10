@@ -1,0 +1,10 @@
+# Certificate alerts for the platform (v1, from the original cluster setup).
+groups:
+  - name: certificates
+    rules:
+      - alert: CertificateExpiringSoon
+        expr: certmanager_certificate_expiration_timestamp_seconds - time() < 7 * 86400
+        labels:
+          severity: page
+        annotations:
+          summary: "Certificate {{ $labels.namespace }}/{{ $labels.name }} expires in less than 7 days"

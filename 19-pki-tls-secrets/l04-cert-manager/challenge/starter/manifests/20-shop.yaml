@@ -1,0 +1,128 @@
+# The shop team's services: the storefront (shop.m19.test) and its API (api.m19.test),
+# both behind the cluster's Traefik ingress.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: shop
+  namespace: m19-l04
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: shop}
+  template:
+    metadata:
+      labels: {app: shop}
+    spec:
+      automountServiceAccountToken: false
+      containers:
+        - name: whoami
+          image: traefik/whoami:v1.12.0
+          args: ["--name", "shop"]
+          ports:
+            - {name: http, containerPort: 80}
+          resources:
+            requests: {cpu: 10m, memory: 16Mi}
+            limits: {memory: 64Mi}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: shop
+  namespace: m19-l04
+spec:
+  selector: {app: shop}
+  ports:
+    - {name: http, port: 80, targetPort: http}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: api
+  namespace: m19-l04
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: api}
+  template:
+    metadata:
+      labels: {app: api}
+    spec:
+      automountServiceAccountToken: false
+      containers:
+        - name: whoami
+          image: traefik/whoami:v1.12.0
+          args: ["--name", "api"]
+          ports:
+            - {name: http, containerPort: 80}
+          resources:
+            requests: {cpu: 10m, memory: 16Mi}
+            limits: {memory: 64Mi}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: api
+  namespace: m19-l04
+spec:
+  selector: {app: api}
+  ports:
+    - {name: http, port: 80, targetPort: http}
+---
+# The storefront's certificate, managed explicitly.
+apiVersion: cert-manager.io/v1
+kind: Certificate
+metadata:
+  name: shop-tls
+  namespace: m19-l04
+spec:
+  secretName: shop-tls
+  dnsNames:
+    - shop.m19.test
+  duration: 2160h       # 90 days
+  renewBefore: 720h     # 30 days
+  privateKey:
+    algorithm: ECDSA
+    size: 256
+  issuerRef:
+    name: m19-l04-ca
+---
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: shop
+  namespace: m19-l04
+spec:
+  ingressClassName: traefik
+  tls:
+    - hosts: [shop.m19.test]
+      secretName: shop-tls-cert
+  rules:
+    - host: shop.m19.test
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service: {name: shop, port: {name: http}}
+---
+# The API's certificate comes from the Ingress itself (cert-manager's ingress-shim).
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: api
+  namespace: m19-l04
+  annotations:
+    cert-manager.io/issuer: m19-l04-ca
+spec:
+  ingressClassName: traefik
+  tls:
+    - hosts: [api.m19.test]
+      secretName: api-tls
+  rules:
+    - host: api.m19.test
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service: {name: api, port: {name: http}}

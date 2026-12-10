@@ -1,0 +1,45 @@
+# Platform PKI for the shop (owned by the platform team).
+#
+# A self-signed bootstrap issuer mints the shop's private root CA; a CA ClusterIssuer
+# then signs every shop certificate with that root. Workloads trust the root through
+# the ConfigMap internal-ca in each namespace that needs it.
+apiVersion: cert-manager.io/v1
+kind: ClusterIssuer
+metadata:
+  name: m19-l04-bootstrap
+  labels:
+    course: platform-engineering
+spec:
+  selfSigned: {}
+---
+apiVersion: cert-manager.io/v1
+kind: Certificate
+metadata:
+  name: m19-l04-root-ca
+  namespace: m19-l04
+  labels:
+    course: platform-engineering
+spec:
+  isCA: true
+  commonName: M19 Shop Root CA
+  subject:
+    organizations: ["Example Shop"]
+  secretName: m19-l04-root-ca
+  duration: 87600h      # 10 years
+  privateKey:
+    algorithm: ECDSA
+    size: 256
+  issuerRef:
+    group: cert-manager.io
+    kind: ClusterIssuer
+    name: m19-l04-bootstrap
+---
+apiVersion: cert-manager.io/v1
+kind: ClusterIssuer
+metadata:
+  name: m19-l04-ca
+  labels:
+    course: platform-engineering
+spec:
+  ca:
+    secretName: m19-l04-root-ca

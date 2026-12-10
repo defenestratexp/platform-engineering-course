@@ -1,0 +1,77 @@
+# payments team.
+apiVersion: external-secrets.io/v1
+kind: ExternalSecret
+metadata:
+  name: payments-db
+  namespace: m19-l05-payments
+spec:
+  refreshInterval: 24h
+  secretStoreRef:
+    kind: ClusterSecretStore
+    name: m19-l05-shared
+  target:
+    name: payments-db
+  data:
+    - secretKey: password
+      remoteRef:
+        key: payments-db-password
+        property: value
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: payments
+  namespace: m19-l05-payments
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: payments}
+  template:
+    metadata:
+      labels: {app: payments}
+    spec:
+      automountServiceAccountToken: false
+      containers:
+        - name: app
+          image: busybox:1.37.0
+          # stands in for the payments API; it re-reads its database password on every
+          # new connection
+          command: ["sh", "-c", "while true; do sleep 3600; done"]
+          env:
+            - name: DB_PASSWORD
+              valueFrom:
+                secretKeyRef: {name: payments-db, key: password}
+          resources:
+            requests: {cpu: 5m, memory: 8Mi}
+            limits: {memory: 32Mi}
+---
+# The ops dashboard shows which Secrets exist and when they last changed.
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: ops-dashboard
+  namespace: m19-l05-payments
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: ops-dashboard
+  namespace: m19-l05-payments
+rules:
+  - apiGroups: [""]
+    resources: ["secrets", "configmaps", "pods"]
+    verbs: ["get", "list", "watch"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: ops-dashboard
+  namespace: m19-l05-payments
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: ops-dashboard
+subjects:
+  - kind: ServiceAccount
+    name: ops-dashboard
+    namespace: m19-l05-payments

@@ -1,0 +1,48 @@
+# catalog team.
+apiVersion: external-secrets.io/v1
+kind: ExternalSecret
+metadata:
+  name: catalog-db
+  namespace: m19-l05-catalog
+spec:
+  refreshInterval: 1m
+  secretStoreRef:
+    kind: ClusterSecretStore
+    name: m19-l05-shared
+  target:
+    name: catalog-db
+  data:
+    - secretKey: password
+      remoteRef:
+        key: catalog-db-password
+        property: value
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: catalog
+  namespace: m19-l05-catalog
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: catalog}
+  template:
+    metadata:
+      labels: {app: catalog}
+    spec:
+      automountServiceAccountToken: false
+      containers:
+        - name: app
+          image: busybox:1.37.0
+          command: ["sh", "-c", "while true; do sleep 3600; done"]
+          volumeMounts:
+            - {name: db, mountPath: /etc/catalog, readOnly: true}
+          resources:
+            requests: {cpu: 5m, memory: 8Mi}
+            limits: {memory: 32Mi}
+      volumes:
+        - name: db
+          secret:
+            secretName: catalog-db
+            items:
+              - {key: password, path: db-password}
