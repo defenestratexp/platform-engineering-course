@@ -25,6 +25,11 @@ DRILL_DIR="$(cd "$(dirname "$0")" && pwd)"
 . "$DRILL_DIR/../../../lib/drill.sh"
 ```
 
+**No leftover background processes.** If `setup.sh`, `verify.sh` or a "Try it" step starts
+something in the background (`kubectl port-forward`, `kubectl proxy`, `python3 -m http.server`,
+a test server), record its PID and stop it: `verify.sh` with a `trap ... EXIT`, everything else
+in `teardown.sh`. Bind to `127.0.0.1` only. Check with `ss -tlnp` after a run.
+
 Ported drills live in `NN-module/drills/<slug>/` and use the same `../../../lib/drill.sh`
 (and `../../../lib/scripting.py` or `gitrepo.py` when they need a grader).
 
