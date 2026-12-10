@@ -1,0 +1,16 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources:
+  - deployment.yaml
+  - service.yaml
+labels:
+  - pairs:
+      app.kubernetes.io/name: shop-api
+    includeSelectors: true
+configMapGenerator:
+  - name: api-site
+    literals:
+      - index.html=hello from base
+generatorOptions:
+  # The ConfigMap name must stay fixed: the deployment mounts it by name.
+  disableNameSuffixHash: true

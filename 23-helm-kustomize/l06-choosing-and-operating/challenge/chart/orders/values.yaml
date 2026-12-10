@@ -1,0 +1,11 @@
+replicaCount: 2
+image:
+  repository: busybox
+  tag: "1.36.1"
+backup:
+  schedule: "0 2 * * *"
+  # New in 2.0: how long backups are kept.
+  retentionDays: 30
+db:
+  # The chart now manages its own database Secret, so installs are self-contained.
+  password: "orders-pw-2026!"

@@ -1,0 +1,10 @@
+replicaCount: 2
+image:
+  repository: busybox
+  tag: "1.36.1"
+backup:
+  schedule: "0 2 * * *"
+db:
+  # Secret holding the database password (key: password). Created by the platform's
+  # secret sync, not by this chart.
+  secretName: orders-db

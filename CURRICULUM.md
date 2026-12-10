@@ -300,3 +300,42 @@ Kubernetes interview drills, anti-pattern reviews, capstones. *(Vedmich & Dovnar
 | l02 | [Troubleshooting gauntlet: many faults, one clock](17-interview-review/l02-troubleshooting-gauntlet/) | ✅ |
 | l03 | [System design for platforms: running the discussion](17-interview-review/l03-system-design-for-platforms/) | ✅ |
 | l04 | [The first 90 days: ramping on a large platform as a staff engineer](17-interview-review/l04-first-90-days/) | ✅ |
+
+## 18 GCP foundations in depth
+
+Resource hierarchy and IAM, organization policies, Shared VPC and VPC Service Controls, Cloud Build
+and Cloud Deploy, Artifact Registry, Config Connector. 📋 planned
+
+## 19 PKI, TLS and secrets
+
+Private CAs and chains, debugging TLS, mTLS, cert-manager, secrets in Kubernetes and Secret Manager,
+rotation and expiry. 🚧 in progress
+
+## 20 Python for automation
+
+Scripts and CLIs, cloud SDKs, testing with pytest, packaging. 📋 planned
+
+## 21 Cloud cost and FinOps
+
+Reading the bill, allocation, rate and usage optimization, budgets and guardrails. 🚧 in progress
+
+## 22 Linux performance and debugging
+
+The USE method, `/proc`, `strace`, `perf`, eBPF tools, memory and disk I/O. 📋 planned
+
+## 23 Helm and Kustomize in depth
+
+Releases and their stored state, chart authoring and values schemas, dependencies, library charts
+and OCI registries (Artifact Registry), chart testing and hooks, Kustomize overlays, components,
+patches and generators, how Argo CD, Flux and Config Sync render each, and the upgrade traps
+(immutable fields, CRDs, renames, ownership) that decide whether a packaging change ships.
+_(Butcher, Farina & Dolitsky; Domingus & Arundel; Rosso et al.)_
+
+| # | Lesson | Status |
+|---|---|---|
+| l01 | [Helm releases: revisions, state, upgrades and failed releases](23-helm-kustomize/l01-helm-releases/) | ✅ |
+| l02 | [Writing charts: templates, values, schemas and helpers](23-helm-kustomize/l02-writing-charts/) | ✅ |
+| l03 | [Chart dependencies, library charts and OCI registries](23-helm-kustomize/l03-dependencies-and-oci/) | ✅ |
+| l04 | [Testing charts: lint, schema checks, unit tests, chart tests and hooks](23-helm-kustomize/l04-testing-charts/) | ✅ |
+| l05 | [Kustomize in depth: bases, overlays, components, patches and generators](23-helm-kustomize/l05-kustomize/) | ✅ |
+| l06 | [Choosing and operating: Helm vs Kustomize, GitOps rendering, and upgrade traps](23-helm-kustomize/l06-choosing-and-operating/) | ✅ |

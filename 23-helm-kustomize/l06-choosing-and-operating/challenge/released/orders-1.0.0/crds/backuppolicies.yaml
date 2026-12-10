@@ -1,0 +1,27 @@
+apiVersion: apiextensions.k8s.io/v1
+kind: CustomResourceDefinition
+metadata:
+  name: backuppolicies.ops.m23-l06.example.com
+  labels:
+    course: platform-engineering
+spec:
+  group: ops.m23-l06.example.com
+  scope: Namespaced
+  names:
+    kind: BackupPolicy
+    plural: backuppolicies
+    singular: backuppolicy
+  versions:
+    - name: v1alpha1
+      served: true
+      storage: true
+      schema:
+        openAPIV3Schema:
+          type: object
+          properties:
+            spec:
+              type: object
+              required: ["schedule"]
+              properties:
+                schedule:
+                  type: string

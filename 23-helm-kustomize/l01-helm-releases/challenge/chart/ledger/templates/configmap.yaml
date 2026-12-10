@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: {{ .Release.Name }}-site
+  labels:
+    {{- include "ledger.labels" . | nindent 4 }}
+data:
+  index.html: |
+    ledger {{ .Values.version }}
+  healthz: |
+    ok

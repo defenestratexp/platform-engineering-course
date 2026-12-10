@@ -1,0 +1,6 @@
+apiVersion: v2
+name: orders
+description: The orders service.
+type: application
+version: 2.0.0
+appVersion: "2.0"

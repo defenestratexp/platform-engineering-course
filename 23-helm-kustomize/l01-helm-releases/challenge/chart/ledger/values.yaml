@@ -1,0 +1,25 @@
+# Defaults for the ledger chart. Per-release settings live in deploy/values-*.yaml.
+replicaCount: 2
+
+image:
+  repository: busybox
+  tag: "1.36.1"
+  pullPolicy: IfNotPresent
+
+# The release of ledger this deployment serves. The page shows it.
+version: "1.0"
+
+# Path the readiness probe asks for.
+probe:
+  path: /healthz
+
+service:
+  port: 80
+
+resources:
+  requests:
+    cpu: 10m
+    memory: 16Mi
+  limits:
+    cpu: 100m
+    memory: 32Mi

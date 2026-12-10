@@ -1,0 +1,17 @@
+global:
+  # Registry every image in the release is pulled from (subcharts read this too).
+  imageRegistry: registry.example.com
+
+imageRegistry: registry.example.com
+
+image:
+  repository: shop/storefront
+  # Defaults to the chart's appVersion.
+  tag: "2.6.0"
+
+replicaCount: 2
+
+# The session cache (the redis-lite chart).
+redis-lite:
+  enabled: true
+  maxmemory: 64mb

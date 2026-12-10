@@ -1,0 +1,14 @@
+# Renamed to <release>-api to match the platform naming convention.
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{ .Release.Name }}-api
+  labels:
+    {{- include "orders.labels" . | nindent 4 }}
+spec:
+  selector:
+    {{- include "orders.selectorLabels" . | nindent 4 }}
+  ports:
+    - name: http
+      port: 80
+      targetPort: http

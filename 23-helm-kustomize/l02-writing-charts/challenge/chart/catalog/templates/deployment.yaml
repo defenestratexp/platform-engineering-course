@@ -1,0 +1,45 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{ include "catalog.fullname" . }}
+  labels:
+    {{- include "catalog.labels" . | nindent 4 }}
+spec:
+  replicas: {{ .Values.replicaCount }}
+  selector:
+    matchLabels:
+      {{- include "catalog.selectorLabels" . | nindent 6 }}
+  template:
+    metadata:
+      labels:
+        {{- include "catalog.selectorLabels" . | nindent 8 }}
+      annotations:
+        checksum/config: {{ include (print $.Template.BasePath "/configmap.yaml") . | sha256sum }}
+    spec:
+      containers:
+        - name: web
+          image: "{{ .Values.image.repository }}:{{ .Values.image.tag | default .Chart.AppVersion }}"
+          imagePullPolicy: {{ .Values.image.pullPolicy }}
+          ports:
+            - name: http
+              containerPort: 8080
+          env:
+            - name: FEATURE_SEARCH
+              value: {{ .Values.featureFlags.search | default true }}
+            - name: FEATURE_RECOMMENDATIONS
+              value: {{ .Values.featureFlags.recommendations | default false }}
+            - name: PUBLIC_URL
+              valueFrom:
+                configMapKeyRef:
+                  name: {{ include "catalog.fullname" . }}-config
+                  key: public-url
+            {{- with .Values.extraEnv }}
+            {{ toYaml . | indent 12 }}
+            {{- end }}
+          readinessProbe:
+            httpGet:
+              path: /
+              port: http
+            periodSeconds: 3
+          resources:
+            {{- toYaml .Values.resources | nindent 12 }}

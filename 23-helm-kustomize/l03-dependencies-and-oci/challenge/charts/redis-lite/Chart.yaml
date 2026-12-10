@@ -1,0 +1,6 @@
+apiVersion: v2
+name: redis-lite
+description: A single, non-persistent Redis for caches.
+type: application
+version: 0.3.2
+appVersion: "7.4"

@@ -1,0 +1,33 @@
+# Defaults for the catalog chart.
+replicaCount: 2
+
+image:
+  repository: nginxinc/nginx-unprivileged
+  # Empty means the chart's appVersion.
+  tag: ""
+  pullPolicy: IfNotPresent
+
+service:
+  # ClusterIP, NodePort or LoadBalancer.
+  type: ClusterIP
+  port: 80
+
+# Feature switches, passed to the app as FEATURE_* environment variables.
+featureFlags:
+  search: true
+  recommendations: false
+
+config:
+  # May use template expressions; rendered with the release as context.
+  publicURL: "https://{{ .Release.Name }}.example.com"
+
+# Extra environment variables for the web container: a list of {name, value}.
+extraEnv: []
+
+resources:
+  requests:
+    cpu: 10m
+    memory: 32Mi
+  limits:
+    cpu: 200m
+    memory: 64Mi

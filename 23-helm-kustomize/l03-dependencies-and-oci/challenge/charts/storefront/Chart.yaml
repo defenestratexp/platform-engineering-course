@@ -1,0 +1,15 @@
+apiVersion: v2
+name: storefront
+description: The storefront web tier, with its session cache.
+type: application
+version: 1.3.0
+appVersion: "2.6.0"
+dependencies:
+  - name: platform-lib
+    version: "~1.2.0"
+    repository: "file://../platform-lib"
+  - name: redis-lite
+    alias: cache
+    version: "0.3.x"
+    repository: "file://../redis-lite"
+    condition: cache.enable

@@ -1,0 +1,6 @@
+# Memory ceiling passed to redis-server --maxmemory.
+maxmemory: 16mb
+
+global:
+  # Registry every image is pulled from. Empty means docker.io.
+  imageRegistry: ""

@@ -1,0 +1,8 @@
+apiVersion: ops.m23-l06.example.com/v1alpha1
+kind: BackupPolicy
+metadata:
+  name: {{ .Release.Name }}-nightly
+  labels:
+    {{- include "orders.labels" . | nindent 4 }}
+spec:
+  schedule: {{ .Values.backup.schedule | quote }}

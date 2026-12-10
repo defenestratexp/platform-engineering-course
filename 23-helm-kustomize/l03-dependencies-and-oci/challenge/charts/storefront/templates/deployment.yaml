@@ -1,0 +1,27 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{ .Release.Name }}-storefront
+  labels:
+    {{- include "platform-lib.labels" . | nindent 4 }}
+spec:
+  replicas: {{ .Values.replicaCount }}
+  selector:
+    matchLabels:
+      {{- include "platform-lib.selectorLabels" . | nindent 6 }}
+  template:
+    metadata:
+      labels:
+        {{- include "platform-lib.selectorLabels" . | nindent 8 }}
+    spec:
+      containers:
+        - name: web
+          image: {{ include "platform-lib.image" (dict "registry" .Values.imageRegistry "repository" .Values.image.repository "tag" (.Values.image.tag | default .Chart.AppVersion)) | quote }}
+          ports:
+            - name: http
+              containerPort: 8080
+          {{- if .Values.cache.enabled }}
+          env:
+            - name: CACHE_ADDR
+              value: "{{ .Release.Name }}-cache:6379"
+          {{- end }}

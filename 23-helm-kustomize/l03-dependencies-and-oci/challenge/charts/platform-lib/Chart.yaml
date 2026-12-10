@@ -1,0 +1,5 @@
+apiVersion: v2
+name: platform-lib
+description: Shared named templates for platform team charts. Not installable.
+type: library
+version: 1.3.1
