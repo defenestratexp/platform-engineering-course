@@ -1,0 +1,14 @@
+# ps -eo pid,ppid,comm --sort=pid  (long-running processes only, same node, same minute)
+    PID    PPID COMMAND
+      1       0 systemd
+    402       1 systemd-journal
+    911       1 kubelet
+   1544       1 containerd
+   2210    1544 containerd-shim
+   2290    2210 pause
+   3120    2210 cert-watcher
+   3388    1544 containerd-shim
+   3402    3388 pause
+   5521    3388 ledger
+   6010    1544 containerd-shim
+   6033    6010 node-exporter

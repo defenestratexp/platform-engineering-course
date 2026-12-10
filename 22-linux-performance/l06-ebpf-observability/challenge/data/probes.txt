@@ -1,0 +1,6 @@
+# Four ways to attach a program that counts TCP retransmits or related events.
+# The team wants one that will keep working, unchanged, across kernel upgrades.
+A  kprobe:tcp_retransmit_skb
+B  tracepoint:tcp:tcp_retransmit_skb
+C  kprobe:__x64_sys_sendmsg
+D  uprobe:/usr/lib/x86_64-linux-gnu/libc.so.6:send

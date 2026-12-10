@@ -1,0 +1,44 @@
+apiVersion: v1
+kind: LimitRange
+metadata:
+  name: m22-l03-tier
+  namespace: m22-l03
+spec:
+  limits:
+    - type: Container
+      max: {memory: 128Mi}
+      default: {memory: 128Mi}
+      defaultRequest: {memory: 64Mi}
+---
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: nightly-report
+  namespace: m22-l03
+spec:
+  backoffLimit: 6
+  template:
+    metadata:
+      labels: {app: nightly-report}
+    spec:
+      restartPolicy: OnFailure
+      containers:
+        - name: report
+          image: python:3.12-alpine
+          imagePullPolicy: IfNotPresent
+          command: ["python3", "/app/report.py"]
+          env:
+            - {name: SCRATCH_MB, value: "160"}
+          resources:
+            requests: {cpu: 100m, memory: 96Mi}
+            limits: {memory: 128Mi}
+          volumeMounts:
+            - {name: app, mountPath: /app}
+            - {name: scratch, mountPath: /scratch}
+      volumes:
+        - name: app
+          configMap: {name: report-app}
+        # PERF-12: scratch in RAM, the merge phase was slow on network disks
+        - name: scratch
+          emptyDir:
+            medium: Memory

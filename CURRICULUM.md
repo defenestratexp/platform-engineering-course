@@ -370,7 +370,21 @@ billing data and the `practice` cluster.
 
 ## 22 Linux performance and debugging
 
-The USE method, `/proc`, `strace`, `perf`, eBPF tools, memory and disk I/O. 📋 planned
+"The node is slow and nobody knows why", worked with a method instead of a favourite tool: USE and
+RED, then CPU, memory, disk and filesystems, network and system calls, and eBPF, each applied to a
+host and to containers on Kubernetes, where the saturated resource is often a cgroup limit on a node
+that looks idle. Runs locally in capped Docker containers and on the `practice` cluster, with no root
+needed.
+*(Gregg; Rice)*
+
+| # | Lesson | Status |
+|---|---|---|
+| l01 | [Method first: USE, RED, a first-minute checklist, and why averages lie](22-linux-performance/l01-method-use-red/) | ✅ |
+| l02 | [CPU: load, run queues, throttling and profiles](22-linux-performance/l02-cpu/) | ✅ |
+| l03 | [Memory: page cache, working set, pressure and the OOM killer](22-linux-performance/l03-memory/) | ✅ |
+| l04 | [Disk and filesystems: IOPS, latency, queues, fsync, and "full" that isn't](22-linux-performance/l04-disk-and-filesystems/) | ✅ |
+| l05 | [Network and syscalls: ss, nstat, DNS, strace and /proc](22-linux-performance/l05-network-and-syscalls/) | ✅ |
+| l06 | [eBPF for observability: tracing the kernel safely, and the tools built on it](22-linux-performance/l06-ebpf-observability/) | ✅ |
 
 ## 23 Helm and Kustomize in depth
 

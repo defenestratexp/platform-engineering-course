@@ -1,0 +1,218 @@
+# execsnoop-bpfcc -T   (10 seconds, node gke-pool-b-7)
+TIME     PCOMM            PID     PPID    RET ARGS
+10:21:04 sh               48001   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:04 openssl          48002   48001     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:04 mount            48204   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/kube-api-access-x2k9p/volumes
+10:21:04 date             48003   48001     0 /usr/bin/date +%s
+10:21:04 mount            48207   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-91c2/volumes
+10:21:04 sh               48005   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:04 openssl          48006   48005     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:04 date             48007   48005     0 /usr/bin/date +%s
+10:21:04 mount            48209   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-3f1a/volumes
+10:21:04 sh               48010   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:04 openssl          48011   48010     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:04 date             48012   48010     0 /usr/bin/date +%s
+10:21:04 mount            48212   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/kube-api-access-x2k9p/volumes
+10:21:04 sh               48014   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:04 openssl          48015   48014     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:04 date             48016   48014     0 /usr/bin/date +%s
+10:21:04 mount            48215   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-3f1a/volumes
+10:21:04 sh               48018   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:04 openssl          48019   48018     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:04 date             48020   48018     0 /usr/bin/date +%s
+10:21:04 mount            48216   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-91c2/volumes
+10:21:05 sh               48023   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:05 openssl          48024   48023     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:05 mount            48217   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/kube-api-access-x2k9p/volumes
+10:21:05 date             48025   48023     0 /usr/bin/date +%s
+10:21:05 mount            48220   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-0b7e/volumes
+10:21:05 runc             48326   1544      0 /usr/bin/runc --root /run/containerd/runc/k8s.io exec --process /tmp/runc-process ledger
+10:21:05 sh               48026   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:05 openssl          48027   48026     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:05 date             48028   48026     0 /usr/bin/date +%s
+10:21:05 cat              48327   48326     0 /bin/cat /tmp/ready
+10:21:05 mount            48221   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/kube-api-access-x2k9p/volumes
+10:21:05 sh               48031   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:05 openssl          48032   48031     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:05 date             48033   48031     0 /usr/bin/date +%s
+10:21:05 mount            48223   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-0b7e/volumes
+10:21:05 sh               48036   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:05 openssl          48037   48036     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:05 date             48038   48036     0 /usr/bin/date +%s
+10:21:05 mount            48226   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-3f1a/volumes
+10:21:05 sh               48041   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:05 openssl          48042   48041     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:05 date             48043   48041     0 /usr/bin/date +%s
+10:21:05 mount            48228   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/kube-api-access-x2k9p/volumes
+10:21:06 mount            48231   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/kube-api-access-x2k9p/volumes
+10:21:06 sh               48046   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:06 openssl          48047   48046     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:06 date             48048   48046     0 /usr/bin/date +%s
+10:21:06 mount            48232   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-0b7e/volumes
+10:21:06 sh               48051   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:06 openssl          48052   48051     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:06 date             48053   48051     0 /usr/bin/date +%s
+10:21:06 mount            48234   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-0b7e/volumes
+10:21:06 sh               48056   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:06 openssl          48057   48056     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:06 date             48058   48056     0 /usr/bin/date +%s
+10:21:06 mount            48237   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/kube-api-access-x2k9p/volumes
+10:21:06 sh               48059   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:06 openssl          48060   48059     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:06 date             48061   48059     0 /usr/bin/date +%s
+10:21:06 mount            48238   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-91c2/volumes
+10:21:06 sh               48063   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:06 openssl          48064   48063     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:06 mount            48239   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/kube-api-access-x2k9p/volumes
+10:21:06 date             48065   48063     0 /usr/bin/date +%s
+10:21:06 mount            48240   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-0b7e/volumes
+10:21:07 sh               48068   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:07 openssl          48069   48068     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:07 date             48070   48068     0 /usr/bin/date +%s
+10:21:07 mount            48243   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-0b7e/volumes
+10:21:07 sh               48072   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:07 openssl          48073   48072     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:07 date             48074   48072     0 /usr/bin/date +%s
+10:21:07 mount            48245   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/kube-api-access-x2k9p/volumes
+10:21:07 sh               48076   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:07 openssl          48077   48076     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:07 date             48078   48076     0 /usr/bin/date +%s
+10:21:07 mount            48247   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-0b7e/volumes
+10:21:07 sh               48079   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:07 openssl          48080   48079     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:07 date             48081   48079     0 /usr/bin/date +%s
+10:21:07 mount            48249   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-0b7e/volumes
+10:21:07 mount            48252   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/kube-api-access-x2k9p/volumes
+10:21:07 sh               48084   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:07 openssl          48085   48084     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:07 date             48086   48084     0 /usr/bin/date +%s
+10:21:07 mount            48254   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-0b7e/volumes
+10:21:08 sh               48089   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:08 openssl          48090   48089     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:08 date             48091   48089     0 /usr/bin/date +%s
+10:21:08 mount            48256   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-0b7e/volumes
+10:21:08 sh               48092   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:08 openssl          48093   48092     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:08 date             48094   48092     0 /usr/bin/date +%s
+10:21:08 mount            48257   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-3f1a/volumes
+10:21:08 sh               48095   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:08 openssl          48096   48095     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:08 date             48097   48095     0 /usr/bin/date +%s
+10:21:08 mount            48259   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-3f1a/volumes
+10:21:08 sh               48100   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:08 openssl          48101   48100     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:08 date             48102   48100     0 /usr/bin/date +%s
+10:21:08 mount            48260   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-0b7e/volumes
+10:21:08 mount            48262   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-3f1a/volumes
+10:21:08 runc             48328   1544      0 /usr/bin/runc --root /run/containerd/runc/k8s.io exec --process /tmp/runc-process ledger
+10:21:08 sh               48103   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:08 cat              48329   48328     0 /bin/cat /tmp/ready
+10:21:08 openssl          48104   48103     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:08 date             48105   48103     0 /usr/bin/date +%s
+10:21:08 mount            48263   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-91c2/volumes
+10:21:09 sh               48108   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:09 openssl          48109   48108     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:09 date             48110   48108     0 /usr/bin/date +%s
+10:21:09 mount            48265   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-0b7e/volumes
+10:21:09 sh               48112   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:09 openssl          48113   48112     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:09 date             48114   48112     0 /usr/bin/date +%s
+10:21:09 mount            48266   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-3f1a/volumes
+10:21:09 sh               48116   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:09 openssl          48117   48116     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:09 date             48118   48116     0 /usr/bin/date +%s
+10:21:09 mount            48268   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-3f1a/volumes
+10:21:09 sh               48119   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:09 openssl          48120   48119     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:09 date             48121   48119     0 /usr/bin/date +%s
+10:21:09 mount            48271   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-91c2/volumes
+10:21:09 mount            48274   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-3f1a/volumes
+10:21:09 sh               48124   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:09 openssl          48125   48124     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:09 date             48126   48124     0 /usr/bin/date +%s
+10:21:09 mount            48275   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-3f1a/volumes
+10:21:10 sh               48127   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:10 openssl          48128   48127     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:10 date             48129   48127     0 /usr/bin/date +%s
+10:21:10 mount            48277   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-0b7e/volumes
+10:21:10 sh               48131   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:10 openssl          48132   48131     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:10 date             48133   48131     0 /usr/bin/date +%s
+10:21:10 mount            48280   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-3f1a/volumes
+10:21:10 sh               48136   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:10 openssl          48137   48136     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:10 date             48138   48136     0 /usr/bin/date +%s
+10:21:10 mount            48282   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-0b7e/volumes
+10:21:10 sh               48139   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:10 openssl          48140   48139     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:10 mount            48284   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-91c2/volumes
+10:21:10 date             48141   48139     0 /usr/bin/date +%s
+10:21:10 mount            48285   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-91c2/volumes
+10:21:10 sh               48143   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:10 openssl          48144   48143     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:10 date             48145   48143     0 /usr/bin/date +%s
+10:21:10 mount            48288   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-91c2/volumes
+10:21:11 sh               48146   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:11 openssl          48147   48146     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:11 date             48148   48146     0 /usr/bin/date +%s
+10:21:11 mount            48291   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-0b7e/volumes
+10:21:11 sh               48150   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:11 openssl          48151   48150     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:11 date             48152   48150     0 /usr/bin/date +%s
+10:21:11 mount            48293   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-0b7e/volumes
+10:21:11 sh               48155   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:11 openssl          48156   48155     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:11 date             48157   48155     0 /usr/bin/date +%s
+10:21:11 mount            48295   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-91c2/volumes
+10:21:11 mount            48296   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-0b7e/volumes
+10:21:11 sh               48158   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:11 openssl          48159   48158     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:11 date             48160   48158     0 /usr/bin/date +%s
+10:21:11 mount            48299   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/kube-api-access-x2k9p/volumes
+10:21:11 sh               48162   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:11 openssl          48163   48162     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:11 date             48164   48162     0 /usr/bin/date +%s
+10:21:11 mount            48300   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-3f1a/volumes
+10:21:12 sh               48166   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:12 openssl          48167   48166     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:12 date             48168   48166     0 /usr/bin/date +%s
+10:21:12 mount            48303   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/kube-api-access-x2k9p/volumes
+10:21:12 sh               48171   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:12 openssl          48172   48171     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:12 date             48173   48171     0 /usr/bin/date +%s
+10:21:12 mount            48306   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/kube-api-access-x2k9p/volumes
+10:21:12 runc             48330   1544      0 /usr/bin/runc --root /run/containerd/runc/k8s.io exec --process /tmp/runc-process ledger
+10:21:12 cat              48331   48330     0 /bin/cat /tmp/ready
+10:21:12 sh               48176   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:12 openssl          48177   48176     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:12 date             48178   48176     0 /usr/bin/date +%s
+10:21:12 mount            48308   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-91c2/volumes
+10:21:12 mount            48310   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-91c2/volumes
+10:21:12 sh               48179   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:12 openssl          48180   48179     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:12 date             48181   48179     0 /usr/bin/date +%s
+10:21:12 mount            48311   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/kube-api-access-x2k9p/volumes
+10:21:12 sh               48182   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:12 openssl          48183   48182     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:12 date             48184   48182     0 /usr/bin/date +%s
+10:21:12 mount            48313   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-0b7e/volumes
+10:21:13 sh               48186   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:13 openssl          48187   48186     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:13 date             48188   48186     0 /usr/bin/date +%s
+10:21:13 mount            48316   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-91c2/volumes
+10:21:13 sh               48190   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:13 openssl          48191   48190     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:13 date             48192   48190     0 /usr/bin/date +%s
+10:21:13 mount            48317   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-91c2/volumes
+10:21:13 sh               48194   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:13 openssl          48195   48194     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:13 date             48196   48194     0 /usr/bin/date +%s
+10:21:13 mount            48319   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-3f1a/volumes
+10:21:13 mount            48321   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-3f1a/volumes
+10:21:13 sh               48197   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:13 openssl          48198   48197     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:13 date             48199   48197     0 /usr/bin/date +%s
+10:21:13 mount            48324   911       0 /usr/bin/mount -t tmpfs tmpfs /var/lib/kubelet/pods/pvc-3f1a/volumes
+10:21:13 sh               48201   3120      0 /bin/sh -c openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt && date +%s
+10:21:13 openssl          48202   48201     0 /usr/bin/openssl x509 -checkend 86400 -noout -in /etc/certs/tls.crt
+10:21:13 date             48203   48201     0 /usr/bin/date +%s
