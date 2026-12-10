@@ -303,8 +303,20 @@ Kubernetes interview drills, anti-pattern reviews, capstones. *(Vedmich & Dovnar
 
 ## 18 GCP foundations in depth
 
-Resource hierarchy and IAM, organization policies, Shared VPC and VPC Service Controls, Cloud Build
-and Cloud Deploy, Artifact Registry, Config Connector. 📋 planned
+Resource hierarchy and IAM, organization policies, networking (Shared VPC, firewall policies, Private
+Google Access, Cloud NAT, VPC Service Controls), landing zones and the project factory as code, build
+and delivery (Artifact Registry, Cloud Build, Cloud Deploy), and operating the org from its audit logs
+and asset inventory. All challenges run offline, with no GCP account.
+*(Chowdhary & Kulkarni; Costa & Hodun; Madamanchi; Ipsale & Gilioli)*
+
+| # | Lesson | Status |
+|---|---|---|
+| l01 | [Resource hierarchy and IAM: inheritance, roles, service accounts and impersonation, conditions, deny policies](18-gcp-foundations/l01-hierarchy-and-iam/) | ✅ |
+| l02 | [Organization policies and guardrails: list and boolean constraints, inheritance, custom constraints, dry run](18-gcp-foundations/l02-org-policies/) | ✅ |
+| l03 | [Networking: global VPCs, firewall rules and policies, Shared VPC, Private Google Access, Cloud NAT, private GKE, VPC Service Controls](18-gcp-foundations/l03-networking/) | ✅ |
+| l04 | [Landing zones as code: stages, state and identities, the project factory, Config Connector vs Terraform](18-gcp-foundations/l04-landing-zones-as-code/) | ✅ |
+| l05 | [Build and delivery: Artifact Registry, Cloud Build, Cloud Deploy, Binary Authorization](18-gcp-foundations/l05-build-and-delivery/) | ✅ |
+| l06 | [Operating an org: audit logs, sinks, Security Command Center, Asset Inventory, quotas](18-gcp-foundations/l06-operating-an-org/) | ✅ |
 
 ## 19 PKI, TLS and secrets
 

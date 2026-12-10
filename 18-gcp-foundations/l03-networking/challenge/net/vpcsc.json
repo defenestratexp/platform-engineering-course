@@ -1,0 +1,29 @@
+{
+  "_about": "The org's VPC Service Controls access policy, trimmed. Projects in a perimeter are listed by ID here; the API uses project numbers.",
+  "accessLevels": {
+    "corp-network": {"ipSubnetworks": ["203.0.113.0/24"]}
+  },
+  "perimeters": {
+    "prod-data": {
+      "resources": ["shop-prod", "data-prod"],
+      "restrictedServices": ["storage.googleapis.com", "bigquery.googleapis.com"],
+      "accessLevels": ["corp-network"],
+      "ingressPolicies": [
+        {"from": {"identities": ["serviceAccount:ci-builder@platform-ci.iam.gserviceaccount.com"], "sources": "any"},
+         "to": {"resources": ["data-prod"], "operations": {"storage.googleapis.com": ["*"]}}}
+      ],
+      "egressPolicies": [
+        {"from": {"identities": "ANY_IDENTITY"},
+         "to": {"resources": ["analytics-partner"], "operations": {"bigquery.googleapis.com": ["*"]}}}
+      ]
+    },
+    "nonprod": {
+      "resources": ["shop-dev"],
+      "restrictedServices": ["storage.googleapis.com", "bigquery.googleapis.com"],
+      "accessLevels": [],
+      "ingressPolicies": [],
+      "egressPolicies": []
+    }
+  },
+  "outside_any_perimeter": ["platform-ci", "sandbox-ana", "analytics-partner"]
+}

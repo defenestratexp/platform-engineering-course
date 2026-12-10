@@ -1,0 +1,51 @@
+{
+  "_about": "Shared VPC 'shop-vpc' in host project platform-net. Rules are trimmed to the fields that matter. Hierarchical firewall policies show the node they are associated with.",
+  "hierarchy": {
+    "organizations/100000000001": null,
+    "folders/210000000001 (platform)": "organizations/100000000001",
+    "folders/210000000002 (prod)": "organizations/100000000001",
+    "folders/210000000003 (nonprod)": "organizations/100000000001",
+    "projects/platform-net (Shared VPC host)": "folders/210000000001 (platform)",
+    "projects/shop-prod (service project)": "folders/210000000002 (prod)",
+    "projects/shop-dev (service project)": "folders/210000000003 (nonprod)"
+  },
+  "network": {"name": "shop-vpc", "project": "platform-net",
+    "subnets": [
+      {"name": "prod-gke", "region": "us-central1", "primary": "10.10.0.0/22", "secondary": {"prod-pods": "10.20.0.0/16", "prod-services": "10.21.0.0/20"}, "privateGoogleAccess": true},
+      {"name": "prod-data", "region": "us-central1", "primary": "10.10.8.0/24", "privateGoogleAccess": true},
+      {"name": "edge", "region": "us-central1", "primary": "10.10.12.0/28"},
+      {"name": "dev", "region": "us-central1", "primary": "10.30.0.0/20"}
+    ]
+  },
+  "instances": [
+    {"name": "gke-shop-node-a", "project": "shop-prod", "subnet": "prod-gke", "ip": "10.10.0.5", "aliasRanges": ["10.20.3.0/24"], "tags": ["gke-shop-node"], "serviceAccount": "gke-nodes@shop-prod.iam.gserviceaccount.com"},
+    {"name": "db-1", "project": "shop-prod", "subnet": "prod-data", "ip": "10.10.8.10", "tags": [], "serviceAccount": "db-vm@shop-prod.iam.gserviceaccount.com"},
+    {"name": "legacy-reports", "project": "shop-prod", "subnet": "prod-data", "ip": "10.10.8.20", "tags": ["db"], "serviceAccount": "300000000021-compute@developer.gserviceaccount.com"},
+    {"name": "bastion", "project": "platform-net", "subnet": "edge", "ip": "10.10.12.2", "externalIp": "203.0.113.10", "tags": ["bastion"], "serviceAccount": "bastion@platform-net.iam.gserviceaccount.com"},
+    {"name": "dev-runner", "project": "shop-dev", "subnet": "dev", "ip": "10.30.1.5", "tags": [], "serviceAccount": "runner@shop-dev.iam.gserviceaccount.com"}
+  ],
+  "hierarchicalPolicies": [
+    {"name": "org-baseline", "associatedWith": "organizations/100000000001", "rules": [
+      {"name": "org-deny-rdp", "priority": 100, "direction": "INGRESS", "action": "deny", "srcIpRanges": ["0.0.0.0/0"], "layer4": ["tcp:3389"]},
+      {"name": "org-allow-iap-ssh", "priority": 200, "direction": "INGRESS", "action": "allow", "srcIpRanges": ["35.235.240.0/20"], "layer4": ["tcp:22"]},
+      {"name": "org-deny-known-bad", "priority": 300, "direction": "EGRESS", "action": "deny", "destIpRanges": ["198.51.100.0/24"], "layer4": ["all"]}
+    ]},
+    {"name": "prod-baseline", "associatedWith": "folders/210000000002 (prod)", "rules": [
+      {"name": "prod-deny-nonprod", "priority": 100, "direction": "INGRESS", "action": "deny", "srcIpRanges": ["10.30.0.0/16"], "layer4": ["all"]},
+      {"name": "prod-allow-health", "priority": 200, "direction": "INGRESS", "action": "goto_next", "srcIpRanges": ["35.191.0.0/16", "130.211.0.0/22"], "layer4": ["tcp:8080"]}
+    ]}
+  ],
+  "vpcFirewallRules": [
+    {"name": "allow-bastion-ssh", "priority": 900, "direction": "INGRESS", "action": "allow", "sourceRanges": ["203.0.113.0/24"], "targetTags": ["bastion"], "layer4": ["tcp:22"]},
+    {"name": "deny-ssh-untrusted-half", "priority": 900, "direction": "INGRESS", "action": "deny", "sourceRanges": ["203.0.113.128/25"], "targetTags": ["bastion"], "layer4": ["tcp:22"]},
+    {"name": "allow-legacy-admin", "priority": 500, "direction": "INGRESS", "action": "allow", "sourceRanges": ["10.30.0.0/16"], "targetTags": ["db"], "layer4": ["tcp:5432"], "disabled": true},
+    {"name": "allow-lb-health", "priority": 1000, "direction": "INGRESS", "action": "allow", "sourceRanges": ["35.191.0.0/16", "130.211.0.0/22"], "targetTags": ["gke-shop-node"], "layer4": ["tcp:8080"]},
+    {"name": "allow-db-from-gke", "priority": 1000, "direction": "INGRESS", "action": "allow", "sourceRanges": ["10.10.0.0/22"], "targetServiceAccounts": ["db-vm@shop-prod.iam.gserviceaccount.com"], "layer4": ["tcp:5432"]},
+    {"name": "deny-db-others", "priority": 1100, "direction": "INGRESS", "action": "deny", "sourceRanges": ["0.0.0.0/0"], "targetServiceAccounts": ["db-vm@shop-prod.iam.gserviceaccount.com"], "layer4": ["tcp:5432"]},
+    {"name": "deny-db-tag", "priority": 2000, "direction": "INGRESS", "action": "deny", "sourceRanges": ["0.0.0.0/0"], "targetTags": ["db"], "layer4": ["tcp:5432"]},
+    {"name": "allow-internal", "priority": 65000, "direction": "INGRESS", "action": "allow", "sourceRanges": ["10.0.0.0/8"], "layer4": ["all"]},
+    {"name": "allow-egress-internal", "priority": 1000, "direction": "EGRESS", "action": "allow", "destinationRanges": ["10.0.0.0/8"], "layer4": ["all"]},
+    {"name": "allow-egress-google-apis", "priority": 1000, "direction": "EGRESS", "action": "allow", "destinationRanges": ["199.36.153.8/30"], "layer4": ["tcp:443"]},
+    {"name": "deny-all-egress", "priority": 65534, "direction": "EGRESS", "action": "deny", "destinationRanges": ["0.0.0.0/0"], "layer4": ["all"]}
+  ]
+}

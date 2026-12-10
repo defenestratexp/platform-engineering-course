@@ -1,0 +1,44 @@
+apiVersion: deploy.cloud.google.com/v1
+kind: DeliveryPipeline
+metadata:
+  name: orders-api
+description: orders-api to dev, staging, prod
+serialPipeline:
+  stages:
+    - targetId: dev
+      profiles: [dev]
+    - targetId: prod
+      profiles: [production]
+    - targetId: staging
+      profiles: [staging]
+---
+apiVersion: deploy.cloud.google.com/v1
+kind: Target
+metadata:
+  name: dev
+gke:
+  cluster: projects/exm-orders-dev/locations/us-central1/clusters/orders
+executionConfigs:
+  - usages: [RENDER, DEPLOY]
+    serviceAccount: cb-orders@exm-ci.iam.gserviceaccount.com
+---
+apiVersion: deploy.cloud.google.com/v1
+kind: Target
+metadata:
+  name: stage
+gke:
+  cluster: projects/exm-orders-stg/locations/us-central1/clusters/orders
+executionConfigs:
+  - usages: [RENDER, DEPLOY]
+    serviceAccount: cb-orders@exm-ci.iam.gserviceaccount.com
+---
+apiVersion: deploy.cloud.google.com/v1
+kind: Target
+metadata:
+  name: prod
+requireApproval: false
+gke:
+  cluster: exm-orders-prd/orders
+executionConfigs:
+  - usages: [RENDER, DEPLOY]
+    serviceAccount: cb-orders@exm-ci.iam.gserviceaccount.com

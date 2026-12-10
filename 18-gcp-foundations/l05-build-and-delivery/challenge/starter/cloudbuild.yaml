@@ -1,0 +1,36 @@
+# Build, test and release orders-api. Triggered on push to main.
+substitutions:
+  REGION: us-central1
+
+steps:
+  - id: test
+    name: node:22
+    entrypoint: bash
+    env:
+      - NPM_TOKEN=npm_9f8e7d6c5b4a39281706f5e4d3c2b1a0
+    args: ["-c", "npm ci && npm test"]
+    dir: app
+
+  - id: build
+    name: gcr.io/cloud-builders/docker
+    waitFor: ["unit-tests"]
+    args: ["build", "-t", "gcr.io/$PROJECT_ID/orders-api:latest", "app"]
+
+  - id: push
+    name: gcr.io/cloud-builders/docker
+    args: ["push", "gcr.io/$PROJECT_ID/orders-api:latest"]
+
+  - id: release
+    name: gcr.io/google.com/cloudsdktool/cloud-sdk:slim
+    entrypoint: gcloud
+    waitFor: ["-"]
+    args:
+      - deploy
+      - releases
+      - create
+      - release_$BUILD_ID
+      - --delivery-pipeline=orders
+      - --region=$_REGION
+      - --images=orders-api=gcr.io/$PROJECT_ID/orders-api:latest
+
+serviceAccount: projects/exm-ci/serviceAccounts/cb-orders@exm-ci.iam.gserviceaccount.com

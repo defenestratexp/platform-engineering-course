@@ -1,0 +1,542 @@
+[
+ {
+  "insertId": "a4180d890aa",
+  "logName": "projects/exm-ci/logs/cloudaudit.googleapis.com%2Factivity",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "cb-orders@exm-ci.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "private",
+    "callerSuppliedUserAgent": "Terraform/1.17.2 terraform-provider-google/7.12.0"
+   },
+   "serviceName": "cloudbuild.googleapis.com",
+   "methodName": "google.devtools.cloudbuild.v1.CloudBuild.CreateBuild",
+   "resourceName": "projects/exm-ci/locations/us-central1/builds",
+   "authorizationInfo": [
+    {
+     "resource": "projects/exm-ci/locations/us-central1/builds",
+     "permission": "cloudbuild.builds.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "build",
+   "labels": {
+    "project_id": "exm-ci",
+    "build_id": "92b66a12-0000"
+   }
+  },
+  "timestamp": "2026-12-09T17:44:00.198745Z",
+  "severity": "NOTICE",
+  "receiveTimestamp": "2026-12-09T17:44:00.405745Z"
+ },
+ {
+  "insertId": "5578f7cf77ae",
+  "logName": "projects/exm-ci/logs/cloudaudit.googleapis.com%2Factivity",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "cb-orders@exm-ci.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "private",
+    "callerSuppliedUserAgent": "(gzip),gzip(gfe)"
+   },
+   "serviceName": "cloudbuild.googleapis.com",
+   "methodName": "google.devtools.cloudbuild.v1.CloudBuild.CreateBuild",
+   "resourceName": "projects/exm-ci/locations/us-central1/builds",
+   "authorizationInfo": [
+    {
+     "resource": "projects/exm-ci/locations/us-central1/builds",
+     "permission": "cloudbuild.builds.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "build",
+   "labels": {
+    "project_id": "exm-ci",
+    "build_id": "4dfbcce0-0000"
+   }
+  },
+  "timestamp": "2026-12-09T17:27:00.290095Z",
+  "severity": "NOTICE",
+  "receiveTimestamp": "2026-12-09T17:27:00.399095Z"
+ },
+ {
+  "insertId": "33ff37133ce1",
+  "logName": "projects/exm-ci/logs/cloudaudit.googleapis.com%2Factivity",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "cb-orders@exm-ci.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "private",
+    "callerSuppliedUserAgent": "Terraform/1.17.2 terraform-provider-google/7.12.0"
+   },
+   "serviceName": "cloudbuild.googleapis.com",
+   "methodName": "google.devtools.cloudbuild.v1.CloudBuild.CreateBuild",
+   "resourceName": "projects/exm-ci/locations/us-central1/builds",
+   "authorizationInfo": [
+    {
+     "resource": "projects/exm-ci/locations/us-central1/builds",
+     "permission": "cloudbuild.builds.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "build",
+   "labels": {
+    "project_id": "exm-ci",
+    "build_id": "994fc559-0000"
+   }
+  },
+  "timestamp": "2026-12-09T15:42:00.428868Z",
+  "severity": "NOTICE",
+  "receiveTimestamp": "2026-12-09T15:42:00.519868Z"
+ },
+ {
+  "insertId": "1055c9362b2a",
+  "logName": "projects/exm-ci/logs/cloudaudit.googleapis.com%2Factivity",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "cb-orders@exm-ci.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "private",
+    "callerSuppliedUserAgent": "Terraform/1.17.2 terraform-provider-google/7.12.0"
+   },
+   "serviceName": "cloudbuild.googleapis.com",
+   "methodName": "google.devtools.cloudbuild.v1.CloudBuild.CreateBuild",
+   "resourceName": "projects/exm-ci/locations/us-central1/builds",
+   "authorizationInfo": [
+    {
+     "resource": "projects/exm-ci/locations/us-central1/builds",
+     "permission": "cloudbuild.builds.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "build",
+   "labels": {
+    "project_id": "exm-ci",
+    "build_id": "ce21c4be-0000"
+   }
+  },
+  "timestamp": "2026-12-09T15:36:00.441678Z",
+  "severity": "NOTICE",
+  "receiveTimestamp": "2026-12-09T15:36:00.829678Z"
+ },
+ {
+  "insertId": "8e9aa9b7b58a",
+  "logName": "projects/exm-ci/logs/cloudaudit.googleapis.com%2Factivity",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "cb-orders@exm-ci.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "private",
+    "callerSuppliedUserAgent": "google-cloud-sdk gcloud/551.0.0 command/gcloud.storage.cp"
+   },
+   "serviceName": "cloudbuild.googleapis.com",
+   "methodName": "google.devtools.cloudbuild.v1.CloudBuild.CreateBuild",
+   "resourceName": "projects/exm-ci/locations/us-central1/builds",
+   "authorizationInfo": [
+    {
+     "resource": "projects/exm-ci/locations/us-central1/builds",
+     "permission": "cloudbuild.builds.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "build",
+   "labels": {
+    "project_id": "exm-ci",
+    "build_id": "3e708e77-0000"
+   }
+  },
+  "timestamp": "2026-12-09T15:21:00.940217Z",
+  "severity": "NOTICE",
+  "receiveTimestamp": "2026-12-09T15:21:01.326217Z"
+ },
+ {
+  "insertId": "3e901d8b5a28",
+  "logName": "projects/exm-ci/logs/cloudaudit.googleapis.com%2Factivity",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "cb-orders@exm-ci.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "private",
+    "callerSuppliedUserAgent": "Terraform/1.17.2 terraform-provider-google/7.12.0"
+   },
+   "serviceName": "cloudbuild.googleapis.com",
+   "methodName": "google.devtools.cloudbuild.v1.CloudBuild.CreateBuild",
+   "resourceName": "projects/exm-ci/locations/us-central1/builds",
+   "authorizationInfo": [
+    {
+     "resource": "projects/exm-ci/locations/us-central1/builds",
+     "permission": "cloudbuild.builds.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "build",
+   "labels": {
+    "project_id": "exm-ci",
+    "build_id": "6ac1cf3a-0000"
+   }
+  },
+  "timestamp": "2026-12-09T15:04:00.134927Z",
+  "severity": "NOTICE",
+  "receiveTimestamp": "2026-12-09T15:04:00.796927Z"
+ },
+ {
+  "insertId": "3b349c3d4956",
+  "logName": "projects/exm-ci/logs/cloudaudit.googleapis.com%2Factivity",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "cb-orders@exm-ci.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "private",
+    "callerSuppliedUserAgent": "Terraform/1.17.2 terraform-provider-google/7.12.0"
+   },
+   "serviceName": "cloudbuild.googleapis.com",
+   "methodName": "google.devtools.cloudbuild.v1.CloudBuild.CreateBuild",
+   "resourceName": "projects/exm-ci/locations/us-central1/builds",
+   "authorizationInfo": [
+    {
+     "resource": "projects/exm-ci/locations/us-central1/builds",
+     "permission": "cloudbuild.builds.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "build",
+   "labels": {
+    "project_id": "exm-ci",
+    "build_id": "3d57929c-0000"
+   }
+  },
+  "timestamp": "2026-12-09T14:23:00.757015Z",
+  "severity": "NOTICE",
+  "receiveTimestamp": "2026-12-09T14:23:01.388015Z"
+ },
+ {
+  "insertId": "f4c0c23a8e72",
+  "logName": "projects/exm-ci/logs/cloudaudit.googleapis.com%2Factivity",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "cb-orders@exm-ci.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "private",
+    "callerSuppliedUserAgent": "(gzip),gzip(gfe)"
+   },
+   "serviceName": "cloudbuild.googleapis.com",
+   "methodName": "google.devtools.cloudbuild.v1.CloudBuild.CreateBuild",
+   "resourceName": "projects/exm-ci/locations/us-central1/builds",
+   "authorizationInfo": [
+    {
+     "resource": "projects/exm-ci/locations/us-central1/builds",
+     "permission": "cloudbuild.builds.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "build",
+   "labels": {
+    "project_id": "exm-ci",
+    "build_id": "83f3507d-0000"
+   }
+  },
+  "timestamp": "2026-12-09T13:58:00.224524Z",
+  "severity": "NOTICE",
+  "receiveTimestamp": "2026-12-09T13:58:00.877524Z"
+ },
+ {
+  "insertId": "889bdb5ae90e",
+  "logName": "projects/exm-ci/logs/cloudaudit.googleapis.com%2Factivity",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "cb-orders@exm-ci.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "private",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "cloudbuild.googleapis.com",
+   "methodName": "google.devtools.cloudbuild.v1.CloudBuild.CreateBuild",
+   "resourceName": "projects/exm-ci/locations/us-central1/builds",
+   "authorizationInfo": [
+    {
+     "resource": "projects/exm-ci/locations/us-central1/builds",
+     "permission": "cloudbuild.builds.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "build",
+   "labels": {
+    "project_id": "exm-ci",
+    "build_id": "b1a47289-0000"
+   }
+  },
+  "timestamp": "2026-12-09T13:20:00.220650Z",
+  "severity": "NOTICE",
+  "receiveTimestamp": "2026-12-09T13:20:00.705650Z"
+ },
+ {
+  "insertId": "b3e09a63c550",
+  "logName": "projects/exm-ci/logs/cloudaudit.googleapis.com%2Factivity",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "cb-orders@exm-ci.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "private",
+    "callerSuppliedUserAgent": "(gzip),gzip(gfe)"
+   },
+   "serviceName": "cloudbuild.googleapis.com",
+   "methodName": "google.devtools.cloudbuild.v1.CloudBuild.CreateBuild",
+   "resourceName": "projects/exm-ci/locations/us-central1/builds",
+   "authorizationInfo": [
+    {
+     "resource": "projects/exm-ci/locations/us-central1/builds",
+     "permission": "cloudbuild.builds.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "build",
+   "labels": {
+    "project_id": "exm-ci",
+    "build_id": "803cb5a8-0000"
+   }
+  },
+  "timestamp": "2026-12-09T13:02:00.714170Z",
+  "severity": "NOTICE",
+  "receiveTimestamp": "2026-12-09T13:02:01.154170Z"
+ },
+ {
+  "insertId": "9c1e20420f3",
+  "logName": "projects/exm-ci/logs/cloudaudit.googleapis.com%2Factivity",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "cb-orders@exm-ci.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "private",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "cloudbuild.googleapis.com",
+   "methodName": "google.devtools.cloudbuild.v1.CloudBuild.CreateBuild",
+   "resourceName": "projects/exm-ci/locations/us-central1/builds",
+   "authorizationInfo": [
+    {
+     "resource": "projects/exm-ci/locations/us-central1/builds",
+     "permission": "cloudbuild.builds.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "build",
+   "labels": {
+    "project_id": "exm-ci",
+    "build_id": "a2c97d5c-0000"
+   }
+  },
+  "timestamp": "2026-12-09T10:36:00.119892Z",
+  "severity": "NOTICE",
+  "receiveTimestamp": "2026-12-09T10:36:00.260892Z"
+ },
+ {
+  "insertId": "a1d88c653d89",
+  "logName": "projects/exm-ci/logs/cloudaudit.googleapis.com%2Factivity",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "cb-orders@exm-ci.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "private",
+    "callerSuppliedUserAgent": "Terraform/1.17.2 terraform-provider-google/7.12.0"
+   },
+   "serviceName": "cloudbuild.googleapis.com",
+   "methodName": "google.devtools.cloudbuild.v1.CloudBuild.CreateBuild",
+   "resourceName": "projects/exm-ci/locations/us-central1/builds",
+   "authorizationInfo": [
+    {
+     "resource": "projects/exm-ci/locations/us-central1/builds",
+     "permission": "cloudbuild.builds.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "build",
+   "labels": {
+    "project_id": "exm-ci",
+    "build_id": "7c876996-0000"
+   }
+  },
+  "timestamp": "2026-12-09T09:34:00.117929Z",
+  "severity": "NOTICE",
+  "receiveTimestamp": "2026-12-09T09:34:00.937929Z"
+ },
+ {
+  "insertId": "c18022bf31f2",
+  "logName": "projects/exm-ci/logs/cloudaudit.googleapis.com%2Factivity",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "cb-orders@exm-ci.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "private",
+    "callerSuppliedUserAgent": "(gzip),gzip(gfe)"
+   },
+   "serviceName": "cloudbuild.googleapis.com",
+   "methodName": "google.devtools.cloudbuild.v1.CloudBuild.CreateBuild",
+   "resourceName": "projects/exm-ci/locations/us-central1/builds",
+   "authorizationInfo": [
+    {
+     "resource": "projects/exm-ci/locations/us-central1/builds",
+     "permission": "cloudbuild.builds.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "build",
+   "labels": {
+    "project_id": "exm-ci",
+    "build_id": "4ab3fc5b-0000"
+   }
+  },
+  "timestamp": "2026-12-09T09:13:00.629260Z",
+  "severity": "NOTICE",
+  "receiveTimestamp": "2026-12-09T09:13:01.238260Z"
+ },
+ {
+  "insertId": "9aaee587d304",
+  "logName": "projects/exm-ci/logs/cloudaudit.googleapis.com%2Factivity",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "cb-orders@exm-ci.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "private",
+    "callerSuppliedUserAgent": "google-cloud-sdk gcloud/551.0.0 command/gcloud.storage.cp"
+   },
+   "serviceName": "cloudbuild.googleapis.com",
+   "methodName": "google.devtools.cloudbuild.v1.CloudBuild.CreateBuild",
+   "resourceName": "projects/exm-ci/locations/us-central1/builds",
+   "authorizationInfo": [
+    {
+     "resource": "projects/exm-ci/locations/us-central1/builds",
+     "permission": "cloudbuild.builds.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "build",
+   "labels": {
+    "project_id": "exm-ci",
+    "build_id": "2b37e15d-0000"
+   }
+  },
+  "timestamp": "2026-12-09T07:18:00.042210Z",
+  "severity": "NOTICE",
+  "receiveTimestamp": "2026-12-09T07:18:00.893210Z"
+ },
+ {
+  "insertId": "9f766dfcea9",
+  "logName": "projects/exm-ci/logs/cloudaudit.googleapis.com%2Factivity",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "cb-orders@exm-ci.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "private",
+    "callerSuppliedUserAgent": "Terraform/1.17.2 terraform-provider-google/7.12.0"
+   },
+   "serviceName": "cloudbuild.googleapis.com",
+   "methodName": "google.devtools.cloudbuild.v1.CloudBuild.CreateBuild",
+   "resourceName": "projects/exm-ci/locations/us-central1/builds",
+   "authorizationInfo": [
+    {
+     "resource": "projects/exm-ci/locations/us-central1/builds",
+     "permission": "cloudbuild.builds.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "build",
+   "labels": {
+    "project_id": "exm-ci",
+    "build_id": "743eafcb-0000"
+   }
+  },
+  "timestamp": "2026-12-09T07:08:00.361120Z",
+  "severity": "NOTICE",
+  "receiveTimestamp": "2026-12-09T07:08:00.709120Z"
+ }
+]

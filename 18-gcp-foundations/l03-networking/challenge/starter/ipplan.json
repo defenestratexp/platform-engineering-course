@@ -1,0 +1,20 @@
+{
+ "prod-us": {
+  "nodes": "",
+  "pods": "",
+  "services": "",
+  "control_plane": ""
+ },
+ "prod-eu": {
+  "nodes": "",
+  "pods": "",
+  "services": "",
+  "control_plane": ""
+ },
+ "dev-us": {
+  "nodes": "",
+  "pods": "",
+  "services": "",
+  "control_plane": ""
+ }
+}

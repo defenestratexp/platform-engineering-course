@@ -1,0 +1,29 @@
+{
+  "_about": "The example.com organization: hierarchy and the resources the puzzle asks about. Names follow the shapes IAM uses in conditions (resource.name). Numbers are made up.",
+  "nodes": [
+    {"name": "organizations/100000000001", "type": "organization", "display": "example.com", "parent": null},
+    {"name": "folders/200000000001", "type": "folder", "display": "platform", "parent": "organizations/100000000001"},
+    {"name": "folders/200000000002", "type": "folder", "display": "prod", "parent": "organizations/100000000001"},
+    {"name": "folders/200000000003", "type": "folder", "display": "nonprod", "parent": "organizations/100000000001"},
+    {"name": "projects/platform-ci", "type": "project", "number": "300000000011", "parent": "folders/200000000001"},
+    {"name": "projects/shop-prod", "type": "project", "number": "300000000021", "parent": "folders/200000000002"},
+    {"name": "projects/shop-dev", "type": "project", "number": "300000000031", "parent": "folders/200000000003"}
+  ],
+  "resources": [
+    {"name": "projects/_/buckets/shop-prod-orders", "type": "storage.googleapis.com/Bucket", "project": "projects/shop-prod"},
+    {"name": "projects/_/buckets/shop-prod-exports", "type": "storage.googleapis.com/Bucket", "project": "projects/shop-prod"},
+    {"name": "projects/_/buckets/shop-dev-scratch", "type": "storage.googleapis.com/Bucket", "project": "projects/shop-dev"},
+    {"name": "projects/shop-prod/secrets/db-password", "type": "secretmanager.googleapis.com/Secret", "project": "projects/shop-prod"},
+    {"name": "projects/shop-prod/secrets/stripe-key", "type": "secretmanager.googleapis.com/Secret", "project": "projects/shop-prod"},
+    {"name": "projects/shop-prod/secrets/payments-signing-key", "type": "secretmanager.googleapis.com/Secret", "project": "projects/shop-prod"},
+    {"name": "projects/shop-dev/secrets/db-password", "type": "secretmanager.googleapis.com/Secret", "project": "projects/shop-dev"},
+    {"name": "projects/shop-prod/locations/us-central1/clusters/shop", "type": "container.googleapis.com/Cluster", "project": "projects/shop-prod"},
+    {"name": "projects/shop-dev/locations/us-central1/clusters/shop", "type": "container.googleapis.com/Cluster", "project": "projects/shop-dev"},
+    {"name": "projects/platform-ci/locations/us-central1/repositories/containers", "type": "artifactregistry.googleapis.com/Repository", "project": "projects/platform-ci"},
+    {"name": "projects/platform-ci/serviceAccounts/ci-builder@platform-ci.iam.gserviceaccount.com", "type": "iam.googleapis.com/ServiceAccount", "project": "projects/platform-ci"},
+    {"name": "projects/shop-prod/serviceAccounts/deployer-prod@shop-prod.iam.gserviceaccount.com", "type": "iam.googleapis.com/ServiceAccount", "project": "projects/shop-prod"},
+    {"name": "projects/shop-prod/serviceAccounts/orders-api@shop-prod.iam.gserviceaccount.com", "type": "iam.googleapis.com/ServiceAccount", "project": "projects/shop-prod"},
+    {"name": "projects/shop-prod/serviceAccounts/db-admin@shop-prod.iam.gserviceaccount.com", "type": "iam.googleapis.com/ServiceAccount", "project": "projects/shop-prod"},
+    {"name": "projects/shop-dev/serviceAccounts/deployer-dev@shop-dev.iam.gserviceaccount.com", "type": "iam.googleapis.com/ServiceAccount", "project": "projects/shop-dev"}
+  ]
+}

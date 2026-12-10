@@ -1,0 +1,23 @@
+{
+  "_about": "The address space the network team gave the platform for three new GKE clusters, what is already in use, and what each cluster must hold.",
+  "allocated": "10.64.0.0/13",
+  "in_use": [
+    {"cidr": "10.0.0.0/12", "what": "on-premises (routes arrive over the interconnect)"},
+    {"cidr": "10.64.0.0/20", "what": "existing subnet 'legacy-vms' in the allocation"},
+    {"cidr": "10.66.0.0/16", "what": "vendor VPC, peered"},
+    {"cidr": "10.70.128.0/17", "what": "reserved for the next region"}
+  ],
+  "clusters": {
+    "prod-us": {"region": "us-central1", "max_nodes": 200, "max_pods_per_node": 110, "max_services": 4000},
+    "prod-eu": {"region": "europe-west1", "max_nodes": 100, "max_pods_per_node": 64, "max_services": 2000},
+    "dev-us":  {"region": "us-central1", "max_nodes": 50, "max_pods_per_node": 32, "max_services": 1000}
+  },
+  "rules": [
+    "nodes: the subnet's primary range; it must hold max_nodes addresses after the 4 Google reserves in every subnet",
+    "pods: one secondary range; GKE gives each node a block of the smallest power of two that is at least 2 x max_pods_per_node, so the range must hold max_nodes such blocks",
+    "services: one secondary range holding at least max_services addresses",
+    "control_plane: a /28 for the control plane's private endpoint",
+    "every range is a valid network address (10.64.0.0/14, not 10.64.0.5/14), inside the allocation, and overlaps nothing in use and no other range in the plan",
+    "no range larger than it needs to be by more than one step (a range may be at most twice the minimum size)"
+  ]
+}

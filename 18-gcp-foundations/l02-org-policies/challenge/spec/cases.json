@@ -1,0 +1,369 @@
+{
+ "_about": "Proposed operations and what the signed-off policy set must decide for each. verify.sh also runs held-out cases (spec/heldout.dat) on the same rules.",
+ "cases": [
+  {
+   "id": "c01",
+   "project": "projects/shop-prod",
+   "operation": "storage.buckets.insert",
+   "resource": {
+    "name": "shop-prod-c01",
+    "location": "us-central1",
+    "uniformBucketLevelAccess": true
+   },
+   "expect": {
+    "decision": "ALLOWED",
+    "violations": [],
+    "dry_run": []
+   }
+  },
+  {
+   "id": "c02",
+   "project": "projects/shop-prod",
+   "operation": "storage.buckets.insert",
+   "resource": {
+    "name": "shop-prod-c02",
+    "location": "EU",
+    "uniformBucketLevelAccess": true
+   },
+   "expect": {
+    "decision": "DENIED",
+    "violations": [
+     "gcp.resourceLocations"
+    ],
+    "dry_run": []
+   }
+  },
+  {
+   "id": "c03",
+   "project": "projects/data-eu-prod",
+   "operation": "storage.buckets.insert",
+   "resource": {
+    "name": "data-eu-prod-c03",
+    "location": "europe-west3",
+    "uniformBucketLevelAccess": true
+   },
+   "expect": {
+    "decision": "ALLOWED",
+    "violations": [],
+    "dry_run": []
+   }
+  },
+  {
+   "id": "c04",
+   "project": "projects/data-eu-prod",
+   "operation": "storage.buckets.insert",
+   "resource": {
+    "name": "data-eu-prod-c04",
+    "location": "us-central1",
+    "uniformBucketLevelAccess": true
+   },
+   "expect": {
+    "decision": "DENIED",
+    "violations": [
+     "gcp.resourceLocations"
+    ],
+    "dry_run": []
+   }
+  },
+  {
+   "id": "c05",
+   "project": "projects/sandbox-ana",
+   "operation": "storage.buckets.insert",
+   "resource": {
+    "name": "sandbox-ana-c05",
+    "location": "asia-northeast1",
+    "uniformBucketLevelAccess": false
+   },
+   "expect": {
+    "decision": "ALLOWED",
+    "violations": [],
+    "dry_run": []
+   }
+  },
+  {
+   "id": "c06",
+   "project": "projects/shop-dev",
+   "operation": "storage.buckets.insert",
+   "resource": {
+    "name": "shop-dev-c06",
+    "location": "us-east1",
+    "uniformBucketLevelAccess": false
+   },
+   "expect": {
+    "decision": "DENIED",
+    "violations": [
+     "storage.uniformBucketLevelAccess"
+    ],
+    "dry_run": []
+   }
+  },
+  {
+   "id": "c07",
+   "project": "projects/shop-prod",
+   "operation": "setIamPolicy",
+   "resource": {
+    "members": [
+     "group:sre@example.com",
+     "user:lee@eng.example.com"
+    ]
+   },
+   "expect": {
+    "decision": "ALLOWED",
+    "violations": [],
+    "dry_run": []
+   }
+  },
+  {
+   "id": "c08",
+   "project": "projects/shop-prod",
+   "operation": "setIamPolicy",
+   "resource": {
+    "members": [
+     "user:pat@example.net"
+    ]
+   },
+   "expect": {
+    "decision": "DENIED",
+    "violations": [
+     "iam.allowedPolicyMemberDomains"
+    ],
+    "dry_run": []
+   }
+  },
+  {
+   "id": "c09",
+   "project": "projects/data-eu-prod",
+   "operation": "setIamPolicy",
+   "resource": {
+    "members": [
+     "group:analytics@example.net",
+     "group:data-eng@example.com"
+    ]
+   },
+   "expect": {
+    "decision": "ALLOWED",
+    "violations": [],
+    "dry_run": []
+   }
+  },
+  {
+   "id": "c10",
+   "project": "projects/data-eu-prod",
+   "operation": "setIamPolicy",
+   "resource": {
+    "members": [
+     "allUsers"
+    ]
+   },
+   "expect": {
+    "decision": "DENIED",
+    "violations": [
+     "iam.allowedPolicyMemberDomains"
+    ],
+    "dry_run": []
+   }
+  },
+  {
+   "id": "c11",
+   "project": "projects/sandbox-bo",
+   "operation": "setIamPolicy",
+   "resource": {
+    "members": [
+     "user:someone@gmail.com"
+    ]
+   },
+   "expect": {
+    "decision": "DENIED",
+    "violations": [
+     "iam.allowedPolicyMemberDomains"
+    ],
+    "dry_run": []
+   }
+  },
+  {
+   "id": "c12",
+   "project": "projects/platform-net",
+   "operation": "compute.instances.insert",
+   "resource": {
+    "name": "edge-proxy-1",
+    "zone": "us-central1-a",
+    "externalIp": true
+   },
+   "expect": {
+    "decision": "ALLOWED",
+    "violations": [],
+    "dry_run": []
+   }
+  },
+  {
+   "id": "c13",
+   "project": "projects/platform-net",
+   "operation": "compute.instances.insert",
+   "resource": {
+    "name": "jump-1",
+    "zone": "us-central1-a",
+    "externalIp": true
+   },
+   "expect": {
+    "decision": "DENIED",
+    "violations": [
+     "compute.vmExternalIpAccess"
+    ],
+    "dry_run": []
+   }
+  },
+  {
+   "id": "c14",
+   "project": "projects/shop-prod",
+   "operation": "compute.instances.insert",
+   "resource": {
+    "name": "web-1",
+    "zone": "us-central1-b",
+    "externalIp": false
+   },
+   "expect": {
+    "decision": "ALLOWED",
+    "violations": [],
+    "dry_run": []
+   }
+  },
+  {
+   "id": "c15",
+   "project": "projects/sandbox-ana",
+   "operation": "compute.instances.insert",
+   "resource": {
+    "name": "test-1",
+    "zone": "us-east1-b",
+    "externalIp": true
+   },
+   "expect": {
+    "decision": "DENIED",
+    "violations": [
+     "compute.vmExternalIpAccess"
+    ],
+    "dry_run": []
+   }
+  },
+  {
+   "id": "c16",
+   "project": "projects/shop-dev",
+   "operation": "iam.serviceAccountKeys.create",
+   "resource": {
+    "serviceAccount": "app@shop-dev.iam.gserviceaccount.com"
+   },
+   "expect": {
+    "decision": "DENIED",
+    "violations": [
+     "iam.disableServiceAccountKeyCreation"
+    ],
+    "dry_run": []
+   }
+  },
+  {
+   "id": "c17",
+   "project": "projects/sandbox-ana",
+   "operation": "iam.serviceAccountKeys.create",
+   "resource": {
+    "serviceAccount": "app@sandbox-ana.iam.gserviceaccount.com"
+   },
+   "expect": {
+    "decision": "DENIED",
+    "violations": [
+     "iam.disableServiceAccountKeyCreation"
+    ],
+    "dry_run": []
+   }
+  },
+  {
+   "id": "c18",
+   "project": "projects/shop-prod",
+   "operation": "container.clusters.create",
+   "resource": {
+    "name": "shop-prod-c18",
+    "location": "us-central1",
+    "privateClusterConfig": {
+     "enablePrivateNodes": true
+    }
+   },
+   "expect": {
+    "decision": "ALLOWED",
+    "violations": [],
+    "dry_run": []
+   }
+  },
+  {
+   "id": "c19",
+   "project": "projects/shop-prod",
+   "operation": "container.clusters.create",
+   "resource": {
+    "name": "shop-prod-c19",
+    "location": "us-central1",
+    "privateClusterConfig": {
+     "enablePrivateNodes": false
+    }
+   },
+   "expect": {
+    "decision": "DENIED",
+    "violations": [
+     "custom.gkePrivateNodes"
+    ],
+    "dry_run": []
+   }
+  },
+  {
+   "id": "c20",
+   "project": "projects/shop-dev",
+   "operation": "container.clusters.create",
+   "resource": {
+    "name": "shop-dev-c20",
+    "location": "us-central1",
+    "privateClusterConfig": {
+     "enablePrivateNodes": false
+    }
+   },
+   "expect": {
+    "decision": "ALLOWED",
+    "violations": [],
+    "dry_run": [
+     "custom.gkePrivateNodes"
+    ]
+   }
+  },
+  {
+   "id": "c21",
+   "project": "projects/data-eu-dev",
+   "operation": "container.clusters.create",
+   "resource": {
+    "name": "data-eu-dev-c21",
+    "location": "europe-west4",
+    "privateClusterConfig": {
+     "enablePrivateNodes": true
+    }
+   },
+   "expect": {
+    "decision": "ALLOWED",
+    "violations": [],
+    "dry_run": []
+   }
+  },
+  {
+   "id": "c22",
+   "project": "projects/platform-ci",
+   "operation": "container.clusters.create",
+   "resource": {
+    "name": "platform-ci-c22",
+    "location": "us-east4",
+    "privateClusterConfig": {
+     "enablePrivateNodes": false
+    }
+   },
+   "expect": {
+    "decision": "DENIED",
+    "violations": [
+     "custom.gkePrivateNodes"
+    ],
+    "dry_run": []
+   }
+  }
+ ]
+}

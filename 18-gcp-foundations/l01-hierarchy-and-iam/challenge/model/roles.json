@@ -1,0 +1,341 @@
+{
+ "_about": "Roles and the permissions they hold, TRIMMED to the permissions this puzzle uses. Real roles hold many more; see `gcloud iam roles describe ROLE`. The basic roles here are simplified too.",
+ "roles": {
+  "roles/viewer": [
+   "artifactregistry.repositories.get",
+   "artifactregistry.repositories.list",
+   "cloudbuild.builds.get",
+   "cloudbuild.builds.list",
+   "container.clusters.get",
+   "container.clusters.list",
+   "container.deployments.get",
+   "container.deployments.list",
+   "container.pods.get",
+   "container.pods.list",
+   "iam.serviceAccountKeys.get",
+   "iam.serviceAccountKeys.list",
+   "iam.serviceAccounts.get",
+   "iam.serviceAccounts.list",
+   "logging.logEntries.list",
+   "resourcemanager.projects.get",
+   "secretmanager.secrets.get",
+   "secretmanager.secrets.list",
+   "storage.buckets.get",
+   "storage.buckets.list"
+  ],
+  "roles/editor": [
+   "artifactregistry.repositories.downloadArtifacts",
+   "artifactregistry.repositories.get",
+   "artifactregistry.repositories.list",
+   "artifactregistry.repositories.uploadArtifacts",
+   "cloudbuild.builds.create",
+   "cloudbuild.builds.get",
+   "cloudbuild.builds.list",
+   "cloudbuild.builds.update",
+   "container.clusters.get",
+   "container.clusters.list",
+   "container.clusters.update",
+   "container.deployments.create",
+   "container.deployments.delete",
+   "container.deployments.get",
+   "container.deployments.list",
+   "container.deployments.update",
+   "container.pods.delete",
+   "container.pods.get",
+   "container.pods.list",
+   "container.secrets.get",
+   "iam.serviceAccountKeys.create",
+   "iam.serviceAccountKeys.delete",
+   "iam.serviceAccountKeys.get",
+   "iam.serviceAccountKeys.list",
+   "iam.serviceAccounts.actAs",
+   "iam.serviceAccounts.create",
+   "iam.serviceAccounts.delete",
+   "iam.serviceAccounts.get",
+   "iam.serviceAccounts.list",
+   "logging.logEntries.list",
+   "resourcemanager.projects.get",
+   "secretmanager.secrets.create",
+   "secretmanager.secrets.delete",
+   "secretmanager.secrets.get",
+   "secretmanager.secrets.list",
+   "secretmanager.versions.access",
+   "secretmanager.versions.add",
+   "storage.buckets.create",
+   "storage.buckets.delete",
+   "storage.buckets.get",
+   "storage.buckets.list",
+   "storage.buckets.update",
+   "storage.objects.create",
+   "storage.objects.delete",
+   "storage.objects.get",
+   "storage.objects.list",
+   "storage.objects.update"
+  ],
+  "roles/owner": [
+   "artifactregistry.repositories.downloadArtifacts",
+   "artifactregistry.repositories.get",
+   "artifactregistry.repositories.list",
+   "artifactregistry.repositories.uploadArtifacts",
+   "cloudbuild.builds.create",
+   "cloudbuild.builds.get",
+   "cloudbuild.builds.list",
+   "cloudbuild.builds.update",
+   "container.clusters.get",
+   "container.clusters.list",
+   "container.clusters.update",
+   "container.deployments.create",
+   "container.deployments.delete",
+   "container.deployments.get",
+   "container.deployments.list",
+   "container.deployments.update",
+   "container.pods.delete",
+   "container.pods.get",
+   "container.pods.list",
+   "container.secrets.get",
+   "iam.serviceAccountKeys.create",
+   "iam.serviceAccountKeys.delete",
+   "iam.serviceAccountKeys.get",
+   "iam.serviceAccountKeys.list",
+   "iam.serviceAccounts.actAs",
+   "iam.serviceAccounts.create",
+   "iam.serviceAccounts.delete",
+   "iam.serviceAccounts.get",
+   "iam.serviceAccounts.getAccessToken",
+   "iam.serviceAccounts.getIamPolicy",
+   "iam.serviceAccounts.list",
+   "iam.serviceAccounts.setIamPolicy",
+   "iam.serviceAccounts.signJwt",
+   "logging.logEntries.list",
+   "resourcemanager.projects.get",
+   "resourcemanager.projects.getIamPolicy",
+   "resourcemanager.projects.setIamPolicy",
+   "secretmanager.secrets.create",
+   "secretmanager.secrets.delete",
+   "secretmanager.secrets.get",
+   "secretmanager.secrets.getIamPolicy",
+   "secretmanager.secrets.list",
+   "secretmanager.secrets.setIamPolicy",
+   "secretmanager.versions.access",
+   "secretmanager.versions.add",
+   "storage.buckets.create",
+   "storage.buckets.delete",
+   "storage.buckets.get",
+   "storage.buckets.getIamPolicy",
+   "storage.buckets.list",
+   "storage.buckets.setIamPolicy",
+   "storage.buckets.update",
+   "storage.objects.create",
+   "storage.objects.delete",
+   "storage.objects.get",
+   "storage.objects.list",
+   "storage.objects.update"
+  ],
+  "roles/browser": [
+   "resourcemanager.projects.get"
+  ],
+  "roles/resourcemanager.organizationAdmin": [
+   "resourcemanager.organizations.get",
+   "resourcemanager.organizations.getIamPolicy",
+   "resourcemanager.organizations.setIamPolicy",
+   "resourcemanager.folders.get",
+   "resourcemanager.folders.list",
+   "resourcemanager.folders.getIamPolicy",
+   "resourcemanager.folders.setIamPolicy",
+   "resourcemanager.projects.get",
+   "resourcemanager.projects.list",
+   "resourcemanager.projects.getIamPolicy",
+   "resourcemanager.projects.setIamPolicy"
+  ],
+  "roles/iam.securityReviewer": [
+   "resourcemanager.organizations.getIamPolicy",
+   "resourcemanager.folders.getIamPolicy",
+   "resourcemanager.projects.getIamPolicy",
+   "storage.buckets.getIamPolicy",
+   "secretmanager.secrets.getIamPolicy",
+   "iam.serviceAccounts.getIamPolicy",
+   "iam.roles.get",
+   "iam.roles.list"
+  ],
+  "roles/logging.viewer": [
+   "logging.logEntries.list",
+   "logging.logs.list"
+  ],
+  "roles/logging.privateLogViewer": [
+   "logging.logEntries.list",
+   "logging.logs.list",
+   "logging.privateLogEntries.list"
+  ],
+  "roles/storage.objectViewer": [
+   "storage.objects.get",
+   "storage.objects.list"
+  ],
+  "roles/storage.objectCreator": [
+   "storage.objects.create"
+  ],
+  "roles/storage.objectUser": [
+   "storage.objects.create",
+   "storage.objects.delete",
+   "storage.objects.get",
+   "storage.objects.list",
+   "storage.objects.update"
+  ],
+  "roles/storage.objectAdmin": [
+   "storage.objects.create",
+   "storage.objects.delete",
+   "storage.objects.get",
+   "storage.objects.list",
+   "storage.objects.update",
+   "storage.objects.getIamPolicy",
+   "storage.objects.setIamPolicy"
+  ],
+  "roles/storage.admin": [
+   "storage.buckets.create",
+   "storage.buckets.delete",
+   "storage.buckets.get",
+   "storage.buckets.list",
+   "storage.buckets.update",
+   "storage.buckets.getIamPolicy",
+   "storage.buckets.setIamPolicy",
+   "storage.objects.create",
+   "storage.objects.delete",
+   "storage.objects.get",
+   "storage.objects.list",
+   "storage.objects.update"
+  ],
+  "roles/secretmanager.secretAccessor": [
+   "secretmanager.versions.access"
+  ],
+  "roles/secretmanager.viewer": [
+   "secretmanager.secrets.get",
+   "secretmanager.secrets.list",
+   "secretmanager.versions.get",
+   "secretmanager.versions.list"
+  ],
+  "roles/secretmanager.admin": [
+   "secretmanager.secrets.create",
+   "secretmanager.secrets.delete",
+   "secretmanager.secrets.get",
+   "secretmanager.secrets.list",
+   "secretmanager.secrets.getIamPolicy",
+   "secretmanager.secrets.setIamPolicy",
+   "secretmanager.versions.add",
+   "secretmanager.versions.access",
+   "secretmanager.versions.get",
+   "secretmanager.versions.list"
+  ],
+  "roles/iam.serviceAccountUser": [
+   "iam.serviceAccounts.actAs",
+   "iam.serviceAccounts.get",
+   "iam.serviceAccounts.list"
+  ],
+  "roles/iam.serviceAccountTokenCreator": [
+   "iam.serviceAccounts.getAccessToken",
+   "iam.serviceAccounts.getOpenIdToken",
+   "iam.serviceAccounts.implicitDelegation",
+   "iam.serviceAccounts.signBlob",
+   "iam.serviceAccounts.signJwt"
+  ],
+  "roles/iam.serviceAccountKeyAdmin": [
+   "iam.serviceAccountKeys.create",
+   "iam.serviceAccountKeys.delete",
+   "iam.serviceAccountKeys.get",
+   "iam.serviceAccountKeys.list",
+   "iam.serviceAccounts.get",
+   "iam.serviceAccounts.list"
+  ],
+  "roles/iam.serviceAccountAdmin": [
+   "iam.serviceAccounts.create",
+   "iam.serviceAccounts.delete",
+   "iam.serviceAccounts.get",
+   "iam.serviceAccounts.list",
+   "iam.serviceAccounts.update",
+   "iam.serviceAccounts.getIamPolicy",
+   "iam.serviceAccounts.setIamPolicy"
+  ],
+  "roles/iam.workloadIdentityUser": [
+   "iam.serviceAccounts.getAccessToken",
+   "iam.serviceAccounts.getOpenIdToken",
+   "iam.serviceAccounts.signBlob",
+   "iam.serviceAccounts.signJwt"
+  ],
+  "roles/container.viewer": [
+   "container.clusters.get",
+   "container.clusters.list",
+   "container.pods.get",
+   "container.pods.list",
+   "container.deployments.get",
+   "container.deployments.list"
+  ],
+  "roles/container.developer": [
+   "container.clusters.get",
+   "container.clusters.list",
+   "container.deployments.create",
+   "container.deployments.delete",
+   "container.deployments.get",
+   "container.deployments.list",
+   "container.deployments.update",
+   "container.pods.delete",
+   "container.pods.get",
+   "container.pods.list",
+   "container.secrets.get",
+   "container.secrets.list"
+  ],
+  "roles/container.admin": [
+   "container.clusters.create",
+   "container.clusters.delete",
+   "container.clusters.get",
+   "container.clusters.list",
+   "container.clusters.update",
+   "container.deployments.create",
+   "container.deployments.delete",
+   "container.deployments.get",
+   "container.deployments.list",
+   "container.deployments.update",
+   "container.pods.delete",
+   "container.pods.get",
+   "container.pods.list",
+   "container.secrets.get",
+   "container.secrets.list"
+  ],
+  "roles/artifactregistry.reader": [
+   "artifactregistry.repositories.downloadArtifacts",
+   "artifactregistry.repositories.get",
+   "artifactregistry.repositories.list"
+  ],
+  "roles/artifactregistry.writer": [
+   "artifactregistry.repositories.downloadArtifacts",
+   "artifactregistry.repositories.get",
+   "artifactregistry.repositories.list",
+   "artifactregistry.repositories.uploadArtifacts"
+  ],
+  "roles/cloudbuild.builds.editor": [
+   "cloudbuild.builds.create",
+   "cloudbuild.builds.get",
+   "cloudbuild.builds.list",
+   "cloudbuild.builds.update"
+  ],
+  "roles/cloudbuild.builds.viewer": [
+   "cloudbuild.builds.get",
+   "cloudbuild.builds.list"
+  ]
+ },
+ "basic": [
+  "roles/owner",
+  "roles/editor",
+  "roles/viewer"
+ ],
+ "not_in_custom_roles": [
+  "iam.serviceAccounts.getOpenIdToken"
+ ],
+ "org_level_only": [
+  "resourcemanager.organizations.get",
+  "resourcemanager.organizations.getIamPolicy",
+  "resourcemanager.organizations.setIamPolicy",
+  "resourcemanager.folders.get",
+  "resourcemanager.folders.list",
+  "resourcemanager.folders.getIamPolicy",
+  "resourcemanager.folders.setIamPolicy",
+  "resourcemanager.projects.list"
+ ]
+}

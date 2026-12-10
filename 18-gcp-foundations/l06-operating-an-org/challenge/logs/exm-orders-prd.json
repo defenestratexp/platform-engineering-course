@@ -1,0 +1,5284 @@
+[
+ {
+  "insertId": "628ecd25a5c0",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {
+    "code": 7,
+    "message": "orders-api@exm-orders-prd.iam.gserviceaccount.com does not have storage.objects.get access to the Google Cloud Storage object. Permission 'storage.objects.get' denied on resource (or it may not exist)."
+   },
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.32",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-069.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-069.json",
+     "permission": "storage.objects.get",
+     "granted": false,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T18:41:00.825690Z",
+  "severity": "ERROR",
+  "receiveTimestamp": "2026-12-09T18:41:00.973690Z"
+ },
+ {
+  "insertId": "a2519dce36d8",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {
+    "code": 7,
+    "message": "orders-api@exm-orders-prd.iam.gserviceaccount.com does not have storage.objects.get access to the Google Cloud Storage object. Permission 'storage.objects.get' denied on resource (or it may not exist)."
+   },
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.20",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-068.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-068.json",
+     "permission": "storage.objects.get",
+     "granted": false,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T18:36:00.153548Z",
+  "severity": "ERROR",
+  "receiveTimestamp": "2026-12-09T18:36:00.696548Z"
+ },
+ {
+  "insertId": "94d8434c8f2c",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {
+    "code": 7,
+    "message": "orders-api@exm-orders-prd.iam.gserviceaccount.com does not have storage.objects.get access to the Google Cloud Storage object. Permission 'storage.objects.get' denied on resource (or it may not exist)."
+   },
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.17",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-067.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-067.json",
+     "permission": "storage.objects.get",
+     "granted": false,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T18:21:00.098241Z",
+  "severity": "ERROR",
+  "receiveTimestamp": "2026-12-09T18:21:00.368241Z"
+ },
+ {
+  "insertId": "10046c552887",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {
+    "code": 7,
+    "message": "orders-api@exm-orders-prd.iam.gserviceaccount.com does not have storage.objects.get access to the Google Cloud Storage object. Permission 'storage.objects.get' denied on resource (or it may not exist)."
+   },
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.35",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-066.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-066.json",
+     "permission": "storage.objects.get",
+     "granted": false,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T18:15:00.750894Z",
+  "severity": "ERROR",
+  "receiveTimestamp": "2026-12-09T18:15:00.904894Z"
+ },
+ {
+  "insertId": "f66243809b6b",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {
+    "code": 7,
+    "message": "orders-api@exm-orders-prd.iam.gserviceaccount.com does not have storage.objects.get access to the Google Cloud Storage object. Permission 'storage.objects.get' denied on resource (or it may not exist)."
+   },
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.25",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-065.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-065.json",
+     "permission": "storage.objects.get",
+     "granted": false,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T17:55:00.783483Z",
+  "severity": "ERROR",
+  "receiveTimestamp": "2026-12-09T17:55:01.028483Z"
+ },
+ {
+  "insertId": "3b9d5011db9b",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {
+    "code": 7,
+    "message": "orders-api@exm-orders-prd.iam.gserviceaccount.com does not have storage.objects.get access to the Google Cloud Storage object. Permission 'storage.objects.get' denied on resource (or it may not exist)."
+   },
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.20",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-064.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-064.json",
+     "permission": "storage.objects.get",
+     "granted": false,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T17:47:00.023860Z",
+  "severity": "ERROR",
+  "receiveTimestamp": "2026-12-09T17:47:00.160860Z"
+ },
+ {
+  "insertId": "12fdc89312ad",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {
+    "code": 7,
+    "message": "orders-api@exm-orders-prd.iam.gserviceaccount.com does not have storage.objects.get access to the Google Cloud Storage object. Permission 'storage.objects.get' denied on resource (or it may not exist)."
+   },
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.2",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-063.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-063.json",
+     "permission": "storage.objects.get",
+     "granted": false,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T17:34:00.625214Z",
+  "severity": "ERROR",
+  "receiveTimestamp": "2026-12-09T17:34:00.910214Z"
+ },
+ {
+  "insertId": "4bc077253af",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {
+    "code": 7,
+    "message": "orders-api@exm-orders-prd.iam.gserviceaccount.com does not have storage.objects.get access to the Google Cloud Storage object. Permission 'storage.objects.get' denied on resource (or it may not exist)."
+   },
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.31",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-062.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-062.json",
+     "permission": "storage.objects.get",
+     "granted": false,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T17:23:00.761281Z",
+  "severity": "ERROR",
+  "receiveTimestamp": "2026-12-09T17:23:01.650281Z"
+ },
+ {
+  "insertId": "5685ee340e80",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "dana@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.10",
+    "callerSuppliedUserAgent": "kubectl/v1.34.2 (linux/amd64) kubernetes/0a1b2c3"
+   },
+   "serviceName": "container.googleapis.com",
+   "methodName": "io.k8s.core.v1.pods.list",
+   "resourceName": "core/v1/namespaces/orders/pods",
+   "authorizationInfo": [
+    {
+     "resource": "core/v1/namespaces/orders/pods",
+     "permission": "io.k8s.core.v1.pods.list",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "k8s_cluster",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "location": "us-central1",
+    "cluster_name": "orders"
+   }
+  },
+  "timestamp": "2026-12-09T17:16:00.476937Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T17:16:01.216937Z"
+ },
+ {
+  "insertId": "d44abc081f05",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {
+    "code": 7,
+    "message": "orders-api@exm-orders-prd.iam.gserviceaccount.com does not have storage.objects.get access to the Google Cloud Storage object. Permission 'storage.objects.get' denied on resource (or it may not exist)."
+   },
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.13",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-061.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-061.json",
+     "permission": "storage.objects.get",
+     "granted": false,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T17:14:00.187640Z",
+  "severity": "ERROR",
+  "receiveTimestamp": "2026-12-09T17:14:00.953640Z"
+ },
+ {
+  "insertId": "cf356a4dc278",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {
+    "code": 7,
+    "message": "orders-api@exm-orders-prd.iam.gserviceaccount.com does not have storage.objects.get access to the Google Cloud Storage object. Permission 'storage.objects.get' denied on resource (or it may not exist)."
+   },
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.21",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-060.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-060.json",
+     "permission": "storage.objects.get",
+     "granted": false,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T17:00:00.157117Z",
+  "severity": "ERROR",
+  "receiveTimestamp": "2026-12-09T17:00:00.850117Z"
+ },
+ {
+  "insertId": "6d988cddfbc4",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {
+    "code": 7,
+    "message": "orders-api@exm-orders-prd.iam.gserviceaccount.com does not have storage.objects.get access to the Google Cloud Storage object. Permission 'storage.objects.get' denied on resource (or it may not exist)."
+   },
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.10",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-059.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-059.json",
+     "permission": "storage.objects.get",
+     "granted": false,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T16:55:00.548007Z",
+  "severity": "ERROR",
+  "receiveTimestamp": "2026-12-09T16:55:01.339007Z"
+ },
+ {
+  "insertId": "97223baa8153",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {
+    "code": 7,
+    "message": "orders-api@exm-orders-prd.iam.gserviceaccount.com does not have storage.objects.get access to the Google Cloud Storage object. Permission 'storage.objects.get' denied on resource (or it may not exist)."
+   },
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.25",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-058.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-058.json",
+     "permission": "storage.objects.get",
+     "granted": false,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T16:39:00.330582Z",
+  "severity": "ERROR",
+  "receiveTimestamp": "2026-12-09T16:39:00.549582Z"
+ },
+ {
+  "insertId": "f595760cd8df",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {
+    "code": 7,
+    "message": "orders-api@exm-orders-prd.iam.gserviceaccount.com does not have storage.objects.get access to the Google Cloud Storage object. Permission 'storage.objects.get' denied on resource (or it may not exist)."
+   },
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.2",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-057.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-057.json",
+     "permission": "storage.objects.get",
+     "granted": false,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T16:29:00.649868Z",
+  "severity": "ERROR",
+  "receiveTimestamp": "2026-12-09T16:29:01.135868Z"
+ },
+ {
+  "insertId": "f2990df0aa62",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {
+    "code": 7,
+    "message": "orders-api@exm-orders-prd.iam.gserviceaccount.com does not have storage.objects.get access to the Google Cloud Storage object. Permission 'storage.objects.get' denied on resource (or it may not exist)."
+   },
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.31",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-056.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-056.json",
+     "permission": "storage.objects.get",
+     "granted": false,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T16:19:00.269933Z",
+  "severity": "ERROR",
+  "receiveTimestamp": "2026-12-09T16:19:00.908933Z"
+ },
+ {
+  "insertId": "90b2a77b80be",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {
+    "code": 7,
+    "message": "orders-api@exm-orders-prd.iam.gserviceaccount.com does not have storage.objects.get access to the Google Cloud Storage object. Permission 'storage.objects.get' denied on resource (or it may not exist)."
+   },
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.10",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-055.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-055.json",
+     "permission": "storage.objects.get",
+     "granted": false,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T16:12:00.449310Z",
+  "severity": "ERROR",
+  "receiveTimestamp": "2026-12-09T16:12:00.573310Z"
+ },
+ {
+  "insertId": "32b0adfc927b",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {
+    "code": 7,
+    "message": "orders-api@exm-orders-prd.iam.gserviceaccount.com does not have storage.objects.get access to the Google Cloud Storage object. Permission 'storage.objects.get' denied on resource (or it may not exist)."
+   },
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.32",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-054.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-054.json",
+     "permission": "storage.objects.get",
+     "granted": false,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T15:57:00.304238Z",
+  "severity": "ERROR",
+  "receiveTimestamp": "2026-12-09T15:57:00.890238Z"
+ },
+ {
+  "insertId": "39f4592afbd6",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "priya@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.23",
+    "callerSuppliedUserAgent": "kubectl/v1.34.2 (linux/amd64) kubernetes/0a1b2c3"
+   },
+   "serviceName": "container.googleapis.com",
+   "methodName": "io.k8s.core.v1.pods.list",
+   "resourceName": "core/v1/namespaces/orders/pods",
+   "authorizationInfo": [
+    {
+     "resource": "core/v1/namespaces/orders/pods",
+     "permission": "io.k8s.core.v1.pods.list",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "k8s_cluster",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "location": "us-central1",
+    "cluster_name": "orders"
+   }
+  },
+  "timestamp": "2026-12-09T15:56:00.396338Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T15:56:00.877338Z"
+ },
+ {
+  "insertId": "6231afd1ec8b",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {
+    "code": 7,
+    "message": "orders-api@exm-orders-prd.iam.gserviceaccount.com does not have storage.objects.get access to the Google Cloud Storage object. Permission 'storage.objects.get' denied on resource (or it may not exist)."
+   },
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.28",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-053.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-053.json",
+     "permission": "storage.objects.get",
+     "granted": false,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T15:46:00.853933Z",
+  "severity": "ERROR",
+  "receiveTimestamp": "2026-12-09T15:46:00.935933Z"
+ },
+ {
+  "insertId": "df908ac7d94f",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {
+    "code": 7,
+    "message": "orders-api@exm-orders-prd.iam.gserviceaccount.com does not have storage.objects.get access to the Google Cloud Storage object. Permission 'storage.objects.get' denied on resource (or it may not exist)."
+   },
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.36",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-052.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-052.json",
+     "permission": "storage.objects.get",
+     "granted": false,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T15:35:00.500872Z",
+  "severity": "ERROR",
+  "receiveTimestamp": "2026-12-09T15:35:01.162872Z"
+ },
+ {
+  "insertId": "ca5d9d652c90",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Factivity",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "lee@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.23",
+    "callerSuppliedUserAgent": "google-cloud-sdk gcloud/551.0.0 command/gcloud.storage.buckets.add-iam-policy-binding"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.setIamPermissions",
+   "resourceName": "projects/_/buckets/exm-orders-prd-imports",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-imports",
+     "permission": "storage.buckets.setIamPolicy",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ],
+   "serviceData": {
+    "@type": "type.googleapis.com/google.iam.v1.logging.AuditData",
+    "policyDelta": {
+     "bindingDeltas": [
+      {
+       "action": "ADD",
+       "role": "roles/storage.objectViewer",
+       "member": "serviceAccount:orders-api@exm-orders-prd.iam.gserviceaccount.com"
+      }
+     ]
+    }
+   }
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-imports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T15:30:51.753491Z",
+  "severity": "NOTICE",
+  "receiveTimestamp": "2026-12-09T15:30:52.016491Z"
+ },
+ {
+  "insertId": "9cadeaf6e200",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {
+    "code": 7,
+    "message": "orders-api@exm-orders-prd.iam.gserviceaccount.com does not have storage.objects.get access to the Google Cloud Storage object. Permission 'storage.objects.get' denied on resource (or it may not exist)."
+   },
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.35",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-051.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-051.json",
+     "permission": "storage.objects.get",
+     "granted": false,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T15:28:00.144376Z",
+  "severity": "ERROR",
+  "receiveTimestamp": "2026-12-09T15:28:00.440376Z"
+ },
+ {
+  "insertId": "18fff49935d6",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fsystem_event",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "system@google.com"
+   },
+   "requestMetadata": {
+    "callerIp": "",
+    "callerSuppliedUserAgent": "google-cloud-sdk gcloud/551.0.0 command/gcloud.storage.cp"
+   },
+   "serviceName": "compute.googleapis.com",
+   "methodName": "compute.instances.preempted",
+   "resourceName": "projects/exm-orders-prd/zones/us-central1-b/instances/gke-orders-spot-9bd1"
+  },
+  "resource": {
+   "type": "gce_instance",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "zone": "us-central1-b",
+    "instance_id": "949275242596942117"
+   }
+  },
+  "timestamp": "2026-12-09T15:17:00.497255Z",
+  "severity": "NOTICE",
+  "receiveTimestamp": "2026-12-09T15:17:00.868255Z"
+ },
+ {
+  "insertId": "e9cda8c4644a",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {
+    "code": 7,
+    "message": "orders-api@exm-orders-prd.iam.gserviceaccount.com does not have storage.objects.get access to the Google Cloud Storage object. Permission 'storage.objects.get' denied on resource (or it may not exist)."
+   },
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.32",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-050.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-050.json",
+     "permission": "storage.objects.get",
+     "granted": false,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T15:15:00.185434Z",
+  "severity": "ERROR",
+  "receiveTimestamp": "2026-12-09T15:15:00.988434Z"
+ },
+ {
+  "insertId": "c3ce1a645862",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fsystem_event",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "system@google.com"
+   },
+   "requestMetadata": {
+    "callerIp": "",
+    "callerSuppliedUserAgent": "google-cloud-sdk gcloud/551.0.0 command/gcloud.storage.cp"
+   },
+   "serviceName": "compute.googleapis.com",
+   "methodName": "compute.instances.preempted",
+   "resourceName": "projects/exm-orders-prd/zones/us-central1-b/instances/gke-orders-spot-e424"
+  },
+  "resource": {
+   "type": "gce_instance",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "zone": "us-central1-b",
+    "instance_id": "611938180457971009"
+   }
+  },
+  "timestamp": "2026-12-09T15:13:00.820261Z",
+  "severity": "NOTICE",
+  "receiveTimestamp": "2026-12-09T15:13:01.424261Z"
+ },
+ {
+  "insertId": "add45e4f982b",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {
+    "code": 7,
+    "message": "orders-api@exm-orders-prd.iam.gserviceaccount.com does not have storage.objects.get access to the Google Cloud Storage object. Permission 'storage.objects.get' denied on resource (or it may not exist)."
+   },
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.14",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-049.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-049.json",
+     "permission": "storage.objects.get",
+     "granted": false,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T15:03:00.226514Z",
+  "severity": "ERROR",
+  "receiveTimestamp": "2026-12-09T15:03:00.927514Z"
+ },
+ {
+  "insertId": "29a16a639646",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {
+    "code": 7,
+    "message": "orders-api@exm-orders-prd.iam.gserviceaccount.com does not have storage.objects.get access to the Google Cloud Storage object. Permission 'storage.objects.get' denied on resource (or it may not exist)."
+   },
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.28",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-048.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-048.json",
+     "permission": "storage.objects.get",
+     "granted": false,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T14:50:00.755555Z",
+  "severity": "ERROR",
+  "receiveTimestamp": "2026-12-09T14:50:01.340555Z"
+ },
+ {
+  "insertId": "64b0443b8238",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {
+    "code": 7,
+    "message": "orders-api@exm-orders-prd.iam.gserviceaccount.com does not have storage.objects.get access to the Google Cloud Storage object. Permission 'storage.objects.get' denied on resource (or it may not exist)."
+   },
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.40",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-047.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-047.json",
+     "permission": "storage.objects.get",
+     "granted": false,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T14:39:00.336246Z",
+  "severity": "ERROR",
+  "receiveTimestamp": "2026-12-09T14:39:01.084246Z"
+ },
+ {
+  "insertId": "aa758877ddcd",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "batch-runner@exm-sandbox-01.iam.gserviceaccount.com",
+    "serviceAccountKeyName": "//iam.googleapis.com/projects/exm-sandbox-01/serviceAccounts/batch-runner@exm-sandbox-01.iam.gserviceaccount.com/keys/2b9d4f6a8c0e1a3b5c7d9e1f3a5b7c9d1e3f5a7b"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.11",
+    "callerSuppliedUserAgent": "python-requests/2.32 batch-runner"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/reports/r00.csv",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/reports/r00.csv",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T14:37:00.475409Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T14:37:01.375409Z"
+ },
+ {
+  "insertId": "36bdaad2cded",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fsystem_event",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "system@google.com"
+   },
+   "requestMetadata": {
+    "callerIp": "",
+    "callerSuppliedUserAgent": "(gzip),gzip(gfe)"
+   },
+   "serviceName": "compute.googleapis.com",
+   "methodName": "compute.instances.preempted",
+   "resourceName": "projects/exm-orders-prd/zones/us-central1-b/instances/gke-orders-spot-f527"
+  },
+  "resource": {
+   "type": "gce_instance",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "zone": "us-central1-b",
+    "instance_id": "577235100313876666"
+   }
+  },
+  "timestamp": "2026-12-09T14:35:00.965693Z",
+  "severity": "NOTICE",
+  "receiveTimestamp": "2026-12-09T14:35:01.838693Z"
+ },
+ {
+  "insertId": "8ea7a7fe9905",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "lee@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.23",
+    "callerSuppliedUserAgent": "kubectl/v1.34.2 (linux/amd64) kubernetes/0a1b2c3"
+   },
+   "serviceName": "container.googleapis.com",
+   "methodName": "io.k8s.core.v1.pods.list",
+   "resourceName": "core/v1/namespaces/orders/pods",
+   "authorizationInfo": [
+    {
+     "resource": "core/v1/namespaces/orders/pods",
+     "permission": "io.k8s.core.v1.pods.list",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "k8s_cluster",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "location": "us-central1",
+    "cluster_name": "orders"
+   }
+  },
+  "timestamp": "2026-12-09T14:35:00.782359Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T14:35:01.181359Z"
+ },
+ {
+  "insertId": "97d13217d2c8",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "dana@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.40",
+    "callerSuppliedUserAgent": "kubectl/v1.34.2 (linux/amd64) kubernetes/0a1b2c3"
+   },
+   "serviceName": "container.googleapis.com",
+   "methodName": "io.k8s.core.v1.pods.list",
+   "resourceName": "core/v1/namespaces/orders/pods",
+   "authorizationInfo": [
+    {
+     "resource": "core/v1/namespaces/orders/pods",
+     "permission": "io.k8s.core.v1.pods.list",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "k8s_cluster",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "location": "us-central1",
+    "cluster_name": "orders"
+   }
+  },
+  "timestamp": "2026-12-09T14:34:00.396973Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T14:34:00.592973Z"
+ },
+ {
+  "insertId": "80c342009fc1",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "batch-runner@exm-sandbox-01.iam.gserviceaccount.com",
+    "serviceAccountKeyName": "//iam.googleapis.com/projects/exm-sandbox-01/serviceAccounts/batch-runner@exm-sandbox-01.iam.gserviceaccount.com/keys/2b9d4f6a8c0e1a3b5c7d9e1f3a5b7c9d1e3f5a7b"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.23",
+    "callerSuppliedUserAgent": "python-requests/2.32 batch-runner"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/reports/r01.csv",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/reports/r01.csv",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T14:31:00.522854Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T14:31:01.399854Z"
+ },
+ {
+  "insertId": "a231fdb5b985",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {
+    "code": 7,
+    "message": "orders-api@exm-orders-prd.iam.gserviceaccount.com does not have storage.objects.get access to the Google Cloud Storage object. Permission 'storage.objects.get' denied on resource (or it may not exist)."
+   },
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.22",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-046.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-046.json",
+     "permission": "storage.objects.get",
+     "granted": false,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T14:30:00.919009Z",
+  "severity": "ERROR",
+  "receiveTimestamp": "2026-12-09T14:30:01.716009Z"
+ },
+ {
+  "insertId": "80b76f2b7276",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "batch-runner@exm-sandbox-01.iam.gserviceaccount.com",
+    "serviceAccountKeyName": "//iam.googleapis.com/projects/exm-sandbox-01/serviceAccounts/batch-runner@exm-sandbox-01.iam.gserviceaccount.com/keys/2b9d4f6a8c0e1a3b5c7d9e1f3a5b7c9d1e3f5a7b"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.10",
+    "callerSuppliedUserAgent": "python-requests/2.32 batch-runner"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/reports/r05.csv",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/reports/r05.csv",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T14:30:00.683435Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T14:30:00.905435Z"
+ },
+ {
+  "insertId": "fc334ded8366",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {
+    "code": 7,
+    "message": "orders-api@exm-orders-prd.iam.gserviceaccount.com does not have storage.objects.get access to the Google Cloud Storage object. Permission 'storage.objects.get' denied on resource (or it may not exist)."
+   },
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.23",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-045.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-045.json",
+     "permission": "storage.objects.get",
+     "granted": false,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T14:21:00.912580Z",
+  "severity": "ERROR",
+  "receiveTimestamp": "2026-12-09T14:21:01.595580Z"
+ },
+ {
+  "insertId": "a486ec326e02",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "dana@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.10",
+    "callerSuppliedUserAgent": "kubectl/v1.34.2 (linux/amd64) kubernetes/0a1b2c3"
+   },
+   "serviceName": "container.googleapis.com",
+   "methodName": "io.k8s.core.v1.pods.list",
+   "resourceName": "core/v1/namespaces/orders/pods",
+   "authorizationInfo": [
+    {
+     "resource": "core/v1/namespaces/orders/pods",
+     "permission": "io.k8s.core.v1.pods.list",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "k8s_cluster",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "location": "us-central1",
+    "cluster_name": "orders"
+   }
+  },
+  "timestamp": "2026-12-09T14:19:00.927328Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T14:19:01.073328Z"
+ },
+ {
+  "insertId": "bc3e0b3235f",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "lee@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.10",
+    "callerSuppliedUserAgent": "kubectl/v1.34.2 (linux/amd64) kubernetes/0a1b2c3"
+   },
+   "serviceName": "container.googleapis.com",
+   "methodName": "io.k8s.core.v1.pods.list",
+   "resourceName": "core/v1/namespaces/orders/pods",
+   "authorizationInfo": [
+    {
+     "resource": "core/v1/namespaces/orders/pods",
+     "permission": "io.k8s.core.v1.pods.list",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "k8s_cluster",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "location": "us-central1",
+    "cluster_name": "orders"
+   }
+  },
+  "timestamp": "2026-12-09T14:14:00.032541Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T14:14:00.843541Z"
+ },
+ {
+  "insertId": "84e37341d1a3",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {
+    "code": 7,
+    "message": "orders-api@exm-orders-prd.iam.gserviceaccount.com does not have storage.objects.get access to the Google Cloud Storage object. Permission 'storage.objects.get' denied on resource (or it may not exist)."
+   },
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.26",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-044.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-044.json",
+     "permission": "storage.objects.get",
+     "granted": false,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T14:11:00.121122Z",
+  "severity": "ERROR",
+  "receiveTimestamp": "2026-12-09T14:11:00.587122Z"
+ },
+ {
+  "insertId": "74722c96fa54",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Factivity",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "sa-tf-projects@exm-seed-bootstrap.iam.gserviceaccount.com",
+    "serviceAccountDelegationInfo": [
+     {
+      "firstPartyPrincipal": {
+       "principalEmail": "marco@example.com"
+      }
+     },
+     {
+      "firstPartyPrincipal": {
+       "principalEmail": "ci-runner@exm-ci.iam.gserviceaccount.com"
+      }
+     }
+    ]
+   },
+   "requestMetadata": {
+    "callerIp": "10.128.0.23",
+    "callerSuppliedUserAgent": "Terraform/1.17.2 terraform-provider-google/7.12.0"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.setIamPermissions",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports",
+     "permission": "storage.buckets.setIamPolicy",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ],
+   "serviceData": {
+    "@type": "type.googleapis.com/google.iam.v1.logging.AuditData",
+    "policyDelta": {
+     "bindingDeltas": [
+      {
+       "action": "REMOVE",
+       "role": "roles/storage.objectViewer",
+       "member": "serviceAccount:orders-api@exm-orders-prd.iam.gserviceaccount.com"
+      },
+      {
+       "action": "ADD",
+       "role": "roles/storage.objectViewer",
+       "member": "group:orders-readers@example.com"
+      }
+     ]
+    }
+   }
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T14:02:13.029558Z",
+  "severity": "NOTICE",
+  "receiveTimestamp": "2026-12-09T14:02:13.557558Z"
+ },
+ {
+  "insertId": "300b13ac30e5",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "priya@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.11",
+    "callerSuppliedUserAgent": "kubectl/v1.34.2 (linux/amd64) kubernetes/0a1b2c3"
+   },
+   "serviceName": "container.googleapis.com",
+   "methodName": "io.k8s.core.v1.pods.list",
+   "resourceName": "core/v1/namespaces/orders/pods",
+   "authorizationInfo": [
+    {
+     "resource": "core/v1/namespaces/orders/pods",
+     "permission": "io.k8s.core.v1.pods.list",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "k8s_cluster",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "location": "us-central1",
+    "cluster_name": "orders"
+   }
+  },
+  "timestamp": "2026-12-09T13:59:00.811455Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T13:59:01.653455Z"
+ },
+ {
+  "insertId": "f5f13e043c29",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.24",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-043.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-043.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T13:59:00.708902Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T13:59:01.298902Z"
+ },
+ {
+  "insertId": "af546aec6eea",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "batch-runner@exm-sandbox-01.iam.gserviceaccount.com",
+    "serviceAccountKeyName": "//iam.googleapis.com/projects/exm-sandbox-01/serviceAccounts/batch-runner@exm-sandbox-01.iam.gserviceaccount.com/keys/2b9d4f6a8c0e1a3b5c7d9e1f3a5b7c9d1e3f5a7b"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.11",
+    "callerSuppliedUserAgent": "python-requests/2.32 batch-runner"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/reports/r03.csv",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/reports/r03.csv",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T13:59:00.595814Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T13:59:01.106814Z"
+ },
+ {
+  "insertId": "40207441fe7",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.14",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-042.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-042.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T13:44:00.954300Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T13:44:01.841300Z"
+ },
+ {
+  "insertId": "8f00c4aac76b",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.29",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-041.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-041.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T13:37:00.311131Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T13:37:01.051131Z"
+ },
+ {
+  "insertId": "5faa169ce4db",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.15",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-040.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-040.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T13:29:00.637516Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T13:29:01.090516Z"
+ },
+ {
+  "insertId": "57f2406439a1",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Factivity",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "sa-tf-projects@exm-seed-bootstrap.iam.gserviceaccount.com",
+    "serviceAccountDelegationInfo": [
+     {
+      "firstPartyPrincipal": {
+       "principalEmail": "priya@example.com"
+      }
+     },
+     {
+      "firstPartyPrincipal": {
+       "principalEmail": "ci-runner@exm-ci.iam.gserviceaccount.com"
+      }
+     }
+    ]
+   },
+   "requestMetadata": {
+    "callerIp": "10.128.0.23",
+    "callerSuppliedUserAgent": "Terraform/1.17.2 terraform-provider-google/7.12.0"
+   },
+   "serviceName": "cloudresourcemanager.googleapis.com",
+   "methodName": "SetIamPolicy",
+   "resourceName": "projects/exm-orders-prd",
+   "authorizationInfo": [
+    {
+     "resource": "projects/exm-orders-prd",
+     "permission": "resourcemanager.projects.setIamPolicy",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ],
+   "serviceData": {
+    "@type": "type.googleapis.com/google.iam.v1.logging.AuditData",
+    "policyDelta": {
+     "bindingDeltas": [
+      {
+       "action": "ADD",
+       "role": "roles/monitoring.viewer",
+       "member": "group:orders-oncall@example.com"
+      }
+     ]
+    }
+   }
+  },
+  "resource": {
+   "type": "project",
+   "labels": {
+    "project_id": "exm-orders-prd"
+   }
+  },
+  "timestamp": "2026-12-09T13:12:40.014817Z",
+  "severity": "NOTICE",
+  "receiveTimestamp": "2026-12-09T13:12:40.513817Z"
+ },
+ {
+  "insertId": "45bb22ab3101",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.3",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-039.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-039.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T13:11:00.893572Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T13:11:01.344572Z"
+ },
+ {
+  "insertId": "ddb66473504f",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "batch-runner@exm-sandbox-01.iam.gserviceaccount.com",
+    "serviceAccountKeyName": "//iam.googleapis.com/projects/exm-sandbox-01/serviceAccounts/batch-runner@exm-sandbox-01.iam.gserviceaccount.com/keys/2b9d4f6a8c0e1a3b5c7d9e1f3a5b7c9d1e3f5a7b"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.40",
+    "callerSuppliedUserAgent": "python-requests/2.32 batch-runner"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/reports/r06.csv",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/reports/r06.csv",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T13:06:00.273641Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T13:06:00.555641Z"
+ },
+ {
+  "insertId": "8d64d626b8c6",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "batch-runner@exm-sandbox-01.iam.gserviceaccount.com",
+    "serviceAccountKeyName": "//iam.googleapis.com/projects/exm-sandbox-01/serviceAccounts/batch-runner@exm-sandbox-01.iam.gserviceaccount.com/keys/2b9d4f6a8c0e1a3b5c7d9e1f3a5b7c9d1e3f5a7b"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.23",
+    "callerSuppliedUserAgent": "python-requests/2.32 batch-runner"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/reports/r04.csv",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/reports/r04.csv",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T13:02:00.485086Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T13:02:01.002086Z"
+ },
+ {
+  "insertId": "1adca6b1f58c",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.9",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-038.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-038.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T12:58:00.545286Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T12:58:01.405286Z"
+ },
+ {
+  "insertId": "f203973aeab2",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "batch-runner@exm-sandbox-01.iam.gserviceaccount.com",
+    "serviceAccountKeyName": "//iam.googleapis.com/projects/exm-sandbox-01/serviceAccounts/batch-runner@exm-sandbox-01.iam.gserviceaccount.com/keys/2b9d4f6a8c0e1a3b5c7d9e1f3a5b7c9d1e3f5a7b"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.23",
+    "callerSuppliedUserAgent": "python-requests/2.32 batch-runner"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/reports/r07.csv",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/reports/r07.csv",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T12:56:00.485235Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T12:56:00.851235Z"
+ },
+ {
+  "insertId": "ae37408585e2",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.32",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-037.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-037.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T12:54:00.939614Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T12:54:01.074614Z"
+ },
+ {
+  "insertId": "c9c7be5a368e",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fsystem_event",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "system@google.com"
+   },
+   "requestMetadata": {
+    "callerIp": "",
+    "callerSuppliedUserAgent": "(gzip),gzip(gfe)"
+   },
+   "serviceName": "compute.googleapis.com",
+   "methodName": "compute.instances.preempted",
+   "resourceName": "projects/exm-orders-prd/zones/us-central1-b/instances/gke-orders-spot-7ae9"
+  },
+  "resource": {
+   "type": "gce_instance",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "zone": "us-central1-b",
+    "instance_id": "67082733936396471"
+   }
+  },
+  "timestamp": "2026-12-09T12:50:00.638164Z",
+  "severity": "NOTICE",
+  "receiveTimestamp": "2026-12-09T12:50:00.723164Z"
+ },
+ {
+  "insertId": "36e38e083023",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.24",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-036.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-036.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T12:43:00.962337Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T12:43:01.219337Z"
+ },
+ {
+  "insertId": "ba32a253feed",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.7",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-035.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-035.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T12:28:00.320959Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T12:28:01.114959Z"
+ },
+ {
+  "insertId": "ad3c07d1df88",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.32",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-034.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-034.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T12:14:00.881141Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T12:14:01.393141Z"
+ },
+ {
+  "insertId": "15a096253cda",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "dana@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.41",
+    "callerSuppliedUserAgent": "kubectl/v1.34.2 (linux/amd64) kubernetes/0a1b2c3"
+   },
+   "serviceName": "container.googleapis.com",
+   "methodName": "io.k8s.core.v1.pods.list",
+   "resourceName": "core/v1/namespaces/orders/pods",
+   "authorizationInfo": [
+    {
+     "resource": "core/v1/namespaces/orders/pods",
+     "permission": "io.k8s.core.v1.pods.list",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "k8s_cluster",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "location": "us-central1",
+    "cluster_name": "orders"
+   }
+  },
+  "timestamp": "2026-12-09T12:12:00.755904Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T12:12:01.573904Z"
+ },
+ {
+  "insertId": "7237fc9d7b5c",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.37",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-033.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-033.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T12:03:00.221858Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T12:03:00.639858Z"
+ },
+ {
+  "insertId": "efba220f4673",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.3",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-032.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-032.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T12:00:00.401755Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T12:00:01.100755Z"
+ },
+ {
+  "insertId": "650aa80b1edc",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.33",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-031.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-031.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T11:50:00.491037Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T11:50:00.729037Z"
+ },
+ {
+  "insertId": "a3b385b2acb8",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Factivity",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "sa-tf-orders@exm-ci.iam.gserviceaccount.com",
+    "serviceAccountDelegationInfo": [
+     {
+      "firstPartyPrincipal": {
+       "principalEmail": "dana@example.com"
+      }
+     }
+    ]
+   },
+   "requestMetadata": {
+    "callerIp": "10.128.0.17",
+    "callerSuppliedUserAgent": "Terraform/1.17.2 terraform-provider-google/7.12.0"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.setIamPermissions",
+   "resourceName": "projects/_/buckets/exm-orders-prd-archive",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-archive",
+     "permission": "storage.buckets.setIamPolicy",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ],
+   "serviceData": {
+    "@type": "type.googleapis.com/google.iam.v1.logging.AuditData",
+    "policyDelta": {
+     "bindingDeltas": [
+      {
+       "action": "REMOVE",
+       "role": "roles/storage.objectViewer",
+       "member": "serviceAccount:archiver@exm-orders-prd.iam.gserviceaccount.com"
+      }
+     ]
+    }
+   }
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-archive",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T11:41:07.409758Z",
+  "severity": "NOTICE",
+  "receiveTimestamp": "2026-12-09T11:41:07.816758Z"
+ },
+ {
+  "insertId": "ae9c258ee885",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "priya@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.23",
+    "callerSuppliedUserAgent": "kubectl/v1.34.2 (linux/amd64) kubernetes/0a1b2c3"
+   },
+   "serviceName": "container.googleapis.com",
+   "methodName": "io.k8s.core.v1.pods.list",
+   "resourceName": "core/v1/namespaces/orders/pods",
+   "authorizationInfo": [
+    {
+     "resource": "core/v1/namespaces/orders/pods",
+     "permission": "io.k8s.core.v1.pods.list",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "k8s_cluster",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "location": "us-central1",
+    "cluster_name": "orders"
+   }
+  },
+  "timestamp": "2026-12-09T11:34:00.922540Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T11:34:01.184540Z"
+ },
+ {
+  "insertId": "b3b399eeb794",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.38",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-030.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-030.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T11:32:00.443323Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T11:32:00.534323Z"
+ },
+ {
+  "insertId": "3d84d95b8c95",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "lee@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.23",
+    "callerSuppliedUserAgent": "kubectl/v1.34.2 (linux/amd64) kubernetes/0a1b2c3"
+   },
+   "serviceName": "container.googleapis.com",
+   "methodName": "io.k8s.core.v1.pods.list",
+   "resourceName": "core/v1/namespaces/orders/pods",
+   "authorizationInfo": [
+    {
+     "resource": "core/v1/namespaces/orders/pods",
+     "permission": "io.k8s.core.v1.pods.list",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "k8s_cluster",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "location": "us-central1",
+    "cluster_name": "orders"
+   }
+  },
+  "timestamp": "2026-12-09T11:22:00.875199Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T11:22:01.139199Z"
+ },
+ {
+  "insertId": "f519f337543b",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.18",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-029.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-029.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T11:22:00.247665Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T11:22:00.948665Z"
+ },
+ {
+  "insertId": "f4717fd8751e",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fsystem_event",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "system@google.com"
+   },
+   "requestMetadata": {
+    "callerIp": "",
+    "callerSuppliedUserAgent": "(gzip),gzip(gfe)"
+   },
+   "serviceName": "compute.googleapis.com",
+   "methodName": "compute.instances.preempted",
+   "resourceName": "projects/exm-orders-prd/zones/us-central1-b/instances/gke-orders-spot-e6b3"
+  },
+  "resource": {
+   "type": "gce_instance",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "zone": "us-central1-b",
+    "instance_id": "662070471886726725"
+   }
+  },
+  "timestamp": "2026-12-09T11:15:00.808355Z",
+  "severity": "NOTICE",
+  "receiveTimestamp": "2026-12-09T11:15:00.908355Z"
+ },
+ {
+  "insertId": "d7b9bca8ce9b",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "batch-runner@exm-sandbox-01.iam.gserviceaccount.com",
+    "serviceAccountKeyName": "//iam.googleapis.com/projects/exm-sandbox-01/serviceAccounts/batch-runner@exm-sandbox-01.iam.gserviceaccount.com/keys/7c1e5a9b3d2f4e6a8b0c1d2e3f4a5b6c7d8e9f01"
+   },
+   "requestMetadata": {
+    "callerIp": "203.0.113.45",
+    "callerSuppliedUserAgent": "python-requests/2.32"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-003.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-003.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T11:11:22.252537Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T11:11:22.803537Z"
+ },
+ {
+  "insertId": "f36db604f749",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.9",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-028.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-028.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T11:11:00.964358Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T11:11:01.355358Z"
+ },
+ {
+  "insertId": "d15c161d910a",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "batch-runner@exm-sandbox-01.iam.gserviceaccount.com",
+    "serviceAccountKeyName": "//iam.googleapis.com/projects/exm-sandbox-01/serviceAccounts/batch-runner@exm-sandbox-01.iam.gserviceaccount.com/keys/7c1e5a9b3d2f4e6a8b0c1d2e3f4a5b6c7d8e9f01"
+   },
+   "requestMetadata": {
+    "callerIp": "203.0.113.45",
+    "callerSuppliedUserAgent": "python-requests/2.32"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-028.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-028.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T11:08:18.344613Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T11:08:18.764613Z"
+ },
+ {
+  "insertId": "a37c857bbe53",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "batch-runner@exm-sandbox-01.iam.gserviceaccount.com",
+    "serviceAccountKeyName": "//iam.googleapis.com/projects/exm-sandbox-01/serviceAccounts/batch-runner@exm-sandbox-01.iam.gserviceaccount.com/keys/7c1e5a9b3d2f4e6a8b0c1d2e3f4a5b6c7d8e9f01"
+   },
+   "requestMetadata": {
+    "callerIp": "203.0.113.45",
+    "callerSuppliedUserAgent": "python-requests/2.32"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-003.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-003.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T11:05:40.842365Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T11:05:41.563365Z"
+ },
+ {
+  "insertId": "23116039e99d",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {
+    "code": 5,
+    "message": "No such object."
+   },
+   "authenticationInfo": {
+    "principalEmail": "batch-runner@exm-sandbox-01.iam.gserviceaccount.com",
+    "serviceAccountKeyName": "//iam.googleapis.com/projects/exm-sandbox-01/serviceAccounts/batch-runner@exm-sandbox-01.iam.gserviceaccount.com/keys/7c1e5a9b3d2f4e6a8b0c1d2e3f4a5b6c7d8e9f01"
+   },
+   "requestMetadata": {
+    "callerIp": "203.0.113.45",
+    "callerSuppliedUserAgent": "python-requests/2.32"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-056.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-056.json",
+     "permission": "storage.objects.get",
+     "granted": false,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T11:02:08.768141Z",
+  "severity": "ERROR",
+  "receiveTimestamp": "2026-12-09T11:02:09.233141Z"
+ },
+ {
+  "insertId": "21e1d91ccebc",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.34",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-027.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-027.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T11:00:00.695639Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T11:00:01.218639Z"
+ },
+ {
+  "insertId": "eff6363a4232",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "batch-runner@exm-sandbox-01.iam.gserviceaccount.com",
+    "serviceAccountKeyName": "//iam.googleapis.com/projects/exm-sandbox-01/serviceAccounts/batch-runner@exm-sandbox-01.iam.gserviceaccount.com/keys/7c1e5a9b3d2f4e6a8b0c1d2e3f4a5b6c7d8e9f01"
+   },
+   "requestMetadata": {
+    "callerIp": "203.0.113.45",
+    "callerSuppliedUserAgent": "python-requests/2.32"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-075.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-075.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T10:59:19.849600Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T10:59:19.947600Z"
+ },
+ {
+  "insertId": "74d44c3d2057",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "batch-runner@exm-sandbox-01.iam.gserviceaccount.com",
+    "serviceAccountKeyName": "//iam.googleapis.com/projects/exm-sandbox-01/serviceAccounts/batch-runner@exm-sandbox-01.iam.gserviceaccount.com/keys/7c1e5a9b3d2f4e6a8b0c1d2e3f4a5b6c7d8e9f01"
+   },
+   "requestMetadata": {
+    "callerIp": "203.0.113.45",
+    "callerSuppliedUserAgent": "python-requests/2.32"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-056.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-056.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T10:56:35.426981Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T10:56:35.946981Z"
+ },
+ {
+  "insertId": "8644045b730b",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "batch-runner@exm-sandbox-01.iam.gserviceaccount.com",
+    "serviceAccountKeyName": "//iam.googleapis.com/projects/exm-sandbox-01/serviceAccounts/batch-runner@exm-sandbox-01.iam.gserviceaccount.com/keys/7c1e5a9b3d2f4e6a8b0c1d2e3f4a5b6c7d8e9f01"
+   },
+   "requestMetadata": {
+    "callerIp": "203.0.113.45",
+    "callerSuppliedUserAgent": "python-requests/2.32"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-031.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-031.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T10:53:39.686759Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T10:53:40.353759Z"
+ },
+ {
+  "insertId": "4185fc70481b",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "batch-runner@exm-sandbox-01.iam.gserviceaccount.com",
+    "serviceAccountKeyName": "//iam.googleapis.com/projects/exm-sandbox-01/serviceAccounts/batch-runner@exm-sandbox-01.iam.gserviceaccount.com/keys/7c1e5a9b3d2f4e6a8b0c1d2e3f4a5b6c7d8e9f01"
+   },
+   "requestMetadata": {
+    "callerIp": "203.0.113.45",
+    "callerSuppliedUserAgent": "python-requests/2.32"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-083.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-083.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T10:50:02.275319Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T10:50:03.138319Z"
+ },
+ {
+  "insertId": "9882cfa29c6f",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {
+    "code": 5,
+    "message": "No such object."
+   },
+   "authenticationInfo": {
+    "principalEmail": "batch-runner@exm-sandbox-01.iam.gserviceaccount.com",
+    "serviceAccountKeyName": "//iam.googleapis.com/projects/exm-sandbox-01/serviceAccounts/batch-runner@exm-sandbox-01.iam.gserviceaccount.com/keys/7c1e5a9b3d2f4e6a8b0c1d2e3f4a5b6c7d8e9f01"
+   },
+   "requestMetadata": {
+    "callerIp": "203.0.113.45",
+    "callerSuppliedUserAgent": "python-requests/2.32"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-048.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-048.json",
+     "permission": "storage.objects.get",
+     "granted": false,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T10:47:36.454239Z",
+  "severity": "ERROR",
+  "receiveTimestamp": "2026-12-09T10:47:37.177239Z"
+ },
+ {
+  "insertId": "33e3adfe0e88",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.4",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-026.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-026.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T10:47:00.435256Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T10:47:00.918256Z"
+ },
+ {
+  "insertId": "2a380fe362f3",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "batch-runner@exm-sandbox-01.iam.gserviceaccount.com",
+    "serviceAccountKeyName": "//iam.googleapis.com/projects/exm-sandbox-01/serviceAccounts/batch-runner@exm-sandbox-01.iam.gserviceaccount.com/keys/7c1e5a9b3d2f4e6a8b0c1d2e3f4a5b6c7d8e9f01"
+   },
+   "requestMetadata": {
+    "callerIp": "203.0.113.45",
+    "callerSuppliedUserAgent": "python-requests/2.32"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-007.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-007.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T10:44:41.905405Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T10:44:42.604405Z"
+ },
+ {
+  "insertId": "14595e43b3dd",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "batch-runner@exm-sandbox-01.iam.gserviceaccount.com",
+    "serviceAccountKeyName": "//iam.googleapis.com/projects/exm-sandbox-01/serviceAccounts/batch-runner@exm-sandbox-01.iam.gserviceaccount.com/keys/7c1e5a9b3d2f4e6a8b0c1d2e3f4a5b6c7d8e9f01"
+   },
+   "requestMetadata": {
+    "callerIp": "203.0.113.45",
+    "callerSuppliedUserAgent": "python-requests/2.32"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-061.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-061.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T10:41:14.488640Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T10:41:15.230640Z"
+ },
+ {
+  "insertId": "8eb74b45721a",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.2",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-025.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-025.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T10:39:00.702299Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T10:39:00.876299Z"
+ },
+ {
+  "insertId": "7d9ed3c6f2b5",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "batch-runner@exm-sandbox-01.iam.gserviceaccount.com",
+    "serviceAccountKeyName": "//iam.googleapis.com/projects/exm-sandbox-01/serviceAccounts/batch-runner@exm-sandbox-01.iam.gserviceaccount.com/keys/7c1e5a9b3d2f4e6a8b0c1d2e3f4a5b6c7d8e9f01"
+   },
+   "requestMetadata": {
+    "callerIp": "203.0.113.45",
+    "callerSuppliedUserAgent": "python-requests/2.32"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-08/batch-052.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-08/batch-052.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T10:38:30.951200Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T10:38:31.385200Z"
+ },
+ {
+  "insertId": "d4dafc39d43b",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fsystem_event",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "system@google.com"
+   },
+   "requestMetadata": {
+    "callerIp": "",
+    "callerSuppliedUserAgent": "(gzip),gzip(gfe)"
+   },
+   "serviceName": "compute.googleapis.com",
+   "methodName": "compute.instances.preempted",
+   "resourceName": "projects/exm-orders-prd/zones/us-central1-b/instances/gke-orders-spot-80dc"
+  },
+  "resource": {
+   "type": "gce_instance",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "zone": "us-central1-b",
+    "instance_id": "1116666717491721815"
+   }
+  },
+  "timestamp": "2026-12-09T10:36:00.723163Z",
+  "severity": "NOTICE",
+  "receiveTimestamp": "2026-12-09T10:36:01.179163Z"
+ },
+ {
+  "insertId": "1cca2fc172e",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "batch-runner@exm-sandbox-01.iam.gserviceaccount.com",
+    "serviceAccountKeyName": "//iam.googleapis.com/projects/exm-sandbox-01/serviceAccounts/batch-runner@exm-sandbox-01.iam.gserviceaccount.com/keys/7c1e5a9b3d2f4e6a8b0c1d2e3f4a5b6c7d8e9f01"
+   },
+   "requestMetadata": {
+    "callerIp": "203.0.113.45",
+    "callerSuppliedUserAgent": "python-requests/2.32"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-08/batch-025.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-08/batch-025.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T10:35:36.766685Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T10:35:37.467685Z"
+ },
+ {
+  "insertId": "6e6892ffd320",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {
+    "code": 5,
+    "message": "No such object."
+   },
+   "authenticationInfo": {
+    "principalEmail": "batch-runner@exm-sandbox-01.iam.gserviceaccount.com",
+    "serviceAccountKeyName": "//iam.googleapis.com/projects/exm-sandbox-01/serviceAccounts/batch-runner@exm-sandbox-01.iam.gserviceaccount.com/keys/7c1e5a9b3d2f4e6a8b0c1d2e3f4a5b6c7d8e9f01"
+   },
+   "requestMetadata": {
+    "callerIp": "203.0.113.45",
+    "callerSuppliedUserAgent": "python-requests/2.32"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-08/batch-091.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-08/batch-091.json",
+     "permission": "storage.objects.get",
+     "granted": false,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T10:32:33.184794Z",
+  "severity": "ERROR",
+  "receiveTimestamp": "2026-12-09T10:32:33.539794Z"
+ },
+ {
+  "insertId": "c2801c1dea7c",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "batch-runner@exm-sandbox-01.iam.gserviceaccount.com",
+    "serviceAccountKeyName": "//iam.googleapis.com/projects/exm-sandbox-01/serviceAccounts/batch-runner@exm-sandbox-01.iam.gserviceaccount.com/keys/7c1e5a9b3d2f4e6a8b0c1d2e3f4a5b6c7d8e9f01"
+   },
+   "requestMetadata": {
+    "callerIp": "203.0.113.45",
+    "callerSuppliedUserAgent": "python-requests/2.32"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-08/batch-014.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-08/batch-014.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T10:29:27.404155Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T10:29:28.182155Z"
+ },
+ {
+  "insertId": "7b6884d43606",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "batch-runner@exm-sandbox-01.iam.gserviceaccount.com",
+    "serviceAccountKeyName": "//iam.googleapis.com/projects/exm-sandbox-01/serviceAccounts/batch-runner@exm-sandbox-01.iam.gserviceaccount.com/keys/7c1e5a9b3d2f4e6a8b0c1d2e3f4a5b6c7d8e9f01"
+   },
+   "requestMetadata": {
+    "callerIp": "203.0.113.45",
+    "callerSuppliedUserAgent": "python-requests/2.32"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-08/batch-008.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-08/batch-008.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T10:26:08.297886Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T10:26:08.709886Z"
+ },
+ {
+  "insertId": "48fd4a45586d",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.35",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-024.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-024.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T10:26:00.095185Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T10:26:00.891185Z"
+ },
+ {
+  "insertId": "6e66e512d6d5",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "batch-runner@exm-sandbox-01.iam.gserviceaccount.com",
+    "serviceAccountKeyName": "//iam.googleapis.com/projects/exm-sandbox-01/serviceAccounts/batch-runner@exm-sandbox-01.iam.gserviceaccount.com/keys/7c1e5a9b3d2f4e6a8b0c1d2e3f4a5b6c7d8e9f01"
+   },
+   "requestMetadata": {
+    "callerIp": "203.0.113.45",
+    "callerSuppliedUserAgent": "python-requests/2.32"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-08/batch-058.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-08/batch-058.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T10:23:47.128021Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T10:23:47.283021Z"
+ },
+ {
+  "insertId": "dbb7aa620b0e",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "batch-runner@exm-sandbox-01.iam.gserviceaccount.com",
+    "serviceAccountKeyName": "//iam.googleapis.com/projects/exm-sandbox-01/serviceAccounts/batch-runner@exm-sandbox-01.iam.gserviceaccount.com/keys/7c1e5a9b3d2f4e6a8b0c1d2e3f4a5b6c7d8e9f01"
+   },
+   "requestMetadata": {
+    "callerIp": "203.0.113.45",
+    "callerSuppliedUserAgent": "python-requests/2.32"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-08/batch-030.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-08/batch-030.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T10:20:12.858825Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T10:20:13.572825Z"
+ },
+ {
+  "insertId": "3dba5a45f298",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {
+    "code": 5,
+    "message": "No such object."
+   },
+   "authenticationInfo": {
+    "principalEmail": "batch-runner@exm-sandbox-01.iam.gserviceaccount.com",
+    "serviceAccountKeyName": "//iam.googleapis.com/projects/exm-sandbox-01/serviceAccounts/batch-runner@exm-sandbox-01.iam.gserviceaccount.com/keys/7c1e5a9b3d2f4e6a8b0c1d2e3f4a5b6c7d8e9f01"
+   },
+   "requestMetadata": {
+    "callerIp": "203.0.113.45",
+    "callerSuppliedUserAgent": "python-requests/2.32"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-08/batch-056.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-08/batch-056.json",
+     "permission": "storage.objects.get",
+     "granted": false,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T10:17:24.944880Z",
+  "severity": "ERROR",
+  "receiveTimestamp": "2026-12-09T10:17:25.183880Z"
+ },
+ {
+  "insertId": "d7448677b197",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.6",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-023.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-023.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T10:16:00.770272Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T10:16:00.877272Z"
+ },
+ {
+  "insertId": "e8b6de2d5764",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "batch-runner@exm-sandbox-01.iam.gserviceaccount.com",
+    "serviceAccountKeyName": "//iam.googleapis.com/projects/exm-sandbox-01/serviceAccounts/batch-runner@exm-sandbox-01.iam.gserviceaccount.com/keys/7c1e5a9b3d2f4e6a8b0c1d2e3f4a5b6c7d8e9f01"
+   },
+   "requestMetadata": {
+    "callerIp": "203.0.113.45",
+    "callerSuppliedUserAgent": "python-requests/2.32"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-08/batch-044.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-08/batch-044.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T10:14:20.741319Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T10:14:21.031319Z"
+ },
+ {
+  "insertId": "9af11aa96cf3",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "batch-runner@exm-sandbox-01.iam.gserviceaccount.com",
+    "serviceAccountKeyName": "//iam.googleapis.com/projects/exm-sandbox-01/serviceAccounts/batch-runner@exm-sandbox-01.iam.gserviceaccount.com/keys/7c1e5a9b3d2f4e6a8b0c1d2e3f4a5b6c7d8e9f01"
+   },
+   "requestMetadata": {
+    "callerIp": "203.0.113.45",
+    "callerSuppliedUserAgent": "python-requests/2.32"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-08/batch-068.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-08/batch-068.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T10:11:23.938824Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T10:11:24.070824Z"
+ },
+ {
+  "insertId": "e6e56c101bb5",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "batch-runner@exm-sandbox-01.iam.gserviceaccount.com",
+    "serviceAccountKeyName": "//iam.googleapis.com/projects/exm-sandbox-01/serviceAccounts/batch-runner@exm-sandbox-01.iam.gserviceaccount.com/keys/7c1e5a9b3d2f4e6a8b0c1d2e3f4a5b6c7d8e9f01"
+   },
+   "requestMetadata": {
+    "callerIp": "203.0.113.45",
+    "callerSuppliedUserAgent": "python-requests/2.32"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-08/batch-025.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-08/batch-025.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T10:08:26.885557Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T10:08:27.563557Z"
+ },
+ {
+  "insertId": "2ebd86eab43b",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "batch-runner@exm-sandbox-01.iam.gserviceaccount.com",
+    "serviceAccountKeyName": "//iam.googleapis.com/projects/exm-sandbox-01/serviceAccounts/batch-runner@exm-sandbox-01.iam.gserviceaccount.com/keys/7c1e5a9b3d2f4e6a8b0c1d2e3f4a5b6c7d8e9f01"
+   },
+   "requestMetadata": {
+    "callerIp": "203.0.113.45",
+    "callerSuppliedUserAgent": "python-requests/2.32"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-08/batch-041.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-08/batch-041.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T10:05:30.213646Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T10:05:30.906646Z"
+ },
+ {
+  "insertId": "27d6027ad732",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "batch-runner@exm-sandbox-01.iam.gserviceaccount.com",
+    "serviceAccountKeyName": "//iam.googleapis.com/projects/exm-sandbox-01/serviceAccounts/batch-runner@exm-sandbox-01.iam.gserviceaccount.com/keys/7c1e5a9b3d2f4e6a8b0c1d2e3f4a5b6c7d8e9f01"
+   },
+   "requestMetadata": {
+    "callerIp": "203.0.113.45",
+    "callerSuppliedUserAgent": "python-requests/2.32"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.list",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports",
+     "permission": "storage.objects.list",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T10:04:01.735888Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T10:04:02.180888Z"
+ },
+ {
+  "insertId": "dca42314db6",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.37",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-022.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-022.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T10:02:00.810848Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T10:02:01.446848Z"
+ },
+ {
+  "insertId": "779d5286bcf4",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "dana@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.11",
+    "callerSuppliedUserAgent": "kubectl/v1.34.2 (linux/amd64) kubernetes/0a1b2c3"
+   },
+   "serviceName": "container.googleapis.com",
+   "methodName": "io.k8s.core.v1.pods.list",
+   "resourceName": "core/v1/namespaces/orders/pods",
+   "authorizationInfo": [
+    {
+     "resource": "core/v1/namespaces/orders/pods",
+     "permission": "io.k8s.core.v1.pods.list",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "k8s_cluster",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "location": "us-central1",
+    "cluster_name": "orders"
+   }
+  },
+  "timestamp": "2026-12-09T10:00:00.156127Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T10:00:00.776127Z"
+ },
+ {
+  "insertId": "84ce9a6226ca",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.37",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-021.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-021.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T09:51:00.654248Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T09:51:00.888248Z"
+ },
+ {
+  "insertId": "c72e797efe2",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "priya@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.41",
+    "callerSuppliedUserAgent": "kubectl/v1.34.2 (linux/amd64) kubernetes/0a1b2c3"
+   },
+   "serviceName": "container.googleapis.com",
+   "methodName": "io.k8s.core.v1.pods.list",
+   "resourceName": "core/v1/namespaces/orders/pods",
+   "authorizationInfo": [
+    {
+     "resource": "core/v1/namespaces/orders/pods",
+     "permission": "io.k8s.core.v1.pods.list",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "k8s_cluster",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "location": "us-central1",
+    "cluster_name": "orders"
+   }
+  },
+  "timestamp": "2026-12-09T09:51:00.620324Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T09:51:01.061324Z"
+ },
+ {
+  "insertId": "19c411a5cf22",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.24",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-020.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-020.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T09:44:00.191502Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T09:44:01.052502Z"
+ },
+ {
+  "insertId": "b0d39a9ad7a0",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.14",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-019.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-019.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T09:29:00.181620Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T09:29:00.473620Z"
+ },
+ {
+  "insertId": "dc22e41d9373",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.32",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-018.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-018.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T09:22:00.277997Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T09:22:00.608997Z"
+ },
+ {
+  "insertId": "2f5b311ec392",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Factivity",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {
+    "code": 9,
+    "message": "Key creation is not allowed on this service account.",
+    "details": [
+     {
+      "@type": "type.googleapis.com/google.rpc.PreconditionFailure",
+      "violations": [
+       {
+        "type": "constraints/iam.disableServiceAccountKeyCreation",
+        "subject": "projects/exm-orders-prd?configvalue=deploy-prod@exm-orders-prd.iam.gserviceaccount.com",
+        "description": "Key creation is not allowed on this service account."
+       }
+      ]
+     }
+    ]
+   },
+   "authenticationInfo": {
+    "principalEmail": "jordan@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.10",
+    "callerSuppliedUserAgent": "google-cloud-sdk gcloud/551.0.0 command/gcloud.iam.service-accounts.keys.create"
+   },
+   "serviceName": "iam.googleapis.com",
+   "methodName": "google.iam.admin.v1.CreateServiceAccountKey",
+   "resourceName": "projects/-/serviceAccounts/deploy-prod@exm-orders-prd.iam.gserviceaccount.com",
+   "authorizationInfo": [
+    {
+     "resource": "projects/-/serviceAccounts/deploy-prod@exm-orders-prd.iam.gserviceaccount.com",
+     "permission": "iam.serviceAccountKeys.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ],
+   "request": {
+    "@type": "type.googleapis.com/google.iam.admin.v1.CreateServiceAccountKeyRequest",
+    "name": "projects/-/serviceAccounts/deploy-prod@exm-orders-prd.iam.gserviceaccount.com",
+    "private_key_type": 2
+   }
+  },
+  "resource": {
+   "type": "service_account",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "email_id": "deploy-prod@exm-orders-prd.iam.gserviceaccount.com",
+    "unique_id": "104000000000000000201"
+   }
+  },
+  "timestamp": "2026-12-09T09:20:44.075154Z",
+  "severity": "ERROR",
+  "receiveTimestamp": "2026-12-09T09:20:44.741154Z"
+ },
+ {
+  "insertId": "a5c30268f1c1",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.13",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-017.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-017.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T09:11:00.121522Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T09:11:00.555522Z"
+ },
+ {
+  "insertId": "676389f721bc",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "priya@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.41",
+    "callerSuppliedUserAgent": "kubectl/v1.34.2 (linux/amd64) kubernetes/0a1b2c3"
+   },
+   "serviceName": "container.googleapis.com",
+   "methodName": "io.k8s.core.v1.pods.list",
+   "resourceName": "core/v1/namespaces/orders/pods",
+   "authorizationInfo": [
+    {
+     "resource": "core/v1/namespaces/orders/pods",
+     "permission": "io.k8s.core.v1.pods.list",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "k8s_cluster",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "location": "us-central1",
+    "cluster_name": "orders"
+   }
+  },
+  "timestamp": "2026-12-09T09:08:00.168608Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T09:08:00.666608Z"
+ },
+ {
+  "insertId": "91f8516d9187",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.9",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-016.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-016.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T08:59:00.191267Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T08:59:00.938267Z"
+ },
+ {
+  "insertId": "c37dbfc9e13d",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.38",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-015.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-015.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T08:54:00.262705Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T08:54:00.826705Z"
+ },
+ {
+  "insertId": "ef43baf0fe37",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "dana@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.23",
+    "callerSuppliedUserAgent": "kubectl/v1.34.2 (linux/amd64) kubernetes/0a1b2c3"
+   },
+   "serviceName": "container.googleapis.com",
+   "methodName": "io.k8s.core.v1.pods.list",
+   "resourceName": "core/v1/namespaces/orders/pods",
+   "authorizationInfo": [
+    {
+     "resource": "core/v1/namespaces/orders/pods",
+     "permission": "io.k8s.core.v1.pods.list",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "k8s_cluster",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "location": "us-central1",
+    "cluster_name": "orders"
+   }
+  },
+  "timestamp": "2026-12-09T08:53:00.498737Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T08:53:00.956737Z"
+ },
+ {
+  "insertId": "6ea129907b94",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "batch-runner@exm-sandbox-01.iam.gserviceaccount.com",
+    "serviceAccountKeyName": "//iam.googleapis.com/projects/exm-sandbox-01/serviceAccounts/batch-runner@exm-sandbox-01.iam.gserviceaccount.com/keys/2b9d4f6a8c0e1a3b5c7d9e1f3a5b7c9d1e3f5a7b"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.41",
+    "callerSuppliedUserAgent": "python-requests/2.32 batch-runner"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/reports/r02.csv",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/reports/r02.csv",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T08:42:00.696453Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T08:42:01.292453Z"
+ },
+ {
+  "insertId": "199b9754d635",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "lee@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.40",
+    "callerSuppliedUserAgent": "kubectl/v1.34.2 (linux/amd64) kubernetes/0a1b2c3"
+   },
+   "serviceName": "container.googleapis.com",
+   "methodName": "io.k8s.core.v1.pods.list",
+   "resourceName": "core/v1/namespaces/orders/pods",
+   "authorizationInfo": [
+    {
+     "resource": "core/v1/namespaces/orders/pods",
+     "permission": "io.k8s.core.v1.pods.list",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "k8s_cluster",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "location": "us-central1",
+    "cluster_name": "orders"
+   }
+  },
+  "timestamp": "2026-12-09T08:42:00.284653Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T08:42:00.977653Z"
+ },
+ {
+  "insertId": "658cb2410250",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.3",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-014.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-014.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T08:38:00.933981Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T08:38:01.573981Z"
+ },
+ {
+  "insertId": "9ea2687a32b6",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "priya@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.23",
+    "callerSuppliedUserAgent": "kubectl/v1.34.2 (linux/amd64) kubernetes/0a1b2c3"
+   },
+   "serviceName": "container.googleapis.com",
+   "methodName": "io.k8s.core.v1.pods.list",
+   "resourceName": "core/v1/namespaces/orders/pods",
+   "authorizationInfo": [
+    {
+     "resource": "core/v1/namespaces/orders/pods",
+     "permission": "io.k8s.core.v1.pods.list",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "k8s_cluster",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "location": "us-central1",
+    "cluster_name": "orders"
+   }
+  },
+  "timestamp": "2026-12-09T08:33:00.109297Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T08:33:00.658297Z"
+ },
+ {
+  "insertId": "843ca16b01b3",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "dana@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.41",
+    "callerSuppliedUserAgent": "kubectl/v1.34.2 (linux/amd64) kubernetes/0a1b2c3"
+   },
+   "serviceName": "container.googleapis.com",
+   "methodName": "io.k8s.core.v1.pods.list",
+   "resourceName": "core/v1/namespaces/orders/pods",
+   "authorizationInfo": [
+    {
+     "resource": "core/v1/namespaces/orders/pods",
+     "permission": "io.k8s.core.v1.pods.list",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "k8s_cluster",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "location": "us-central1",
+    "cluster_name": "orders"
+   }
+  },
+  "timestamp": "2026-12-09T08:31:00.003867Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T08:31:00.812867Z"
+ },
+ {
+  "insertId": "c85193c023e5",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.17",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-013.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-013.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T08:28:00.511801Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T08:28:01.040801Z"
+ },
+ {
+  "insertId": "3a9216f44dc5",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "priya@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.10",
+    "callerSuppliedUserAgent": "kubectl/v1.34.2 (linux/amd64) kubernetes/0a1b2c3"
+   },
+   "serviceName": "container.googleapis.com",
+   "methodName": "io.k8s.core.v1.pods.list",
+   "resourceName": "core/v1/namespaces/orders/pods",
+   "authorizationInfo": [
+    {
+     "resource": "core/v1/namespaces/orders/pods",
+     "permission": "io.k8s.core.v1.pods.list",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "k8s_cluster",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "location": "us-central1",
+    "cluster_name": "orders"
+   }
+  },
+  "timestamp": "2026-12-09T08:17:00.301017Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T08:17:01.117017Z"
+ },
+ {
+  "insertId": "ebec822c9e24",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.8",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-012.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-012.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T08:15:00.374312Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T08:15:01.209312Z"
+ },
+ {
+  "insertId": "e79b5e2b2f40",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.7",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-011.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-011.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T08:08:00.120650Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T08:08:00.634650Z"
+ },
+ {
+  "insertId": "155fc769682f",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.33",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-010.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-010.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T07:57:00.939881Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T07:57:01.341881Z"
+ },
+ {
+  "insertId": "5cfee8544d59",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.20",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-009.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-009.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T07:45:00.344639Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T07:45:00.968639Z"
+ },
+ {
+  "insertId": "858e562c47fc",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "dana@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.23",
+    "callerSuppliedUserAgent": "kubectl/v1.34.2 (linux/amd64) kubernetes/0a1b2c3"
+   },
+   "serviceName": "container.googleapis.com",
+   "methodName": "io.k8s.core.v1.pods.list",
+   "resourceName": "core/v1/namespaces/orders/pods",
+   "authorizationInfo": [
+    {
+     "resource": "core/v1/namespaces/orders/pods",
+     "permission": "io.k8s.core.v1.pods.list",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "k8s_cluster",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "location": "us-central1",
+    "cluster_name": "orders"
+   }
+  },
+  "timestamp": "2026-12-09T07:43:00.200120Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T07:43:00.712120Z"
+ },
+ {
+  "insertId": "8bcc0ff770b6",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.20",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-008.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-008.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T07:33:00.905905Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T07:33:01.710905Z"
+ },
+ {
+  "insertId": "850291cfbcb9",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.9",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-007.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-007.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T07:23:00.045899Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T07:23:00.851899Z"
+ },
+ {
+  "insertId": "1dbf7f8ccdc2",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.21",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-006.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-006.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T07:13:00.101262Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T07:13:00.936262Z"
+ },
+ {
+  "insertId": "148919b5f1cc",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "lee@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.10",
+    "callerSuppliedUserAgent": "kubectl/v1.34.2 (linux/amd64) kubernetes/0a1b2c3"
+   },
+   "serviceName": "container.googleapis.com",
+   "methodName": "io.k8s.core.v1.pods.list",
+   "resourceName": "core/v1/namespaces/orders/pods",
+   "authorizationInfo": [
+    {
+     "resource": "core/v1/namespaces/orders/pods",
+     "permission": "io.k8s.core.v1.pods.list",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "k8s_cluster",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "location": "us-central1",
+    "cluster_name": "orders"
+   }
+  },
+  "timestamp": "2026-12-09T07:00:00.496261Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T07:00:00.972261Z"
+ },
+ {
+  "insertId": "db0e935f673",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "lee@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.41",
+    "callerSuppliedUserAgent": "kubectl/v1.34.2 (linux/amd64) kubernetes/0a1b2c3"
+   },
+   "serviceName": "container.googleapis.com",
+   "methodName": "io.k8s.core.v1.pods.list",
+   "resourceName": "core/v1/namespaces/orders/pods",
+   "authorizationInfo": [
+    {
+     "resource": "core/v1/namespaces/orders/pods",
+     "permission": "io.k8s.core.v1.pods.list",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "k8s_cluster",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "location": "us-central1",
+    "cluster_name": "orders"
+   }
+  },
+  "timestamp": "2026-12-09T06:55:00.849873Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T06:55:01.120873Z"
+ },
+ {
+  "insertId": "b79596b03838",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.40",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-005.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-005.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T06:55:00.743326Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T06:55:01.396326Z"
+ },
+ {
+  "insertId": "9a22bcda3363",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.13",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-004.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-004.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T06:52:00.682109Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T06:52:01.158109Z"
+ },
+ {
+  "insertId": "1f277de15fb6",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "lee@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.10",
+    "callerSuppliedUserAgent": "kubectl/v1.34.2 (linux/amd64) kubernetes/0a1b2c3"
+   },
+   "serviceName": "container.googleapis.com",
+   "methodName": "io.k8s.core.v1.pods.list",
+   "resourceName": "core/v1/namespaces/orders/pods",
+   "authorizationInfo": [
+    {
+     "resource": "core/v1/namespaces/orders/pods",
+     "permission": "io.k8s.core.v1.pods.list",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "k8s_cluster",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "location": "us-central1",
+    "cluster_name": "orders"
+   }
+  },
+  "timestamp": "2026-12-09T06:50:00.349935Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T06:50:00.981935Z"
+ },
+ {
+  "insertId": "a735134d9f00",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "dana@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.11",
+    "callerSuppliedUserAgent": "kubectl/v1.34.2 (linux/amd64) kubernetes/0a1b2c3"
+   },
+   "serviceName": "container.googleapis.com",
+   "methodName": "io.k8s.core.v1.pods.list",
+   "resourceName": "core/v1/namespaces/orders/pods",
+   "authorizationInfo": [
+    {
+     "resource": "core/v1/namespaces/orders/pods",
+     "permission": "io.k8s.core.v1.pods.list",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "k8s_cluster",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "location": "us-central1",
+    "cluster_name": "orders"
+   }
+  },
+  "timestamp": "2026-12-09T06:42:00.057972Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T06:42:00.546972Z"
+ },
+ {
+  "insertId": "31d0bb3f6ca2",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.13",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-003.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-003.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T06:35:00.530401Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T06:35:01.248401Z"
+ },
+ {
+  "insertId": "64c98705b73b",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.40",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-002.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-002.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T06:31:00.092140Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T06:31:00.242140Z"
+ },
+ {
+  "insertId": "a4e294c8a43c",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.7",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-001.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-001.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T06:19:00.352901Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T06:19:01.122901Z"
+ },
+ {
+  "insertId": "a9373e60b34d",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "orders-api@exm-orders-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "10.20.4.19",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "storage.objects.get",
+   "resourceName": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-000.json",
+   "authorizationInfo": [
+    {
+     "resource": "projects/_/buckets/exm-orders-prd-exports/objects/exports/2026-12-09/batch-000.json",
+     "permission": "storage.objects.get",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "gcs_bucket",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "bucket_name": "exm-orders-prd-exports",
+    "location": "us-central1"
+   }
+  },
+  "timestamp": "2026-12-09T06:08:00.068318Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T06:08:00.790318Z"
+ },
+ {
+  "insertId": "f7da7fc07a99",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "dana@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.23",
+    "callerSuppliedUserAgent": "kubectl/v1.34.2 (linux/amd64) kubernetes/0a1b2c3"
+   },
+   "serviceName": "container.googleapis.com",
+   "methodName": "io.k8s.core.v1.pods.list",
+   "resourceName": "core/v1/namespaces/orders/pods",
+   "authorizationInfo": [
+    {
+     "resource": "core/v1/namespaces/orders/pods",
+     "permission": "io.k8s.core.v1.pods.list",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "k8s_cluster",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "location": "us-central1",
+    "cluster_name": "orders"
+   }
+  },
+  "timestamp": "2026-12-09T06:01:00.430365Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T06:01:01.040365Z"
+ },
+ {
+  "insertId": "99d97adf573c",
+  "logName": "projects/exm-orders-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "priya@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.23",
+    "callerSuppliedUserAgent": "kubectl/v1.34.2 (linux/amd64) kubernetes/0a1b2c3"
+   },
+   "serviceName": "container.googleapis.com",
+   "methodName": "io.k8s.core.v1.pods.list",
+   "resourceName": "core/v1/namespaces/orders/pods",
+   "authorizationInfo": [
+    {
+     "resource": "core/v1/namespaces/orders/pods",
+     "permission": "io.k8s.core.v1.pods.list",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "k8s_cluster",
+   "labels": {
+    "project_id": "exm-orders-prd",
+    "location": "us-central1",
+    "cluster_name": "orders"
+   }
+  },
+  "timestamp": "2026-12-09T06:00:00.030775Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T06:00:00.316775Z"
+ }
+]

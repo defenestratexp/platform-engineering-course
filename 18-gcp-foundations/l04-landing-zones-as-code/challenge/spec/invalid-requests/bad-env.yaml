@@ -1,0 +1,7 @@
+team: payments
+app: ledger
+env: staging
+owners_group: payments-eng@example.com
+cost_center: cc-4100
+budget_usd: 100
+apis: []

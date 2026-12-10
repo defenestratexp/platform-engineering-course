@@ -1,0 +1,905 @@
+[
+ {
+  "insertId": "4b05ee3e734b",
+  "logName": "projects/exm-data-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "priya@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.23",
+    "callerSuppliedUserAgent": "Terraform/1.17.2 terraform-provider-google/7.12.0"
+   },
+   "serviceName": "bigquery.googleapis.com",
+   "methodName": "google.cloud.bigquery.v2.JobService.InsertJob",
+   "resourceName": "projects/exm-data-prd/jobs/bqjob_rb30f1339",
+   "authorizationInfo": [
+    {
+     "resource": "projects/exm-data-prd/jobs/bqjob_rb30f1339",
+     "permission": "bigquery.jobs.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "bigquery_project",
+   "labels": {
+    "project_id": "exm-data-prd",
+    "location": "US"
+   }
+  },
+  "timestamp": "2026-12-09T17:51:00.574765Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T17:51:01.051765Z"
+ },
+ {
+  "insertId": "8c717d110dfa",
+  "logName": "projects/exm-data-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "nightly-export@exm-data-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.11",
+    "callerSuppliedUserAgent": "Terraform/1.17.2 terraform-provider-google/7.12.0"
+   },
+   "serviceName": "bigquery.googleapis.com",
+   "methodName": "google.cloud.bigquery.v2.JobService.InsertJob",
+   "resourceName": "projects/exm-data-prd/jobs/bqjob_rada2b305",
+   "authorizationInfo": [
+    {
+     "resource": "projects/exm-data-prd/jobs/bqjob_rada2b305",
+     "permission": "bigquery.jobs.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "bigquery_project",
+   "labels": {
+    "project_id": "exm-data-prd",
+    "location": "US"
+   }
+  },
+  "timestamp": "2026-12-09T17:50:00.254773Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T17:50:00.715773Z"
+ },
+ {
+  "insertId": "457fb7f9de12",
+  "logName": "projects/exm-data-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "priya@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.41",
+    "callerSuppliedUserAgent": "google-cloud-sdk gcloud/551.0.0 command/gcloud.storage.cp"
+   },
+   "serviceName": "bigquery.googleapis.com",
+   "methodName": "google.cloud.bigquery.v2.JobService.InsertJob",
+   "resourceName": "projects/exm-data-prd/jobs/bqjob_r948e760a",
+   "authorizationInfo": [
+    {
+     "resource": "projects/exm-data-prd/jobs/bqjob_r948e760a",
+     "permission": "bigquery.jobs.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "bigquery_project",
+   "labels": {
+    "project_id": "exm-data-prd",
+    "location": "US"
+   }
+  },
+  "timestamp": "2026-12-09T17:30:00.072222Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T17:30:00.898222Z"
+ },
+ {
+  "insertId": "2903cf084f93",
+  "logName": "projects/exm-data-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "nightly-export@exm-data-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.23",
+    "callerSuppliedUserAgent": "(gzip),gzip(gfe)"
+   },
+   "serviceName": "bigquery.googleapis.com",
+   "methodName": "google.cloud.bigquery.v2.JobService.InsertJob",
+   "resourceName": "projects/exm-data-prd/jobs/bqjob_r149899e6",
+   "authorizationInfo": [
+    {
+     "resource": "projects/exm-data-prd/jobs/bqjob_r149899e6",
+     "permission": "bigquery.jobs.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "bigquery_project",
+   "labels": {
+    "project_id": "exm-data-prd",
+    "location": "US"
+   }
+  },
+  "timestamp": "2026-12-09T16:25:00.834447Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T16:25:01.242447Z"
+ },
+ {
+  "insertId": "11022494f0db",
+  "logName": "projects/exm-data-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "priya@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.23",
+    "callerSuppliedUserAgent": "google-cloud-sdk gcloud/551.0.0 command/gcloud.storage.cp"
+   },
+   "serviceName": "bigquery.googleapis.com",
+   "methodName": "google.cloud.bigquery.v2.JobService.InsertJob",
+   "resourceName": "projects/exm-data-prd/jobs/bqjob_rd4174878",
+   "authorizationInfo": [
+    {
+     "resource": "projects/exm-data-prd/jobs/bqjob_rd4174878",
+     "permission": "bigquery.jobs.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "bigquery_project",
+   "labels": {
+    "project_id": "exm-data-prd",
+    "location": "US"
+   }
+  },
+  "timestamp": "2026-12-09T13:45:00.660416Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T13:45:01.483416Z"
+ },
+ {
+  "insertId": "e5cbc2aff61c",
+  "logName": "projects/exm-data-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "priya@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.40",
+    "callerSuppliedUserAgent": "google-cloud-sdk gcloud/551.0.0 command/gcloud.storage.cp"
+   },
+   "serviceName": "bigquery.googleapis.com",
+   "methodName": "google.cloud.bigquery.v2.JobService.InsertJob",
+   "resourceName": "projects/exm-data-prd/jobs/bqjob_rde651d82",
+   "authorizationInfo": [
+    {
+     "resource": "projects/exm-data-prd/jobs/bqjob_rde651d82",
+     "permission": "bigquery.jobs.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "bigquery_project",
+   "labels": {
+    "project_id": "exm-data-prd",
+    "location": "US"
+   }
+  },
+  "timestamp": "2026-12-09T13:40:00.623638Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T13:40:00.846638Z"
+ },
+ {
+  "insertId": "64102e82a713",
+  "logName": "projects/exm-data-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "nightly-export@exm-data-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.40",
+    "callerSuppliedUserAgent": "google-cloud-sdk gcloud/551.0.0 command/gcloud.storage.cp"
+   },
+   "serviceName": "bigquery.googleapis.com",
+   "methodName": "google.cloud.bigquery.v2.JobService.InsertJob",
+   "resourceName": "projects/exm-data-prd/jobs/bqjob_r0fc45403",
+   "authorizationInfo": [
+    {
+     "resource": "projects/exm-data-prd/jobs/bqjob_r0fc45403",
+     "permission": "bigquery.jobs.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "bigquery_project",
+   "labels": {
+    "project_id": "exm-data-prd",
+    "location": "US"
+   }
+  },
+  "timestamp": "2026-12-09T13:38:00.467725Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T13:38:01.063725Z"
+ },
+ {
+  "insertId": "21535a21754",
+  "logName": "projects/exm-data-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "nightly-export@exm-data-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.10",
+    "callerSuppliedUserAgent": "google-cloud-sdk gcloud/551.0.0 command/gcloud.storage.cp"
+   },
+   "serviceName": "bigquery.googleapis.com",
+   "methodName": "google.cloud.bigquery.v2.JobService.InsertJob",
+   "resourceName": "projects/exm-data-prd/jobs/bqjob_r7e6c3965",
+   "authorizationInfo": [
+    {
+     "resource": "projects/exm-data-prd/jobs/bqjob_r7e6c3965",
+     "permission": "bigquery.jobs.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "bigquery_project",
+   "labels": {
+    "project_id": "exm-data-prd",
+    "location": "US"
+   }
+  },
+  "timestamp": "2026-12-09T12:23:00.512477Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T12:23:00.754477Z"
+ },
+ {
+  "insertId": "2652413dc1da",
+  "logName": "projects/exm-data-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "priya@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.41",
+    "callerSuppliedUserAgent": "google-cloud-sdk gcloud/551.0.0 command/gcloud.storage.cp"
+   },
+   "serviceName": "bigquery.googleapis.com",
+   "methodName": "google.cloud.bigquery.v2.JobService.InsertJob",
+   "resourceName": "projects/exm-data-prd/jobs/bqjob_r07e9404e",
+   "authorizationInfo": [
+    {
+     "resource": "projects/exm-data-prd/jobs/bqjob_r07e9404e",
+     "permission": "bigquery.jobs.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "bigquery_project",
+   "labels": {
+    "project_id": "exm-data-prd",
+    "location": "US"
+   }
+  },
+  "timestamp": "2026-12-09T11:17:00.866646Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T11:17:01.145646Z"
+ },
+ {
+  "insertId": "c64cd3485a25",
+  "logName": "projects/exm-data-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "priya@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.11",
+    "callerSuppliedUserAgent": "(gzip),gzip(gfe)"
+   },
+   "serviceName": "bigquery.googleapis.com",
+   "methodName": "google.cloud.bigquery.v2.JobService.InsertJob",
+   "resourceName": "projects/exm-data-prd/jobs/bqjob_rdf15a586",
+   "authorizationInfo": [
+    {
+     "resource": "projects/exm-data-prd/jobs/bqjob_rdf15a586",
+     "permission": "bigquery.jobs.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "bigquery_project",
+   "labels": {
+    "project_id": "exm-data-prd",
+    "location": "US"
+   }
+  },
+  "timestamp": "2026-12-09T11:01:00.048159Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T11:01:00.807159Z"
+ },
+ {
+  "insertId": "ccb9ac1fd0e3",
+  "logName": "projects/exm-data-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "priya@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.41",
+    "callerSuppliedUserAgent": "Terraform/1.17.2 terraform-provider-google/7.12.0"
+   },
+   "serviceName": "bigquery.googleapis.com",
+   "methodName": "google.cloud.bigquery.v2.JobService.InsertJob",
+   "resourceName": "projects/exm-data-prd/jobs/bqjob_r5aa12085",
+   "authorizationInfo": [
+    {
+     "resource": "projects/exm-data-prd/jobs/bqjob_r5aa12085",
+     "permission": "bigquery.jobs.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "bigquery_project",
+   "labels": {
+    "project_id": "exm-data-prd",
+    "location": "US"
+   }
+  },
+  "timestamp": "2026-12-09T10:59:00.495427Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T10:59:01.290427Z"
+ },
+ {
+  "insertId": "bbc8a181ba70",
+  "logName": "projects/exm-data-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "nightly-export@exm-data-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.11",
+    "callerSuppliedUserAgent": "(gzip),gzip(gfe)"
+   },
+   "serviceName": "bigquery.googleapis.com",
+   "methodName": "google.cloud.bigquery.v2.JobService.InsertJob",
+   "resourceName": "projects/exm-data-prd/jobs/bqjob_r0c3fe513",
+   "authorizationInfo": [
+    {
+     "resource": "projects/exm-data-prd/jobs/bqjob_r0c3fe513",
+     "permission": "bigquery.jobs.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "bigquery_project",
+   "labels": {
+    "project_id": "exm-data-prd",
+    "location": "US"
+   }
+  },
+  "timestamp": "2026-12-09T10:15:00.960822Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T10:15:01.299822Z"
+ },
+ {
+  "insertId": "7b04c3c06377",
+  "logName": "projects/exm-data-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "priya@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.23",
+    "callerSuppliedUserAgent": "google-cloud-sdk gcloud/551.0.0 command/gcloud.storage.cp"
+   },
+   "serviceName": "bigquery.googleapis.com",
+   "methodName": "google.cloud.bigquery.v2.JobService.InsertJob",
+   "resourceName": "projects/exm-data-prd/jobs/bqjob_r3cfcd501",
+   "authorizationInfo": [
+    {
+     "resource": "projects/exm-data-prd/jobs/bqjob_r3cfcd501",
+     "permission": "bigquery.jobs.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "bigquery_project",
+   "labels": {
+    "project_id": "exm-data-prd",
+    "location": "US"
+   }
+  },
+  "timestamp": "2026-12-09T10:15:00.779802Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T10:15:01.288802Z"
+ },
+ {
+  "insertId": "cfbfb5135f26",
+  "logName": "projects/exm-data-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "priya@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "private",
+    "callerSuppliedUserAgent": "(gzip),gzip(gfe)"
+   },
+   "serviceName": "bigquery.googleapis.com",
+   "methodName": "google.cloud.bigquery.v2.JobService.InsertJob",
+   "resourceName": "projects/exm-data-prd/jobs/bqjob_rae297722",
+   "authorizationInfo": [
+    {
+     "resource": "projects/exm-data-prd/jobs/bqjob_rae297722",
+     "permission": "bigquery.jobs.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "bigquery_project",
+   "labels": {
+    "project_id": "exm-data-prd",
+    "location": "US"
+   }
+  },
+  "timestamp": "2026-12-09T09:40:00.549043Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T09:40:01.266043Z"
+ },
+ {
+  "insertId": "b2f64517c611",
+  "logName": "projects/exm-data-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "nightly-export@exm-data-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.41",
+    "callerSuppliedUserAgent": "(gzip),gzip(gfe)"
+   },
+   "serviceName": "bigquery.googleapis.com",
+   "methodName": "google.cloud.bigquery.v2.JobService.InsertJob",
+   "resourceName": "projects/exm-data-prd/jobs/bqjob_r197c7704",
+   "authorizationInfo": [
+    {
+     "resource": "projects/exm-data-prd/jobs/bqjob_r197c7704",
+     "permission": "bigquery.jobs.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "bigquery_project",
+   "labels": {
+    "project_id": "exm-data-prd",
+    "location": "US"
+   }
+  },
+  "timestamp": "2026-12-09T09:31:00.058226Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T09:31:00.941226Z"
+ },
+ {
+  "insertId": "a03f38f38390",
+  "logName": "projects/exm-data-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "nightly-export@exm-data-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.23",
+    "callerSuppliedUserAgent": "(gzip),gzip(gfe)"
+   },
+   "serviceName": "bigquery.googleapis.com",
+   "methodName": "google.cloud.bigquery.v2.JobService.InsertJob",
+   "resourceName": "projects/exm-data-prd/jobs/bqjob_r8cc37848",
+   "authorizationInfo": [
+    {
+     "resource": "projects/exm-data-prd/jobs/bqjob_r8cc37848",
+     "permission": "bigquery.jobs.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "bigquery_project",
+   "labels": {
+    "project_id": "exm-data-prd",
+    "location": "US"
+   }
+  },
+  "timestamp": "2026-12-09T08:42:00.846880Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T08:42:01.389880Z"
+ },
+ {
+  "insertId": "559a67ad1a7b",
+  "logName": "projects/exm-data-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "priya@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "private",
+    "callerSuppliedUserAgent": "Terraform/1.17.2 terraform-provider-google/7.12.0"
+   },
+   "serviceName": "bigquery.googleapis.com",
+   "methodName": "google.cloud.bigquery.v2.JobService.InsertJob",
+   "resourceName": "projects/exm-data-prd/jobs/bqjob_r8b8615eb",
+   "authorizationInfo": [
+    {
+     "resource": "projects/exm-data-prd/jobs/bqjob_r8b8615eb",
+     "permission": "bigquery.jobs.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "bigquery_project",
+   "labels": {
+    "project_id": "exm-data-prd",
+    "location": "US"
+   }
+  },
+  "timestamp": "2026-12-09T08:28:00.193117Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T08:28:00.710117Z"
+ },
+ {
+  "insertId": "593c2e370da0",
+  "logName": "projects/exm-data-prd/logs/cloudaudit.googleapis.com%2Fpolicy",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {
+    "code": 7,
+    "message": "Request is prohibited by organization's policy. vpcServiceControlsUniqueIdentifier: Ab3cD4eF5gH6iJ7kL8mN9oP0qR1sT2uV",
+    "details": [
+     {
+      "@type": "type.googleapis.com/google.rpc.PreconditionFailure",
+      "violations": [
+       {
+        "type": "VPC_SERVICE_CONTROLS",
+        "description": "Ab3cD4eF5gH6iJ7kL8mN9oP0qR1sT2uV"
+       }
+      ]
+     }
+    ]
+   },
+   "authenticationInfo": {
+    "principalEmail": "lee@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "192.0.2.80",
+    "callerSuppliedUserAgent": "(gzip),gzip(gfe)"
+   },
+   "serviceName": "bigquery.googleapis.com",
+   "methodName": "bigquery.tables.getData",
+   "resourceName": "projects/exm-data-prd/datasets/orders/tables/daily",
+   "metadata": {
+    "@type": "type.googleapis.com/google.cloud.audit.VpcServiceControlAuditMetadata",
+    "violationReason": "NO_MATCHING_ACCESS_LEVEL",
+    "vpcServiceControlsUniqueId": "Ab3cD4eF5gH6iJ7kL8mN9oP0qR1sT2uV",
+    "securityPolicyInfo": {
+     "servicePerimeterName": "accessPolicies/873200014/servicePerimeters/data-prod",
+     "organizationId": "100000000001"
+    },
+    "resourceNames": [
+     "projects/exm-data-prd/datasets/orders/tables/daily"
+    ],
+    "ingressViolations": [
+     {
+      "targetResource": "projects/412000000102",
+      "servicePerimeter": "accessPolicies/873200014/servicePerimeters/data-prod"
+     }
+    ]
+   }
+  },
+  "resource": {
+   "type": "audited_resource",
+   "labels": {
+    "project_id": "exm-data-prd",
+    "service": "storage.googleapis.com",
+    "method": "bigquery.tables.getData"
+   }
+  },
+  "timestamp": "2026-12-09T08:00:09.699244Z",
+  "severity": "ERROR",
+  "receiveTimestamp": "2026-12-09T08:00:10.253244Z"
+ },
+ {
+  "insertId": "ddd993c41fe3",
+  "logName": "projects/exm-data-prd/logs/cloudaudit.googleapis.com%2Fpolicy",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {
+    "code": 7,
+    "message": "Request is prohibited by organization's policy. vpcServiceControlsUniqueIdentifier: Xq7LmA2tR9vB4kZp1sYd6cWe8nHj3fGu",
+    "details": [
+     {
+      "@type": "type.googleapis.com/google.rpc.PreconditionFailure",
+      "violations": [
+       {
+        "type": "VPC_SERVICE_CONTROLS",
+        "description": "Xq7LmA2tR9vB4kZp1sYd6cWe8nHj3fGu"
+       }
+      ]
+     }
+    ]
+   },
+   "authenticationInfo": {
+    "principalEmail": "nightly-export@exm-data-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "private",
+    "callerSuppliedUserAgent": "Terraform/1.17.2 terraform-provider-google/7.12.0"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "google.storage.objects.create",
+   "resourceName": "projects/_/buckets/exm-sandbox-01-scratch",
+   "metadata": {
+    "@type": "type.googleapis.com/google.cloud.audit.VpcServiceControlAuditMetadata",
+    "violationReason": "RESOURCES_NOT_IN_SAME_SERVICE_PERIMETER",
+    "vpcServiceControlsUniqueId": "Xq7LmA2tR9vB4kZp1sYd6cWe8nHj3fGu",
+    "securityPolicyInfo": {
+     "servicePerimeterName": "accessPolicies/873200014/servicePerimeters/data-prod",
+     "organizationId": "100000000001"
+    },
+    "resourceNames": [
+     "projects/_/buckets/exm-sandbox-01-scratch"
+    ],
+    "egressViolations": [
+     {
+      "targetResource": "projects/412000000102",
+      "servicePerimeter": "accessPolicies/873200014/servicePerimeters/data-prod"
+     }
+    ]
+   }
+  },
+  "resource": {
+   "type": "audited_resource",
+   "labels": {
+    "project_id": "exm-data-prd",
+    "service": "storage.googleapis.com",
+    "method": "google.storage.objects.create"
+   }
+  },
+  "timestamp": "2026-12-09T08:00:09.231068Z",
+  "severity": "ERROR",
+  "receiveTimestamp": "2026-12-09T08:00:09.746068Z"
+ },
+ {
+  "insertId": "ad3545c66ccc",
+  "logName": "projects/exm-data-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "nightly-export@exm-data-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.11",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "bigquery.googleapis.com",
+   "methodName": "google.cloud.bigquery.v2.JobService.InsertJob",
+   "resourceName": "projects/exm-data-prd/jobs/bqjob_r88b7361d",
+   "authorizationInfo": [
+    {
+     "resource": "projects/exm-data-prd/jobs/bqjob_r88b7361d",
+     "permission": "bigquery.jobs.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "bigquery_project",
+   "labels": {
+    "project_id": "exm-data-prd",
+    "location": "US"
+   }
+  },
+  "timestamp": "2026-12-09T07:41:00.134808Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T07:41:00.488808Z"
+ },
+ {
+  "insertId": "27f9d594ca66",
+  "logName": "projects/exm-data-prd/logs/cloudaudit.googleapis.com%2Fpolicy",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {
+    "code": 7,
+    "message": "Request is prohibited by organization's policy. vpcServiceControlsUniqueIdentifier: Kd2pQ8wE5rT1yU7iO3aS9dF4gH6jL0zX",
+    "details": [
+     {
+      "@type": "type.googleapis.com/google.rpc.PreconditionFailure",
+      "violations": [
+       {
+        "type": "VPC_SERVICE_CONTROLS",
+        "description": "Kd2pQ8wE5rT1yU7iO3aS9dF4gH6jL0zX"
+       }
+      ]
+     }
+    ]
+   },
+   "authenticationInfo": {
+    "principalEmail": "priya@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "192.0.2.77",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "storage.googleapis.com",
+   "methodName": "google.storage.objects.list",
+   "resourceName": "projects/_/buckets/exm-data-prd-lake",
+   "metadata": {
+    "@type": "type.googleapis.com/google.cloud.audit.VpcServiceControlAuditMetadata",
+    "violationReason": "NO_MATCHING_ACCESS_LEVEL",
+    "vpcServiceControlsUniqueId": "Kd2pQ8wE5rT1yU7iO3aS9dF4gH6jL0zX",
+    "securityPolicyInfo": {
+     "servicePerimeterName": "accessPolicies/873200014/servicePerimeters/data-prod",
+     "organizationId": "100000000001"
+    },
+    "resourceNames": [
+     "projects/_/buckets/exm-data-prd-lake"
+    ],
+    "ingressViolations": [
+     {
+      "targetResource": "projects/412000000102",
+      "servicePerimeter": "accessPolicies/873200014/servicePerimeters/data-prod"
+     }
+    ]
+   }
+  },
+  "resource": {
+   "type": "audited_resource",
+   "labels": {
+    "project_id": "exm-data-prd",
+    "service": "storage.googleapis.com",
+    "method": "google.storage.objects.list"
+   }
+  },
+  "timestamp": "2026-12-09T07:15:03.266577Z",
+  "severity": "ERROR",
+  "receiveTimestamp": "2026-12-09T07:15:04.007577Z"
+ },
+ {
+  "insertId": "44699ad1738b",
+  "logName": "projects/exm-data-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "priya@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.41",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "bigquery.googleapis.com",
+   "methodName": "google.cloud.bigquery.v2.JobService.InsertJob",
+   "resourceName": "projects/exm-data-prd/jobs/bqjob_r37dc175c",
+   "authorizationInfo": [
+    {
+     "resource": "projects/exm-data-prd/jobs/bqjob_r37dc175c",
+     "permission": "bigquery.jobs.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "bigquery_project",
+   "labels": {
+    "project_id": "exm-data-prd",
+    "location": "US"
+   }
+  },
+  "timestamp": "2026-12-09T06:47:00.149013Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T06:47:00.936013Z"
+ },
+ {
+  "insertId": "33d2faba64a3",
+  "logName": "projects/exm-data-prd/logs/cloudaudit.googleapis.com%2Fdata_access",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "nightly-export@exm-data-prd.iam.gserviceaccount.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.11",
+    "callerSuppliedUserAgent": "google-api-go-client/0.5 orders-api/2.3.1"
+   },
+   "serviceName": "bigquery.googleapis.com",
+   "methodName": "google.cloud.bigquery.v2.JobService.InsertJob",
+   "resourceName": "projects/exm-data-prd/jobs/bqjob_r4d50e875",
+   "authorizationInfo": [
+    {
+     "resource": "projects/exm-data-prd/jobs/bqjob_r4d50e875",
+     "permission": "bigquery.jobs.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ]
+  },
+  "resource": {
+   "type": "bigquery_project",
+   "labels": {
+    "project_id": "exm-data-prd",
+    "location": "US"
+   }
+  },
+  "timestamp": "2026-12-09T06:17:00.564537Z",
+  "severity": "INFO",
+  "receiveTimestamp": "2026-12-09T06:17:01.387537Z"
+ }
+]

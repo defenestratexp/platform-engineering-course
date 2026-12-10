@@ -1,0 +1,12 @@
+{
+  "_about": "Outputs of stage 1-org (read from its state by the pipeline and saved here). This stage does not own any of it.",
+  "org_id": "100000000001",
+  "prefix": "exm",
+  "billing_account": "01AB23-C4D5E6-F7A8B9",
+  "folders": {
+    "prod": "folders/220000000001",
+    "nonprod": "folders/220000000002",
+    "sandbox": "folders/220000000003"
+  },
+  "ci_service_account": "sa-cicd@exm-seed-bootstrap.iam.gserviceaccount.com"
+}

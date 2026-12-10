@@ -1,0 +1,12 @@
+team: payments
+app: ledger
+env: nonprod
+owners_group: payments-eng@example.com
+cost_center: cc-4100
+budget_usd: 600
+apis:
+  - container.googleapis.com
+  - secretmanager.googleapis.com
+  - logging.googleapis.com
+network:
+  subnet: nonprod-gke-usc1

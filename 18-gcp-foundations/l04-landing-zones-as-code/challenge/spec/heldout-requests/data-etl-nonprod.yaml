@@ -1,0 +1,7 @@
+team: data
+app: etl
+env: nonprod
+owners_group: data-eng@example.com
+cost_center: cc-6100
+budget_usd: 900
+apis: []

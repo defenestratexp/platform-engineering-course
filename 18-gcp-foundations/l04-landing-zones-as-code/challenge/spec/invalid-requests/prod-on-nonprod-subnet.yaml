@@ -1,0 +1,11 @@
+# A prod project asking for a nonprod subnet.
+team: payments
+app: refunds
+env: prod
+owners_group: payments-eng@example.com
+cost_center: cc-4100
+budget_usd: 800
+apis:
+  - container.googleapis.com
+network:
+  subnet: nonprod-gke-usc1

@@ -1,0 +1,14 @@
+apiVersion: skaffold/v4beta11
+kind: Config
+metadata:
+  name: orders-api
+manifests:
+  rawYaml:
+    - app/k8s/deployment.yaml
+    - app/k8s/svc.yaml
+deploy:
+  kubectl: {}
+profiles:
+  - name: dev
+  - name: staging
+  - name: prod

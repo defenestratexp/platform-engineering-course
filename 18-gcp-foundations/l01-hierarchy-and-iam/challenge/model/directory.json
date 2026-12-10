@@ -1,0 +1,13 @@
+{
+  "_about": "Cloud Identity groups for example.com. A member may be a user, a service account or another group (nested groups count, as they do in IAM).",
+  "groups": {
+    "org-admins@example.com":        ["user:carol@example.com"],
+    "platform-team@example.com":     ["user:dana@example.com", "user:erin@example.com"],
+    "shop-devs@example.com":         ["user:frank@example.com", "user:grace@example.com", "user:ivan@example.com"],
+    "shop-leads@example.com":        ["user:frank@example.com"],
+    "shop-oncall@example.com":       ["user:grace@example.com", "group:shop-leads@example.com"],
+    "security-auditors@example.com": ["user:heidi@example.com"],
+    "all-staff@example.com":         ["group:org-admins@example.com", "group:platform-team@example.com", "group:shop-devs@example.com", "group:security-auditors@example.com", "user:judy@example.com"]
+  },
+  "users": ["carol@example.com", "dana@example.com", "erin@example.com", "frank@example.com", "grace@example.com", "heidi@example.com", "ivan@example.com", "judy@example.com", "mallory@gmail.com"]
+}

@@ -1,0 +1,78 @@
+{
+ "_about": "The constraints this model implements, trimmed. Real constraints have more detail; see `gcloud org-policies describe-constraints` / the constraints reference.",
+ "constraints": {
+  "iam.allowedPolicyMemberDomains": {
+   "type": "list",
+   "default": "allow_all",
+   "checks": "SetIamPolicy: every new member's Cloud Identity customer ID must be allowed. allUsers/allAuthenticatedUsers belong to no customer."
+  },
+  "gcp.resourceLocations": {
+   "type": "list",
+   "default": "allow_all",
+   "checks": "creating a bucket, instance or cluster: its location must be allowed. Values may be value groups (in:us-locations)."
+  },
+  "compute.vmExternalIpAccess": {
+   "type": "list",
+   "default": "allow_all",
+   "checks": "creating an instance with an external IP: the instance's full name (projects/P/zones/Z/instances/NAME) must be allowed."
+  },
+  "storage.uniformBucketLevelAccess": {
+   "type": "boolean",
+   "default": false,
+   "checks": "creating a bucket with uniform bucket-level access off is denied when enforced."
+  },
+  "iam.disableServiceAccountKeyCreation": {
+   "type": "boolean",
+   "default": false,
+   "checks": "creating a service account key is denied when enforced."
+  }
+ },
+ "value_groups": {
+  "in:us-locations": [
+   "us",
+   "us-central1",
+   "us-central1-a",
+   "us-central1-b",
+   "us-central1-c",
+   "us-central1-f",
+   "us-east1",
+   "us-east1-b",
+   "us-east1-c",
+   "us-east1-d",
+   "us-east4",
+   "us-east4-a",
+   "us-east4-b",
+   "us-east4-c",
+   "us-west1",
+   "us-west1-a",
+   "us-west1-b",
+   "us-west1-c"
+  ],
+  "in:eu-locations": [
+   "eu",
+   "europe-west1",
+   "europe-west1-b",
+   "europe-west1-c",
+   "europe-west1-d",
+   "europe-west3",
+   "europe-west3-a",
+   "europe-west3-b",
+   "europe-west3-c",
+   "europe-west4",
+   "europe-west4-a",
+   "europe-west4-b",
+   "europe-west4-c"
+  ],
+  "in:asia-locations": [
+   "asia",
+   "asia-northeast1",
+   "asia-northeast1-a",
+   "asia-northeast1-b",
+   "asia-northeast1-c",
+   "asia-southeast1",
+   "asia-southeast1-a",
+   "asia-southeast1-b",
+   "asia-southeast1-c"
+  ]
+ }
+}

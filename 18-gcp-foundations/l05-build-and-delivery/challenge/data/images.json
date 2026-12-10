@@ -1,0 +1,419 @@
+{
+ "_about": "Versions in the containers repository, newest first per package, as of 'now'. Synthetic.",
+ "now": "2026-12-10T00:00:00Z",
+ "packages": {
+  "orders-api": [
+   {
+    "version": "sha256:594b1a54bd2fdaa52c6687e2ee7eaa08a76d23cc4f1378731fe0b1fa8052562d",
+    "createTime": "2026-12-07T06:00:00Z",
+    "tags": []
+   },
+   {
+    "version": "sha256:94ec8d38c2dd5f24ff6f25546e0d6409cb9e1a0edf7e3f7c35bf47a03d5016dc",
+    "createTime": "2026-12-03T06:00:00Z",
+    "tags": []
+   },
+   {
+    "version": "sha256:4cc794b3dca434b812ae40c5833a99a110a497ef1d39ea0c66dec7768af83f53",
+    "createTime": "2026-11-26T08:00:00Z",
+    "tags": [
+     "pr-859"
+    ]
+   },
+   {
+    "version": "sha256:7dea9cdf557c472f17c479a2ab4b1287c8de11d41b47e9b0725474c01a898413",
+    "createTime": "2026-11-23T20:00:00Z",
+    "tags": [
+     "pr-219"
+    ]
+   },
+   {
+    "version": "sha256:fb4481c1695d6c54ae527897b88accc2873edbfc292d3cd9737e577633bfa69d",
+    "createTime": "2026-11-19T15:00:00Z",
+    "tags": [
+     "3cdc10e10d947982cd8dbfdaeae98a5e913d46a9"
+    ]
+   },
+   {
+    "version": "sha256:0cabb37259697d5de29c8a0704bce6a98fc3748b29a1688ad361295b18f4d7ec",
+    "createTime": "2026-11-14T02:00:00Z",
+    "tags": []
+   },
+   {
+    "version": "sha256:5f60287d2f2b674b35cc68cb8a3da807fb1d201023fb4b36b1053a951e1083df",
+    "createTime": "2026-11-09T16:00:00Z",
+    "tags": [
+     "release-1.34.0"
+    ]
+   },
+   {
+    "version": "sha256:bafc381af3c274dd516caad01daece9ba5d652721a79b8d0bd7751d85ae8a3f7",
+    "createTime": "2026-11-02T19:00:00Z",
+    "tags": []
+   },
+   {
+    "version": "sha256:c41e45ff7e906875c8a1437ae9e60b4ac5023e1fa0028bc85cdaaf616091b1c5",
+    "createTime": "2026-10-26T01:00:00Z",
+    "tags": []
+   },
+   {
+    "version": "sha256:08e35dd086ab27cafba29f24768d0dafc3e45187f5974bef5e0746a40672b6ba",
+    "createTime": "2026-10-23T03:00:00Z",
+    "tags": [
+     "2e9ae47d18c328b140d9269c05a5a5bfc0167742"
+    ]
+   },
+   {
+    "version": "sha256:3f2a0c17b23573f1661e9d6725e605fcd7ddcc91ac33f44f0b3514ebb0c6b24a",
+    "createTime": "2026-10-20T23:00:00Z",
+    "tags": [
+     "release-1.30.0"
+    ]
+   },
+   {
+    "version": "sha256:6fb3c01b82057c775090a2e60826206f27d856757d240782692ed8711e5ebd7d",
+    "createTime": "2026-10-13T18:00:00Z",
+    "tags": [
+     "8bf0ec5a08ae53513d973d1d2443256a57c10fc4"
+    ]
+   },
+   {
+    "version": "sha256:0ae3cb870a01f647ba62a542ff7fb6ce26edc6cd5bad90b5247288ae451658fc",
+    "createTime": "2026-10-07T11:00:00Z",
+    "tags": []
+   },
+   {
+    "version": "sha256:353d23789a913fe33ae14c8a7de6b1ae839af8d5e70b11abdb045b4c562f2953",
+    "createTime": "2026-10-01T05:00:00Z",
+    "tags": [
+     "ca6b52f23504dbe192b3307cfe4a26441ed5b4ea"
+    ]
+   },
+   {
+    "version": "sha256:e387ce9953ecd37f4bb3eff19c135d894320e24d8bf71c78f14d7088e6aa1845",
+    "createTime": "2026-09-27T07:00:00Z",
+    "tags": [
+     "1ecb04048ee3eb1eeae82f96f8b371e5751eae7b"
+    ]
+   },
+   {
+    "version": "sha256:85e6de797acefacb50dc08511cf80f6a7fc6528fa6609a47cbfb0a73668bc732",
+    "createTime": "2026-09-23T10:00:00Z",
+    "tags": [
+     "a5a94ca4dd5fc4902985eb37d604df237b76d64f"
+    ]
+   },
+   {
+    "version": "sha256:a94ee29a3b9a1a90436a7109f742cdbbec8806c9aafaadf453cacc68205407b1",
+    "createTime": "2026-09-16T19:00:00Z",
+    "tags": []
+   },
+   {
+    "version": "sha256:e510983019c57656a924d150b32696978ee3403c4c95b246a86a689ba3f7212c",
+    "createTime": "2026-09-11T22:00:00Z",
+    "tags": []
+   },
+   {
+    "version": "sha256:61f31d933281d7303b1aee02f6e4394c6b9dec4b5953ec93faf8394f525499c5",
+    "createTime": "2026-09-09T16:00:00Z",
+    "tags": [
+     "d7806164b01e35881044776dd8728998835efb77"
+    ]
+   },
+   {
+    "version": "sha256:fc3ebede7e010fb9ff985f7fff44d73a1cc1e0d3abaa45eb84e46d00c8914b7c",
+    "createTime": "2026-09-05T00:00:00Z",
+    "tags": [
+     "release-1.21.0"
+    ]
+   },
+   {
+    "version": "sha256:22358cf1a7cdd39fddc3cf35c5bd3fcaf5ce4c75ec200ff203791144803ead52",
+    "createTime": "2026-08-31T18:00:00Z",
+    "tags": [
+     "release-1.20.0"
+    ]
+   },
+   {
+    "version": "sha256:ce24a34462354be38b853f03ec07c13e0d621418bad270e0b2bf53839f76d246",
+    "createTime": "2026-08-22T10:00:00Z",
+    "tags": [
+     "79678e69b3ca6882dbd870c98d93767724eccba5"
+    ]
+   },
+   {
+    "version": "sha256:49ddc23ee9a72309fbd7f2554ed7cf992f0fa1aa2058dccf6fc3d5a2bae54219",
+    "createTime": "2026-08-21T12:00:00Z",
+    "tags": [
+     "5b642ea3df0b9bdd8bb5aa23506948effd3a5692"
+    ]
+   },
+   {
+    "version": "sha256:90965a635dea5d0db75bba39bdb875699402c050549421bc654d4ecbf0c7070b",
+    "createTime": "2026-08-14T15:00:00Z",
+    "tags": [
+     "b1fd1a6200a6c322964acf4b7cee21023e3aa2b7"
+    ]
+   },
+   {
+    "version": "sha256:f9d0e43db4c6be2caee03cd08723ff4df2f399db76b323adfec0dd3ff58196b1",
+    "createTime": "2026-08-07T12:00:00Z",
+    "tags": [
+     "ed6333a5fa2316c78fec76711f7325e42d67fa06"
+    ]
+   },
+   {
+    "version": "sha256:732e2606ad86bb39a825e87b1cde7aebe89019e3e1062e25ac2256ad730b7511",
+    "createTime": "2026-08-02T06:00:00Z",
+    "tags": [
+     "1d017119d357a70b8f0c5bdc6ae36a4fdf6f0ccb"
+    ]
+   },
+   {
+    "version": "sha256:b89c42205c09b7600c1e815fc2d78055efead0e5a5968341812f55a3c3bd07b7",
+    "createTime": "2026-07-31T20:00:00Z",
+    "tags": [
+     "pr-327"
+    ]
+   },
+   {
+    "version": "sha256:f036e3f6226ee9de410f34c75c58c3c1d0060d0f50d71e5d1784516772dbcf8a",
+    "createTime": "2026-07-24T00:00:00Z",
+    "tags": [
+     "pr-880"
+    ]
+   },
+   {
+    "version": "sha256:56e0f8fb208a80c33948d2c9b067c0ad141b6af92e953e942ac9d6d04845e988",
+    "createTime": "2026-07-21T16:00:00Z",
+    "tags": [
+     "release-1.12.0"
+    ]
+   },
+   {
+    "version": "sha256:1e17eeb216de479f2cbbd2f0b0de88a2a4245713e1d14e7bfd40d36df5b24b42",
+    "createTime": "2026-07-16T12:00:00Z",
+    "tags": [
+     "4d6bf28c396b672b9ec868d5f25e59cd8e4db77a"
+    ]
+   },
+   {
+    "version": "sha256:d43b8e600ee80e475c6604b4752e5d52c9c25044f0949c6c52a1c3ccfd9c8fc2",
+    "createTime": "2026-07-10T16:00:00Z",
+    "tags": [
+     "d80ab52f65bd405813b6fff996272b49fc43408c"
+    ]
+   },
+   {
+    "version": "sha256:2cc3f88da38b535740bea7881a90632a276a658d0639fea74721191d5c51c7bc",
+    "createTime": "2026-07-06T14:00:00Z",
+    "tags": [
+     "pr-453"
+    ]
+   },
+   {
+    "version": "sha256:bd89178d0db0d6759ede4ac95d65c6f7b070e95efc937787a90fdda130c07f5a",
+    "createTime": "2026-06-28T14:00:00Z",
+    "tags": []
+   },
+   {
+    "version": "sha256:b4b5f7b4e88e55966c82c4f98fba196d9d495bba81a77fd10b34c15e11105bef",
+    "createTime": "2026-06-26T14:00:00Z",
+    "tags": [
+     "eccb209142b4349da8bd172e4fab10065ba9e304"
+    ]
+   },
+   {
+    "version": "sha256:b3e9fbbff6138f74354e3c8bc19a12d173dd078c49e9308db3e24484b4c0beb0",
+    "createTime": "2026-06-22T17:00:00Z",
+    "tags": [
+     "beed48adce04beb61262d696b13b3d712351af9c"
+    ]
+   },
+   {
+    "version": "sha256:6506d90046d398d75c6e324a6e4f077fbabac5cf6e56bd563a352fa3d429c394",
+    "createTime": "2026-06-13T11:00:00Z",
+    "tags": []
+   },
+   {
+    "version": "sha256:3281ae6f990ee26131bb655f11e8e6b436ff6dc5490a31a0286cc848b7400389",
+    "createTime": "2026-06-11T23:00:00Z",
+    "tags": [
+     "release-1.4.0"
+    ]
+   },
+   {
+    "version": "sha256:2959fcce46920d02f5a2035932c0da86d7318c23fce0122e4b031af6435a736d",
+    "createTime": "2026-06-07T15:00:00Z",
+    "tags": []
+   },
+   {
+    "version": "sha256:91e75bb0ac108ddd50094f2a8771641b43d21defde8068828209e6cc9a687bf4",
+    "createTime": "2026-05-31T01:00:00Z",
+    "tags": [
+     "853e4ce792b6f2a81d9dec3d0af6466eff37f7cf"
+    ]
+   },
+   {
+    "version": "sha256:dd127b890942ee88999f9d959b713a0308787226961d8fc52dc8f2158eae5b95",
+    "createTime": "2026-05-25T07:00:00Z",
+    "tags": [
+     "pr-998"
+    ]
+   }
+  ],
+  "orders-worker": [
+   {
+    "version": "sha256:c9dbb1ecebfec0eea9bd16d91b78d579ce31340480c2d9c175b50d3a05684856",
+    "createTime": "2026-12-03T09:00:00Z",
+    "tags": []
+   },
+   {
+    "version": "sha256:b0af81d486003ea1541c5da3c81567b05ac3f9f52e105998ea4b9196459114ce",
+    "createTime": "2026-11-27T00:00:00Z",
+    "tags": [
+     "release-1.13.0"
+    ]
+   },
+   {
+    "version": "sha256:669d227a9b3a0d9f6f74fef268999b1b764934df0103215579d51a720c942f7a",
+    "createTime": "2026-11-13T17:00:00Z",
+    "tags": []
+   },
+   {
+    "version": "sha256:806328aa8ef181a2b58fbcab723d6ce14e33e252d6e1ab60691981213c97873d",
+    "createTime": "2026-10-27T05:00:00Z",
+    "tags": [
+     "656700e79ef5406549ddd5fa8880ea6552c313c2"
+    ]
+   },
+   {
+    "version": "sha256:56ec476bd1ea55d255ecc6f6184f7eaa402098db0de11d08c48763f69b4fe466",
+    "createTime": "2026-10-19T05:00:00Z",
+    "tags": [
+     "release-1.10.0"
+    ]
+   },
+   {
+    "version": "sha256:f8b85f3889eb76a8f1d5e7c27263e93e6ea6258a50cef4618608c049101ddf91",
+    "createTime": "2026-10-10T23:00:00Z",
+    "tags": []
+   },
+   {
+    "version": "sha256:83cb7e467d41eb8aa8e6b318e43d170e4105a3f622c5539acd9f705fe7e6294a",
+    "createTime": "2026-09-26T21:00:00Z",
+    "tags": [
+     "996ce26d56e43b9f3df8b8969c15767ea332d32f"
+    ]
+   },
+   {
+    "version": "sha256:97380807b43b8dfeb16b7e27d046ebb7dc96cc403b97aa0278a03de99a366339",
+    "createTime": "2026-09-17T12:00:00Z",
+    "tags": [
+     "89d673eafc3d16b731e73d7702964808a8df8d85"
+    ]
+   },
+   {
+    "version": "sha256:76e8c2a2b1eba52819c6995befaf64e7d411cdb1102083a4c890cf8fdea9502f",
+    "createTime": "2026-09-07T11:00:00Z",
+    "tags": [
+     "release-1.6.0"
+    ]
+   },
+   {
+    "version": "sha256:39c21fc5b934e19c9a9ffcdeac0729aba471d92ad2f7dc29892393de8483f9cf",
+    "createTime": "2026-08-27T12:00:00Z",
+    "tags": [
+     "3677dff7d0873cf6286f89adcbe3a9e2701f7461"
+    ]
+   },
+   {
+    "version": "sha256:3fa563b27010a91817f0656a78059c85b525f8bb0ff1b30c7a83dbe500383449",
+    "createTime": "2026-08-17T13:00:00Z",
+    "tags": []
+   },
+   {
+    "version": "sha256:363e862089ceda2cd9eafa6ef19ac6a4bbedd24a8b2682378d69e89a6e8ea19f",
+    "createTime": "2026-08-05T06:00:00Z",
+    "tags": [
+     "262ab6d975c3b89244f8dce79a473750a1e0fb82"
+    ]
+   },
+   {
+    "version": "sha256:4197dcc09be290c027b4eb90da1b2299a690c217917813034d8d02d5fdae1c18",
+    "createTime": "2026-07-30T08:00:00Z",
+    "tags": [
+     "90d57a8e4985641c598886741d1977d37f2ed0f6"
+    ]
+   },
+   {
+    "version": "sha256:abc8802f2da92f424d8b6a37849d40159ba127d1c61c5f2b20197fdc86ef0989",
+    "createTime": "2026-07-09T23:00:00Z",
+    "tags": [
+     "4a8d268b5920e9e62355373480ab5c4826b5ff78"
+    ]
+   }
+  ],
+  "base-node": [
+   {
+    "version": "sha256:6ee4b85af8cdc1409435c0c70524ae32a81c1c98c48701015a8679984e3a5801",
+    "createTime": "2026-11-19T21:00:00Z",
+    "tags": [
+     "release-1.9.0"
+    ]
+   },
+   {
+    "version": "sha256:0e5bc77107bd9b45fb2200754b576b41e6567b9326c45adebc9fa48ea4bb7bf3",
+    "createTime": "2026-11-15T18:00:00Z",
+    "tags": [
+     "8bc4f78c9147251ee08f32b8329e140d4772ea68"
+    ]
+   },
+   {
+    "version": "sha256:533f139452189ba13b66bb12cd2f5d5869837c4efb2a77b2a020fc903077a416",
+    "createTime": "2026-10-12T04:00:00Z",
+    "tags": [
+     "release-1.7.0"
+    ]
+   },
+   {
+    "version": "sha256:47304c4e9a3c9e36ec4503c331595911a737c5b6542c0feab74aa74dbe6bc34c",
+    "createTime": "2026-09-29T22:00:00Z",
+    "tags": []
+   },
+   {
+    "version": "sha256:6e073a1c48f22555844ec8fc7180236b54e293bd01313a4a0c7799fb0c7152dc",
+    "createTime": "2026-09-08T19:00:00Z",
+    "tags": [
+     "37cdbc878162e657240fe0692d7559d918c8f38e"
+    ]
+   },
+   {
+    "version": "sha256:873c0de70f5525a1eb5f9cb54922d59536b73af14d0fcd2d727a05c5089da3d5",
+    "createTime": "2026-08-07T07:00:00Z",
+    "tags": [
+     "d01f21e77b6994d572db4c167bd5000917b721b0"
+    ]
+   },
+   {
+    "version": "sha256:de59c6c9bee0dc50ac801263c90318c4bd75bb3453cb7fe8f917dc151b0071d7",
+    "createTime": "2026-07-12T04:00:00Z",
+    "tags": []
+   },
+   {
+    "version": "sha256:b63bdf5b2d062e470e383eb6445475e2dbc044318c753d1f169a7bd495e4723c",
+    "createTime": "2026-07-01T17:00:00Z",
+    "tags": [
+     "43d42cae44e1562f22da57b123b8248b9bcc2e78"
+    ]
+   },
+   {
+    "version": "sha256:df8facf5a5ffe342a2d380ece3dc81ed4dc2883bef54a0c033f1901bd1d49583",
+    "createTime": "2026-05-17T21:00:00Z",
+    "tags": [
+     "release-1.1.0"
+    ]
+   }
+  ]
+ }
+}

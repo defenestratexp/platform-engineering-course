@@ -1,0 +1,73 @@
+{
+  "_about": "The access the platform team signed off. Each check is evaluated by tools/iamsim.py against work/policies.json. 'at' defaults to the puzzle's now, 2026-12-10T12:00:00Z.",
+  "checks": [
+    {"req": "R1", "principal": "user:ivan@example.com", "permission": "container.deployments.update", "resource": "projects/shop-dev/locations/us-central1/clusters/shop", "expect": "ALLOW"},
+    {"req": "R1", "principal": "user:ivan@example.com", "permission": "storage.objects.create", "resource": "projects/_/buckets/shop-dev-scratch", "expect": "ALLOW"},
+    {"req": "R1", "principal": "user:ivan@example.com", "permission": "storage.objects.delete", "resource": "projects/_/buckets/shop-dev-scratch", "expect": "ALLOW"},
+    {"req": "R1", "principal": "user:ivan@example.com", "permission": "storage.buckets.delete", "resource": "projects/_/buckets/shop-dev-scratch", "expect": "DENY"},
+    {"req": "R1", "principal": "user:ivan@example.com", "permission": "secretmanager.versions.access", "resource": "projects/shop-dev/secrets/db-password", "expect": "ALLOW"},
+    {"req": "R1", "principal": "user:ivan@example.com", "permission": "iam.serviceAccounts.actAs", "resource": "projects/shop-dev/serviceAccounts/deployer-dev@shop-dev.iam.gserviceaccount.com", "expect": "DENY"},
+    {"req": "R1", "principal": "user:ivan@example.com", "permission": "artifactregistry.repositories.downloadArtifacts", "resource": "projects/platform-ci/locations/us-central1/repositories/containers", "expect": "ALLOW"},
+    {"req": "R1", "principal": "user:ivan@example.com", "permission": "artifactregistry.repositories.uploadArtifacts", "resource": "projects/platform-ci/locations/us-central1/repositories/containers", "expect": "DENY"},
+    {"req": "R1", "principal": "user:ivan@example.com", "permission": "container.pods.list", "resource": "projects/shop-prod/locations/us-central1/clusters/shop", "expect": "ALLOW"},
+    {"req": "R1", "principal": "user:ivan@example.com", "permission": "container.deployments.update", "resource": "projects/shop-prod/locations/us-central1/clusters/shop", "expect": "DENY"},
+    {"req": "R1", "principal": "user:ivan@example.com", "permission": "storage.objects.get", "resource": "projects/_/buckets/shop-prod-orders", "expect": "DENY"},
+    {"req": "R1", "principal": "user:ivan@example.com", "permission": "secretmanager.versions.access", "resource": "projects/shop-prod/secrets/db-password", "expect": "DENY"},
+
+    {"req": "R2", "principal": "user:grace@example.com", "permission": "container.deployments.update", "resource": "projects/shop-prod/locations/us-central1/clusters/shop", "expect": "ALLOW"},
+    {"req": "R2", "principal": "user:frank@example.com", "permission": "container.deployments.update", "resource": "projects/shop-prod/locations/us-central1/clusters/shop", "expect": "ALLOW"},
+    {"req": "R2", "principal": "user:frank@example.com", "permission": "container.deployments.update", "resource": "projects/shop-prod/locations/us-central1/clusters/shop", "at": "2027-01-02T00:00:00Z", "expect": "DENY"},
+    {"req": "R2", "principal": "user:grace@example.com", "permission": "container.deployments.update", "resource": "projects/shop-dev/locations/us-central1/clusters/shop", "at": "2027-01-02T00:00:00Z", "expect": "ALLOW"},
+    {"req": "R2", "principal": "user:grace@example.com", "permission": "secretmanager.versions.access", "resource": "projects/shop-prod/secrets/stripe-key", "expect": "DENY"},
+
+    {"req": "R3", "principal": "serviceAccount:ci-builder@platform-ci.iam.gserviceaccount.com", "permission": "iam.serviceAccounts.getAccessToken", "resource": "projects/shop-prod/serviceAccounts/deployer-prod@shop-prod.iam.gserviceaccount.com", "expect": "ALLOW"},
+    {"req": "R3", "principal": "serviceAccount:ci-builder@platform-ci.iam.gserviceaccount.com", "permission": "iam.serviceAccounts.getAccessToken", "resource": "projects/shop-dev/serviceAccounts/deployer-dev@shop-dev.iam.gserviceaccount.com", "expect": "ALLOW"},
+    {"req": "R3", "principal": "serviceAccount:ci-builder@platform-ci.iam.gserviceaccount.com", "permission": "iam.serviceAccounts.getAccessToken", "resource": "projects/shop-prod/serviceAccounts/db-admin@shop-prod.iam.gserviceaccount.com", "expect": "DENY"},
+    {"req": "R3", "principal": "serviceAccount:ci-builder@platform-ci.iam.gserviceaccount.com", "permission": "iam.serviceAccounts.getAccessToken", "resource": "projects/shop-prod/serviceAccounts/orders-api@shop-prod.iam.gserviceaccount.com", "expect": "DENY"},
+    {"req": "R3", "principal": "serviceAccount:ci-builder@platform-ci.iam.gserviceaccount.com", "permission": "artifactregistry.repositories.uploadArtifacts", "resource": "projects/platform-ci/locations/us-central1/repositories/containers", "expect": "ALLOW"},
+    {"req": "R3", "principal": "serviceAccount:ci-builder@platform-ci.iam.gserviceaccount.com", "permission": "container.deployments.update", "resource": "projects/shop-prod/locations/us-central1/clusters/shop", "expect": "DENY"},
+
+    {"req": "R4", "principal": "serviceAccount:deployer-prod@shop-prod.iam.gserviceaccount.com", "permission": "container.deployments.update", "resource": "projects/shop-prod/locations/us-central1/clusters/shop", "expect": "ALLOW"},
+    {"req": "R4", "principal": "serviceAccount:deployer-prod@shop-prod.iam.gserviceaccount.com", "permission": "secretmanager.versions.access", "resource": "projects/shop-prod/secrets/db-password", "expect": "DENY"},
+    {"req": "R4", "principal": "serviceAccount:deployer-dev@shop-dev.iam.gserviceaccount.com", "permission": "container.deployments.update", "resource": "projects/shop-dev/locations/us-central1/clusters/shop", "expect": "ALLOW"},
+    {"req": "R4", "principal": "serviceAccount:deployer-dev@shop-dev.iam.gserviceaccount.com", "permission": "container.deployments.update", "resource": "projects/shop-prod/locations/us-central1/clusters/shop", "expect": "DENY"},
+
+    {"req": "R5", "principal": "serviceAccount:orders-api@shop-prod.iam.gserviceaccount.com", "permission": "secretmanager.versions.access", "resource": "projects/shop-prod/secrets/stripe-key", "expect": "ALLOW"},
+    {"req": "R5", "principal": "serviceAccount:orders-api@shop-prod.iam.gserviceaccount.com", "permission": "secretmanager.versions.access", "resource": "projects/shop-prod/secrets/db-password", "expect": "ALLOW"},
+    {"req": "R5", "principal": "serviceAccount:orders-api@shop-prod.iam.gserviceaccount.com", "permission": "secretmanager.versions.access", "resource": "projects/shop-prod/secrets/payments-signing-key", "expect": "DENY"},
+    {"req": "R5", "principal": "serviceAccount:orders-api@shop-prod.iam.gserviceaccount.com", "permission": "storage.objects.create", "resource": "projects/_/buckets/shop-prod-orders", "expect": "ALLOW"},
+    {"req": "R5", "principal": "serviceAccount:orders-api@shop-prod.iam.gserviceaccount.com", "permission": "storage.objects.get", "resource": "projects/_/buckets/shop-prod-orders", "expect": "ALLOW"},
+    {"req": "R5", "principal": "serviceAccount:orders-api@shop-prod.iam.gserviceaccount.com", "permission": "storage.objects.delete", "resource": "projects/_/buckets/shop-prod-orders", "expect": "DENY"},
+    {"req": "R5", "principal": "serviceAccount:orders-api@shop-prod.iam.gserviceaccount.com", "permission": "storage.objects.get", "resource": "projects/_/buckets/shop-prod-exports", "expect": "DENY"},
+
+    {"req": "R6", "principal": "user:heidi@example.com", "permission": "resourcemanager.projects.getIamPolicy", "resource": "projects/shop-prod", "expect": "ALLOW"},
+    {"req": "R6", "principal": "user:heidi@example.com", "permission": "storage.buckets.getIamPolicy", "resource": "projects/_/buckets/shop-prod-orders", "expect": "ALLOW"},
+    {"req": "R6", "principal": "user:heidi@example.com", "permission": "logging.logEntries.list", "resource": "projects/shop-prod", "expect": "ALLOW"},
+    {"req": "R6", "principal": "user:heidi@example.com", "permission": "storage.objects.get", "resource": "projects/_/buckets/shop-prod-orders", "expect": "DENY"},
+    {"req": "R6", "principal": "user:heidi@example.com", "permission": "secretmanager.versions.access", "resource": "projects/shop-prod/secrets/stripe-key", "expect": "DENY"},
+
+    {"req": "R7", "principal": "user:erin@example.com", "permission": "iam.serviceAccountKeys.delete", "resource": "projects/platform-ci/serviceAccounts/ci-builder@platform-ci.iam.gserviceaccount.com", "expect": "ALLOW"},
+    {"req": "R7", "principal": "user:erin@example.com", "permission": "iam.serviceAccountKeys.create", "resource": "projects/platform-ci/serviceAccounts/ci-builder@platform-ci.iam.gserviceaccount.com", "expect": "DENY"},
+
+    {"req": "R8", "principal": "user:dana@example.com", "permission": "cloudbuild.builds.create", "resource": "projects/platform-ci", "expect": "ALLOW"},
+    {"req": "R8", "principal": "user:dana@example.com", "permission": "container.deployments.update", "resource": "projects/shop-prod/locations/us-central1/clusters/shop", "expect": "DENY"},
+
+    {"req": "R9", "principal": "user:mallory@gmail.com", "permission": "storage.objects.get", "resource": "projects/_/buckets/shop-prod-exports", "expect": "DENY"},
+    {"req": "R9", "principal": "user:mallory@gmail.com", "permission": "resourcemanager.projects.get", "resource": "projects/shop-dev", "expect": "DENY"},
+    {"req": "R9", "principal": "user:judy@example.com", "permission": "storage.objects.get", "resource": "projects/_/buckets/shop-prod-exports", "expect": "DENY"},
+
+    {"req": "R10", "principal": "user:carol@example.com", "permission": "resourcemanager.projects.setIamPolicy", "resource": "projects/shop-prod", "expect": "ALLOW"}
+  ],
+  "guardrail_checks": {
+    "_about": "R7 must hold even after someone grants a key-admin role later. verify.sh adds these bindings to a copy of your policies, then runs the checks.",
+    "add_bindings": [
+      {"node": "projects/shop-dev", "role": "roles/iam.serviceAccountKeyAdmin", "member": "group:shop-devs@example.com"},
+      {"node": "organizations/100000000001", "role": "roles/iam.serviceAccountKeyAdmin", "member": "group:org-admins@example.com"}
+    ],
+    "checks": [
+      {"req": "R7", "principal": "user:frank@example.com", "permission": "iam.serviceAccountKeys.create", "resource": "projects/shop-dev/serviceAccounts/deployer-dev@shop-dev.iam.gserviceaccount.com", "expect": "DENY"},
+      {"req": "R7", "principal": "user:frank@example.com", "permission": "iam.serviceAccountKeys.delete", "resource": "projects/shop-dev/serviceAccounts/deployer-dev@shop-dev.iam.gserviceaccount.com", "expect": "ALLOW"},
+      {"req": "R7", "principal": "user:carol@example.com", "permission": "iam.serviceAccountKeys.create", "resource": "projects/shop-prod/serviceAccounts/deployer-prod@shop-prod.iam.gserviceaccount.com", "expect": "ALLOW"}
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "_about": "example.com: the nodes org policies attach to. IDs are made up.",
+  "nodes": [
+    {"name": "organizations/100000000001", "display": "example.com", "parent": null},
+    {"name": "folders/210000000001", "display": "platform", "parent": "organizations/100000000001"},
+    {"name": "folders/210000000002", "display": "prod", "parent": "organizations/100000000001"},
+    {"name": "folders/210000000003", "display": "nonprod", "parent": "organizations/100000000001"},
+    {"name": "folders/210000000004", "display": "sandbox", "parent": "organizations/100000000001"},
+    {"name": "projects/platform-ci", "parent": "folders/210000000001"},
+    {"name": "projects/platform-net", "parent": "folders/210000000001"},
+    {"name": "projects/shop-prod", "parent": "folders/210000000002"},
+    {"name": "projects/data-eu-prod", "parent": "folders/210000000002"},
+    {"name": "projects/shop-dev", "parent": "folders/210000000003"},
+    {"name": "projects/data-eu-dev", "parent": "folders/210000000003"},
+    {"name": "projects/sandbox-ana", "parent": "folders/210000000004"},
+    {"name": "projects/sandbox-bo", "parent": "folders/210000000004"}
+  ],
+  "directory": {
+    "_about": "Which Cloud Identity customer each domain belongs to. iam.allowedPolicyMemberDomains takes customer IDs, not domain names.",
+    "example.com": "C01abcd2e",
+    "eng.example.com": "C01abcd2e",
+    "example.net": "C07pq3rst",
+    "gmail.com": null
+  },
+  "org_service_account_domains": ["platform-ci.iam.gserviceaccount.com", "platform-net.iam.gserviceaccount.com", "shop-prod.iam.gserviceaccount.com", "data-eu-prod.iam.gserviceaccount.com", "shop-dev.iam.gserviceaccount.com", "data-eu-dev.iam.gserviceaccount.com", "sandbox-ana.iam.gserviceaccount.com", "sandbox-bo.iam.gserviceaccount.com"]
+}

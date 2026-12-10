@@ -1,0 +1,9 @@
+{
+  "_about": "Outputs of stage 3-networks: the Shared VPC host and the subnets service projects may use.",
+  "host_project": "exm-net-host",
+  "subnets": {
+    "prod-gke-usc1":    {"region": "us-central1",  "env": "prod"},
+    "prod-gke-euw1":    {"region": "europe-west1", "env": "prod"},
+    "nonprod-gke-usc1": {"region": "us-central1",  "env": "nonprod"}
+  }
+}

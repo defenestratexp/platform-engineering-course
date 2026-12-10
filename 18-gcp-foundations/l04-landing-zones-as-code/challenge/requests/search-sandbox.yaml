@@ -1,0 +1,8 @@
+team: search
+app: lab
+env: sandbox
+owners_group: search-eng@example.com
+cost_center: cc-5200
+budget_usd: 300
+apis:
+  - bigquery.googleapis.com

@@ -1,0 +1,12 @@
+# Project request: one file per project, reviewed in a pull request.
+team: payments
+app: ledger
+env: prod
+owners_group: payments-eng@example.com
+cost_center: cc-4100
+budget_usd: 2500
+apis:
+  - container.googleapis.com
+  - secretmanager.googleapis.com
+network:
+  subnet: prod-gke-usc1

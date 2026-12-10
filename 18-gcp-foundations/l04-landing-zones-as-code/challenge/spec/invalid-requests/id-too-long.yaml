@@ -1,0 +1,8 @@
+# The project ID would be longer than 30 characters.
+team: merchandising
+app: recommendations
+env: prod
+owners_group: merch-eng@example.com
+cost_center: cc-7000
+budget_usd: 1000
+apis: []

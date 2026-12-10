@@ -1,0 +1,27 @@
+[
+  {"name": "organizations/100000000001/policies/iam.allowedPolicyMemberDomains",
+   "spec": {"rules": [{"values": {"allowedValues": ["example.com"]}}]}},
+  {"name": "projects/data-eu-prod/policies/iam.allowedPolicyMemberDomains",
+   "spec": {"rules": [{"values": {"allowedValues": ["C07pq3rst"]}}]}},
+
+  {"name": "organizations/100000000001/policies/gcp.resourceLocations",
+   "spec": {"rules": [{"values": {"allowedValues": ["in:us-locations"]}}]}},
+  {"name": "projects/data-eu-prod/policies/gcp.resourceLocations",
+   "spec": {"inheritFromParent": true, "rules": [{"values": {"allowedValues": ["in:eu-locations"]}}]}},
+
+  {"name": "organizations/100000000001/policies/compute.vmExternalIpAccess",
+   "spec": {"rules": [{"denyAll": true}]}},
+  {"name": "projects/platform-net/policies/compute.vmExternalIpAccess",
+   "spec": {"rules": [{"values": {"allowedValues": ["edge-proxy-1", "edge-proxy-2"]}}]}},
+
+  {"name": "organizations/100000000001/policies/storage.uniformBucketLevelAccess",
+   "spec": {"rules": [{"enforce": true}]}},
+
+  {"name": "organizations/100000000001/policies/iam.disableServiceAccountKeyCreation",
+   "spec": {"rules": [{"enforce": true}]}},
+  {"name": "projects/shop-dev/policies/iam.disableServiceAccountKeyCreation",
+   "spec": {"rules": [{"enforce": false}]}},
+
+  {"name": "organizations/100000000001/policies/custom.gkePrivateNodes",
+   "spec": {"rules": [{"enforce": true}]}}
+]

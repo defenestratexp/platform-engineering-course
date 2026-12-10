@@ -1,0 +1,21 @@
+{
+  "_about": "New connections to decide. 'from' and 'to' are instance names or bare IPs (an IP that belongs to no instance is outside the VPC). A pod IP is on the node whose alias range holds it.",
+  "flows": [
+    {"id": "f01", "from": "203.0.113.50", "to": "bastion", "port": "tcp:22"},
+    {"id": "f02", "from": "203.0.113.200", "to": "bastion", "port": "tcp:22"},
+    {"id": "f03", "from": "35.235.240.5", "to": "db-1", "port": "tcp:22"},
+    {"id": "f04", "from": "192.0.2.77", "to": "bastion", "port": "tcp:3389"},
+    {"id": "f05", "from": "10.20.3.7", "to": "db-1", "port": "tcp:5432", "note": "a pod on gke-shop-node-a"},
+    {"id": "f06", "from": "gke-shop-node-a", "to": "db-1", "port": "tcp:5432"},
+    {"id": "f07", "from": "gke-shop-node-a", "to": "legacy-reports", "port": "tcp:5432"},
+    {"id": "f08", "from": "gke-shop-node-a", "to": "legacy-reports", "port": "tcp:8080"},
+    {"id": "f09", "from": "gke-shop-node-a", "to": "199.36.153.9", "port": "tcp:443", "note": "private.googleapis.com"},
+    {"id": "f10", "from": "gke-shop-node-a", "to": "192.0.2.80", "port": "tcp:443", "note": "a public website"},
+    {"id": "f11", "from": "gke-shop-node-a", "to": "169.254.169.254", "port": "tcp:80"},
+    {"id": "f12", "from": "dev-runner", "to": "db-1", "port": "tcp:5432"},
+    {"id": "f13", "from": "dev-runner", "to": "gke-shop-node-a", "port": "tcp:8080"},
+    {"id": "f14", "from": "dev-runner", "to": "legacy-reports", "port": "tcp:5432"},
+    {"id": "f15", "from": "35.191.4.4", "to": "gke-shop-node-a", "port": "tcp:8080", "note": "a Google health-check prober"},
+    {"id": "f16", "from": "bastion", "to": "198.51.100.20", "port": "tcp:443"}
+  ]
+}

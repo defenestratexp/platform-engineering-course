@@ -1,0 +1,16 @@
+{
+  "_about": "Facts about example.com's delivery platform that the configs must use. IDs are made up.",
+  "ci_project": "exm-ci",
+  "region": "us-central1",
+  "artifact_registry_repo": "us-central1-docker.pkg.dev/exm-ci/containers",
+  "image_name": "orders-api",
+  "build_service_account": "projects/exm-ci/serviceAccounts/cb-orders@exm-ci.iam.gserviceaccount.com",
+  "private_pool": "projects/exm-ci/locations/us-central1/workerPools/private-pool",
+  "npm_token_secret": "projects/exm-ci/secrets/npm-token/versions/latest",
+  "delivery_pipeline": "orders-api",
+  "environments": [
+    {"name": "dev",     "cluster": "projects/exm-orders-dev/locations/us-central1/clusters/orders",  "execution_sa": "deploy-dev@exm-orders-dev.iam.gserviceaccount.com",   "approval": false},
+    {"name": "staging", "cluster": "projects/exm-orders-stg/locations/us-central1/clusters/orders",  "execution_sa": "deploy-stg@exm-orders-stg.iam.gserviceaccount.com",   "approval": false},
+    {"name": "prod",    "cluster": "projects/exm-orders-prd/locations/us-central1/clusters/orders",  "execution_sa": "deploy-prod@exm-orders-prd.iam.gserviceaccount.com",  "approval": true}
+  ]
+}

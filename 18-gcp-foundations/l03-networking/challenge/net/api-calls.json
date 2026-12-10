@@ -1,0 +1,17 @@
+{
+  "_about": "Google API calls to decide. 'caller' is the identity; 'source' is either an IP address on the internet or 'vpc:PROJECT' for a VM in that project's network (Private Google Access); 'touches' lists every project whose resources the call reads or writes.",
+  "calls": [
+    {"id": "v01", "caller": "user:heidi@example.com", "source": "203.0.113.25", "service": "storage.googleapis.com", "method": "storage.objects.get", "touches": ["data-prod"]},
+    {"id": "v02", "caller": "user:heidi@example.com", "source": "198.51.100.7", "service": "storage.googleapis.com", "method": "storage.objects.get", "touches": ["data-prod"]},
+    {"id": "v03", "caller": "serviceAccount:orders-api@shop-prod.iam.gserviceaccount.com", "source": "vpc:shop-prod", "service": "storage.googleapis.com", "method": "storage.objects.get", "touches": ["data-prod"]},
+    {"id": "v04", "caller": "serviceAccount:orders-api@shop-prod.iam.gserviceaccount.com", "source": "vpc:shop-prod", "service": "storage.googleapis.com", "method": "storage.objects.rewrite", "touches": ["data-prod", "sandbox-ana"]},
+    {"id": "v05", "caller": "serviceAccount:ci-builder@platform-ci.iam.gserviceaccount.com", "source": "vpc:platform-ci", "service": "storage.googleapis.com", "method": "storage.objects.create", "touches": ["data-prod"]},
+    {"id": "v06", "caller": "serviceAccount:ci-builder@platform-ci.iam.gserviceaccount.com", "source": "vpc:platform-ci", "service": "bigquery.googleapis.com", "method": "bigquery.tables.getData", "touches": ["data-prod"]},
+    {"id": "v07", "caller": "user:heidi@example.com", "source": "198.51.100.7", "service": "compute.googleapis.com", "method": "compute.instances.list", "touches": ["shop-prod"]},
+    {"id": "v08", "caller": "serviceAccount:etl@data-prod.iam.gserviceaccount.com", "source": "vpc:data-prod", "service": "bigquery.googleapis.com", "method": "bigquery.tables.updateData", "touches": ["data-prod", "analytics-partner"]},
+    {"id": "v09", "caller": "serviceAccount:runner@shop-dev.iam.gserviceaccount.com", "source": "vpc:shop-dev", "service": "storage.googleapis.com", "method": "storage.objects.get", "touches": ["data-prod"]},
+    {"id": "v10", "caller": "user:heidi@example.com", "source": "203.0.113.25", "service": "storage.googleapis.com", "method": "storage.objects.rewrite", "touches": ["data-prod", "sandbox-ana"]},
+    {"id": "v11", "caller": "serviceAccount:etl@data-prod.iam.gserviceaccount.com", "source": "vpc:data-prod", "service": "storage.googleapis.com", "method": "storage.objects.create", "touches": ["analytics-partner"]},
+    {"id": "v12", "caller": "user:heidi@example.com", "source": "203.0.113.25", "service": "storage.googleapis.com", "method": "storage.objects.get", "touches": ["shop-dev"]}
+  ]
+}

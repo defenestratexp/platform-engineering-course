@@ -1,0 +1,76 @@
+{
+  "_about": "The example.com IAM policies as exported last week: allow policies by the node or resource they are attached to, deny policies, and custom roles. This is what you are fixing.",
+  "allow": {
+    "organizations/100000000001": {
+      "version": 1,
+      "bindings": [
+        {"role": "roles/resourcemanager.organizationAdmin", "members": ["group:org-admins@example.com"]},
+        {"role": "roles/viewer", "members": ["group:security-auditors@example.com"]},
+        {"role": "roles/browser", "members": ["group:all-staff@example.com"]}
+      ]
+    },
+    "folders/200000000001": {
+      "version": 1,
+      "bindings": [
+        {"role": "roles/iam.serviceAccountKeyAdmin", "members": ["group:platform-team@example.com"]}
+      ]
+    },
+    "folders/200000000002": {
+      "version": 1,
+      "bindings": [
+        {"role": "roles/viewer", "members": ["group:shop-devs@example.com"]}
+      ]
+    },
+    "folders/200000000003": {
+      "version": 1,
+      "bindings": [
+        {"role": "roles/editor", "members": ["group:shop-devs@example.com"]},
+        {"role": "roles/iam.serviceAccountTokenCreator", "members": ["serviceAccount:ci-builder@platform-ci.iam.gserviceaccount.com"]}
+      ]
+    },
+    "projects/platform-ci": {
+      "version": 1,
+      "bindings": [
+        {"role": "roles/cloudbuild.builds.editor", "members": ["group:platform-team@example.com"]}
+      ]
+    },
+    "projects/platform-ci/locations/us-central1/repositories/containers": {
+      "version": 1,
+      "bindings": [
+        {"role": "roles/artifactregistry.writer", "members": ["serviceAccount:ci-builder@platform-ci.iam.gserviceaccount.com", "group:platform-team@example.com"]},
+        {"role": "roles/artifactregistry.reader", "members": ["group:shop-devs@example.com"]}
+      ]
+    },
+    "projects/shop-prod": {
+      "version": 1,
+      "bindings": [
+        {"role": "roles/container.developer", "members": ["serviceAccount:deployer-prod@shop-prod.iam.gserviceaccount.com"]},
+        {"role": "roles/secretmanager.secretAccessor", "members": ["serviceAccount:deployer-prod@shop-prod.iam.gserviceaccount.com", "serviceAccount:orders-api@shop-prod.iam.gserviceaccount.com"]},
+        {"role": "roles/iam.serviceAccountTokenCreator", "members": ["serviceAccount:ci-builder@platform-ci.iam.gserviceaccount.com"]},
+        {"role": "roles/container.developer", "members": ["group:shop-oncall@example.com"],
+         "condition": {"title": "break-glass-dec", "description": "INC-shop-checkout follow-up; remove after the freeze", "expression": "request.time < timestamp(\"2026-12-31T00:00:00Z\")"}}
+      ]
+    },
+    "projects/shop-dev": {
+      "version": 1,
+      "bindings": [
+        {"role": "roles/container.developer", "members": ["serviceAccount:deployer-dev@shop-dev.iam.gserviceaccount.com"]},
+        {"role": "roles/owner", "members": ["user:mallory@gmail.com"]}
+      ]
+    },
+    "projects/_/buckets/shop-prod-orders": {
+      "version": 1,
+      "bindings": [
+        {"role": "roles/storage.objectAdmin", "members": ["serviceAccount:orders-api@shop-prod.iam.gserviceaccount.com"]}
+      ]
+    },
+    "projects/_/buckets/shop-prod-exports": {
+      "version": 1,
+      "bindings": [
+        {"role": "roles/storage.objectViewer", "members": ["allAuthenticatedUsers"]}
+      ]
+    }
+  },
+  "deny": [],
+  "customRoles": []
+}

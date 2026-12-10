@@ -1,0 +1,54 @@
+[
+ {
+  "insertId": "a37a3a448954",
+  "logName": "projects/exm-sandbox-01/logs/cloudaudit.googleapis.com%2Factivity",
+  "protoPayload": {
+   "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+   "status": {},
+   "authenticationInfo": {
+    "principalEmail": "jordan@example.com"
+   },
+   "requestMetadata": {
+    "callerIp": "198.51.100.10",
+    "callerSuppliedUserAgent": "google-cloud-sdk gcloud/551.0.0 command/gcloud.iam.service-accounts.keys.create"
+   },
+   "serviceName": "iam.googleapis.com",
+   "methodName": "google.iam.admin.v1.CreateServiceAccountKey",
+   "resourceName": "projects/-/serviceAccounts/batch-runner@exm-sandbox-01.iam.gserviceaccount.com",
+   "authorizationInfo": [
+    {
+     "resource": "projects/-/serviceAccounts/batch-runner@exm-sandbox-01.iam.gserviceaccount.com",
+     "permission": "iam.serviceAccountKeys.create",
+     "granted": true,
+     "resourceAttributes": {}
+    }
+   ],
+   "request": {
+    "@type": "type.googleapis.com/google.iam.admin.v1.CreateServiceAccountKeyRequest",
+    "name": "projects/-/serviceAccounts/batch-runner@exm-sandbox-01.iam.gserviceaccount.com",
+    "private_key_type": 2
+   },
+   "response": {
+    "@type": "type.googleapis.com/google.iam.admin.v1.ServiceAccountKey",
+    "name": "projects/exm-sandbox-01/serviceAccounts/batch-runner@exm-sandbox-01.iam.gserviceaccount.com/keys/7c1e5a9b3d2f4e6a8b0c1d2e3f4a5b6c7d8e9f01",
+    "valid_after_time": {
+     "seconds": 1796808420
+    },
+    "key_algorithm": 2,
+    "key_origin": 2,
+    "key_type": 1
+   }
+  },
+  "resource": {
+   "type": "service_account",
+   "labels": {
+    "project_id": "exm-sandbox-01",
+    "email_id": "batch-runner@exm-sandbox-01.iam.gserviceaccount.com",
+    "unique_id": "104000000000000000377"
+   }
+  },
+  "timestamp": "2026-12-09T09:27:02.134687Z",
+  "severity": "NOTICE",
+  "receiveTimestamp": "2026-12-09T09:27:02.349687Z"
+ }
+]

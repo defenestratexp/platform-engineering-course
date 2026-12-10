@@ -1,0 +1,8 @@
+# Sandboxes are capped at 500 USD a month.
+team: search
+app: big
+env: sandbox
+owners_group: search-eng@example.com
+cost_center: cc-5200
+budget_usd: 5000
+apis: []
