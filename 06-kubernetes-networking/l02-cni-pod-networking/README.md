@@ -292,13 +292,13 @@ queries crossing to CoreDNS: everything between nodes goes through the tunnel.
 - *Networking and Kubernetes* (Strong & Lancey), ch. 4 "Kubernetes Networking Introduction".
 - *Core Kubernetes* (Vyas & Love), ch. 5 "CNIs and providing the Pod with a network".
 - The Kubernetes network model:
-  https://kubernetes.io/docs/concepts/services-networking/#the-kubernetes-network-model
+  <https://kubernetes.io/docs/concepts/services-networking/#the-kubernetes-network-model>
 - Cluster networking and plugin list:
-  https://kubernetes.io/docs/concepts/cluster-administration/networking/
-- CNI specification: https://github.com/containernetworking/cni/blob/main/SPEC.md
-- Flannel backends: https://github.com/flannel-io/flannel/blob/master/Documentation/backends.md
+  <https://kubernetes.io/docs/concepts/cluster-administration/networking/>
+- CNI specification: <https://github.com/containernetworking/cni/blob/main/SPEC.md>
+- Flannel backends: <https://github.com/flannel-io/flannel/blob/master/Documentation/backends.md>
 - GKE VPC-native clusters and IP planning:
-  https://cloud.google.com/kubernetes-engine/docs/concepts/alias-ips
+  <https://cloud.google.com/kubernetes-engine/docs/concepts/alias-ips>
 - Amazon VPC CNI and IP address management:
-  https://docs.aws.amazon.com/eks/latest/best-practices/vpc-cni.html
-- Cilium networking concepts: https://docs.cilium.io/en/stable/network/concepts/
+  <https://docs.aws.amazon.com/eks/latest/best-practices/vpc-cni.html>
+- Cilium networking concepts: <https://docs.cilium.io/en/stable/network/concepts/>

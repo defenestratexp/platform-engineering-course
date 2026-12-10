@@ -523,25 +523,25 @@ upgrade plan that `verify.sh` plays against the rules.
   AMIs, NodeConfig), ch 9 (Auto Mode), ch 10 (advanced networking), ch 12 (upgrades),
   ch 18 (load balancing), ch 19 (Fargate), ch 23 (observability), ch 24 (scaling, Karpenter).
 - VPC CNI configuration (warm pool variables, prefix delegation):
-  https://github.com/aws/amazon-vpc-cni-k8s#cni-configuration-variables
+  <https://github.com/aws/amazon-vpc-cni-k8s#cni-configuration-variables>
 - EKS best practices, IP address management and prefix mode:
-  https://docs.aws.amazon.com/eks/latest/best-practices/ip-opt.html
-- Prefix delegation: https://docs.aws.amazon.com/eks/latest/userguide/cni-increase-ip-addresses.html
-- Custom networking: https://docs.aws.amazon.com/eks/latest/userguide/cni-custom-network.html
+  <https://docs.aws.amazon.com/eks/latest/best-practices/ip-opt.html>
+- Prefix delegation: <https://docs.aws.amazon.com/eks/latest/userguide/cni-increase-ip-addresses.html>
+- Custom networking: <https://docs.aws.amazon.com/eks/latest/userguide/cni-custom-network.html>
 - Security groups for pods (version-sensitive, as of 2026-12):
-  https://docs.aws.amazon.com/eks/latest/userguide/security-groups-for-pods.html
-- Subnet CIDR reservations: https://docs.aws.amazon.com/vpc/latest/userguide/subnet-cidr-reservation.html
-- Access entries: https://docs.aws.amazon.com/eks/latest/userguide/access-entries.html
-- Access policies: https://docs.aws.amazon.com/eks/latest/userguide/access-policies.html
-- Managed add-ons: https://docs.aws.amazon.com/eks/latest/userguide/eks-add-ons.html
-- Upgrade insights: https://docs.aws.amazon.com/eks/latest/userguide/cluster-insights.html
+  <https://docs.aws.amazon.com/eks/latest/userguide/security-groups-for-pods.html>
+- Subnet CIDR reservations: <https://docs.aws.amazon.com/vpc/latest/userguide/subnet-cidr-reservation.html>
+- Access entries: <https://docs.aws.amazon.com/eks/latest/userguide/access-entries.html>
+- Access policies: <https://docs.aws.amazon.com/eks/latest/userguide/access-policies.html>
+- Managed add-ons: <https://docs.aws.amazon.com/eks/latest/userguide/eks-add-ons.html>
+- Upgrade insights: <https://docs.aws.amazon.com/eks/latest/userguide/cluster-insights.html>
 - Updating a cluster and extended support:
-  https://docs.aws.amazon.com/eks/latest/userguide/update-cluster.html
+  <https://docs.aws.amazon.com/eks/latest/userguide/update-cluster.html>
 - Karpenter NodePools and disruption (version-sensitive, as of 2026-12):
-  https://karpenter.sh/docs/concepts/nodepools/ and https://karpenter.sh/docs/concepts/disruption/
+  <https://karpenter.sh/docs/concepts/nodepools/> and <https://karpenter.sh/docs/concepts/disruption/>
 - AWS Load Balancer Controller, target types and pod readiness gate:
-  https://kubernetes-sigs.github.io/aws-load-balancer-controller/latest/deploy/pod_readiness_gate/
-- Fargate considerations: https://docs.aws.amazon.com/eks/latest/userguide/fargate.html
+  <https://kubernetes-sigs.github.io/aws-load-balancer-controller/latest/deploy/pod_readiness_gate/>
+- Fargate considerations: <https://docs.aws.amazon.com/eks/latest/userguide/fargate.html>
 - Container Insights on EKS:
-  https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/Container-Insights-setup-EKS-addon.html
-- ADOT on EKS: https://aws-otel.github.io/docs/getting-started/adot-eks-add-on
+  <https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/Container-Insights-setup-EKS-addon.html>
+- ADOT on EKS: <https://aws-otel.github.io/docs/getting-started/adot-eks-add-on>

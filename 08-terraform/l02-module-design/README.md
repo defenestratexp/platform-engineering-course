@@ -510,17 +510,17 @@ with count, for_each, and depends_on`. Remove it.
 ## Further reading
 
 - *Terraform in Depth* (Hafner): ch. 3 "Terraform Variables and Modules".
-- Modules overview: https://developer.hashicorp.com/terraform/language/modules
+- Modules overview: <https://developer.hashicorp.com/terraform/language/modules>
 - Module blocks, `for_each` and `providers`:
-  https://developer.hashicorp.com/terraform/language/modules/syntax
-- Module sources: https://developer.hashicorp.com/terraform/language/modules/sources
+  <https://developer.hashicorp.com/terraform/language/modules/syntax>
+- Module sources: <https://developer.hashicorp.com/terraform/language/modules/sources>
 - Providers within modules:
-  https://developer.hashicorp.com/terraform/language/modules/develop/providers
+  <https://developer.hashicorp.com/terraform/language/modules/develop/providers>
 - Module composition:
-  https://developer.hashicorp.com/terraform/language/modules/develop/composition
+  <https://developer.hashicorp.com/terraform/language/modules/develop/composition>
 - Refactoring with `moved`:
-  https://developer.hashicorp.com/terraform/language/modules/develop/refactoring
-- Version constraints: https://developer.hashicorp.com/terraform/language/expressions/version-constraints
+  <https://developer.hashicorp.com/terraform/language/modules/develop/refactoring>
+- Version constraints: <https://developer.hashicorp.com/terraform/language/expressions/version-constraints>
 - Standard module structure:
-  https://developer.hashicorp.com/terraform/language/modules/develop/structure
-- Semantic Versioning: https://semver.org/
+  <https://developer.hashicorp.com/terraform/language/modules/develop/structure>
+- Semantic Versioning: <https://semver.org/>

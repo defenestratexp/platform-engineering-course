@@ -476,12 +476,12 @@ columns. The grader sends good and bad objects and checks what the API server sa
 - *Go for DevOps* (Doak & Justice), ch. 14 (CRDs, schemas, Kubebuilder markers).
 - Extend the Kubernetes API with CustomResourceDefinitions (schemas, defaulting, pruning,
   CEL rules, subresources, printer columns):
-  https://kubernetes.io/docs/tasks/extend-kubernetes/custom-resources/custom-resource-definitions/
+  <https://kubernetes.io/docs/tasks/extend-kubernetes/custom-resources/custom-resource-definitions/>
 - Versions in CustomResourceDefinitions (conversion, storage versions):
-  https://kubernetes.io/docs/tasks/extend-kubernetes/custom-resources/custom-resource-definition-versioning/
+  <https://kubernetes.io/docs/tasks/extend-kubernetes/custom-resources/custom-resource-definition-versioning/>
 - CEL in Kubernetes (libraries, cost, quantity functions):
-  https://kubernetes.io/docs/reference/using-api/cel/
+  <https://kubernetes.io/docs/reference/using-api/cel/>
 - API conventions (spec and status, conditions, generation):
-  https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md
+  <https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md>
 - Kubebuilder book, CRD validation and generation markers:
-  https://book.kubebuilder.io/reference/markers/crd-validation
+  <https://book.kubebuilder.io/reference/markers/crd-validation>

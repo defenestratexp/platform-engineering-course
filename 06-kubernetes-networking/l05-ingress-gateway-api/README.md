@@ -445,16 +445,16 @@ without touching the shared Traefik.
   (Services, Ingress, service meshes).
 - *Core Kubernetes* (Vyas & Love), ch. 6 "Troubleshooting large-scale network errors"
   (Ingress and Gateway in the debugging path).
-- Ingress: https://kubernetes.io/docs/concepts/services-networking/ingress/
-- Ingress controllers: https://kubernetes.io/docs/concepts/services-networking/ingress-controllers/
-- TLS Secrets: https://kubernetes.io/docs/concepts/configuration/secret/#tls-secrets
-- Gateway API overview and role model: https://gateway-api.sigs.k8s.io/docs/
+- Ingress: <https://kubernetes.io/docs/concepts/services-networking/ingress/>
+- Ingress controllers: <https://kubernetes.io/docs/concepts/services-networking/ingress-controllers/>
+- TLS Secrets: <https://kubernetes.io/docs/concepts/configuration/secret/#tls-secrets>
+- Gateway API overview and role model: <https://gateway-api.sigs.k8s.io/docs/>
 - HTTPRoute reference and traffic splitting:
-  https://gateway-api.sigs.k8s.io/guides/http-routing/ and
-  https://gateway-api.sigs.k8s.io/guides/traffic-splitting/
-- Migrating from Ingress: https://gateway-api.sigs.k8s.io/guides/getting-started/migrating-from-ingress/
-- Traefik Kubernetes Ingress provider: https://doc.traefik.io/traefik/providers/kubernetes-ingress/
-- GKE Gateway controller: https://cloud.google.com/kubernetes-engine/docs/concepts/gateway-api
-- AWS Load Balancer Controller: https://kubernetes-sigs.github.io/aws-load-balancer-controller/
-- Istio ambient mode: https://istio.io/latest/docs/ambient/overview/
-- Linkerd: https://linkerd.io/2/overview/
+  <https://gateway-api.sigs.k8s.io/guides/http-routing/> and
+  <https://gateway-api.sigs.k8s.io/guides/traffic-splitting/>
+- Migrating from Ingress: <https://gateway-api.sigs.k8s.io/guides/getting-started/migrating-from-ingress/>
+- Traefik Kubernetes Ingress provider: <https://doc.traefik.io/traefik/providers/kubernetes-ingress/>
+- GKE Gateway controller: <https://cloud.google.com/kubernetes-engine/docs/concepts/gateway-api>
+- AWS Load Balancer Controller: <https://kubernetes-sigs.github.io/aws-load-balancer-controller/>
+- Istio ambient mode: <https://istio.io/latest/docs/ambient/overview/>
+- Linkerd: <https://linkerd.io/2/overview/>

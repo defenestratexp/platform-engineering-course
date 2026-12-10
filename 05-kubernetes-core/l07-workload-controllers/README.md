@@ -376,12 +376,12 @@ PDB to a contract; the grader runs them and measures how they behave.
 
 - *Core Kubernetes* (Vyas & Love), ch. 15 "Installing applications" (applications as sets of
   controllers and objects) and ch. 8 (StatefulSets and storage).
-- Deployments: https://kubernetes.io/docs/concepts/workloads/controllers/deployment/
-- StatefulSets: https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/
-- DaemonSets: https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/
+- Deployments: <https://kubernetes.io/docs/concepts/workloads/controllers/deployment/>
+- StatefulSets: <https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/>
+- DaemonSets: <https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/>
 - Jobs, including Indexed Jobs, backoff limit per index and pod failure policy:
-  https://kubernetes.io/docs/concepts/workloads/controllers/job/
-- CronJobs: https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/
+  <https://kubernetes.io/docs/concepts/workloads/controllers/job/>
+- CronJobs: <https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/>
 - Disruptions and PodDisruptionBudgets:
-  https://kubernetes.io/docs/concepts/workloads/pods/disruptions/
-- API-initiated eviction: https://kubernetes.io/docs/concepts/scheduling-eviction/api-eviction/
+  <https://kubernetes.io/docs/concepts/workloads/pods/disruptions/>
+- API-initiated eviction: <https://kubernetes.io/docs/concepts/scheduling-eviction/api-eviction/>

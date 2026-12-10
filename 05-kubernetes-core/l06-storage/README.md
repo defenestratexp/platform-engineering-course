@@ -369,11 +369,11 @@ forgets its data on every restart. Fix it so all replicas run and their data sur
 
 - *Core Kubernetes* (Vyas & Love), ch. 7 "Pod storage and the CSI" and ch. 8 "Storage
   implementation and modeling".
-- Volumes: https://kubernetes.io/docs/concepts/storage/volumes/
+- Volumes: <https://kubernetes.io/docs/concepts/storage/volumes/>
 - Persistent volumes (binding, reclaim, access modes, expansion):
-  https://kubernetes.io/docs/concepts/storage/persistent-volumes/
-- Storage classes: https://kubernetes.io/docs/concepts/storage/storage-classes/
+  <https://kubernetes.io/docs/concepts/storage/persistent-volumes/>
+- Storage classes: <https://kubernetes.io/docs/concepts/storage/storage-classes/>
 - StatefulSets, including PVC retention:
-  https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/
-- Volume snapshots: https://kubernetes.io/docs/concepts/storage/volume-snapshots/
-- CSI design and the sidecar containers: https://kubernetes-csi.github.io/docs/
+  <https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/>
+- Volume snapshots: <https://kubernetes.io/docs/concepts/storage/volume-snapshots/>
+- CSI design and the sidecar containers: <https://kubernetes-csi.github.io/docs/>

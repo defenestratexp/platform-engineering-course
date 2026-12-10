@@ -387,11 +387,11 @@ matches what it wrote, treats the resource as gone, and the plan shows
 - *Terraform: Up & Running*, 3rd ed. (Brikman): ch. 3 "How to Manage Terraform State",
   ch. 5 "Terraform Tips and Tricks: Loops, If-Statements, Deployment, and Gotchas", ch. 6
   "Managing Secrets with Terraform".
-- State: https://developer.hashicorp.com/terraform/language/state
+- State: <https://developer.hashicorp.com/terraform/language/state>
 - Sensitive data in state:
-  https://developer.hashicorp.com/terraform/language/state/sensitive-data
-- Refactoring with `moved`: https://developer.hashicorp.com/terraform/language/modules/develop/refactoring
-- `import` blocks: https://developer.hashicorp.com/terraform/language/import
+  <https://developer.hashicorp.com/terraform/language/state/sensitive-data>
+- Refactoring with `moved`: <https://developer.hashicorp.com/terraform/language/modules/develop/refactoring>
+- `import` blocks: <https://developer.hashicorp.com/terraform/language/import>
 - Ephemeral values and write-only arguments:
-  https://developer.hashicorp.com/terraform/language/manage-sensitive-data
-- `terraform_data`: https://developer.hashicorp.com/terraform/language/resources/terraform-data
+  <https://developer.hashicorp.com/terraform/language/manage-sensitive-data>
+- `terraform_data`: <https://developer.hashicorp.com/terraform/language/resources/terraform-data>

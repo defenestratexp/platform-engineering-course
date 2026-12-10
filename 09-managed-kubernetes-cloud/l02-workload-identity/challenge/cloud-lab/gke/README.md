@@ -4,8 +4,8 @@
 `terraform init -backend=false`, `fmt -check` and `validate`, never applied. Expect to fix
 small things on first run, and tell the course maintainers what you changed.
 
-**Cost (estimate, as of 2026-12; check https://cloud.google.com/kubernetes-engine/pricing and
-https://cloud.google.com/compute/vm-instance-pricing):**
+**Cost (estimate, as of 2026-12; check <https://cloud.google.com/kubernetes-engine/pricing> and
+<https://cloud.google.com/compute/vm-instance-pricing>):**
 
 | Item | Approx. per hour |
 |---|---|

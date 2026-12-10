@@ -486,11 +486,11 @@ consumer's existing state plans clean.
 ## Further reading
 
 - *Terraform in Depth* (Hafner), ch. 9 "Testing and refactoring".
-- `terraform test`: https://developer.hashicorp.com/terraform/language/tests
-- Mocks and overrides: https://developer.hashicorp.com/terraform/language/tests/mocking
-- `terraform test` command: https://developer.hashicorp.com/terraform/cli/commands/test
+- `terraform test`: <https://developer.hashicorp.com/terraform/language/tests>
+- Mocks and overrides: <https://developer.hashicorp.com/terraform/language/tests/mocking>
+- `terraform test` command: <https://developer.hashicorp.com/terraform/cli/commands/test>
 - Refactoring with `moved`:
-  https://developer.hashicorp.com/terraform/language/modules/develop/refactoring
-- `import` blocks: https://developer.hashicorp.com/terraform/language/import
-- `removed` blocks: https://developer.hashicorp.com/terraform/language/resources/syntax#removing-resources
-- Terratest: https://terratest.gruntwork.io/docs/
+  <https://developer.hashicorp.com/terraform/language/modules/develop/refactoring>
+- `import` blocks: <https://developer.hashicorp.com/terraform/language/import>
+- `removed` blocks: <https://developer.hashicorp.com/terraform/language/resources/syntax#removing-resources>
+- Terratest: <https://terratest.gruntwork.io/docs/>

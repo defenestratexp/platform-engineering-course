@@ -348,18 +348,18 @@ gcloud iam roles describe roles/viewer --format=json \
 ## Further reading
 
 - AWS policy evaluation logic (with the flowchart):
-  https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic.html
+  <https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic.html>
 - Cross-account policy evaluation:
-  https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic-cross-account.html
+  <https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic-cross-account.html>
 - Service control policies:
-  https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html
-- IRSA: https://docs.aws.amazon.com/eks/latest/userguide/iam-roles-for-service-accounts.html
-- EKS Pod Identity: https://docs.aws.amazon.com/eks/latest/userguide/pod-identities.html
-- Google Cloud IAM overview: https://cloud.google.com/iam/docs/overview
+  <https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html>
+- IRSA: <https://docs.aws.amazon.com/eks/latest/userguide/iam-roles-for-service-accounts.html>
+- EKS Pod Identity: <https://docs.aws.amazon.com/eks/latest/userguide/pod-identities.html>
+- Google Cloud IAM overview: <https://cloud.google.com/iam/docs/overview>
 - Resource hierarchy and policy inheritance:
-  https://cloud.google.com/resource-manager/docs/cloud-platform-resource-hierarchy
+  <https://cloud.google.com/resource-manager/docs/cloud-platform-resource-hierarchy>
 - IAM roles for Cloud Storage (basic vs predefined roles):
-  https://cloud.google.com/storage/docs/access-control/iam-roles
-- Deny policies: https://cloud.google.com/iam/docs/deny-overview
+  <https://cloud.google.com/storage/docs/access-control/iam-roles>
+- Deny policies: <https://cloud.google.com/iam/docs/deny-overview>
 - Workload Identity Federation for GKE:
-  https://cloud.google.com/kubernetes-engine/docs/concepts/workload-identity
+  <https://cloud.google.com/kubernetes-engine/docs/concepts/workload-identity>

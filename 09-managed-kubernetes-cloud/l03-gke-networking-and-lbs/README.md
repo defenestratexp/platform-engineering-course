@@ -384,25 +384,25 @@ and reachability offline, and dry-runs the objects against the k3d API server.
 - *AWS for Solutions Architects*, 2nd ed.: ch 4 (VPCs, NAT, PrivateLink, Route 53, load
   balancing at the edge).
 - GKE network isolation and control-plane endpoints (version-sensitive, as of 2026-12):
-  https://cloud.google.com/kubernetes-engine/docs/concepts/network-isolation
+  <https://cloud.google.com/kubernetes-engine/docs/concepts/network-isolation>
 - Container-native load balancing:
-  https://cloud.google.com/kubernetes-engine/docs/concepts/container-native-load-balancing
+  <https://cloud.google.com/kubernetes-engine/docs/concepts/container-native-load-balancing>
 - Gateway API on GKE (GatewayClasses):
-  https://cloud.google.com/kubernetes-engine/docs/concepts/gateway-api
+  <https://cloud.google.com/kubernetes-engine/docs/concepts/gateway-api>
 - Configure Gateway resources with policies (HealthCheckPolicy, GCPBackendPolicy):
-  https://cloud.google.com/kubernetes-engine/docs/how-to/configure-gateway-resources
+  <https://cloud.google.com/kubernetes-engine/docs/how-to/configure-gateway-resources>
 - Health check concepts and probe source ranges:
-  https://cloud.google.com/load-balancing/docs/health-check-concepts
-- Proxy-only subnets: https://cloud.google.com/load-balancing/docs/proxy-only-subnets
+  <https://cloud.google.com/load-balancing/docs/health-check-concepts>
+- Proxy-only subnets: <https://cloud.google.com/load-balancing/docs/proxy-only-subnets>
 - Internal passthrough load balancers on GKE:
-  https://cloud.google.com/kubernetes-engine/docs/concepts/service-load-balancer
+  <https://cloud.google.com/kubernetes-engine/docs/concepts/service-load-balancer>
 - Ingress health checks and BackendConfig:
-  https://cloud.google.com/kubernetes-engine/docs/how-to/ingress-configuration
-- Multi-cluster Services: https://cloud.google.com/kubernetes-engine/docs/concepts/multi-cluster-services
+  <https://cloud.google.com/kubernetes-engine/docs/how-to/ingress-configuration>
+- Multi-cluster Services: <https://cloud.google.com/kubernetes-engine/docs/concepts/multi-cluster-services>
 - Multi-cluster Gateways:
-  https://cloud.google.com/kubernetes-engine/docs/how-to/deploying-multi-cluster-gateways
-- Cloud NAT: https://cloud.google.com/nat/docs/overview
-- Gateway API HTTPRoute matching: https://gateway-api.sigs.k8s.io/api-types/httproute/
-- AWS Load Balancer Controller: https://kubernetes-sigs.github.io/aws-load-balancer-controller/latest/
-- EKS cluster endpoint access: https://docs.aws.amazon.com/eks/latest/userguide/cluster-endpoint.html
-- EKS access entries: https://docs.aws.amazon.com/eks/latest/userguide/access-entries.html
+  <https://cloud.google.com/kubernetes-engine/docs/how-to/deploying-multi-cluster-gateways>
+- Cloud NAT: <https://cloud.google.com/nat/docs/overview>
+- Gateway API HTTPRoute matching: <https://gateway-api.sigs.k8s.io/api-types/httproute/>
+- AWS Load Balancer Controller: <https://kubernetes-sigs.github.io/aws-load-balancer-controller/latest/>
+- EKS cluster endpoint access: <https://docs.aws.amazon.com/eks/latest/userguide/cluster-endpoint.html>
+- EKS access entries: <https://docs.aws.amazon.com/eks/latest/userguide/access-entries.html>

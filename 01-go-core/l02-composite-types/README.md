@@ -120,6 +120,7 @@ sized := make(map[string]int, 500)  // size hint: avoids regrowth, not a limit
   }
   // ok is true and n is 0: someone explicitly set 0
   ```
+
 - `delete(m, k)` removes a key; it's a no-op if the key is missing or the map is nil.
 - `len(m)` is the number of keys. `clear(m)` removes them all.
 - Keys must be **comparable**: strings, numbers, bools, pointers, arrays and structs of

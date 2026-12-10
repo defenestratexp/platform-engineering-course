@@ -360,21 +360,21 @@ once, promotes a digest, and holds up to review. Graded offline by parsing the Y
 - *Cloud Native DevOps with Kubernetes*, Domingus and Arundel (O'Reilly, 2nd ed.), Ch 14,
   "Continuous Deployment in Kubernetes".
 - GitHub Actions: security hardening and the risk of `pull_request_target`:
-  https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions
+  <https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions>
 - GitHub Actions: controlling `GITHUB_TOKEN` permissions:
-  https://docs.github.com/en/actions/writing-workflows/choosing-what-your-workflow-does/controlling-permissions-for-github_token
+  <https://docs.github.com/en/actions/writing-workflows/choosing-what-your-workflow-does/controlling-permissions-for-github_token>
 - GitHub Actions: OpenID Connect:
-  https://docs.github.com/en/actions/security-for-github-actions/security-hardening-your-deployments/about-security-hardening-with-openid-connect
+  <https://docs.github.com/en/actions/security-for-github-actions/security-hardening-your-deployments/about-security-hardening-with-openid-connect>
 - GitHub Actions: concurrency:
-  https://docs.github.com/en/actions/writing-workflows/choosing-what-your-workflow-does/control-the-concurrency-of-workflows-and-jobs
+  <https://docs.github.com/en/actions/writing-workflows/choosing-what-your-workflow-does/control-the-concurrency-of-workflows-and-jobs>
 - GitHub Actions: composite actions and their outputs:
-  https://docs.github.com/en/actions/sharing-automations/creating-actions/creating-a-composite-action
+  <https://docs.github.com/en/actions/sharing-automations/creating-actions/creating-a-composite-action>
 - GitHub: required status checks and skipped workflows:
-  https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/collaborating-on-repositories-with-code-quality-features/troubleshooting-required-status-checks
+  <https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/collaborating-on-repositories-with-code-quality-features/troubleshooting-required-status-checks>
 - GitLab CI/CD: `needs`, `resource_group`, dotenv artifacts:
-  https://docs.gitlab.com/ci/yaml/
+  <https://docs.gitlab.com/ci/yaml/>
 - Jenkins: pipeline syntax (`input`, `lock`, options):
-  https://www.jenkins.io/doc/book/pipeline/syntax/
-- `docker/build-push-action` outputs: https://github.com/docker/build-push-action
-- SLSA framework (supply-chain levels): https://slsa.dev/spec/v1.0/
-- actionlint: https://github.com/rhysd/actionlint
+  <https://www.jenkins.io/doc/book/pipeline/syntax/>
+- `docker/build-push-action` outputs: <https://github.com/docker/build-push-action>
+- SLSA framework (supply-chain levels): <https://slsa.dev/spec/v1.0/>
+- actionlint: <https://github.com/rhysd/actionlint>

@@ -358,9 +358,9 @@ ends). Check that:
 
 Then break it on purpose:
 
-4. Start the children with `context.Background()` instead of `ctx`. How many traces now?
-5. Delete the `tp.Shutdown` call (keep `mp.Shutdown`). What gets printed?
-6. Remove `SetTextMapPropagator` and look at the `traceparent` line.
+1. Start the children with `context.Background()` instead of `ctx`. How many traces now?
+2. Delete the `tp.Shutdown` call (keep `mp.Shutdown`). What gets printed?
+3. Remove `SetTextMapPropagator` and look at the `traceparent` line.
 
 `rm -rf /tmp/oteltry` when done.
 

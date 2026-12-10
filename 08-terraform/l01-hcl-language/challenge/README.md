@@ -107,7 +107,7 @@ directory (`"${path.module}/rendered/inventory.ini"`). The format, exactly:
 ```
 
 A header line; then for every key of `subnets` in sorted order, a blank line, the section
-line, and one line per service in that environment, sorted by service name (` public`
+line, and one line per service in that environment, sorted by service name (`public`
 appended only for public services). An environment and region with no services is just its
 section line. The file ends with exactly one newline. `fixtures/expected/*.json` shows
 the exact strings.

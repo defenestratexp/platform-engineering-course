@@ -20,7 +20,7 @@ A YAML file describes three kinds of node:
 
 - **Scalars**: single values. `3`, `true`, `hello`, `"hello"`.
 - **Mappings**: key/value pairs (a dict or object). `name: web`.
-- **Sequences**: ordered lists. Each item starts with `- `.
+- **Sequences**: ordered lists. Each item starts with `-`.
 
 The parser reads the text, builds a tree of those nodes, and gives each scalar a **type** (a
 *tag*: string, int, float, bool, null). The program that asked for the data only ever sees the
@@ -374,9 +374,9 @@ builds one list.
 - *Cloud Native DevOps with Kubernetes* (Arundel & Domingus), ch. 7 "Kubernetes Power
   Tools": kubectl output formats, JSONPath and jq.
 - YAML 1.2.2 specification, sections on block scalars and the core schema:
-  https://yaml.org/spec/1.2.2/
-- The YAML 1.1 boolean type, the source of the Norway problem: https://yaml.org/type/bool.html
-- jq manual: https://jqlang.org/manual/
+  <https://yaml.org/spec/1.2.2/>
+- The YAML 1.1 boolean type, the source of the Norway problem: <https://yaml.org/type/bool.html>
+- jq manual: <https://jqlang.org/manual/>
 - mikefarah yq documentation (operators, `explode`, `tag`, `eval-all`):
-  https://mikefarah.gitbook.io/yq/
-- kubectl JSONPath support: https://kubernetes.io/docs/reference/kubectl/jsonpath/
+  <https://mikefarah.gitbook.io/yq/>
+- kubectl JSONPath support: <https://kubernetes.io/docs/reference/kubectl/jsonpath/>

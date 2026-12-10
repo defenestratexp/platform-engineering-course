@@ -24,7 +24,7 @@ Diagnose and fix it. Then:
 ```
 
 Write what you found in `MY-NOTES.md` as you go. That file is yours; it is what
-gets reviewed for *reasoning*, which `verify.sh` cannot judge.
+gets reviewed for _reasoning_, which `verify.sh` cannot judge.
 
 ## Rules
 

@@ -12,7 +12,7 @@ group `l03.course.example.dev`, and objects named `m13-l03-*`.
 > a ticket. The controller is being written next sprint; first we need the API, and it has
 > to reject bad requests at `kubectl apply` time with messages a tenant can act on. Last
 > quarter's prototype took anything, and we spent a week cleaning up namespaces for teams
-> called `Payments_Team ` and quotas of `lots`.
+> called `Payments_Team` and quotas of `lots`.
 >
 > The draft CRD is in `work/crd.yaml`. It installs, but it validates nothing.
 

@@ -494,15 +494,15 @@ Expect `Saved plan is stale`.
 
 - *Terraform in Depth* (Hafner): ch. 5 "The Terraform Plan" (and ch. 2 for `lifecycle`).
 - `terraform plan` command and its options:
-  https://developer.hashicorp.com/terraform/cli/commands/plan
+  <https://developer.hashicorp.com/terraform/cli/commands/plan>
 - JSON output format (plan representation, `action_reason`):
-  https://developer.hashicorp.com/terraform/internals/json-format
+  <https://developer.hashicorp.com/terraform/internals/json-format>
 - `lifecycle` meta-argument:
-  https://developer.hashicorp.com/terraform/language/meta-arguments/lifecycle
+  <https://developer.hashicorp.com/terraform/language/meta-arguments/lifecycle>
 - Custom conditions (preconditions, postconditions):
-  https://developer.hashicorp.com/terraform/language/expressions/custom-conditions
-- `check` blocks: https://developer.hashicorp.com/terraform/language/checks
+  <https://developer.hashicorp.com/terraform/language/expressions/custom-conditions>
+- `check` blocks: <https://developer.hashicorp.com/terraform/language/checks>
 - Variable definition precedence:
-  https://developer.hashicorp.com/terraform/language/values/variables#variable-definition-precedence
+  <https://developer.hashicorp.com/terraform/language/values/variables#variable-definition-precedence>
 - Running Terraform in automation:
-  https://developer.hashicorp.com/terraform/tutorials/automation/automate-terraform
+  <https://developer.hashicorp.com/terraform/tutorials/automation/automate-terraform>

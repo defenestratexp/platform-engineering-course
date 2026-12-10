@@ -331,12 +331,12 @@ once. A one-dot name such as `example.com` would still walk the search list.
 - *Core Kubernetes* (Vyas & Love), ch. 10 "DNS in Kubernetes".
 - *Networking and Kubernetes* (Strong & Lancey), ch. 4 (the DNS section) and ch. 5 (headless
   Services and StatefulSets).
-- DNS for Services and Pods: https://kubernetes.io/docs/concepts/services-networking/dns-pod-service/
-- Debugging DNS resolution: https://kubernetes.io/docs/tasks/administer-cluster/dns-debugging-resolution/
-- Customizing DNS (CoreDNS Corefile): https://kubernetes.io/docs/tasks/administer-cluster/dns-custom-nameservers/
-- NodeLocal DNSCache: https://kubernetes.io/docs/tasks/administer-cluster/nodelocaldns/
+- DNS for Services and Pods: <https://kubernetes.io/docs/concepts/services-networking/dns-pod-service/>
+- Debugging DNS resolution: <https://kubernetes.io/docs/tasks/administer-cluster/dns-debugging-resolution/>
+- Customizing DNS (CoreDNS Corefile): <https://kubernetes.io/docs/tasks/administer-cluster/dns-custom-nameservers/>
+- NodeLocal DNSCache: <https://kubernetes.io/docs/tasks/administer-cluster/nodelocaldns/>
 - StatefulSet stable network identity:
-  https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/#stable-network-id
-- CoreDNS plugins: https://coredns.io/plugins/
+  <https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/#stable-network-id>
+- CoreDNS plugins: <https://coredns.io/plugins/>
 - `man 5 resolv.conf` (`search`, `ndots`), `man 1 dig` (`+search`, `+showsearch`).
 - Related drill: [i3](../drills/i3-dns-ndots-latency/) (every external call does three lookups).

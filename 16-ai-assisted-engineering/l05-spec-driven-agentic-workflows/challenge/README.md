@@ -52,11 +52,11 @@ write a message to stderr (stdout doesn't matter).
 Markdown, read line by line. Trailing spaces and `\r` are ignored. Line numbers count
 from 1.
 
-- A line starting with `## ` starts a section. `## Requirements` and `## Tasks` (any
-  case) are the two that matter; any other `## ` section, and everything before the
-  first `## `, is ignored entirely.
+- A line starting with `##` starts a section. `## Requirements` and `## Tasks` (any
+  case) are the two that matter; any other `##` section, and everything before the
+  first `##`, is ignored entirely.
 - **In Requirements:**
-  - `### <REQ-ID>: <title>` starts a requirement. Any other line starting with `### ` is
+  - `### <REQ-ID>: <title>` starts a requirement. Any other line starting with `###` is
     a syntax error.
   - A line starting with `- AC-` is an acceptance criterion of the current requirement,
     and must be exactly `- <AC-ID> (<TestName>): <text>` or `- <AC-ID>: <text>` (the
@@ -65,7 +65,7 @@ from 1.
     section, is a syntax error.
   - Every other line is free text (the EARS statement, notes, plain bullets).
 - **In Tasks:**
-  - `### <TASK-ID>: <title>` starts a task. Any other `### ` line is a syntax error.
+  - `### <TASK-ID>: <title>` starts a task. Any other `###` line is a syntax error.
   - A line `- <key>: <value>` where `<key>` is lower-case letters is a field of the
     current task. The keys are `implements`, `covers`, `depends` (comma-separated ID
     lists; spaces around items and empty items are ignored), `estimate` (a positive
@@ -148,7 +148,7 @@ results; anything else (`skip`, ...) is ignored.
 
 **Trailers.** Split the message into paragraphs at blank (or whitespace-only) lines.
 If there is more than one paragraph, and **every** line of the last paragraph has the
-form `Key: value` (a key of letters, digits and `-` starting with a letter, then `: `,
+form `Key: value` (a key of letters, digits and `-` starting with a letter, then `:`,
 then a non-empty value), those lines are the commit's trailers. Otherwise it has none.
 Keys match without regard to case. A commit's **tasks** are its `Task` trailer values
 that are tasks in the spec, in trailer order; its **intent** is its first `Intent`

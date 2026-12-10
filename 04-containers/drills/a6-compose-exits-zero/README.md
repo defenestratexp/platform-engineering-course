@@ -24,7 +24,7 @@ Diagnose and fix it. Then:
 ```
 
 Write what you found in `MY-NOTES.md` as you go. That file is yours; it is what
-gets reviewed for *reasoning*, which `verify.sh` cannot judge.
+gets reviewed for _reasoning_, which `verify.sh` cannot judge.
 
 ## Rules
 
@@ -40,6 +40,6 @@ gets reviewed for *reasoning*, which `verify.sh` cannot judge.
 <details>
 <summary>Authoring notes: planned drill, not built yet (contains spoilers)</summary>
 
-A backgrounded process means PID 1 exits; also covers `exec` and signal forwarding. Exit code 0 is the tell (a crash is non-zero). Sets up the SIGTERM / graceful-shutdown point, and naming what you deliberately would *not* do (`restart: always`).
+A backgrounded process means PID 1 exits; also covers `exec` and signal forwarding. Exit code 0 is the tell (a crash is non-zero). Sets up the SIGTERM / graceful-shutdown point, and naming what you deliberately would _not_ do (`restart: always`).
 
 </details>

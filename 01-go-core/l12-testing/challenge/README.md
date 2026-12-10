@@ -39,16 +39,16 @@ Your tests should pin down every rule here. The package already follows them all
 
 **`Evaluate(ctx, src Source, baseline, canary string, p Policy) (Verdict, error)`**
 
-6. Gets the stats of the deployment named `baseline` and of the one named `canary` from
+1. Gets the stats of the deployment named `baseline` and of the one named `canary` from
    `src`, then returns `Decide(baselineStats, canaryStats, p)`.
-7. If `src` fails for either deployment: `Wait`, and an error that wraps the source's error
+2. If `src` fails for either deployment: `Wait`, and an error that wraps the source's error
    (so `errors.Is` finds it) and contains that deployment's name.
 
 **`HTTPSource.Stats(ctx, deployment)`**
 
-8. Sends `GET {BaseURL}/stats?deployment=NAME` with the name query-escaped, so any name
+1. Sends `GET {BaseURL}/stats?deployment=NAME` with the name query-escaped, so any name
    arrives at the server intact, and the header `Accept: application/json`.
-9. A `200` answer is decoded from JSON `{"requests": N, "errors": M}`; unknown fields are
+2. A `200` answer is decoded from JSON `{"requests": N, "errors": M}`; unknown fields are
    ignored. Any status other than `200` is an error whose message contains the status code.
    A body that isn't valid JSON is an error, and so is a failed request.
 

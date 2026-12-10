@@ -24,7 +24,7 @@ Diagnose and fix it. Then:
 ```
 
 Write what you found in `MY-NOTES.md` as you go. That file is yours; it is what
-gets reviewed for *reasoning*, which `verify.sh` cannot judge.
+gets reviewed for _reasoning_, which `verify.sh` cannot judge.
 
 ## Rules
 
@@ -40,6 +40,6 @@ gets reviewed for *reasoning*, which `verify.sh` cannot judge.
 <details>
 <summary>Authoring notes: planned drill, not built yet (contains spoilers)</summary>
 
-Cardinality explosion from request_id/user_id labels and untemplated paths; histograms multiply by bucket count. The grader enforces a 200-series budget *and* that the counter and histogram still sum to every request, so deleting metrics does not pass.
+Cardinality explosion from request_id/user_id labels and untemplated paths; histograms multiply by bucket count. The grader enforces a 200-series budget _and_ that the counter and histogram still sum to every request, so deleting metrics does not pass.
 
 </details>

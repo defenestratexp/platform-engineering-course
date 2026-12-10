@@ -307,10 +307,10 @@ kubectl --context k3d-practice delete namespace f10-try
 - *Site Reliability Engineering* (Beyer, Jones, Petoff, Murphy), ch. 12 "Effective
   Troubleshooting".
 - *Kubernetes: Up and Running*, 3rd ed., ch. 5 "Pods" (health checks and the pod lifecycle).
-- Debugging pods: https://kubernetes.io/docs/tasks/debug/debug-application/debug-pods/
-- Debugging Services: https://kubernetes.io/docs/tasks/debug/debug-application/debug-service/
+- Debugging pods: <https://kubernetes.io/docs/tasks/debug/debug-application/debug-pods/>
+- Debugging Services: <https://kubernetes.io/docs/tasks/debug/debug-application/debug-service/>
 - Pod lifecycle and container states:
-  https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/
+  <https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/>
 - Ephemeral debug containers (`kubectl debug`):
-  https://kubernetes.io/docs/tasks/debug/debug-application/debug-running-pod/
-- Troubleshooting Cloud Storage access errors: https://cloud.google.com/storage/docs/troubleshooting
+  <https://kubernetes.io/docs/tasks/debug/debug-application/debug-running-pod/>
+- Troubleshooting Cloud Storage access errors: <https://cloud.google.com/storage/docs/troubleshooting>

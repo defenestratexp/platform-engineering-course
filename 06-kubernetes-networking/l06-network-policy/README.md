@@ -428,18 +428,18 @@ runs a connectivity matrix from inside every pod.
   (NetworkPolicy and CNI enforcement) and ch. 5 "Kubernetes Networking Abstractions".
 - *Core Kubernetes* (Vyas & Love), ch. 6 "Troubleshooting large-scale network errors"
   (how plugins enforce policy, and debugging drops).
-- Network policies: https://kubernetes.io/docs/concepts/services-networking/network-policies/
+- Network policies: <https://kubernetes.io/docs/concepts/services-networking/network-policies/>
 - Declare network policy (walkthrough):
-  https://kubernetes.io/docs/tasks/administer-cluster/declare-network-policy/
+  <https://kubernetes.io/docs/tasks/administer-cluster/declare-network-policy/>
 - k3s networking (kube-router policy controller, `--disable-network-policy`):
-  https://docs.k3s.io/networking/basic-network-options
-- Network Policy API (AdminNetworkPolicy): https://network-policy-api.sigs.k8s.io/
-- Cilium network policy: https://docs.cilium.io/en/stable/security/policy/
-- Calico policy: https://docs.tigera.io/calico/latest/network-policy/
+  <https://docs.k3s.io/networking/basic-network-options>
+- Network Policy API (AdminNetworkPolicy): <https://network-policy-api.sigs.k8s.io/>
+- Cilium network policy: <https://docs.cilium.io/en/stable/security/policy/>
+- Calico policy: <https://docs.tigera.io/calico/latest/network-policy/>
 - GKE network policy and Dataplane V2:
-  https://cloud.google.com/kubernetes-engine/docs/how-to/network-policy and
-  https://cloud.google.com/kubernetes-engine/docs/concepts/dataplane-v2
+  <https://cloud.google.com/kubernetes-engine/docs/how-to/network-policy> and
+  <https://cloud.google.com/kubernetes-engine/docs/concepts/dataplane-v2>
 - EKS network policies with the VPC CNI:
-  https://docs.aws.amazon.com/eks/latest/userguide/cni-network-policy.html
+  <https://docs.aws.amazon.com/eks/latest/userguide/cni-network-policy.html>
 - EKS security groups for pods:
-  https://docs.aws.amazon.com/eks/latest/userguide/security-groups-for-pods.html
+  <https://docs.aws.amazon.com/eks/latest/userguide/security-groups-for-pods.html>

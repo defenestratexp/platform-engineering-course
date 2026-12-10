@@ -81,7 +81,7 @@ One resource can break more than one rule.
 ### Output (stdout), exactly
 
 1. One line per change, sorted by address in byte order:
-   `CHANGE <action> <address>`, followed by ` <reason>` when the plan gives an
+   `CHANGE <action> <address>`, followed by `<reason>` when the plan gives an
    `action_reason` for it (for example `replace_because_cannot_update`,
    `replace_by_request`, `replace_because_tainted`, `delete_because_each_key`).
 2. One line per violation, all violation lines sorted in byte order:

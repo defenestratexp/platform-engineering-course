@@ -445,13 +445,13 @@ objects with other field managers, and a watch that survives its connection bein
 - *Kubernetes Cookbook* (Naik, Goasguen & Michaux), 2nd ed., ch. 15 "Extending Kubernetes"
   (client libraries generated from the API's OpenAPI spec).
 - Kubernetes API concepts (URLs, verbs, resource versions, watches, bookmarks, streaming
-  lists): https://kubernetes.io/docs/reference/using-api/api-concepts/
-- API overview and versioning: https://kubernetes.io/docs/reference/using-api/
+  lists): <https://kubernetes.io/docs/reference/using-api/api-concepts/>
+- API overview and versioning: <https://kubernetes.io/docs/reference/using-api/>
 - Server-side apply (managers, conflicts, ownership transfer):
-  https://kubernetes.io/docs/reference/using-api/server-side-apply/
+  <https://kubernetes.io/docs/reference/using-api/server-side-apply/>
 - Discovery, including aggregated discovery:
-  https://kubernetes.io/docs/concepts/overview/kubernetes-api/#discovery-api
-- client-go packages: https://pkg.go.dev/k8s.io/client-go (see `dynamic`, `restmapper`,
+  <https://kubernetes.io/docs/concepts/overview/kubernetes-api/#discovery-api>
+- client-go packages: <https://pkg.go.dev/k8s.io/client-go> (see `dynamic`, `restmapper`,
   `util/retry`, `tools/watch`)
 - API conventions (kinds, resources, subresources, concurrency):
-  https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md
+  <https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md>

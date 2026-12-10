@@ -380,10 +380,10 @@ hand edits, and stays silent when nothing changes. The grader counts its API req
   (leader election, logging, the production checklist). The book uses the untyped work
   queue and context-free signatures.
 - *Go for DevOps* (Doak & Justice), ch. 14 (controllers and the reconcile loop).
-- client-go packages: https://pkg.go.dev/k8s.io/client-go/tools/cache,
-  https://pkg.go.dev/k8s.io/client-go/util/workqueue,
-  https://pkg.go.dev/k8s.io/client-go/tools/leaderelection
-- The upstream example controller: https://github.com/kubernetes/sample-controller
+- client-go packages: <https://pkg.go.dev/k8s.io/client-go/tools/cache>,
+  <https://pkg.go.dev/k8s.io/client-go/util/workqueue>,
+  <https://pkg.go.dev/k8s.io/client-go/tools/leaderelection>
+- The upstream example controller: <https://github.com/kubernetes/sample-controller>
 - Writing controllers (upstream contributor guide):
-  https://github.com/kubernetes/community/blob/master/contributors/devel/sig-api-machinery/controllers.md
-- Leases and leader election: https://kubernetes.io/docs/concepts/architecture/leases/
+  <https://github.com/kubernetes/community/blob/master/contributors/devel/sig-api-machinery/controllers.md>
+- Leases and leader election: <https://kubernetes.io/docs/concepts/architecture/leases/>

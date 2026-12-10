@@ -379,29 +379,29 @@ then make a storefront survive a surge-style drain on k3d with zero failed reque
   lifecycle and pricing), ch 8 (worker nodes and AMIs), ch 9 (Auto Mode), ch 12 (upgrading EKS
   clusters), ch 19 (Fargate).
 - *AWS for Solutions Architects*, 2nd ed.: ch 13 (containers in AWS: ECS, EKS and Fargate).
-- GKE cluster architecture: https://cloud.google.com/kubernetes-engine/docs/concepts/cluster-architecture
-- Regional clusters: https://cloud.google.com/kubernetes-engine/docs/concepts/regional-clusters
-- Autopilot overview: https://cloud.google.com/kubernetes-engine/docs/concepts/autopilot-overview
+- GKE cluster architecture: <https://cloud.google.com/kubernetes-engine/docs/concepts/cluster-architecture>
+- Regional clusters: <https://cloud.google.com/kubernetes-engine/docs/concepts/regional-clusters>
+- Autopilot overview: <https://cloud.google.com/kubernetes-engine/docs/concepts/autopilot-overview>
 - ComputeClasses (version-sensitive, as of 2026-12):
-  https://cloud.google.com/kubernetes-engine/docs/concepts/about-custom-compute-classes
-- Release channels: https://cloud.google.com/kubernetes-engine/docs/concepts/release-channels
-- GKE versioning and supported skew: https://cloud.google.com/kubernetes-engine/versioning
+  <https://cloud.google.com/kubernetes-engine/docs/concepts/about-custom-compute-classes>
+- Release channels: <https://cloud.google.com/kubernetes-engine/docs/concepts/release-channels>
+- GKE versioning and supported skew: <https://cloud.google.com/kubernetes-engine/versioning>
 - Node upgrade strategies (surge, blue-green, autoscaled blue-green):
-  https://cloud.google.com/kubernetes-engine/docs/concepts/node-pool-upgrade-strategies
+  <https://cloud.google.com/kubernetes-engine/docs/concepts/node-pool-upgrade-strategies>
 - Configure node upgrade strategies:
-  https://cloud.google.com/kubernetes-engine/docs/how-to/node-pool-upgrade-strategies
+  <https://cloud.google.com/kubernetes-engine/docs/how-to/node-pool-upgrade-strategies>
 - Maintenance windows and exclusions (limits are version-sensitive, as of 2026-12):
-  https://cloud.google.com/kubernetes-engine/docs/how-to/maintenance-windows-and-exclusions
+  <https://cloud.google.com/kubernetes-engine/docs/how-to/maintenance-windows-and-exclusions>
 - EKS Kubernetes version lifecycle:
-  https://docs.aws.amazon.com/eks/latest/userguide/kubernetes-versions.html
-- Updating an EKS cluster: https://docs.aws.amazon.com/eks/latest/userguide/update-cluster.html
+  <https://docs.aws.amazon.com/eks/latest/userguide/kubernetes-versions.html>
+- Updating an EKS cluster: <https://docs.aws.amazon.com/eks/latest/userguide/update-cluster.html>
 - EKS managed node group update phases:
-  https://docs.aws.amazon.com/eks/latest/userguide/managed-node-update-behavior.html
+  <https://docs.aws.amazon.com/eks/latest/userguide/managed-node-update-behavior.html>
 - EKS Auto Mode (version-sensitive, as of 2026-12):
-  https://docs.aws.amazon.com/eks/latest/userguide/automode.html
-- EKS Fargate: https://docs.aws.amazon.com/eks/latest/userguide/fargate.html
-- Karpenter concepts: https://karpenter.sh/docs/concepts/
-- Kubernetes version skew policy: https://kubernetes.io/releases/version-skew-policy/
+  <https://docs.aws.amazon.com/eks/latest/userguide/automode.html>
+- EKS Fargate: <https://docs.aws.amazon.com/eks/latest/userguide/fargate.html>
+- Karpenter concepts: <https://karpenter.sh/docs/concepts/>
+- Kubernetes version skew policy: <https://kubernetes.io/releases/version-skew-policy/>
 - Disruptions and PodDisruptionBudgets:
-  https://kubernetes.io/docs/concepts/workloads/pods/disruptions/
-- Pod termination: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#pod-termination
+  <https://kubernetes.io/docs/concepts/workloads/pods/disruptions/>
+- Pod termination: <https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#pod-termination>

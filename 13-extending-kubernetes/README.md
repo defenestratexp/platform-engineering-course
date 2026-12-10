@@ -70,5 +70,5 @@ might need there.
 - *Kubernetes Cookbook* (Sameer Naik, Sébastien Goasguen & Jonathan Michaux), 2nd ed.,
   ch. 15 "Extending Kubernetes".
 - Kubernetes documentation, Extending Kubernetes:
-  https://kubernetes.io/docs/concepts/extend-kubernetes/
-- The Kubebuilder book: https://book.kubebuilder.io/
+  <https://kubernetes.io/docs/concepts/extend-kubernetes/>
+- The Kubebuilder book: <https://book.kubebuilder.io/>

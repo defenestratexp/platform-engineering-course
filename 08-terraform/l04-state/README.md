@@ -438,19 +438,19 @@ and `0 to destroy`. Without the block, the plan would destroy it.
 ## Further reading
 
 - *Terraform in Depth* (Hafner): ch. 6 "State Management".
-- State: https://developer.hashicorp.com/terraform/language/state
-- Backend configuration: https://developer.hashicorp.com/terraform/language/backend
-- `gcs` backend: https://developer.hashicorp.com/terraform/language/backend/gcs
+- State: <https://developer.hashicorp.com/terraform/language/state>
+- Backend configuration: <https://developer.hashicorp.com/terraform/language/backend>
+- `gcs` backend: <https://developer.hashicorp.com/terraform/language/backend/gcs>
 - `s3` backend (including `use_lockfile`):
-  https://developer.hashicorp.com/terraform/language/backend/s3
-- Workspaces: https://developer.hashicorp.com/terraform/language/state/workspaces
+  <https://developer.hashicorp.com/terraform/language/backend/s3>
+- Workspaces: <https://developer.hashicorp.com/terraform/language/state/workspaces>
 - `terraform_remote_state`:
-  https://developer.hashicorp.com/terraform/language/state/remote-state-data
+  <https://developer.hashicorp.com/terraform/language/state/remote-state-data>
 - `import` blocks and config generation:
-  https://developer.hashicorp.com/terraform/language/import and
-  https://developer.hashicorp.com/terraform/language/import/generating-configuration
-- `removed` blocks: https://developer.hashicorp.com/terraform/language/resources/syntax#removing-resources
-- State commands: https://developer.hashicorp.com/terraform/cli/commands/state
-- `force-unlock`: https://developer.hashicorp.com/terraform/cli/commands/force-unlock
+  <https://developer.hashicorp.com/terraform/language/import> and
+  <https://developer.hashicorp.com/terraform/language/import/generating-configuration>
+- `removed` blocks: <https://developer.hashicorp.com/terraform/language/resources/syntax#removing-resources>
+- State commands: <https://developer.hashicorp.com/terraform/cli/commands/state>
+- `force-unlock`: <https://developer.hashicorp.com/terraform/cli/commands/force-unlock>
 - `random_id` import format:
-  https://registry.terraform.io/providers/hashicorp/random/latest/docs/resources/id
+  <https://registry.terraform.io/providers/hashicorp/random/latest/docs/resources/id>

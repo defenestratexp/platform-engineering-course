@@ -455,18 +455,18 @@ configuration, graded from the plan JSON.
 - *Terraform in Depth* (Hafner), ch. 10 "Advanced Terraform topics", ch. 11 "Alternative
   interfaces", ch. 12 "Terraform providers".
 - Provider configuration and aliases:
-  https://developer.hashicorp.com/terraform/language/providers/configuration
+  <https://developer.hashicorp.com/terraform/language/providers/configuration>
 - Providers within modules (`configuration_aliases`, passing providers):
-  https://developer.hashicorp.com/terraform/language/modules/develop/providers
-- JSON output format: https://developer.hashicorp.com/terraform/internals/json-format
-- JSON configuration syntax: https://developer.hashicorp.com/terraform/language/syntax/json
+  <https://developer.hashicorp.com/terraform/language/modules/develop/providers>
+- JSON output format: <https://developer.hashicorp.com/terraform/internals/json-format>
+- JSON configuration syntax: <https://developer.hashicorp.com/terraform/language/syntax/json>
 - Plugin protocol and Plugin Framework:
-  https://developer.hashicorp.com/terraform/plugin/framework
+  <https://developer.hashicorp.com/terraform/plugin/framework>
 - Provider-defined functions:
-  https://developer.hashicorp.com/terraform/language/functions#provider-defined-functions
+  <https://developer.hashicorp.com/terraform/language/functions#provider-defined-functions>
 - Ephemeral values and write-only arguments:
-  https://developer.hashicorp.com/terraform/language/manage-sensitive-data
-- CDK for Terraform (deprecation notice): https://developer.hashicorp.com/terraform/cdktf
+  <https://developer.hashicorp.com/terraform/language/manage-sensitive-data>
+- CDK for Terraform (deprecation notice): <https://developer.hashicorp.com/terraform/cdktf>
 - OpenTofu provider configuration (including `for_each`):
-  https://opentofu.org/docs/language/providers/configuration/
-- OpenTofu state encryption: https://opentofu.org/docs/language/state/encryption/
+  <https://opentofu.org/docs/language/providers/configuration/>
+- OpenTofu state encryption: <https://opentofu.org/docs/language/state/encryption/>

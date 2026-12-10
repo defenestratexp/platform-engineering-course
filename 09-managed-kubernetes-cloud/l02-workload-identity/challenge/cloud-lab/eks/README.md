@@ -4,8 +4,8 @@
 `terraform init -backend=false`, `fmt -check` and `validate`, never applied. Expect to fix
 small things on first run, and tell the course maintainers what you changed.
 
-**Cost (estimate, as of 2026-12; check https://aws.amazon.com/eks/pricing/ and
-https://aws.amazon.com/ec2/spot/pricing/):**
+**Cost (estimate, as of 2026-12; check <https://aws.amazon.com/eks/pricing/> and
+<https://aws.amazon.com/ec2/spot/pricing/>):**
 
 | Item | Approx. per hour |
 |---|---|

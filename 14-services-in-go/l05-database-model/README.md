@@ -242,7 +242,7 @@ Remove `?parseTime=true` from the DSN and watch the `Scan` into `time.Time` fail
    waits for one, forever or until its context expires.
 4. It ties the HTTP layer to one storage library. The model translates it into its own
    `ErrNotFound`, so the handler only knows "not found" and the storage can change.
-5. 60. You also need the server's `max_connections`, how many other clients share it, and
+5.  1. You also need the server's `max_connections`, how many other clients share it, and
    whether a proxy in between has its own limit.
 6. The value is sent as data, separately from the SQL text, so nothing in it is parsed as
    SQL. With `Sprintf` the value becomes part of the statement.

@@ -442,7 +442,7 @@ kubectl --context k3d-practice delete namespace m08-l09-try
   `ansible-inventory --host` shows 3 because it doesn't know about roles. Move them to
   `defaults/`.
 - **Unquoted Jinja2 in YAML.** `mapping values are not allowed here` for the environment
-  whose value contains `: `, or a ConfigMap rejected because a value parsed as a boolean.
+  whose value contains `:`, or a ConfigMap rejected because a value parsed as a boolean.
   Use `| to_json`.
 - **Vaulted but logged.** The secret is encrypted in git and printed by `-v`, a failed
   `shell` task's command line, or `--diff`. `no_log: true`.
@@ -492,7 +492,7 @@ kubectl --context k3d-practice delete namespace m08-l09-try
    `defaults/main.yml`, which inventory overrides.
 4. `command` and `shell` are skipped in check mode (Ansible can't predict what an arbitrary
    command would do), so nothing is reported as changed.
-5. One of prod's values contains `: ` (or another YAML special), so the rendered line is
+5. One of prod's values contains `:` (or another YAML special), so the rendered line is
    invalid YAML. Render values through `| to_json` (or `to_yaml`) instead of pasting them
    raw.
 6. Any two of: `-v` output of a task that uses it; a failing `shell`/`command` task printing
@@ -517,12 +517,12 @@ plain text. Make it pass twice in a row, per environment, with the secrets vault
 - *The DevOps Solutions Handbook* (Cade), ch 4 "Infrastructure as Code" (provisioning versus
   configuration), ch 5 "Configuration Management" (idempotency, roles, per-environment
   inventories, check mode, vault).
-- `kubernetes.core` collection: https://docs.ansible.com/ansible/latest/collections/kubernetes/core/
-- `k8s` module: https://docs.ansible.com/ansible/latest/collections/kubernetes/core/k8s_module.html
-- `helm` module: https://docs.ansible.com/ansible/latest/collections/kubernetes/core/helm_module.html
-- Variable precedence: https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_variables.html#understanding-variable-precedence
-- Check mode and diff mode: https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_checkmode.html
-- Ansible Vault: https://docs.ansible.com/ansible/latest/vault_guide/index.html
-- Module defaults and groups: https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_module_defaults.html
-- ansible-lint: https://docs.ansible.com/projects/lint/
-- Molecule: https://docs.ansible.com/projects/molecule/
+- `kubernetes.core` collection: <https://docs.ansible.com/ansible/latest/collections/kubernetes/core/>
+- `k8s` module: <https://docs.ansible.com/ansible/latest/collections/kubernetes/core/k8s_module.html>
+- `helm` module: <https://docs.ansible.com/ansible/latest/collections/kubernetes/core/helm_module.html>
+- Variable precedence: <https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_variables.html#understanding-variable-precedence>
+- Check mode and diff mode: <https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_checkmode.html>
+- Ansible Vault: <https://docs.ansible.com/ansible/latest/vault_guide/index.html>
+- Module defaults and groups: <https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_module_defaults.html>
+- ansible-lint: <https://docs.ansible.com/projects/lint/>
+- Molecule: <https://docs.ansible.com/projects/molecule/>

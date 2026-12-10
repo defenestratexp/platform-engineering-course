@@ -43,12 +43,14 @@ All three take `--namespace` and the kubeconfig flags (`--kubeconfig`, `--contex
 doc comments in the stubs are authoritative; in short:
 
 **`apitool bump --namespace NS --name CM [--key count]`**
+
 - Adds exactly 1 to the integer in `data[key]`. N successful calls, however many run at
   once, add exactly N. A conflict with another writer is not an error.
 - Exit 0 when stored; exit 1 on a real failure (no such ConfigMap, not an integer).
 - Typed clientset.
 
 **`apitool apply --namespace NS --manager NAME [--force] FILE`**
+
 - Server-side applies every object in a multi-document YAML file into `NS`, as field
   manager `NAME`. Any namespaced kind the server knows; refuses cluster-scoped kinds
   (exit 1, nothing created).
@@ -59,6 +61,7 @@ doc comments in the stubs are authoritative; in short:
 - Dynamic client, with discovery and a RESTMapper to find each kind's resource.
 
 **`apitool watch --namespace NS --selector SEL --since RV --count N`**
+
 - Prints the first `N` changes to matching ConfigMaps **after** resourceVersion `RV`, one
   line each, `TYPE NAME V` (`ADDED w-a 1`, `MODIFIED w-a 2`, `DELETED w-b 1`; `V` is
   `data["v"]`, or `-`). Nothing else on stdout. Exit 0 after the `N`th line.

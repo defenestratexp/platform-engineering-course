@@ -95,6 +95,7 @@ After week 4, loop back: redo the weakest-scoring prompts, alternate AWS and GCP
 ## Sources
 
 Free, authoritative:
+
 - AWS Well-Architected Framework and its lenses (docs.aws.amazon.com/wellarchitected)
 - The Amazon Builders' Library (aws.amazon.com/builders-library)
 - AWS Architecture Center reference architectures (aws.amazon.com/architecture)
@@ -103,6 +104,7 @@ Free, authoritative:
 - GCP Professional Cloud Architect exam guide and its case studies (cloud.google.com/learn/certification/cloud-architect)
 
 Books:
+
 - *System Design on AWS*: Kumar and Singh (2025)
 - *Acing the System Design Interview*: Zhiyong Tan (Manning, 2024)
 - *Designing Data-Intensive Applications*, 2nd ed.: Kleppmann and Riccomini

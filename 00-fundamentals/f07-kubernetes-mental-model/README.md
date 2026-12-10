@@ -417,12 +417,12 @@ The model is identical on EKS and GKE; the cloud changes the edges of the chain:
 - *Programming Kubernetes* (Hausenblas & Schimanski), ch. 1 "Introduction" (controllers and
   the reconciliation loop) and ch. 2 "Kubernetes API Basics".
 - Controlling access to the API (authentication, authorization, admission):
-  https://kubernetes.io/docs/concepts/security/controlling-access/
-- Controllers: https://kubernetes.io/docs/concepts/architecture/controller/
+  <https://kubernetes.io/docs/concepts/security/controlling-access/>
+- Controllers: <https://kubernetes.io/docs/concepts/architecture/controller/>
 - Server-side apply and field management:
-  https://kubernetes.io/docs/reference/using-api/server-side-apply/
+  <https://kubernetes.io/docs/reference/using-api/server-side-apply/>
 - Scheduling framework (filter and score):
-  https://kubernetes.io/docs/concepts/scheduling-eviction/scheduling-framework/
-- EndpointSlices: https://kubernetes.io/docs/concepts/services-networking/endpoint-slices/
+  <https://kubernetes.io/docs/concepts/scheduling-eviction/scheduling-framework/>
+- EndpointSlices: <https://kubernetes.io/docs/concepts/services-networking/endpoint-slices/>
 - Garbage collection and owner references:
-  https://kubernetes.io/docs/concepts/architecture/garbage-collection/
+  <https://kubernetes.io/docs/concepts/architecture/garbage-collection/>

@@ -374,7 +374,7 @@ twice, and checks the result from the outside.
   [Deprecated API migration guide](https://kubernetes.io/docs/reference/using-api/deprecation-guide/),
   [Version skew policy](https://kubernetes.io/releases/version-skew-policy/),
   [Volume snapshots](https://kubernetes.io/docs/concepts/storage/volume-snapshots/).
-- Velero: https://velero.io/docs/ (namespace mappings, restore order, file-system backup).
+- Velero: <https://velero.io/docs/> (namespace mappings, restore order, file-system backup).
 - GKE: [Backup for GKE](https://cloud.google.com/kubernetes-engine/docs/add-on/backup-for-gke/concepts/backup-for-gke),
   [Audit logging](https://cloud.google.com/kubernetes-engine/docs/how-to/audit-logging),
   [Deprecated API insights](https://cloud.google.com/kubernetes-engine/docs/deprecations/viewing-deprecation-insights).

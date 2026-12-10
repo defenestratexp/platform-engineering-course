@@ -425,7 +425,7 @@ limits at all. Fix the capacity rules; `verify.sh` drains, loads and watches.
   [Specifying a disruption budget](https://kubernetes.io/docs/tasks/run-application/configure-pdb/),
   [API-initiated eviction](https://kubernetes.io/docs/concepts/scheduling-eviction/api-eviction/).
 - Cluster autoscaler FAQ (what blocks scale-down):
-  https://github.com/kubernetes/autoscaler/blob/master/cluster-autoscaler/FAQ.md ·
-  VPA: https://github.com/kubernetes/autoscaler/tree/master/vertical-pod-autoscaler
+  <https://github.com/kubernetes/autoscaler/blob/master/cluster-autoscaler/FAQ.md> ·
+  VPA: <https://github.com/kubernetes/autoscaler/tree/master/vertical-pod-autoscaler>
 - GKE: [Cluster autoscaler](https://cloud.google.com/kubernetes-engine/docs/concepts/cluster-autoscaler),
   [Vertical Pod autoscaling](https://cloud.google.com/kubernetes-engine/docs/concepts/verticalpodautoscaler).

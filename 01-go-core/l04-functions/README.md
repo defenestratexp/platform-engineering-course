@@ -40,6 +40,7 @@ them:
   }
   func Dial(addr string, opts DialOptions) (*Conn, error)
   ```
+
 - **Variadic parameters** for "zero or more of the same thing" (below).
 
 If a function needs a dozen options, it probably does too much.

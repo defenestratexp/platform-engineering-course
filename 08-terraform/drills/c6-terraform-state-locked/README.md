@@ -5,7 +5,7 @@
 
 ## Symptom
 
-#platform, 08:55:
+\#platform, 08:55:
 
 > Every payments pipeline run since about 3am fails at `terraform plan` with
 > `Error acquiring the state lock`. Nothing is running: I checked Jenkins and there are

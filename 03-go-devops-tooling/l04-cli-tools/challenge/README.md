@@ -87,7 +87,7 @@ object with `name`, `replicas`, `image` and `labels` (an object, `{}` if none).
 **`get service NAME`**: table is the header plus one line; json is the single service object.
 
 **`scale`**: sets the service's `replicas` and writes the file. Table output is one line,
-`service/NAME scaled to N`, with ` (dry run)` appended for `--dry-run`. JSON output is the
+`service/NAME scaled to N`, with `(dry run)` appended for `--dry-run`. JSON output is the
 resulting service object (in both cases). With `--dry-run` the file isn't touched. When it
 writes, the file is replaced **atomically** (temp file plus rename: no partial file, no temp
 files left behind), and everything else in it (other services, images, labels) is kept.

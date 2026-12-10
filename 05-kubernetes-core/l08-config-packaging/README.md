@@ -84,12 +84,14 @@ A Deployment rolls only when its **pod template** changes. A ConfigMap is a diff
 changing it changes nothing in the template. Three common ways to connect them:
 
 1. **A checksum annotation** on the pod template, computed from the rendered config:
+
    ```yaml
    template:
      metadata:
        annotations:
          checksum/config: <sha256 of the ConfigMap>
    ```
+
    In Helm: `checksum/config: {{ include (print $.Template.BasePath "/configmap.yaml") . | sha256sum }}`.
    Different config, different annotation, new ReplicaSet.
 2. **A name with a content hash**: Kustomize's `configMapGenerator` names the ConfigMap
@@ -372,12 +374,12 @@ config changes don't roll the pods, and a token ended up in a ConfigMap. Fix the
 - *Core Kubernetes* (Vyas & Love), ch. 15 "Installing applications" (apps as sets of objects,
   templating and overlays, deploying as a unit), and ch. 8 (how Secrets and ConfigMaps reach
   the pod).
-- ConfigMaps: https://kubernetes.io/docs/concepts/configuration/configmap/
-- Secrets: https://kubernetes.io/docs/concepts/configuration/secret/
-- Good practices for Secrets: https://kubernetes.io/docs/concepts/security/secrets-good-practices/
-- Downward API: https://kubernetes.io/docs/concepts/workloads/pods/downward-api/
-- Projected volumes: https://kubernetes.io/docs/concepts/storage/projected-volumes/
-- Kustomize: https://kubernetes.io/docs/tasks/manage-kubernetes-objects/kustomization/
-- Helm documentation (charts, templates, `helm upgrade`): https://helm.sh/docs/
+- ConfigMaps: <https://kubernetes.io/docs/concepts/configuration/configmap/>
+- Secrets: <https://kubernetes.io/docs/concepts/configuration/secret/>
+- Good practices for Secrets: <https://kubernetes.io/docs/concepts/security/secrets-good-practices/>
+- Downward API: <https://kubernetes.io/docs/concepts/workloads/pods/downward-api/>
+- Projected volumes: <https://kubernetes.io/docs/concepts/storage/projected-volumes/>
+- Kustomize: <https://kubernetes.io/docs/tasks/manage-kubernetes-objects/kustomization/>
+- Helm documentation (charts, templates, `helm upgrade`): <https://helm.sh/docs/>
 - Helm chart tips, including the checksum annotation:
-  https://helm.sh/docs/howto/charts_tips_and_tricks/
+  <https://helm.sh/docs/howto/charts_tips_and_tricks/>

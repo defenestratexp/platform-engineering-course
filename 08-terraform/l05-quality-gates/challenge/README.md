@@ -54,7 +54,7 @@ FAIL policy-labels <root>:<address>        address as Terraform prints it, keys 
 FAIL policy-public <root>:<address>
 ```
 
-Anything after the location is free text (` -- missing cost-center` is a good idea). A
+Anything after the location is free text (`-- missing cost-center` is a good idea). A
 resource that breaks both rules gets two lines; a resource missing two labels gets one
 `policy-labels` line. The **last line** of stdout is:
 

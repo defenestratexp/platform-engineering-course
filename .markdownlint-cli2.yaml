@@ -1,6 +1,10 @@
 # markdownlint-cli2 config for this repo. markdownlint-cli2 doesn't read a
 # config from above the repo, so ~/.markdownlint-cli2.yaml doesn't apply here.
 # Defaults, minus the rules that fight long-form lesson prose.
+ignores:
+  - "**/vendor/**"      # third-party Go module docs in challenge starters
+  - "**/node_modules/**"
+  - "**/MY-NOTES.md"    # Troy's own scratch notes: no style rules
 config:
   default: true
   MD013: false          # line length: prose wraps in the editor
@@ -11,4 +15,6 @@ config:
     siblings_only: true # repeated headings OK under different parents
   MD010:
     code_blocks: false  # Go samples are gofmt'd, and gofmt uses tabs
+  MD040: false          # fences without a language: output samples, mixed snippets
+  MD036: false          # bold lead-ins like **Done when** are intentional
   MD060: false          # table pipe alignment: cosmetic, noisy on hand-written tables

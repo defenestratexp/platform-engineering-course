@@ -459,15 +459,15 @@ regional, so the same data usually fans out one level higher (a VPC per region).
 
 - *Terraform in Depth* (Hafner): ch. 2 "Terraform HCL Components", ch. 4 "Expressions and
   Iterations".
-- Expressions: https://developer.hashicorp.com/terraform/language/expressions
-- Types and values: https://developer.hashicorp.com/terraform/language/expressions/types
+- Expressions: <https://developer.hashicorp.com/terraform/language/expressions>
+- Types and values: <https://developer.hashicorp.com/terraform/language/expressions/types>
 - Type constraints and `optional`:
-  https://developer.hashicorp.com/terraform/language/expressions/type-constraints
-- `for` expressions: https://developer.hashicorp.com/terraform/language/expressions/for
-- `dynamic` blocks: https://developer.hashicorp.com/terraform/language/expressions/dynamic-blocks
-- `for_each`: https://developer.hashicorp.com/terraform/language/meta-arguments/for_each
+  <https://developer.hashicorp.com/terraform/language/expressions/type-constraints>
+- `for` expressions: <https://developer.hashicorp.com/terraform/language/expressions/for>
+- `dynamic` blocks: <https://developer.hashicorp.com/terraform/language/expressions/dynamic-blocks>
+- `for_each`: <https://developer.hashicorp.com/terraform/language/meta-arguments/for_each>
 - Input variable validation:
-  https://developer.hashicorp.com/terraform/language/values/variables#custom-validation-rules
-- Built-in functions: https://developer.hashicorp.com/terraform/language/functions
+  <https://developer.hashicorp.com/terraform/language/values/variables#custom-validation-rules>
+- Built-in functions: <https://developer.hashicorp.com/terraform/language/functions>
 - Template strings and directives:
-  https://developer.hashicorp.com/terraform/language/expressions/strings
+  <https://developer.hashicorp.com/terraform/language/expressions/strings>

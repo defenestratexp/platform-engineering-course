@@ -434,16 +434,16 @@ failure, detects drift, runs one at a time, and never prints a secret.
 
 - *Terraform in Depth* (Hafner), ch. 8 "Continuous delivery and deployment".
 - Running Terraform in automation:
-  https://developer.hashicorp.com/terraform/tutorials/automation/automate-terraform
+  <https://developer.hashicorp.com/terraform/tutorials/automation/automate-terraform>
 - `terraform plan` (`-out`, `-detailed-exitcode`, `-refresh-only`):
-  https://developer.hashicorp.com/terraform/cli/commands/plan
+  <https://developer.hashicorp.com/terraform/cli/commands/plan>
 - `terraform apply` with a saved plan:
-  https://developer.hashicorp.com/terraform/cli/commands/apply
-- Workspaces: https://developer.hashicorp.com/terraform/language/state/workspaces
-- State locking: https://developer.hashicorp.com/terraform/language/state/locking
+  <https://developer.hashicorp.com/terraform/cli/commands/apply>
+- Workspaces: <https://developer.hashicorp.com/terraform/language/state/workspaces>
+- State locking: <https://developer.hashicorp.com/terraform/language/state/locking>
 - Ephemeral values and write-only arguments:
-  https://developer.hashicorp.com/terraform/language/manage-sensitive-data
+  <https://developer.hashicorp.com/terraform/language/manage-sensitive-data>
 - Workload Identity Federation with deployment pipelines:
-  https://cloud.google.com/iam/docs/workload-identity-federation-with-deployment-pipelines
-- GitHub Actions OIDC: https://docs.github.com/en/actions/security-for-github-actions/security-hardening-your-deployments/about-security-hardening-with-openid-connect
-- Atlantis: https://www.runatlantis.io/docs/
+  <https://cloud.google.com/iam/docs/workload-identity-federation-with-deployment-pipelines>
+- GitHub Actions OIDC: <https://docs.github.com/en/actions/security-for-github-actions/security-hardening-your-deployments/about-security-hardening-with-openid-connect>
+- Atlantis: <https://www.runatlantis.io/docs/>

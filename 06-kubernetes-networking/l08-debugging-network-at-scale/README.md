@@ -336,16 +336,16 @@ stacked faults, and a security requirement that has to survive the fix.
 - *Core Kubernetes* (Vyas & Love), ch. 6 "Troubleshooting large-scale network errors".
 - *Networking and Kubernetes* (Strong & Lancey), ch. 2 "Linux Networking" (conntrack,
   iptables) and ch. 5 "Kubernetes Networking Abstractions" (kube-proxy, Services).
-- Debug Services: https://kubernetes.io/docs/tasks/debug/debug-application/debug-service/
+- Debug Services: <https://kubernetes.io/docs/tasks/debug/debug-application/debug-service/>
 - Debugging DNS resolution:
-  https://kubernetes.io/docs/tasks/administer-cluster/dns-debugging-resolution/
+  <https://kubernetes.io/docs/tasks/administer-cluster/dns-debugging-resolution/>
 - Ephemeral containers and `kubectl debug`:
-  https://kubernetes.io/docs/tasks/debug/debug-application/debug-running-pod/
-- Node debugging with kubectl: https://kubernetes.io/docs/tasks/debug/debug-cluster/kubectl-node-debug/
+  <https://kubernetes.io/docs/tasks/debug/debug-application/debug-running-pod/>
+- Node debugging with kubectl: <https://kubernetes.io/docs/tasks/debug/debug-cluster/kubectl-node-debug/>
 - Virtual IPs and service proxies (iptables, IPVS, nftables modes):
-  https://kubernetes.io/docs/reference/networking/virtual-ips/
-- NodeLocal DNSCache: https://kubernetes.io/docs/tasks/administer-cluster/nodelocaldns/
-- netshoot: https://github.com/nicolaka/netshoot
-- Cloud NAT ports and addresses: https://cloud.google.com/nat/docs/ports-and-addresses
+  <https://kubernetes.io/docs/reference/networking/virtual-ips/>
+- NodeLocal DNSCache: <https://kubernetes.io/docs/tasks/administer-cluster/nodelocaldns/>
+- netshoot: <https://github.com/nicolaka/netshoot>
+- Cloud NAT ports and addresses: <https://cloud.google.com/nat/docs/ports-and-addresses>
 - NAT gateway troubleshooting (port allocation):
-  https://docs.aws.amazon.com/vpc/latest/userguide/nat-gateway-troubleshooting.html
+  <https://docs.aws.amazon.com/vpc/latest/userguide/nat-gateway-troubleshooting.html>

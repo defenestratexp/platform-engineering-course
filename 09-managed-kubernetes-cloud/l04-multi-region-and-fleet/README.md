@@ -346,26 +346,26 @@ commitment level). Graded offline by rendering the ApplicationSet against the fl
 - *AWS for Solutions Architects*, 2nd ed.: ch 3 (redundancy patterns, RTO and RPO), ch 4
   (Route 53 routing policies, Global Accelerator, Transit Gateway).
 - GKE fleet management overview (version-sensitive, as of 2026-12):
-  https://cloud.google.com/kubernetes-engine/fleet-management/docs
+  <https://cloud.google.com/kubernetes-engine/fleet-management/docs>
 - Fleet namespace sameness and workload identity:
-  https://cloud.google.com/kubernetes-engine/fleet-management/docs/fleet-concepts
-- Config Sync overview: https://cloud.google.com/kubernetes-engine/enterprise/config-sync/docs/overview
+  <https://cloud.google.com/kubernetes-engine/fleet-management/docs/fleet-concepts>
+- Config Sync overview: <https://cloud.google.com/kubernetes-engine/enterprise/config-sync/docs/overview>
 - Multi-cluster Gateways:
-  https://cloud.google.com/kubernetes-engine/docs/how-to/deploying-multi-cluster-gateways
+  <https://cloud.google.com/kubernetes-engine/docs/how-to/deploying-multi-cluster-gateways>
 - Argo CD ApplicationSet cluster generator:
-  https://argo-cd.readthedocs.io/en/stable/operator-manual/applicationset/Generators-Cluster/
+  <https://argo-cd.readthedocs.io/en/stable/operator-manual/applicationset/Generators-Cluster/>
 - Argo CD ApplicationSet Go templates:
-  https://argo-cd.readthedocs.io/en/stable/operator-manual/applicationset/GoTemplate/
+  <https://argo-cd.readthedocs.io/en/stable/operator-manual/applicationset/GoTemplate/>
 - Argo CD progressive syncs (beta, version-sensitive, as of 2026-12):
-  https://argo-cd.readthedocs.io/en/stable/operator-manual/applicationset/Progressive-Syncs/
-- Cloud quotas: https://cloud.google.com/docs/quotas/overview
-- Spot VMs on GKE: https://cloud.google.com/kubernetes-engine/docs/concepts/spot-vms
-- Committed use discounts: https://cloud.google.com/docs/cuds
-- GKE cost allocation: https://cloud.google.com/kubernetes-engine/docs/how-to/cost-allocations
+  <https://argo-cd.readthedocs.io/en/stable/operator-manual/applicationset/Progressive-Syncs/>
+- Cloud quotas: <https://cloud.google.com/docs/quotas/overview>
+- Spot VMs on GKE: <https://cloud.google.com/kubernetes-engine/docs/concepts/spot-vms>
+- Committed use discounts: <https://cloud.google.com/docs/cuds>
+- GKE cost allocation: <https://cloud.google.com/kubernetes-engine/docs/how-to/cost-allocations>
 - GKE cost-optimisation best practices:
-  https://cloud.google.com/architecture/best-practices-for-running-cost-effective-kubernetes-applications-on-gke
-- EKS best practices (cost, reliability): https://docs.aws.amazon.com/eks/latest/best-practices/introduction.html
+  <https://cloud.google.com/architecture/best-practices-for-running-cost-effective-kubernetes-applications-on-gke>
+- EKS best practices (cost, reliability): <https://docs.aws.amazon.com/eks/latest/best-practices/introduction.html>
 - Split cost allocation data for EKS:
-  https://docs.aws.amazon.com/cur/latest/userguide/split-cost-allocation-data.html
-- Compute Savings Plans: https://docs.aws.amazon.com/savingsplans/latest/userguide/what-is-savings-plans.html
-- Amazon VPC IPAM: https://docs.aws.amazon.com/vpc/latest/ipam/what-it-is-ipam.html
+  <https://docs.aws.amazon.com/cur/latest/userguide/split-cost-allocation-data.html>
+- Compute Savings Plans: <https://docs.aws.amazon.com/savingsplans/latest/userguide/what-is-savings-plans.html>
+- Amazon VPC IPAM: <https://docs.aws.amazon.com/vpc/latest/ipam/what-it-is-ipam.html>

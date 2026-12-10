@@ -24,7 +24,7 @@ Diagnose and fix it. Then:
 ```
 
 Write what you found in `MY-NOTES.md` as you go. That file is yours; it is what
-gets reviewed for *reasoning*, which `verify.sh` cannot judge.
+gets reviewed for _reasoning_, which `verify.sh` cannot judge.
 
 ## Rules
 
@@ -40,6 +40,6 @@ gets reviewed for *reasoning*, which `verify.sh` cannot judge.
 <details>
 <summary>Authoring notes: planned drill, not built yet (contains spoilers)</summary>
 
-`environment:` overrides `env_file:`, and `.env` is interpolation only, not injection. The transferable habit is checking the environment the *process* has rather than the file you believe it read.
+`environment:` overrides `env_file:`, and `.env` is interpolation only, not injection. The transferable habit is checking the environment the _process_ has rather than the file you believe it read.
 
 </details>

@@ -484,23 +484,23 @@ review.
 - *Networking and Kubernetes* (Strong & Lancey), ch. 6 "Kubernetes and Cloud Networking"
   (AWS, GCP and Azure networking; EKS, GKE and AKS; the VPC CNI and VPC-native clusters).
 - GKE VPC-native clusters and IP address planning:
-  https://cloud.google.com/kubernetes-engine/docs/concepts/alias-ips
+  <https://cloud.google.com/kubernetes-engine/docs/concepts/alias-ips>
 - GKE max pods per node and per-node ranges:
-  https://cloud.google.com/kubernetes-engine/docs/how-to/flexible-pod-cidr
+  <https://cloud.google.com/kubernetes-engine/docs/how-to/flexible-pod-cidr>
 - GKE network isolation (private nodes, control-plane access, authorized networks):
-  https://cloud.google.com/kubernetes-engine/docs/concepts/network-isolation
-- Cloud NAT: https://cloud.google.com/nat/docs/overview
-- Shared VPC: https://cloud.google.com/vpc/docs/shared-vpc
-- Private Service Connect: https://cloud.google.com/vpc/docs/private-service-connect
+  <https://cloud.google.com/kubernetes-engine/docs/concepts/network-isolation>
+- Cloud NAT: <https://cloud.google.com/nat/docs/overview>
+- Shared VPC: <https://cloud.google.com/vpc/docs/shared-vpc>
+- Private Service Connect: <https://cloud.google.com/vpc/docs/private-service-connect>
 - Container-native load balancing:
-  https://cloud.google.com/kubernetes-engine/docs/concepts/container-native-load-balancing
+  <https://cloud.google.com/kubernetes-engine/docs/concepts/container-native-load-balancing>
 - Health check probe ranges and firewall rules:
-  https://cloud.google.com/load-balancing/docs/health-check-concepts
-- Amazon VPC CNI: https://docs.aws.amazon.com/eks/latest/userguide/managing-vpc-cni.html
-- Prefix delegation: https://docs.aws.amazon.com/eks/latest/userguide/cni-increase-ip-addresses.html
-- Custom networking: https://docs.aws.amazon.com/eks/latest/userguide/cni-custom-network.html
+  <https://cloud.google.com/load-balancing/docs/health-check-concepts>
+- Amazon VPC CNI: <https://docs.aws.amazon.com/eks/latest/userguide/managing-vpc-cni.html>
+- Prefix delegation: <https://docs.aws.amazon.com/eks/latest/userguide/cni-increase-ip-addresses.html>
+- Custom networking: <https://docs.aws.amazon.com/eks/latest/userguide/cni-custom-network.html>
 - Security groups for pods:
-  https://docs.aws.amazon.com/eks/latest/userguide/security-groups-for-pods.html
-- AWS Load Balancer Controller: https://kubernetes-sigs.github.io/aws-load-balancer-controller/
+  <https://docs.aws.amazon.com/eks/latest/userguide/security-groups-for-pods.html>
+- AWS Load Balancer Controller: <https://kubernetes-sigs.github.io/aws-load-balancer-controller/>
 - Terraform `google_container_cluster`:
-  https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/container_cluster
+  <https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/container_cluster>

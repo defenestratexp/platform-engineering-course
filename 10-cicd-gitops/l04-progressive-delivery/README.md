@@ -319,11 +319,11 @@ watches.
   Kubernetes" (GitOps).
 - *Argo CD: Up and Running*, Block and Hernandez (O'Reilly, 2025), Ch 10 (applications at
   scale) and Ch 12 (integrating CI with Argo CD).
-- Argo Rollouts concepts: https://argoproj.github.io/argo-rollouts/concepts/
-- Canary strategy: https://argoproj.github.io/argo-rollouts/features/canary/
-- Analysis and progressive delivery: https://argoproj.github.io/argo-rollouts/features/analysis/
-- Web metric provider: https://argoproj.github.io/argo-rollouts/analysis/web/
-- Rollouts with Argo CD (health, rollback): https://argoproj.github.io/argo-rollouts/FAQ/
-- Argo CD sync and rollback: https://argo-cd.readthedocs.io/en/stable/user-guide/commands/argocd_app_rollback/
-- Kustomize images transformer: https://kubectl.docs.kubernetes.io/references/kustomize/kustomization/images/
-- OpenFeature (vendor-neutral feature flag API): https://openfeature.dev/
+- Argo Rollouts concepts: <https://argoproj.github.io/argo-rollouts/concepts/>
+- Canary strategy: <https://argoproj.github.io/argo-rollouts/features/canary/>
+- Analysis and progressive delivery: <https://argoproj.github.io/argo-rollouts/features/analysis/>
+- Web metric provider: <https://argoproj.github.io/argo-rollouts/analysis/web/>
+- Rollouts with Argo CD (health, rollback): <https://argoproj.github.io/argo-rollouts/FAQ/>
+- Argo CD sync and rollback: <https://argo-cd.readthedocs.io/en/stable/user-guide/commands/argocd_app_rollback/>
+- Kustomize images transformer: <https://kubectl.docs.kubernetes.io/references/kustomize/kustomization/images/>
+- OpenFeature (vendor-neutral feature flag API): <https://openfeature.dev/>

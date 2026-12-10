@@ -310,17 +310,17 @@ kubectl -n m06-try logs -l app=web --tail=5 --prefix | grep GET
 - *Networking and Kubernetes* (Strong & Lancey), ch. 5 "Kubernetes Networking Abstractions"
   (and ch. 2 for the iptables mechanics).
 - *Core Kubernetes* (Vyas & Love), ch. 5 and ch. 6 "Troubleshooting large-scale network errors".
-- Services: https://kubernetes.io/docs/concepts/services-networking/service/
+- Services: <https://kubernetes.io/docs/concepts/services-networking/service/>
 - Virtual IPs and service proxies (kube-proxy modes):
-  https://kubernetes.io/docs/reference/networking/virtual-ips/
-- EndpointSlices: https://kubernetes.io/docs/concepts/services-networking/endpoint-slices/
+  <https://kubernetes.io/docs/reference/networking/virtual-ips/>
+- EndpointSlices: <https://kubernetes.io/docs/concepts/services-networking/endpoint-slices/>
 - Pod readiness gates:
-  https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#pod-readiness-gate
+  <https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/#pod-readiness-gate>
 - Source IP behaviour per Service type:
-  https://kubernetes.io/docs/tutorials/services/source-ip/
+  <https://kubernetes.io/docs/tutorials/services/source-ip/>
 - Service internal traffic policy:
-  https://kubernetes.io/docs/concepts/services-networking/service-traffic-policy/
+  <https://kubernetes.io/docs/concepts/services-networking/service-traffic-policy/>
 - Topology-aware routing and traffic distribution:
-  https://kubernetes.io/docs/concepts/services-networking/topology-aware-routing/
+  <https://kubernetes.io/docs/concepts/services-networking/topology-aware-routing/>
 - Related drills: [k1](../drills/k1-lb-redirect-loop-client-ip/) (client IP behind a load
   balancer) and [k2](../drills/k2-lb-healthcheck-firewall/) (load balancer health checks).

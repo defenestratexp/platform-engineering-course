@@ -354,15 +354,15 @@ and staying that way for 60 seconds.
 - *Argo CD: Up and Running*, Block and Hernandez (O'Reilly, 2025): Ch 2 (architecture and
   installation), Ch 5 (synchronizing applications: policies, options, ignoreDifferences),
   Ch 8 (multi-tenancy and AppProjects), Ch 9 (security).
-- OpenGitOps principles: https://opengitops.dev/
-- Argo CD architecture: https://argo-cd.readthedocs.io/en/stable/operator-manual/architecture/
+- OpenGitOps principles: <https://opengitops.dev/>
+- Argo CD architecture: <https://argo-cd.readthedocs.io/en/stable/operator-manual/architecture/>
 - Application specification:
-  https://argo-cd.readthedocs.io/en/stable/user-guide/application-specification/
-- Projects: https://argo-cd.readthedocs.io/en/stable/user-guide/projects/
-- Automated sync policy: https://argo-cd.readthedocs.io/en/stable/user-guide/auto_sync/
-- Sync options: https://argo-cd.readthedocs.io/en/stable/user-guide/sync-options/
+  <https://argo-cd.readthedocs.io/en/stable/user-guide/application-specification/>
+- Projects: <https://argo-cd.readthedocs.io/en/stable/user-guide/projects/>
+- Automated sync policy: <https://argo-cd.readthedocs.io/en/stable/user-guide/auto_sync/>
+- Sync options: <https://argo-cd.readthedocs.io/en/stable/user-guide/sync-options/>
 - Diffing customization (ignoreDifferences):
-  https://argo-cd.readthedocs.io/en/stable/user-guide/diffing/
+  <https://argo-cd.readthedocs.io/en/stable/user-guide/diffing/>
 - Diff strategies (server-side diff):
-  https://argo-cd.readthedocs.io/en/stable/user-guide/diff-strategies/
-- Resource health: https://argo-cd.readthedocs.io/en/stable/operator-manual/health/
+  <https://argo-cd.readthedocs.io/en/stable/user-guide/diff-strategies/>
+- Resource health: <https://argo-cd.readthedocs.io/en/stable/operator-manual/health/>

@@ -418,11 +418,11 @@ restart.
   SDK v0.6, `dep`, v1beta1 CRDs) are long gone; the reconcile patterns are not.
 - *Go for DevOps* (Doak & Justice), ch. 14 (an operator with Kubebuilder: finalizers,
   status, the reconcile pattern for external resources).
-- The Kubebuilder book (tutorial, markers, testing with envtest): https://book.kubebuilder.io/
-- controller-runtime: https://pkg.go.dev/sigs.k8s.io/controller-runtime (see `pkg/builder`,
+- The Kubebuilder book (tutorial, markers, testing with envtest): <https://book.kubebuilder.io/>
+- controller-runtime: <https://pkg.go.dev/sigs.k8s.io/controller-runtime> (see `pkg/builder`,
   `pkg/controller/controllerutil`, `pkg/predicate`, `pkg/reconcile`, `pkg/envtest`)
 - Garbage collection and owner references:
-  https://kubernetes.io/docs/concepts/architecture/garbage-collection/
-- Finalizers: https://kubernetes.io/docs/concepts/overview/working-with-objects/finalizers/
-- Operator pattern: https://kubernetes.io/docs/concepts/extend-kubernetes/operator/
-- Operator SDK and the capability levels: https://sdk.operatorframework.io/
+  <https://kubernetes.io/docs/concepts/architecture/garbage-collection/>
+- Finalizers: <https://kubernetes.io/docs/concepts/overview/working-with-objects/finalizers/>
+- Operator pattern: <https://kubernetes.io/docs/concepts/extend-kubernetes/operator/>
+- Operator SDK and the capability levels: <https://sdk.operatorframework.io/>

@@ -439,24 +439,24 @@ labs build the same kind of break on a real GKE or EKS cluster.
   IRSA and Pod Identity).
 - *AWS for Solutions Architects*, 2nd ed.: ch 8 (IAM roles, STS and policy evaluation).
 - Workload Identity Federation for GKE (concepts, metadata server, limitations):
-  https://cloud.google.com/kubernetes-engine/docs/concepts/workload-identity
+  <https://cloud.google.com/kubernetes-engine/docs/concepts/workload-identity>
 - Authenticate to Google Cloud APIs from GKE workloads (both options, step by step):
-  https://cloud.google.com/kubernetes-engine/docs/how-to/workload-identity
+  <https://cloud.google.com/kubernetes-engine/docs/how-to/workload-identity>
 - Products and limitations for federated principals (version-sensitive, as of 2026-12):
-  https://cloud.google.com/iam/docs/federated-identity-supported-services
+  <https://cloud.google.com/iam/docs/federated-identity-supported-services>
 - Access change propagation (IAM eventual consistency):
-  https://cloud.google.com/iam/docs/access-change-propagation
-- Cloud Storage IAM roles: https://cloud.google.com/storage/docs/access-control/iam-roles
-- Policy Troubleshooter: https://cloud.google.com/policy-intelligence/docs/troubleshoot-access
+  <https://cloud.google.com/iam/docs/access-change-propagation>
+- Cloud Storage IAM roles: <https://cloud.google.com/storage/docs/access-control/iam-roles>
+- Policy Troubleshooter: <https://cloud.google.com/policy-intelligence/docs/troubleshoot-access>
 - Troubleshoot GKE authentication (Workload Identity errors, metadata server identifiers):
-  https://cloud.google.com/kubernetes-engine/docs/troubleshooting/authentication
+  <https://cloud.google.com/kubernetes-engine/docs/troubleshooting/authentication>
 - GKE least-privilege node service account:
-  https://cloud.google.com/kubernetes-engine/docs/how-to/service-accounts
-- IRSA: https://docs.aws.amazon.com/eks/latest/userguide/iam-roles-for-service-accounts.html
+  <https://cloud.google.com/kubernetes-engine/docs/how-to/service-accounts>
+- IRSA: <https://docs.aws.amazon.com/eks/latest/userguide/iam-roles-for-service-accounts.html>
 - IRSA trust policy and OIDC provider:
-  https://docs.aws.amazon.com/eks/latest/userguide/associate-service-account-role.html
+  <https://docs.aws.amazon.com/eks/latest/userguide/associate-service-account-role.html>
 - EKS Pod Identity (and its restrictions, version-sensitive):
-  https://docs.aws.amazon.com/eks/latest/userguide/pod-identities.html
-- Pod Identity role trust policy: https://docs.aws.amazon.com/eks/latest/userguide/pod-id-role.html
+  <https://docs.aws.amazon.com/eks/latest/userguide/pod-identities.html>
+- Pod Identity role trust policy: <https://docs.aws.amazon.com/eks/latest/userguide/pod-id-role.html>
 - Kubernetes service account token projection:
-  https://kubernetes.io/docs/concepts/security/service-accounts/
+  <https://kubernetes.io/docs/concepts/security/service-accounts/>

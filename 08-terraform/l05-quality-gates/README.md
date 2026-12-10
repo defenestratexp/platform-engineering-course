@@ -436,15 +436,15 @@ the one you can see.
 ## Further reading
 
 - *Terraform in Depth* (Hafner), ch. 7 "Code quality and continuous integration".
-- `terraform fmt`: https://developer.hashicorp.com/terraform/cli/commands/fmt
-- `terraform validate`: https://developer.hashicorp.com/terraform/cli/commands/validate
+- `terraform fmt`: <https://developer.hashicorp.com/terraform/cli/commands/fmt>
+- `terraform validate`: <https://developer.hashicorp.com/terraform/cli/commands/validate>
 - JSON output format (plan and state):
-  https://developer.hashicorp.com/terraform/internals/json-format
-- Style guide: https://developer.hashicorp.com/terraform/language/style
+  <https://developer.hashicorp.com/terraform/internals/json-format>
+- Style guide: <https://developer.hashicorp.com/terraform/language/style>
 - Running Terraform in automation:
-  https://developer.hashicorp.com/terraform/tutorials/automation/automate-terraform
-- TFLint: https://github.com/terraform-linters/tflint
-- Trivy misconfiguration scanning: https://trivy.dev/latest/docs/scanner/misconfiguration/
-- Checkov: https://www.checkov.io/
-- terraform-docs: https://terraform-docs.io/
-- pre-commit hooks for Terraform: https://github.com/antonbabenko/pre-commit-terraform
+  <https://developer.hashicorp.com/terraform/tutorials/automation/automate-terraform>
+- TFLint: <https://github.com/terraform-linters/tflint>
+- Trivy misconfiguration scanning: <https://trivy.dev/latest/docs/scanner/misconfiguration/>
+- Checkov: <https://www.checkov.io/>
+- terraform-docs: <https://terraform-docs.io/>
+- pre-commit hooks for Terraform: <https://github.com/antonbabenko/pre-commit-terraform>

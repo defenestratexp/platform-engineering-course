@@ -404,13 +404,13 @@ handles 410 correctly.
 
 - *Core Kubernetes* (Vyas & Love), ch. 12 "etcd and the control plane".
 - Operating etcd clusters for Kubernetes (backup, restore, sizing):
-  https://kubernetes.io/docs/tasks/administer-cluster/configure-upgrade-etcd/
+  <https://kubernetes.io/docs/tasks/administer-cluster/configure-upgrade-etcd/>
 - Resource versions and the semantics of get, list and watch:
-  https://kubernetes.io/docs/reference/using-api/api-concepts/#resource-versions
+  <https://kubernetes.io/docs/reference/using-api/api-concepts/#resource-versions>
 - Efficient detection of changes (watches, bookmarks, 410 Gone):
-  https://kubernetes.io/docs/reference/using-api/api-concepts/#efficient-detection-of-changes
+  <https://kubernetes.io/docs/reference/using-api/api-concepts/#efficient-detection-of-changes>
 - Concurrency control and consistency (API conventions):
-  https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md#concurrency-control-and-consistency
+  <https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md#concurrency-control-and-consistency>
 - Encrypting confidential data at rest:
-  https://kubernetes.io/docs/tasks/administer-cluster/encrypt-data/
-- etcd documentation, FAQ on cluster size and failure tolerance: https://etcd.io/docs/
+  <https://kubernetes.io/docs/tasks/administer-cluster/encrypt-data/>
+- etcd documentation, FAQ on cluster size and failure tolerance: <https://etcd.io/docs/>

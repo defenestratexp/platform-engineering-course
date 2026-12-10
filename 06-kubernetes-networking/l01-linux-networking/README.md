@@ -325,7 +325,7 @@ and throws everything away.
 - `man 8 ip-netns`, `man 8 ip-link` (veth, bridge), `man 8 ip-route`, `man 8 bridge`,
   `man 8 iptables`, `man 8 iptables-extensions` (MASQUERADE, conntrack), `man 8 conntrack`.
 - Kernel docs on IP sysctls (`ip_forward`, `rp_filter`):
-  https://docs.kernel.org/networking/ip-sysctl.html
-- nftables wiki, netfilter hooks: https://wiki.nftables.org/wiki-nftables/index.php/Netfilter_hooks
+  <https://docs.kernel.org/networking/ip-sysctl.html>
+- nftables wiki, netfilter hooks: <https://wiki.nftables.org/wiki-nftables/index.php/Netfilter_hooks>
 - Kubernetes network plugins and the `br_netfilter` requirement:
-  https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/network-plugins/
+  <https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/network-plugins/>

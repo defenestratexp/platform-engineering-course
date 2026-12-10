@@ -29,6 +29,7 @@ The floor. Short lessons, each with a small challenge, so nothing later leaves y
 **Drills** ([00-fundamentals/drills](00-fundamentals/README.md#drills)): r1, r2, r3, r4, r5, r6, r7, r8, e4, e5, e6, e7, e8, e9, e10, e11 (git r1-r8 go with f03, Linux internals e4-e11 with f01/f02/f04)
 
 ## 01 Go core ★
+
 Types, composite types, functions, pointers, methods and interfaces, generics, errors, modules,
 the standard library, testing. *(Bodner; Yadav)*
 
@@ -49,6 +50,7 @@ the standard library, testing. *(Bodner; Yadav)*
 | l13 | [Reflection, `unsafe` and cgo: what they're for, and why ops tools avoid them](01-go-core/l13-reflect-unsafe-cgo/) | ✅ |
 
 ## 02 Go concurrency ★
+
 Goroutines, channels, select, sync and atomics, context and cancellation, patterns (pipelines,
 fan-out/fan-in, worker pools, rate limiting), races and leaks. *(Cox-Buday; Bodner)*
 
@@ -62,6 +64,7 @@ fan-out/fan-in, worker pools, rate limiting), races and leaks. *(Cox-Buday; Bodn
 | l06 | [Concurrency at scale: confinement, errors, heartbeats, hedging, limits and healing](02-go-concurrency/l06-concurrency-at-scale/) | ✅ |
 
 ## 03 Go for DevOps tooling ★
+
 CLIs (flags, cobra, config, output formats), files and processes, HTTP clients, calling cloud
 and Kubernetes APIs, packaging and releasing tools. *(Gerardi; Doak & Justice; Polat)*
 **Drills** ([03-go-devops-tooling/drills](03-go-devops-tooling/README.md#drills)): s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11, s12, s13
@@ -80,6 +83,7 @@ and Kubernetes APIs, packaging and releasing tools. *(Gerardi; Doak & Justice; P
 | l10 | [Distributing tools: versions, cross-compiling, build tags, reproducible releases](03-go-devops-tooling/l10-distributing-tools/) | ✅ |
 
 ## 04 Containers
+
 Image building, multi-stage and minimal images, registries, scanning, runtime security,
 Compose for local stacks. *(Schenker)*
 **Drills** ([04-containers/drills](04-containers/README.md#drills)): a1, *a2*, *a3*, *a4*, *a5*, *a6*
@@ -92,6 +96,7 @@ Compose for local stacks. *(Schenker)*
 | l04 | [Debugging and runtime security: tools-free images, capabilities, seccomp, the socket](04-containers/l04-debugging-and-runtime-security/) | ✅ |
 
 ## 05 Kubernetes core ★
+
 Architecture and the control plane, the API and etcd, scheduling, the kubelet and pod
 lifecycle, workloads, configuration, storage. *(Love & Vyas; Kubernetes Cookbook; Levan)*
 **Drills** ([05-kubernetes-core/drills](05-kubernetes-core/README.md#drills)): b1, b2, b3, b4, b7, b8, b9, b12, b13, b14
@@ -108,6 +113,7 @@ lifecycle, workloads, configuration, storage. *(Love & Vyas; Kubernetes Cookbook
 | l08 | [Configuration and packaging: ConfigMaps, Secrets, Helm, Kustomize](05-kubernetes-core/l08-config-packaging/) | ✅ |
 
 ## 06 Kubernetes networking ★
+
 CNI, Services and kube-proxy, DNS (including ndots), Ingress and Gateway API, NetworkPolicy,
 service mesh basics. *(Strong & Lancey)*
 **Drills** ([06-kubernetes-networking/drills](06-kubernetes-networking/README.md#drills)): i1, *i2*, i3, i4, k1, k2
@@ -124,6 +130,7 @@ service mesh basics. *(Strong & Lancey)*
 | l08 | [Debugging network incidents at scale](06-kubernetes-networking/l08-debugging-network-at-scale/) | ✅ |
 
 ## 07 Running Kubernetes in production ★
+
 Multi-tenancy, RBAC, admission control, Pod Security, secrets, autoscaling, upgrades,
 Helm. *(Rosso, Lander & Brand; Domingus & Arundel)*
 **Drills** ([07-kubernetes-production/drills](07-kubernetes-production/README.md#drills)): b5, b6, b10, b11
@@ -137,6 +144,7 @@ Helm. *(Rosso, Lander & Brand; Domingus & Arundel)*
 | l05 | [Day-2 operations: audit, backup, restore and upgrades](07-kubernetes-production/l05-day2-operations/) | ✅ |
 
 ## 08 Terraform ★
+
 Language, state and backends, modules and module design, refactoring (`moved`, `import`),
 testing, secrets and sensitive values, pipelines. *(Hafner)*
 **Drills** ([08-terraform/drills](08-terraform/README.md#drills)): c1, c2, c3, c4, c5, c6, c7, c8, c9, c10
@@ -154,6 +162,7 @@ testing, secrets and sensitive values, pipelines. *(Hafner)*
 | l09 | [Ansible for Kubernetes: configuration management next to Terraform and GitOps](08-terraform/l09-ansible-for-kubernetes/) | ✅ |
 
 ## 09 Managed Kubernetes and cloud ★
+
 EKS and GKE side by side: cluster networking, node groups and pools, IRSA and Workload
 Identity, load balancers, multi-region design. ☁ labs, Terraform-built.
 *(Orr; Shrivastava et al.)*
@@ -169,6 +178,7 @@ Identity, load balancers, multi-region design. ☁ labs, Terraform-built.
 | l06 | [Cloud architecture trade-offs: frameworks, landing zones, topology, data and DR](09-managed-kubernetes-cloud/l06-cloud-architecture-tradeoffs/) | ✅ |
 
 ## 10 CI/CD and GitOps
+
 Pipelines, Argo CD, progressive delivery, promotion between environments.
 *(Domingus & Arundel; Berton)*
 **Drills** ([10-cicd-gitops/drills](10-cicd-gitops/README.md#drills)): g1, g2, *g3*
@@ -181,6 +191,7 @@ Pipelines, Argo CD, progressive delivery, promotion between environments.
 | l04 | [Progressive delivery with Argo Rollouts](10-cicd-gitops/l04-progressive-delivery/) | ✅ |
 
 ## 11 DevSecOps
+
 Supply chain (SBOMs, signing, admission), secrets management, policy as code, scanning in
 pipelines, compliance environments. *(Swaraj; Rosso et al.)*
 **Drills** ([11-devsecops/drills](11-devsecops/README.md#drills)): j1, j2
@@ -193,6 +204,7 @@ pipelines, compliance environments. *(Swaraj; Rosso et al.)*
 | l04 | [Hardening clusters and workloads](11-devsecops/l04-hardening-clusters-and-workloads/) | ✅ |
 
 ## 12 Observability and incidents
+
 Metrics, logs, traces, Prometheus and alerting, SLOs, incident response and postmortems.
 *(Domingus & Arundel; Cade)*
 **Drills** ([12-observability/drills](12-observability/README.md#drills)): *d1*, *d2*, *d3*
@@ -205,6 +217,7 @@ Metrics, logs, traces, Prometheus and alerting, SLOs, incident response and post
 | l04 | [Incident response: stop the bleeding, then fix it, then learn from it](12-observability/l04-incident-response/) | ✅ |
 
 ## 13 Extending Kubernetes with Go
+
 client-go, informers and work queues, CRDs, controllers and operators. *(Hausenblas &
 Schimanski)*
 
@@ -216,6 +229,7 @@ Schimanski)*
 | l04 | [Operators with controller-runtime](13-extending-kubernetes/l04-operators-controller-runtime/) | ✅ |
 
 ## 14 Services in Go
+
 REST APIs, gRPC, microservice patterns, event-driven design, serverless.
 *(Espino; Babal; Shuiskov; Stack; Labouardy)* · ported: the notebin web-app build track (inspired by Let's Go)
 
@@ -249,6 +263,7 @@ REST APIs, gRPC, microservice patterns, event-driven design, serverless.
 | l26 | [Serverless infrastructure as code, and running it](14-services-in-go/l26-serverless-iac-and-ops/) | ✅ |
 
 ## 15 Platform engineering
+
 Internal developer platforms, golden paths, platform as a product, anti-patterns.
 *(Oliver et al.; Korbacher et al.; Bachlmayr et al.)*
 **Drills** ([15-platform-engineering/drills](15-platform-engineering/README.md#drills)): p1, p2, p3, p4, p5, p6, p7, p8
@@ -261,6 +276,7 @@ Internal developer platforms, golden paths, platform as a product, anti-patterns
 | l04 | [Anti-patterns, technical debt and cost: reviewing a platform like an architect](15-platform-engineering/l04-anti-patterns-and-tech-debt/) | ✅ |
 
 ## 16 AI-assisted engineering and agents
+
 Building agents and tools in Go, agentic coding workflows, guardrails for AI in platform work.
 *(Blackwell; Patil & Patil; Crocker; Isberg)*
 
@@ -274,6 +290,7 @@ Building agents and tools in Go, agentic coding workflows, guardrails for AI in 
 | l06 | [Governing AI in platform teams: standards, review, measurement, cost and data](16-ai-assisted-engineering/l06-governing-ai-in-platform-teams/) | ✅ |
 
 ## 17 Interview and review
+
 Kubernetes interview drills, anti-pattern reviews, capstones. *(Vedmich & Dovnar)*
 **Drills** ([17-interview-review/drills](17-interview-review/README.md#drills)): *e1*, *e2*, *e3*, system-design (sd01-sd13)
 

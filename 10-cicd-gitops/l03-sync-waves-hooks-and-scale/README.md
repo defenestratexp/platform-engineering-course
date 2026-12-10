@@ -328,15 +328,15 @@ bootstrap from scratch on the `course-argo` cluster.
   hooks), Ch 7 (cluster management and ApplicationSet generators), Ch 10 (applications at
   scale: app-of-apps with waves, Lua health checks, progressive syncs), Ch 13 (operating
   Argo CD).
-- Sync phases and waves: https://argo-cd.readthedocs.io/en/stable/user-guide/sync-waves/
-- Resource hooks: https://argo-cd.readthedocs.io/en/stable/user-guide/resource_hooks/
+- Sync phases and waves: <https://argo-cd.readthedocs.io/en/stable/user-guide/sync-waves/>
+- Resource hooks: <https://argo-cd.readthedocs.io/en/stable/user-guide/resource_hooks/>
 - Cluster bootstrapping (app of apps):
-  https://argo-cd.readthedocs.io/en/stable/operator-manual/cluster-bootstrapping/
+  <https://argo-cd.readthedocs.io/en/stable/operator-manual/cluster-bootstrapping/>
 - ApplicationSet git generator:
-  https://argo-cd.readthedocs.io/en/stable/operator-manual/applicationset/Generators-Git/
+  <https://argo-cd.readthedocs.io/en/stable/operator-manual/applicationset/Generators-Git/>
 - ApplicationSet matrix generator:
-  https://argo-cd.readthedocs.io/en/stable/operator-manual/applicationset/Generators-Matrix/
-- Progressive syncs: https://argo-cd.readthedocs.io/en/stable/operator-manual/applicationset/Progressive-Syncs/
+  <https://argo-cd.readthedocs.io/en/stable/operator-manual/applicationset/Generators-Matrix/>
+- Progressive syncs: <https://argo-cd.readthedocs.io/en/stable/operator-manual/applicationset/Progressive-Syncs/>
 - Resource health and custom Lua checks:
-  https://argo-cd.readthedocs.io/en/stable/operator-manual/health/
-- Resource tracking: https://argo-cd.readthedocs.io/en/stable/user-guide/resource_tracking/
+  <https://argo-cd.readthedocs.io/en/stable/operator-manual/health/>
+- Resource tracking: <https://argo-cd.readthedocs.io/en/stable/user-guide/resource_tracking/>

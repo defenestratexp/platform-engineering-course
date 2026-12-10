@@ -352,8 +352,8 @@ them so only the app that needs each one can read it.
   [Encrypting confidential data at rest](https://kubernetes.io/docs/tasks/administer-cluster/encrypt-data/),
   [Using a KMS provider for data encryption](https://kubernetes.io/docs/tasks/administer-cluster/kms-provider/),
   [Auditing](https://kubernetes.io/docs/tasks/debug/debug-cluster/audit/).
-- External Secrets Operator: https://external-secrets.io/ ·
-  Secrets Store CSI driver: https://secrets-store-csi-driver.sigs.k8s.io/ ·
-  SOPS: https://getsops.io/ · Sealed Secrets: https://github.com/bitnami-labs/sealed-secrets
+- External Secrets Operator: <https://external-secrets.io/> ·
+  Secrets Store CSI driver: <https://secrets-store-csi-driver.sigs.k8s.io/> ·
+  SOPS: <https://getsops.io/> · Sealed Secrets: <https://github.com/bitnami-labs/sealed-secrets>
 - GKE: [Application-layer secrets encryption](https://cloud.google.com/kubernetes-engine/docs/how-to/encrypting-secrets),
   [Secret Manager add-on](https://cloud.google.com/secret-manager/docs/secret-manager-managed-csi-component).

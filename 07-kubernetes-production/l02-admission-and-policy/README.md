@@ -493,6 +493,6 @@ system namespace, and Pods and Deployments on create and update.
   [CEL in Kubernetes](https://kubernetes.io/docs/reference/using-api/cel/),
   [Pod Security Admission](https://kubernetes.io/docs/concepts/security/pod-security-admission/),
   [Pod Security Standards](https://kubernetes.io/docs/concepts/security/pod-security-standards/).
-- Gatekeeper: https://open-policy-agent.github.io/gatekeeper/ · Kyverno: https://kyverno.io/docs/
+- Gatekeeper: <https://open-policy-agent.github.io/gatekeeper/> · Kyverno: <https://kyverno.io/docs/>
 - GKE: [Policy Controller](https://cloud.google.com/kubernetes-engine/enterprise/policy-controller/docs/overview),
   [Binary Authorization](https://cloud.google.com/binary-authorization/docs/overview).

@@ -24,7 +24,7 @@ Diagnose and fix it. Then:
 ```
 
 Write what you found in `MY-NOTES.md` as you go. That file is yours; it is what
-gets reviewed for *reasoning*, which `verify.sh` cannot judge.
+gets reviewed for _reasoning_, which `verify.sh` cannot judge.
 
 ## Rules
 
@@ -40,6 +40,6 @@ gets reviewed for *reasoning*, which `verify.sh` cannot judge.
 <details>
 <summary>Authoring notes: planned drill, not built yet (contains spoilers)</summary>
 
-`depends_on` waits for *started*, not *ready*; the compose fix is a healthcheck plus `condition: service_healthy`. The complete answer has both halves: the compose fix, and client retry with backoff, because Kubernetes has no `depends_on` and the database can die at 3am anyway.
+`depends_on` waits for _started_, not _ready_; the compose fix is a healthcheck plus `condition: service_healthy`. The complete answer has both halves: the compose fix, and client retry with backoff, because Kubernetes has no `depends_on` and the database can die at 3am anyway.
 
 </details>

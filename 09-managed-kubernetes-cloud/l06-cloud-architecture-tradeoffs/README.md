@@ -377,21 +377,21 @@ workload; `verify.sh` recomputes everything from the inputs.
   Organizations, SCPs and Control Tower).
 - *Mastering Elastic Kubernetes Service on AWS*, 2nd ed. (Orr): ch 2 (EKS cost model and
   network costs), ch 13 (Application Recovery Controller integration).
-- AWS Well-Architected Framework: https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html
+- AWS Well-Architected Framework: <https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html>
 - Google Cloud Well-Architected Framework (version-sensitive, as of 2026-12):
-  https://cloud.google.com/architecture/framework
+  <https://cloud.google.com/architecture/framework>
 - Disaster recovery of workloads on AWS:
-  https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html
+  <https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html>
 - Google Cloud disaster recovery planning guide:
-  https://cloud.google.com/architecture/dr-scenarios-planning-guide
+  <https://cloud.google.com/architecture/dr-scenarios-planning-guide>
 - AWS multi-account strategy (organizing your environment):
-  https://docs.aws.amazon.com/whitepapers/latest/organizing-your-aws-environment/organizing-your-aws-environment.html
-- AWS Control Tower: https://docs.aws.amazon.com/controltower/latest/userguide/what-is-control-tower.html
+  <https://docs.aws.amazon.com/whitepapers/latest/organizing-your-aws-environment/organizing-your-aws-environment.html>
+- AWS Control Tower: <https://docs.aws.amazon.com/controltower/latest/userguide/what-is-control-tower.html>
 - Google Cloud enterprise foundations blueprint:
-  https://cloud.google.com/architecture/security-foundations
-- Organization policy constraints: https://cloud.google.com/resource-manager/docs/organization-policy/org-policy-constraints
-- Transit Gateway: https://docs.aws.amazon.com/vpc/latest/tgw/what-is-transit-gateway.html
-- Network Connectivity Center: https://cloud.google.com/network-connectivity/docs/network-connectivity-center/concepts/overview
+  <https://cloud.google.com/architecture/security-foundations>
+- Organization policy constraints: <https://cloud.google.com/resource-manager/docs/organization-policy/org-policy-constraints>
+- Transit Gateway: <https://docs.aws.amazon.com/vpc/latest/tgw/what-is-transit-gateway.html>
+- Network Connectivity Center: <https://cloud.google.com/network-connectivity/docs/network-connectivity-center/concepts/overview>
 - AWS migration strategies (the 7 Rs):
-  https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-guide/migration-strategies.html
-- Architecture decision records: https://adr.github.io/
+  <https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-guide/migration-strategies.html>
+- Architecture decision records: <https://adr.github.io/>
