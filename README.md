@@ -50,14 +50,16 @@ cluster isn't up). A `2` is never your fault and never a fail.
 |---|---|---|
 | Go | 1.25+ (tested on 1.27) | 00, 01-03, 13-14 |
 | Docker | 24+ | 00, 04 |
-| k3d + kubectl | k3d 5.x, kubectl within one minor of the cluster | 00, 05-07, 10-13 |
-| Terraform | 1.9+ | 00, 08-09 |
+| k3d + kubectl | k3d 5.x, kubectl within one minor of the cluster | 00, 05-07, 10-13, 24 |
+| Terraform | 1.9+ | 00, 08-09, 24 |
 | Helm | 3.x | 07, 10 |
 | AWS CLI / gcloud | current | 09 (cloud labs only) |
 | curl, jq, openssl, dig | any | throughout |
 
 Local Kubernetes challenges expect a k3d cluster named `practice`
-(`k3d cluster create practice --agents 1`). Override with `DRILL_KUBE_CONTEXT`.
+(`k3d cluster create practice --agents 1`). Override with `DRILL_KUBE_CONTEXT`. Modules that
+install cluster-wide components (10, 19, 24) create their own throwaway k3d cluster instead;
+the module README names it, and its `teardown.sh` deletes it.
 
 ### Cloud labs cost money
 

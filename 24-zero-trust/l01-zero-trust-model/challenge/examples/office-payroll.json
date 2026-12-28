@@ -1,0 +1,5 @@
+{"id": "example-2",
+ "subject": {"user": "nick", "groups": [], "mfa": false, "auth_age_min": 600},
+ "device": {"managed": false, "patch_age_days": 400, "disk_encrypted": false},
+ "network": {"source_ip": "10.8.0.23"},
+ "resource": "payroll", "action": "write"}

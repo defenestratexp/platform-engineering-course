@@ -1,0 +1,48 @@
+# NetworkPolicies for the shop (namespace m24-l03), from the "zero trust networking" PR.
+# Apply with: kubectl --context k3d-practice apply -f work/policies.yaml
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: default-deny
+  namespace: m24-l03
+spec:
+  podSelector: {}
+  policyTypes: [Ingress]
+---
+# Only the frontend may call the api.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: api-from-frontend
+  namespace: m24-l03
+spec:
+  podSelector:
+    matchLabels: {app: api}
+  policyTypes: [Ingress]
+  ingress:
+    - from:
+        - namespaceSelector:
+            matchLabels: {team: shop}
+        - podSelector:
+            matchLabels: {app: frontend}
+      ports:
+        - port: 80
+          protocol: TCP
+---
+# Only the api may call the database.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: db-from-api
+  namespace: m24-l03
+spec:
+  podSelector:
+    matchLabels: {app: db}
+  policyTypes: [Ingress]
+  ingress:
+    - from:
+        - podSelector:
+            matchLabels: {app: api}
+      ports:
+        - port: 5432
+          protocol: TCP

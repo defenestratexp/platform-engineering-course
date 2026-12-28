@@ -402,3 +402,22 @@ patches and generators, how Argo CD, Flux and Config Sync render each, and the u
 | l04 | [Testing charts: lint, schema checks, unit tests, chart tests and hooks](23-helm-kustomize/l04-testing-charts/) | ✅ |
 | l05 | [Kustomize in depth: bases, overlays, components, patches and generators](23-helm-kustomize/l05-kustomize/) | ✅ |
 | l06 | [Choosing and operating: Helm vs Kustomize, GitOps rendering, and upgrade traps](23-helm-kustomize/l06-choosing-and-operating/) | ✅ |
+
+## 24 Zero trust
+
+No implicit trust from network location: NIST SP 800-207 and 800-207A (tenets, policy engine,
+administrator and enforcement point, deployment models), workload identity with SPIFFE and
+SPIRE, default-deny segmentation and why labels aren't identity, Istio mTLS with authorization
+by principal and admission guardrails, BeyondCorp-style identity-aware access for people and
+devices (and where SASE, SSE and ZTNA fit), and the GCP controls (IAP, access levels, Workload
+Identity Federation, VPC Service Controls, Binary Authorization) with their AWS equivalents.
+*(Rais, Morillo, Gilman & Barth)*
+
+| # | Lesson | Status |
+|---|---|---|
+| l01 | [The zero-trust model: tenets, PE/PA/PEP, trust algorithms, why the perimeter fails](24-zero-trust/l01-zero-trust-model/) | ✅ |
+| l02 | [Workload identity: SPIFFE IDs, SVIDs, SPIRE attestation and registration](24-zero-trust/l02-workload-identity/) | ✅ |
+| l03 | [The network tier: default-deny segmentation, and why labels aren't identity](24-zero-trust/l03-network-policy/) | ✅ |
+| l04 | [The identity tier: Istio mTLS, authorization by principal, admission guardrails](24-zero-trust/l04-mesh-authorization/) | ✅ |
+| l05 | [Users and devices: BeyondCorp, identity-aware proxies, short-lived sessions, SASE/ZTNA](24-zero-trust/l05-users-and-devices/) | ✅ |
+| l06 | [Zero trust on the cloud: IAP, access levels, Workload Identity Federation, VPC-SC, Binary Authorization; AWS equivalents](24-zero-trust/l06-cloud-zero-trust/) | ✅ |

@@ -1,0 +1,5 @@
+{"id": "example-1",
+ "subject": {"user": "alice", "groups": ["employees"], "mfa": true, "auth_age_min": 25},
+ "device": {"managed": false, "patch_age_days": 3, "disk_encrypted": true},
+ "network": {"source_ip": "203.0.113.50"},
+ "resource": "wiki", "action": "read"}

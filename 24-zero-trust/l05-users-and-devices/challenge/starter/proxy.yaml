@@ -1,0 +1,39 @@
+# The identity-aware proxy in front of the wiki (oauth2-proxy). Users reach the wiki at
+# http://wiki.m24-l05.svc.cluster.local/ ; the proxy sends them to the IdP, then passes
+# their requests to wiki-app with X-Forwarded-Email set.
+# Apply with: kubectl --context k3d-practice apply -f work/proxy.yaml
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: oauth2-proxy, namespace: m24-l05}
+spec:
+  selector: {matchLabels: {app: oauth2-proxy}}
+  template:
+    metadata: {labels: {app: oauth2-proxy}}
+    spec:
+      containers:
+        - name: oauth2-proxy
+          image: quay.io/oauth2-proxy/oauth2-proxy:v7.15.6
+          args:
+            - --http-address=0.0.0.0:4180
+            - --provider=oidc
+            - --oidc-issuer-url=http://dex.m24-l05.svc.cluster.local:5556/dex
+            - --client-id=wiki
+            - --client-secret=m24-l05-wiki-client-secret
+            - --redirect-url=http://wiki.m24-l05.svc.cluster.local/oauth2/callback
+            - --upstream=http://wiki-app.m24-l05.svc.cluster.local:8080/
+            - --cookie-secret=0b5e3f9a1c7d4e2f8a6b0c3d5e7f9a1b
+            - --cookie-secure=false          # lab only: plain HTTP inside the cluster
+            - --skip-provider-button=true
+            - --email-domain=*
+            - --cookie-expire=720h           # nobody likes logging in
+            - --skip-auth-route=healthz      # the load balancer's health check
+          ports: [{containerPort: 4180}]
+          readinessProbe:
+            httpGet: {path: /ping, port: 4180}
+---
+apiVersion: v1
+kind: Service
+metadata: {name: wiki, namespace: m24-l05}
+spec:
+  selector: {app: oauth2-proxy}
+  ports: [{port: 80, targetPort: 4180}]

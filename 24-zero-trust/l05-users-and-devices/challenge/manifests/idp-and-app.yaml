@@ -1,0 +1,129 @@
+# The identity provider (Dex, with a local password database standing in for the company
+# IdP), the internal wiki (it trusts whatever identity the proxy hands it), and a
+# "browser" pod with Python that verify.sh and you use to log in.
+#
+# Lab users (password for both: zt-lab-password):
+#   alice@example.com             an employee
+#   mallory@partner.example.net   a partner contractor who also has an IdP account
+apiVersion: v1
+kind: ConfigMap
+metadata: {name: dex, namespace: m24-l05}
+data:
+  config.yaml: |
+    issuer: http://dex.m24-l05.svc.cluster.local:5556/dex
+    storage:
+      type: memory
+    web:
+      http: 0.0.0.0:5556
+    oauth2:
+      skipApprovalScreen: true
+    staticClients:
+      - id: wiki
+        name: Internal wiki
+        secret: m24-l05-wiki-client-secret
+        redirectURIs:
+          - http://wiki.m24-l05.svc.cluster.local/oauth2/callback
+    enablePasswordDB: true
+    staticPasswords:
+      - email: alice@example.com
+        username: alice
+        userID: 6d1c2a4e-0001-4c55-9a00-5e1f00000001
+        hash: "$2b$12$L8SR6zTGTvE2Up2mpa/.pOk9auFS4XSE9i6fUl6UFR5ttO48ryP/."
+      - email: mallory@partner.example.net
+        username: mallory
+        userID: 6d1c2a4e-0002-4c55-9a00-5e1f00000002
+        hash: "$2b$12$L8SR6zTGTvE2Up2mpa/.pOk9auFS4XSE9i6fUl6UFR5ttO48ryP/."
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: dex, namespace: m24-l05}
+spec:
+  selector: {matchLabels: {app: dex}}
+  template:
+    metadata: {labels: {app: dex}}
+    spec:
+      containers:
+        - name: dex
+          image: ghcr.io/dexidp/dex:v2.46.1
+          args: ["dex", "serve", "/etc/dex/config.yaml"]
+          ports: [{containerPort: 5556}]
+          readinessProbe:
+            httpGet: {path: /dex/.well-known/openid-configuration, port: 5556}
+          volumeMounts: [{name: config, mountPath: /etc/dex}]
+      volumes: [{name: config, configMap: {name: dex}}]
+---
+apiVersion: v1
+kind: Service
+metadata: {name: dex, namespace: m24-l05}
+spec:
+  selector: {app: dex}
+  ports: [{port: 5556, targetPort: 5556}]
+---
+apiVersion: v1
+kind: ConfigMap
+metadata: {name: wiki-app, namespace: m24-l05}
+data:
+  wiki.py: |
+    # The internal wiki. Like many internal apps, it does no authentication of its own:
+    # it shows its pages to whoever arrives, and names the user from the identity header
+    # the proxy sets.
+    from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+
+    class Wiki(BaseHTTPRequestHandler):
+        protocol_version = "HTTP/1.1"
+
+        def do_GET(self):
+            if self.path == "/healthz":
+                text = "ok"
+            else:
+                user = self.headers.get("X-Forwarded-Email") or "anonymous"
+                text = "INTERNAL WIKI: incident runbooks and on-call notes\nuser: " + user
+            body = (text + "\n").encode()
+            self.send_response(200)
+            self.send_header("Content-Type", "text/plain")
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+
+        def log_message(self, *args):
+            pass
+
+    ThreadingHTTPServer(("0.0.0.0", 8080), Wiki).serve_forever()
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: wiki-app, namespace: m24-l05}
+spec:
+  selector: {matchLabels: {app: wiki-app}}
+  template:
+    metadata: {labels: {app: wiki-app}}
+    spec:
+      containers:
+        - name: wiki
+          image: python:3.12-alpine
+          command: ["python3", "-u", "/app/wiki.py"]
+          ports: [{containerPort: 8080}]
+          readinessProbe:
+            httpGet: {path: /healthz, port: 8080}
+          volumeMounts: [{name: app, mountPath: /app}]
+      volumes: [{name: app, configMap: {name: wiki-app}}]
+---
+apiVersion: v1
+kind: Service
+metadata: {name: wiki-app, namespace: m24-l05}
+spec:
+  selector: {app: wiki-app}
+  ports: [{port: 8080, targetPort: 8080}]
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: browser, namespace: m24-l05}
+spec:
+  selector: {matchLabels: {app: browser}}
+  template:
+    metadata: {labels: {app: browser}}
+    spec:
+      containers:
+        - name: browser
+          image: python:3.12-alpine
+          command: ["sleep", "infinity"]

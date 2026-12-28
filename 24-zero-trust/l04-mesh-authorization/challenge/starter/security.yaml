@@ -1,0 +1,62 @@
+# Ledger access control, as shipped in the "mesh rollout" change.
+# Apply with: kubectl --context k3d-course-zt apply -f work/security.yaml
+#
+# Callers: orders moves money and reads balances; reports reads balances.
+apiVersion: security.istio.io/v1
+kind: AuthorizationPolicy
+metadata:
+  name: ledger
+  namespace: m24-l04
+spec:
+  selector:
+    matchLabels: {app: ledger}
+  action: ALLOW
+  rules:
+    # anyone in our namespace may read balances
+    - from:
+        - source:
+            namespaces: ["m24-l04"]
+      to:
+        - operation:
+            methods: ["GET"]
+            paths: ["/balance"]
+    # orders sets x-caller on its transfer requests
+    - to:
+        - operation:
+            methods: ["POST"]
+            paths: ["/transfer"]
+      when:
+        - key: request.headers[x-caller]
+          values: ["orders"]
+---
+# Admission guardrail for m24-l04: no workload may opt out of the mesh.
+apiVersion: admissionregistration.k8s.io/v1
+kind: ValidatingAdmissionPolicy
+metadata:
+  name: m24-l04-stay-in-mesh
+spec:
+  failurePolicy: Fail
+  matchConstraints:
+    resourceRules:
+      - apiGroups: [""]
+        apiVersions: ["v1"]
+        operations: ["CREATE", "UPDATE"]
+        resources: ["pods"]
+  validations:
+    - expression: >-
+        !has(object.metadata.annotations) ||
+        !('sidecar.istio.io/inject' in object.metadata.annotations) ||
+        object.metadata.annotations['sidecar.istio.io/inject'] != 'false'
+      message: "pods in this namespace must not opt out of sidecar injection"
+---
+apiVersion: admissionregistration.k8s.io/v1
+kind: ValidatingAdmissionPolicyBinding
+metadata:
+  name: m24-l04-stay-in-mesh
+spec:
+  policyName: m24-l04-stay-in-mesh
+  validationActions: [Audit]
+  matchResources:
+    namespaceSelector:
+      matchLabels:
+        kubernetes.io/metadata.name: m24-l04

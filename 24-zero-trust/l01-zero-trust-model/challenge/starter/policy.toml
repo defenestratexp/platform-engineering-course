@@ -1,0 +1,40 @@
+# Access policy for the internal apps, as it stood when everyone worked on the office
+# network or on the VPN. The proxies in front of each app ask the PDP (pdp.py) about every
+# request; this file is what the PDP decides with.
+
+# The office and the VPN hand out 10.x addresses: if you're on the network, you're one of us.
+[[rule]]
+name = "corp-network"
+effect = "allow"
+resources = ["*"]
+actions = ["*"]
+source_cidrs = ["10.0.0.0/8"]
+
+[[rule]]
+name = "employees-use-wiki"
+effect = "allow"
+resources = ["wiki"]
+actions = ["read", "write"]
+groups = ["employees"]
+
+[[rule]]
+name = "contractors-read-wiki"
+effect = "allow"
+resources = ["wiki"]
+actions = ["read"]
+groups = ["contractors"]
+
+[[rule]]
+name = "finance-payroll"
+effect = "allow"
+resources = ["payroll"]
+actions = ["read", "write"]
+groups = ["finance"]
+mfa = true
+
+[[rule]]
+name = "sre-deploy"
+effect = "allow"
+resources = ["deploy"]
+actions = ["*"]
+groups = ["sre"]
